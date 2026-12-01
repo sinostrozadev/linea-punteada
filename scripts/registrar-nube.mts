@@ -34,6 +34,9 @@ for (const s of shorts) {
     const enGuiones = path.join(RAIZ, 'contenido', 'guiones', `${id}.json`);
     if (!fs.existsSync(enGuiones)) fs.writeFileSync(enGuiones, JSON.stringify(g, null, 2) + '\n');
     if (fs.existsSync(enBacklog)) fs.unlinkSync(enBacklog);
+    // Evidencia de licencias de los clips (producir.yml la deja como <id>.licencias.json desde 2026-12-01).
+    const evid = path.join(s, `${id}.licencias.json`);
+    if (fs.existsSync(evid)) fs.copyFileSync(evid, path.join(RAIZ, 'contenido', 'licencias-video', `${id}.json`));
     console.log(`✓ ${id}: ${duracionSeg} s → ${path.relative(RAIZ, destino)} (+ json de bandeja, guion en contenido/guiones)`);
   }
 }

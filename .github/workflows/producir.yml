@@ -160,6 +160,7 @@ jobs:
             public/sim
             salida/trabajo
             contenido/guiones
+            contenido/licencias-video
           retention-days: 1
           if-no-files-found: ignore
 
@@ -294,12 +295,14 @@ jobs:
         if: always()
         run: |
           mkdir -p resultado
-          # mp4 + json de bandeja + hoja de contacto + guion promovido (la bandeja versionada no trae mp4).
+          # mp4 + json de bandeja + hoja de contacto + guion promovido + evidencia de licencias de los clips (la bandeja versionada no trae mp4).
           for mp4 in salida/bandeja/*.mp4; do
             [ -f "$mp4" ] || continue
             id=$(basename "$mp4" .mp4)
             cp "$mp4" resultado/
             for x in "salida/bandeja/$id.json" "salida/revisiones/hojas/$id.jpg" "contenido/guiones/$id.json"; do [ -f "$x" ] && cp "$x" resultado/ || true; done
+            # evidencia de licencias con otro nombre (el guion ya ocupa resultado/<id>.json)
+            if [ -f "contenido/licencias-video/$id.json" ]; then cp "contenido/licencias-video/$id.json" "resultado/$id.licencias.json"; fi
           done
           ls -la resultado
 
