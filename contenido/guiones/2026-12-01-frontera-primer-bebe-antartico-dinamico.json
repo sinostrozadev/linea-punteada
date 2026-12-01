@@ -1,0 +1,752 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-01-frontera-primer-bebe-antartico-dinamico",
+  "titulo": "El primer bebé de la Antártida nació en 1978. ¿Para qué? 🇦🇷🇨🇱🇦🇶",
+  "descripcion": "El 7 de enero de 1978 nació en la Base Esperanza, en la punta de la península Antártica, Emilio Marcos Palma: el nacimiento más austral que registra Guinness. La zona la reclaman Argentina, Chile y el Reino Unido. En 1984 Chile inauguró Villa Las Estrellas, en la isla Rey Jorge, y ahí nació Juan Pablo Camacho, el primer chileno nacido en la Antártida. Pero el Tratado Antártico de 1959 dice que nada de lo que se haga mientras rija sirve para reclamar soberanía. ¿Nacer ahí debería contar?\n\nFuentes:\nhttps://www.guinnessworldrecords.com/world-records/73079-most-southerly-birth\nhttps://www.argentina.gob.ar/ejercito/antartida/base-esperanza\nhttps://en.wikisource.org/wiki/Antarctic_Treaty\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#antartida",
+    "#argentina",
+    "#chile",
+    "#geografia",
+    "#historia"
+  ],
+  "props": {
+    "id": "2026-12-01-frontera-primer-bebe-antartico-dinamico",
+    "vozRitmo": "+18%",
+    "formula": "directa",
+    "referente": "https://www.youtube.com/shorts/POGA2KBk01I",
+    "cabecera": "BASE ESPERANZA — ANTÁRTIDA",
+    "acento": "cian",
+    "gancho": {
+      "texto": "El primer ser humano nacido en la Antártida llegó en 1978, en una base argentina, y no fue por casualidad.",
+      "rotulo": "1978",
+      "planos": [
+        {
+          "centro": [
+            -60.5,
+            -65.3
+          ],
+          "zoom": 6.1,
+          "entrada": "corte",
+          "deriva": 0.3
+        },
+        {
+          "centro": [
+            -57.6,
+            -63.7
+          ],
+          "zoom": 6.9,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "base"
+        }
+      ],
+      "areas": [
+        {
+          "poligono": [
+            [
+              -58,
+              -63.25
+            ],
+            [
+              -56.9,
+              -63.15
+            ],
+            [
+              -56.3,
+              -63.35
+            ],
+            [
+              -56.9,
+              -63.75
+            ],
+            [
+              -57.9,
+              -64.15
+            ],
+            [
+              -59.3,
+              -64.6
+            ],
+            [
+              -60.4,
+              -65.3
+            ],
+            [
+              -61.6,
+              -66.2
+            ],
+            [
+              -62.6,
+              -66.9
+            ],
+            [
+              -63.8,
+              -67.6
+            ],
+            [
+              -66.5,
+              -67.9
+            ],
+            [
+              -66.9,
+              -67.2
+            ],
+            [
+              -65.4,
+              -66.3
+            ],
+            [
+              -64.2,
+              -65.4
+            ],
+            [
+              -62.6,
+              -64.6
+            ],
+            [
+              -61.2,
+              -64.1
+            ],
+            [
+              -59.6,
+              -63.6
+            ]
+          ],
+          "color": "azul",
+          "trama": "plena",
+          "etiqueta": "PENÍNSULA ANTÁRTICA",
+          "etiquetaEn": [
+            -62.2,
+            -65.9
+          ],
+          "aparecerEn": 0,
+          "quedarse": 0,
+          "ocultarBordes": true
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -56.99,
+          "lat": -63.4,
+          "texto": "BASE ESPERANZA",
+          "tipo": "pin",
+          "aparecerEn": 0
+        }
+      ],
+      "clave": [
+        "Antártida",
+        "1978",
+        "casualidad"
+      ],
+      "medios": [
+        {
+          "tipo": "video",
+          "buscar": "Lemaire Channel time-lapse",
+          "archivo": "File:Time-lapse of navigation through Lemaire Channel, Antarctica.webm",
+          "pie": "CANAL LEMAIRE · PENÍNSULA ANTÁRTICA",
+          "aparecerEn": "Antártida",
+          "duracionSeg": 2.4,
+          "desdeSeg": 8,
+          "encuadre": "derecha"
+        }
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "A fines de 1977, un avión llevó a la Base Esperanza a una mujer embarazada. Era la esposa del jefe del destacamento del Ejército argentino.",
+        "rotulo": {
+          "texto": "1977",
+          "dice": "1977"
+        },
+        "planos": [
+          {
+            "centro": [
+              -62.5,
+              -58.5
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -57.3,
+              -63.3
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.3,
+            "en": "Esperanza"
+          },
+          {
+            "centro": [
+              -57,
+              -63.4
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.3,
+            "en": "Ejército"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -56.99,
+            "lat": -63.4,
+            "texto": "BASE ESPERANZA",
+            "tipo": "pin",
+            "aparecerEn": "Esperanza"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -63,
+            "lat": -59.5,
+            "icono": "✈️",
+            "escala": 1,
+            "aparecerEn": "avión"
+          }
+        ],
+        "clave": [
+          "1977",
+          "avión",
+          "embarazada"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "buscar": "Esperanza Station Hope Bay",
+            "archivo": "File:Hope Bay-2016-Trinity Peninsula–Esperanza Station 03.jpg",
+            "pie": "BASE ESPERANZA · 2016",
+            "aparecerEn": "embarazada",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El 7 de enero de 1978 nació Emilio Marcos Palma. El Libro Guinness anotó su nacimiento como el más austral del mundo.",
+        "rotulo": {
+          "texto": "7 ENE 1978",
+          "dice": "enero"
+        },
+        "planos": [
+          {
+            "centro": [
+              -57,
+              -63.4
+            ],
+            "zoom": 8,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -57,
+              -63.4
+            ],
+            "zoom": 8.6,
+            "entrada": "corte",
+            "deriva": 0.3,
+            "en": "Guinness"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -56.99,
+            "lat": -63.4,
+            "texto": "FORTÍN SARGENTO CABRAL",
+            "tipo": "pin",
+            "aparecerEn": "nació"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "7 ENE 1978",
+            "sub": "EL NACIMIENTO MÁS AUSTRAL",
+            "icono": "👶",
+            "aparecerEn": "Guinness",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Emilio",
+          "Guinness",
+          "austral"
+        ],
+        "iconos": [
+          {
+            "lon": -56.6,
+            "lat": -63.3,
+            "icono": "👶",
+            "escala": 1,
+            "aparecerEn": "nació"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Esa punta de hielo la reclaman tres países a la vez: Argentina, Chile y el Reino Unido. El Reino Unido decía que podía pedir su ciudadanía. Nunca la pidió.",
+        "rotulo": {
+          "texto": "TRES PAÍSES",
+          "dice": "tres"
+        },
+        "planos": [
+          {
+            "centro": [
+              -63.5,
+              -63
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -63.5,
+              -63
+            ],
+            "zoom": 5,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "decía"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -63.5,
+            "lat": -66.6,
+            "texto": "ARGENTINA · CHILE · R. UNIDO",
+            "tipo": "region",
+            "aparecerEn": "Argentina"
+          }
+        ],
+        "clave": [
+          "tres",
+          "Reino Unido",
+          "Nunca"
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "fuente": "nasa",
+            "buscar": "IceBridge Larsen C nadir",
+            "archivo": "GSFC_20161208_Larsen_m12449_Scenic_nadirs",
+            "pie": "LARSEN C, PENÍNSULA ANTÁRTICA · NASA 2016",
+            "aparecerEn": "punta",
+            "duracionSeg": 3.2,
+            "desdeSeg": 158
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -74,
+                -60
+              ],
+              [
+                -53,
+                -60
+              ],
+              [
+                -53,
+                -67
+              ],
+              [
+                -74,
+                -67
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "rayas",
+            "aparecerEn": "Argentina"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "¿BRITÁNICO?",
+            "sub": "NUNCA PIDIÓ ESA CIUDADANÍA",
+            "icono": "📜",
+            "aparecerEn": "decía",
+            "duracionSeg": 3.5
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile también llevó gente: el 9 de abril de 1984 inauguró Villa Las Estrellas, en la isla Rey Jorge, con las primeras familias.",
+        "rotulo": {
+          "texto": "1984",
+          "dice": "1984"
+        },
+        "planos": [
+          {
+            "centro": [
+              -58,
+              -62.8
+            ],
+            "zoom": 6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -58.9,
+              -62.2
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.3,
+            "en": "abril"
+          },
+          {
+            "centro": [
+              -58.96,
+              -62.2
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.3,
+            "en": "primeras"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.96,
+            "lat": -62.2,
+            "texto": "VILLA LAS ESTRELLAS",
+            "tipo": "pin",
+            "aparecerEn": "Estrellas"
+          },
+          {
+            "lon": -58.6,
+            "lat": -62.05,
+            "texto": "ISLA REY JORGE",
+            "tipo": "region",
+            "aparecerEn": "Jorge"
+          }
+        ],
+        "cotas": [
+          {
+            "desde": [
+              -56.99,
+              -63.4
+            ],
+            "hasta": [
+              -58.96,
+              -62.2
+            ],
+            "texto": "~170 KM",
+            "aparecerEn": "Chile"
+          }
+        ],
+        "clave": [
+          "Chile",
+          "1984",
+          "familias"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "buscar": "Villa Las Estrellas Antarctica",
+            "archivo": "File:Villa-Las-Estrellas-Antarctica.JPG",
+            "pie": "VILLA LAS ESTRELLAS · 2011",
+            "aparecerEn": "Villa",
+            "duracionSeg": 3.2
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El 21 de noviembre, a las seis y media de la mañana, nació ahí Juan Pablo Camacho, el primer chileno nacido en la Antártida. Su padre era médico de la Fuerza Aérea.",
+        "rotulo": {
+          "texto": "21 NOV 1984",
+          "dice": "noviembre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -58.96,
+              -62.2
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -58.96,
+              -62.2
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "deriva": 0.3,
+            "en": "Juan"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.96,
+            "lat": -62.2,
+            "texto": "VILLA LAS ESTRELLAS",
+            "tipo": "pin",
+            "aparecerEn": "ahí"
+          },
+          {
+            "lon": -58.98,
+            "lat": -62.24,
+            "texto": "BASE FREI · FUERZA AÉREA",
+            "tipo": "pin",
+            "aparecerEn": "Fuerza"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -58.7,
+            "lat": -62.12,
+            "icono": "👶",
+            "escala": 1,
+            "aparecerEn": "Juan"
+          }
+        ],
+        "clave": [
+          "noviembre",
+          "Camacho",
+          "chileno"
+        ],
+        "tarjetas": [
+          {
+            "texto": "PRIMER CHILENO",
+            "sub": "NACIDO EN LA ANTÁRTIDA",
+            "icono": "👶",
+            "aparecerEn": "primer",
+            "duracionSeg": 3.5
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero Argentina y Chile ya habían firmado el Tratado Antártico de 1959. Dice que nada de lo que se haga mientras rija servirá de base para reclamar soberanía.",
+        "rotulo": {
+          "texto": "TRATADO 1959",
+          "dice": "1959"
+        },
+        "planos": [
+          {
+            "centro": [
+              -58,
+              -63
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": -0.2
+          },
+          {
+            "centro": [
+              -60,
+              -64
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": -0.2,
+            "en": "servirá"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "ART. IV",
+            "sub": "TRATADO ANTÁRTICO · 1959",
+            "icono": "📜",
+            "aparecerEn": "nada",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "Tratado",
+          "1959",
+          "soberanía"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "buscar": "1959 Antarctic Treaty",
+            "archivo": "File:1959 Antarctic Treaty.jpg",
+            "pie": "TRATADO ANTÁRTICO DE 1959 · LAS FIRMAS",
+            "aparecerEn": "firmado",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Suelen contarse once nacidos en la Antártida: ocho en la base argentina y tres en la chilena.",
+        "rotulo": {
+          "texto": "11 NACIDOS",
+          "dice": "once"
+        },
+        "planos": [
+          {
+            "centro": [
+              -58,
+              -62.8
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -58,
+              -62.8
+            ],
+            "zoom": 6.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "chilena"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -56.99,
+            "lat": -63.4,
+            "texto": "ESPERANZA · 8",
+            "tipo": "pin",
+            "aparecerEn": "ocho"
+          },
+          {
+            "lon": -58.96,
+            "lat": -62.2,
+            "texto": "LAS ESTRELLAS · 3",
+            "tipo": "pin",
+            "aparecerEn": "chilena"
+          }
+        ],
+        "clave": [
+          "once",
+          "ocho",
+          "tres"
+        ],
+        "tarjetas": [
+          {
+            "texto": "11 NACIDOS",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "ESPERANZA",
+                "valor": 8
+              },
+              {
+                "etiqueta": "LAS ESTRELLAS",
+                "valor": 3
+              }
+            ],
+            "aparecerEn": "once",
+            "duracionSeg": 3.5
+          }
+        ]
+      }
+    ],
+    "remate": "¿Nacer en la Antártida debería dar derecho sobre ella?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -58,
+          -62.8
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": -0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -60.5,
+        "lat": -62,
+        "texto": "¿SÍ?"
+      },
+      {
+        "lon": -55.8,
+        "lat": -63.6,
+        "texto": "¿NO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Guinness World Records: Most southerly birth (Emilio Marcos Palma, 7-01-1978, base Sargento Cabral)",
+        "url": "https://www.guinnessworldrecords.com/world-records/73079-most-southerly-birth"
+      },
+      {
+        "texto": "Ejército Argentino: Base Esperanza (primer niño antártico; ocho nacidos; 63°24' S 56°59' O)",
+        "url": "https://www.argentina.gob.ar/ejercito/antartida/base-esperanza"
+      },
+      {
+        "texto": "24 Horas (TVN): Juan Pablo Camacho, 21-11-1984, 06:30; Villa Las Estrellas inaugurada el 9-04-1984 con seis familias",
+        "url": "https://www.24horas.cl/tendencias/espectaculosycultura/chile-en-la-antartica-a-treinta-anos-del-primer-chileno-nacido-en-el-fin-del-mundo---1506774"
+      },
+      {
+        "texto": "Tratado Antártico (1-12-1959), artículo IV.2",
+        "url": "https://en.wikisource.org/wiki/Antarctic_Treaty"
+      },
+      {
+        "texto": "Explorersweb: Born in Antarctica, 11 'citizens' (8 en Esperanza, 3 en Frei; último 23-01-1985)",
+        "url": "https://explorersweb.com/?p=108478"
+      },
+      {
+        "texto": "Wikipedia: Territorial claims in Antarctica (Argentina 25-74° O, Chile 53-90° O, Reino Unido 20-80° O)",
+        "url": "https://en.wikipedia.org/wiki/Territorial_claims_in_Antarctica"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -60.5,
+        -65.3
+      ],
+      "zoomInicial": 6.1,
+      "zoomFinal": 6.3,
+      "lineas": [
+        {
+          "id": "limite-chile-53",
+          "puntos": [
+            [
+              -53,
+              -60
+            ],
+            [
+              -53,
+              -66.5
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "Chile",
+          "etiqueta": "CHILE DESDE 53° O"
+        },
+        {
+          "id": "limite-argentina-74",
+          "puntos": [
+            [
+              -74,
+              -60
+            ],
+            [
+              -74,
+              -66.5
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "Argentina",
+          "etiqueta": "ARGENTINA HASTA 74° O"
+        }
+      ]
+    }
+  }
+}

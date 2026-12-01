@@ -20,12 +20,15 @@ for (const s of shorts) {
     const g = JSON.parse(fs.readFileSync(path.join(s, `${id}.json`), 'utf8'));
     const rutaProps = path.join(dir, 'preparado', 'salida', 'trabajo', `${id}.props.json`);
     const creditos = fs.existsSync(rutaProps) ? (JSON.parse(fs.readFileSync(rutaProps, 'utf8')).creditos as string | undefined) : undefined;
-    if (!creditos) console.warn(`  ⚠ ${id}: sin props del run, la descripción va sin créditos de mapas/fotos`);
+    // Desde 2026-12-01 el artifact trae <id>.bandeja.json con la descripción y sus créditos ya armados en la nube.
+    const rutaBandejaNube = path.join(s, `${id}.bandeja.json`);
+    const descNube = fs.existsSync(rutaBandejaNube) ? (JSON.parse(fs.readFileSync(rutaBandejaNube, 'utf8')).descripcion as string | undefined) : undefined;
+    if (!creditos && !descNube) console.warn(`  ⚠ ${id}: sin props del run, la descripción va sin créditos de mapas/fotos`);
     const destino = path.join(DIR_BANDEJA, mp4);
     fs.copyFileSync(path.join(s, mp4), destino);
     const duracionSeg = Math.round((await duracionVideo(destino)) * 10) / 10;
     escribirJson(path.join(DIR_BANDEJA, `${id}.json`), {
-      id, plantilla: g.plantilla, titulo: g.titulo, descripcion: agregarCreditos(g.descripcion, creditos), hashtags: g.hashtags,
+      id, plantilla: g.plantilla, titulo: g.titulo, descripcion: descNube && !creditos ? descNube : agregarCreditos(g.descripcion, creditos), hashtags: g.hashtags,
       duracionSeg, estado: 'listo', tipo: 'short', artefacto: path.basename(s),
     });
     // El guion: de backlog (pendiente-…) a guiones (<fecha>-…), como haría el diario.

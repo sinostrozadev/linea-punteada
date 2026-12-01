@@ -1,0 +1,169 @@
+{
+  "id": "2026-12-01-frontera-primer-bebe-antartico-dinamico",
+  "generado": "2026-12-01T03:43:29.202Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "0-0": {
+      "clave": "[\"Lemaire Channel time-lapse\",\"File:Time-lapse of navigation through Lemaire Channel, Antarctica.webm\",\"\",8,2.8,\"derecha\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Lemaire Channel time-lapse",
+        "archivo": "File:Time-lapse of navigation through Lemaire Channel, Antarctica.webm",
+        "pie": "CANAL LEMAIRE · PENÍNSULA ANTÁRTICA",
+        "aparecerEn": "Antártida",
+        "duracionSeg": 2.4,
+        "desdeSeg": 8,
+        "encuadre": "derecha",
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-01-frontera-primer-bebe-antartico-dinamico/0-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 2.8,
+        "titulo": "Time-lapse of navigation through Lemaire Channel, Antarctica",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Time-lapse_of_navigation_through_Lemaire_Channel,_Antarctica.webm",
+        "autor": "Blagoj Klincharski",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Time-lapse of navigation through Lemaire Channel, Antarctica.webm",
+        "titulo": "Time-lapse of navigation through Lemaire Channel, Antarctica",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Time-lapse_of_navigation_through_Lemaire_Channel,_Antarctica.webm",
+        "autor": "Blagoj Klincharski",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "clase": "atribucion",
+        "ancho": 1920,
+        "alto": 1080,
+        "duracion": 189.32,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/85/Time-lapse_of_navigation_through_Lemaire_Channel%2C_Antarctica.webm/Time-lapse_of_navigation_through_Lemaire_Channel%2C_Antarctica.webm.1080p.vp9.webm",
+        "anchoDescarga": 1920,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3ATime-lapse+of+navigation+through+Lemaire+Channel%2C+Antarctica.webm",
+        "consultado": "2026-12-01T03:43:15.148Z",
+        "extmetadata": {
+          "DateTime": "2023-07-30 15:12:12",
+          "ObjectName": "Time-lapse of navigation through Lemaire Channel, Antarctica",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Lemaire Channel|Videos from YouTube|License review needed (video)|Videos of 2023|Uploaded with video2commons|Videos without audio|Videos from Antarctica|Time-lapse videos of bodies of water",
+          "Assessments": "",
+          "ImageDescription": "This spectacular channel is just 1,600 metres wide at its narrowest point, and is one of the most hoped for parts of any cruise to the Antarctic Peninsula. Nicknamed 'Kodak Alley', it is beautifully photogenic, and wonderfully calm. Expect an iceberg-filled passage, surrounded by towering ice cliffs, usually as still as a mill pond due to its relative protection from the seas. One of the many landings on the Peninsula after leaving the Channel could be the tiny Petermann Island, a haven for Weddell, crabeater and Elephant seals, as well as skuas and other seabirds along with an impressive number of penguins (the majority from the enormous Adélie penguin colony). Or if you're venturing further south on an Antarctic Circle Cruise, you may make it as far as Detaille Island.",
+          "DateTimeOriginal": "2023-02-25",
+          "Credit": "YouTube : Lemaire Channel, Antarctica, Timelapse 4K – View/save archived versions on archive.org",
+          "Artist": "Blagoj Klincharski",
+          "LicenseShortName": "CC BY 3.0",
+          "UsageTerms": "Creative Commons Attribution 3.0",
+          "AttributionRequired": "true",
+          "Attribution": "Blagoj Klincharski",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-3.0"
+        },
+        "categorias": [
+          "Category:CC-BY-3.0",
+          "Category:Lemaire Channel",
+          "Category:License review needed (video)",
+          "Category:Time-lapse videos of bodies of water",
+          "Category:Uploaded with video2commons",
+          "Category:Videos from Antarctica",
+          "Category:Videos from YouTube",
+          "Category:Videos of 2023",
+          "Category:Videos without audio"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/85/Time-lapse_of_navigation_through_Lemaire_Channel%2C_Antarctica.webm/Time-lapse_of_navigation_through_Lemaire_Channel%2C_Antarctica.webm.1080p.vp9.webm",
+        "bytes": 120512888,
+        "sha256": "881b8aac255b5d41c1fc92d64fce8ebb0fadcb642e73bf9dc1dab026526c6720"
+      },
+      "extracto": {
+        "desdeSeg": 8,
+        "duracionSeg": 2.8,
+        "formato": "vertical"
+      }
+    },
+    "3-0": {
+      "clave": "[\"IceBridge Larsen C nadir\",\"GSFC_20161208_Larsen_m12449_Scenic_nadirs\",\"nasa\",158,3.6,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "IceBridge Larsen C nadir",
+        "archivo": "GSFC_20161208_Larsen_m12449_Scenic_nadirs",
+        "fuente": "nasa",
+        "pie": "LARSEN C, PENÍNSULA ANTÁRTICA · NASA 2016",
+        "aparecerEn": "punta",
+        "duracionSeg": 3.2,
+        "desdeSeg": 158,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-01-frontera-primer-bebe-antartico-dinamico/3-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 3.6,
+        "titulo": "IceBridge images of crack in Larsen C Ice Shelf Nadir",
+        "pagina": "https://images.nasa.gov/details/GSFC_20161208_Larsen_m12449_Scenic_nadirs",
+        "autor": "NASA (GSFC)",
+        "licencia": "Public domain",
+        "licenciaUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "fuente": "NASA"
+      },
+      "candidato": {
+        "fuente": "nasa",
+        "archivo": "GSFC_20161208_Larsen_m12449_Scenic_nadirs",
+        "titulo": "IceBridge images of crack in Larsen C Ice Shelf Nadir",
+        "pagina": "https://images.nasa.gov/details/GSFC_20161208_Larsen_m12449_Scenic_nadirs",
+        "autor": "NASA (GSFC)",
+        "licencia": "Public domain",
+        "licenciaUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "clase": "libre",
+        "ancho": 1920,
+        "alto": 1080,
+        "duracion": 256.53,
+        "descarga": "https://images-assets.nasa.gov/video/GSFC_20161208_Larsen_m12449_Scenic_nadirs/GSFC_20161208_Larsen_m12449_Scenic_nadirs~large.mp4",
+        "anchoDescarga": 0,
+        "altoDescarga": 0
+      },
+      "evidencia": {
+        "api": "https://images-api.nasa.gov/search?nasa_id=GSFC_20161208_Larsen_m12449_Scenic_nadirs&media_type=video",
+        "consultado": "2026-12-01T03:43:22.949Z",
+        "ficha": {
+          "center": "GSFC",
+          "date_created": "2016-12-08T00:00:00Z",
+          "description": "Operation IceBridge, a NASA airborne survey of changes in polar ice, recently completed its eighth consecutive Antarctic deployment. This page contains a wrapup video for the entire mission, as well as some footage over the Antarctic Peninsula's Larsen C Ice Shelf, and a few high definition still images.  One of this year’s missions flew over a massive rift in the Larsen C. Ice shelves are the floating parts of ice streams and glaciers, and they buttress the grounded ice behind them; when ice shelves collapse, the ice behind accelerates toward the ocean, where it then adds to sea level rise. Larsen C neighbors a smaller ice shelf that disintegrated in 2002 after developing a rift similar to the one now growing in Larsen C.  The IceBridge scientists measured the Larsen C fracture to be about 70 miles long, more than 300 feet wide and about a third of a mile deep. The crack completely cuts through the ice shelf but it does not go all the way across it – once it does, it will produce an iceberg roughly the size of the state of Delaware.  \"It’s a large rift on an ice shelf whose future we are curious about. Inevitably, when you see it in satellite imagery or from a plane, you wonder what is going to happen when it breaks off,” said Joe MacGregor, IceBridge deputy project scientist and glaciologist at NASA Goddard Space Flight Center. \"However, large icebergs calve from ice shelves regularly and they normally do not lead to ice-shelf collapse. The growth of this rift likely indicates that the portion of the ice shelf downstream of the rift is no longer holding back any grounded ice.”",
+          "description_508": "This is an assortment of more scenic footage from the Nadir (downward-looking) Camera on board NASA's DC-8 research aircraft from an Operation IceBridge mission on Nov. 10, 2016.",
+          "keywords": [
+            "Antarctic Ice Sheet",
+            "Earth",
+            "Ice",
+            "Larsen",
+            "Antarctica",
+            "Operation IceBridge"
+          ],
+          "location": "Goddard Space Flight Center",
+          "media_type": "video",
+          "nasa_id": "GSFC_20161208_Larsen_m12449_Scenic_nadirs",
+          "secondary_creator": "Jefferson Beck",
+          "title": "IceBridge images of crack in Larsen C Ice Shelf Nadir"
+        },
+        "nota": "NASA Media Usage Guidelines: el material de NASA no tiene copyright en EE. UU. salvo indicación; ficha sin mención de terceros."
+      },
+      "crudo": {
+        "url": "https://images-assets.nasa.gov/video/GSFC_20161208_Larsen_m12449_Scenic_nadirs/GSFC_20161208_Larsen_m12449_Scenic_nadirs~large.mp4",
+        "bytes": 172748274,
+        "sha256": "b8aead90037b45a617ab41c249df3c7c3beef498b6c1ac3a487cc2f59af10e40"
+      },
+      "extracto": {
+        "desdeSeg": 158,
+        "duracionSeg": 3.6,
+        "formato": "vertical"
+      }
+    }
+  }
+}

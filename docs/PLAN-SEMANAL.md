@@ -1,5 +1,38 @@
 # Línea Punteada — Plan semanal (rodante)
 
+## 🔁 Mejora diaria (desde 2026-12-01; el agente de cada día empieza AQUÍ)
+
+Orden de Santiago (30-11): "encárgate de hacer virales, revisa cómo le ha ido a los nuevos… aplica mejoras cada día"; renders SOLO en
+GitHub Actions. Regla "cerrar frentes" derogada. Detalle y umbral: `docs/DECISIONES.md` 2026-12-01.
+
+**Lectura de partida (30-11):** la fórmula directa NO superó a la clásica (mediana 1.232 vs 1.433); el tema sí pesa (Chile + vecino 1.878,
+lejano 1.243); todo se frena en 1.000–1.600; largos sin tráfico de la página principal.
+
+| Día | Qué sale / qué se prueba | Qué hace el agente ese día |
+|---|---|---|
+| mar 01 | control (directa): Araucanía, Uruguay-Brasil | nada nuevo; comentarios |
+| mié 02 | control: Lago General Carrera, Ecuador 1942 · **20:00 Ushuaia `V9r7aHUI6Is` (primer dinámico)** | fijar comentario de Ushuaia al salir; tokens OAuth vencen ~22:30 (los renueva Santiago o la sesión principal) |
+| jue 03 | control: Puerto del Hambre, Bolivia dos capitales | **LECTURA 1** (abajo) + hito del jueves: guiones de la semana 07 → 13 |
+| vie 04 | **dinámico:** Confederación, bebé antártico | mirar retención de Ushuaia a 48 h |
+| sáb 05 | **dinámico:** Popper, Ayacucho (efeméride 9-12) | — |
+| dom 06 | **dinámico:** Salitre · tráiler 1975 (sin tocar) · largo 1975 19:00 | related video tráiler → largo; comentario fijado del largo |
+| lun 07 | — | **LECTURA 2** (abajo) |
+
+**Lectura 1 · jue 03-12:** `npx tsx scripts/lectura.mts` (o copiarlo con fecha nueva). Mediana a 72 h del control (lun 30 + mar 01:
+Cristo, Isla de Aves, Araucanía, Uruguay-Brasil) y Ushuaia a ~36 h. Anotar en DECISIONES.
+**Lectura 2 · lun 07-12:** dinámicos vie 04 y sáb 05 a ≥ 48 h + Ushuaia a 5 días contra el control. Lectura final jue 10-12 (todos ≥ 72 h):
+regla del umbral (dinámico ≥ 1,5× directo o uno ≥ 4.800 → pasa a fórmula; si no, se descarta como palanca de alcance).
+Comparar también contra los fines de semana anteriores (el grupo dinámico sale vie–dom).
+
+**Mejoras en cola (una por día, en este orden, si la lectura no cambia las prioridades):**
+1. Guiones de la semana 07 → 13 con TEMA primero: 80 % Chile + vecino con outlier probado (la variable que sí movió); si el dinámico gana
+   el jue/lun, escribirlos ya con `medios[]` y `vozRitmo +18%`.
+2. Cuadro 0 más claro: hoy varios abren con océano oscuro (bebé antártico 0 s, Salitre); exigir país a color pleno llenando el cuadro.
+3. Duración: probar 2 Shorts de 110–140 s con la fórmula clásica en temas Chile + vecino (la clásica Chile + vecino tiene la mejor mediana:
+   2.555) contra 2 directos del mismo tipo.
+4. Segunda cama musical + golpe de sonido en el remate (barato, sin evidencia medida aún).
+5. Largos: ver la propuesta de canal solo de largos (`salida/revisiones/2026-12-01.md`, Pendiente); no ejecutar sin el OK de la sesión principal.
+
 ## 🔒 Hito del jue 2026-11-26 — semana 30-11 → 06-12 (manda sobre lo de abajo)
 
 Ritual del 26-11 (sesión de producción, Claude). Semana en curso (23 → 29-11): todo publicado o programado con `publishAt`
@@ -197,7 +230,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
   "version": 1,
   "canal": "linea-punteada",
   "zona": "America/Santiago",
-  "actualizado": "2026-11-27T05:00:00.000Z",
+  "actualizado": "2026-12-01T08:00:00.000Z",
   "semanas": [
     {
       "inicio": "2026-11-16",
@@ -1117,7 +1150,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "guion": "contenido/guiones/2026-11-26-frontera-cristo-redentor-andes.json",
       "videoId": "NDmX-aLQ2Ng",
       "referente": "https://www.youtube.com/shorts/dMVhf5379s4",
-      "porQue": "Chile+Argentina (80 %); bandera con ojos (A/B)",
+      "porQue": "Chile+Argentina (80 %); bandera con ojos (A/B) · A/B 01-12: grupo DIRECTO (control)",
       "bloqueo": null
     },
     {
@@ -1133,7 +1166,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "guion": "contenido/guiones/2026-11-26-frontera-isla-de-aves.json",
       "videoId": "9izEEli7_g4",
       "referente": "https://www.youtube.com/shorts/jO245y7O5u0",
-      "porQue": "20 % LatAm no chileno; reemplaza a \"10 centavos\" (revisor 3,86 → reserva)",
+      "porQue": "20 % LatAm no chileno; reemplaza a \"10 centavos\" (revisor 3,86 → reserva) · A/B 01-12: grupo DIRECTO (control)",
       "bloqueo": null
     },
     {
@@ -1149,7 +1182,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "guion": "contenido/guiones/2026-11-26-frontera-rey-de-la-araucania.json",
       "videoId": "r4oylwCW6IM",
       "referente": "https://www.youtube.com/watch?v=9xdaFZl_zwk",
-      "porQue": "Chile; anécdota + humor seco",
+      "porQue": "Chile; anécdota + humor seco · A/B 01-12: grupo DIRECTO (control)",
       "bloqueo": null
     },
     {
@@ -1165,7 +1198,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "guion": "contenido/guiones/2026-11-26-frontera-uruguay-reclama-a-brasil.json",
       "videoId": "8Zy4BvGSUaU",
       "referente": "https://www.youtube.com/watch?v=KopaQVi4LVc",
-      "porQue": "disputa viva LatAm; bandera con ojos",
+      "porQue": "disputa viva LatAm; bandera con ojos · A/B 01-12: grupo DIRECTO (control)",
       "bloqueo": null
     },
     {
@@ -1181,7 +1214,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "guion": "contenido/guiones/2026-11-26-frontera-lago-con-dos-nombres.json",
       "videoId": "hhYHnBXFPjE",
       "referente": "https://www.youtube.com/shorts/TquxttS76_Q",
-      "porQue": "Chile+Argentina; bandera con ojos",
+      "porQue": "Chile+Argentina; bandera con ojos · A/B 01-12: grupo DIRECTO (control)",
       "bloqueo": null
     },
     {
@@ -1197,7 +1230,23 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "guion": "contenido/guiones/2026-11-26-frontera-ecuador-perdio-su-amazonia.json",
       "videoId": "nM5kAOPMiaY",
       "referente": "https://www.youtube.com/shorts/9YgSOT0Ce4w",
-      "porQue": "vecinos LatAm con demanda (177 K)",
+      "porQue": "vecinos LatAm con demanda (177 K) · A/B 01-12: grupo DIRECTO (control)",
+      "bloqueo": null
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "20:00",
+      "formato": "short",
+      "plantilla": "frontera",
+      "tema": "Para llegar en auto a Ushuaia hay que salir de Argentina",
+      "tipo": "evergreen",
+      "serie": null,
+      "contingencia": null,
+      "estado": "programado",
+      "guion": "contenido/borradores/frontera-ushuaia-por-chile.json",
+      "videoId": "V9r7aHUI6Is",
+      "referente": "https://www.youtube.com/shorts/izJ7BzH8uwc",
+      "porQue": "ranura extra: prototipo 26-11 con medios + vozRitmo, primer dinámico del A/B 01-12",
       "bloqueo": null
     },
     {
@@ -1213,7 +1262,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "guion": "contenido/guiones/2026-11-26-frontera-puerto-del-hambre.json",
       "videoId": "Lfupc3DEhCc",
       "referente": "https://www.youtube.com/shorts/7N0LQwZIPII",
-      "porQue": "Chile; día de la lectura del lote",
+      "porQue": "Chile; día de la lectura del lote · A/B 01-12: grupo DIRECTO (control)",
       "bloqueo": null
     },
     {
@@ -1229,7 +1278,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "guion": "contenido/guiones/2026-11-26-frontera-bolivia-dos-capitales.json",
       "videoId": "5BgMFoY3ms8",
       "referente": "https://www.youtube.com/shorts/XcZV6DpldlU",
-      "porQue": "vecino; bandera con ojos",
+      "porQue": "vecino; bandera con ojos · A/B 01-12: grupo DIRECTO (control)",
       "bloqueo": null
     },
     {
@@ -1242,10 +1291,10 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "serie": null,
       "contingencia": null,
       "estado": "programado",
-      "guion": "contenido/guiones/2026-11-26-frontera-confederacion-peru-boliviana.json",
-      "videoId": "_Ne5HnKj0ZE",
+      "guion": "contenido/guiones/2026-12-01-frontera-confederacion-peru-boliviana-dinamico.json",
+      "videoId": "dxS-KE4SVdk",
       "referente": "https://www.youtube.com/shorts/Llin2lpS2d4",
-      "porQue": "Chile+vecinos, outlier 3,8 M; bandera con ojos",
+      "porQue": "Chile+vecinos, outlier 3,8 M; bandera con ojos · A/B 01-12: versión DINÁMICA (medios + vozRitmo +18%); la anterior _Ne5HnKj0ZE quedó privada sin fecha",
       "bloqueo": null
     },
     {
@@ -1258,10 +1307,10 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "serie": null,
       "contingencia": null,
       "estado": "programado",
-      "guion": "contenido/guiones/2026-11-26-frontera-primer-bebe-antartico.json",
-      "videoId": "XXujy4zU1CQ",
+      "guion": "contenido/guiones/2026-12-01-frontera-primer-bebe-antartico-dinamico.json",
+      "videoId": "w-Q-GXt6CtM",
       "referente": "https://www.youtube.com/shorts/POGA2KBk01I",
-      "porQue": "Chile+Argentina; outlier Ñerd 377 K",
+      "porQue": "Chile+Argentina; outlier Ñerd 377 K · A/B 01-12: versión DINÁMICA (medios + vozRitmo +18%); la anterior XXujy4zU1CQ quedó privada sin fecha",
       "bloqueo": null
     },
     {
@@ -1274,10 +1323,10 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "serie": null,
       "contingencia": null,
       "estado": "programado",
-      "guion": "contenido/guiones/2026-11-26-frontera-julius-popper-tierra-del-fuego.json",
-      "videoId": "k0EaY-e9muM",
+      "guion": "contenido/guiones/2026-12-01-frontera-julius-popper-tierra-del-fuego-dinamico.json",
+      "videoId": "upHkpRxwCmY",
       "referente": "https://www.youtube.com/shorts/AQFGqi3t73o",
-      "porQue": "Chile+Argentina; bandera con ojos",
+      "porQue": "Chile+Argentina; bandera con ojos · A/B 01-12: versión DINÁMICA (medios + vozRitmo +18%); la anterior k0EaY-e9muM quedó privada sin fecha",
       "bloqueo": null
     },
     {
@@ -1294,10 +1343,10 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
         "url": "https://es.wikisource.org/wiki/Capitulaci%C3%B3n_de_Ayacucho"
       },
       "estado": "programado",
-      "guion": "contenido/guiones/2026-11-26-frontera-ayacucho-1824.json",
-      "videoId": "NuQ0EgEtXPk",
+      "guion": "contenido/guiones/2026-12-01-frontera-ayacucho-1824-dinamico.json",
+      "videoId": "M_887cU1K7M",
       "referente": "https://www.youtube.com/shorts/Z51DtnpA9K8",
-      "porQue": "efeméride 202 años (9-12), justo antes de la fecha",
+      "porQue": "efeméride 202 años (9-12), justo antes de la fecha · A/B 01-12: versión DINÁMICA (medios + vozRitmo +18%); la anterior NuQ0EgEtXPk quedó privada sin fecha",
       "bloqueo": null
     },
     {
@@ -1310,10 +1359,10 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "serie": null,
       "contingencia": null,
       "estado": "programado",
-      "guion": "contenido/guiones/2026-11-26-frontera-salitre-pueblos-fantasma.json",
-      "videoId": "ELKwan-w5CA",
+      "guion": "contenido/guiones/2026-12-01-frontera-salitre-pueblos-fantasma-dinamico.json",
+      "videoId": "E7PSdktMw3k",
       "referente": "https://www.youtube.com/watch?v=j-oIDQ6iLSU",
-      "porQue": "Chile",
+      "porQue": "Chile · A/B 01-12: versión DINÁMICA (medios + vozRitmo +18%); la anterior ELKwan-w5CA quedó privada sin fecha",
       "bloqueo": null
     },
     {

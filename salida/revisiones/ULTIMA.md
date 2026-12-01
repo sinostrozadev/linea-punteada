@@ -1,85 +1,74 @@
-# Revisión 2026-11-26 · Línea Punteada (encargo "un viral": diagnóstico, librería de video y dos piezas candidatas)
+# Revisión 2026-12-01 · Línea Punteada (mejora diaria: lectura del mes, Ushuaia a prueba real, A/B "dinámico")
 
 Formato fijo (lo lee el panel): Detectado · Mejorado · Herramientas exploradas · Agregado · Pendiente.
-Documento completo: `/home/santiago/projects/yt/_propuestas/2026-11-26-viral-linea-punteada.md`.
+Decisiones con umbral y fechas: `docs/DECISIONES.md` (2026-12-01). Plan día a día: `docs/PLAN-SEMANAL.md` → "🔁 Mejora diaria".
 
 ## Detectado
-- Por qué se sienten "mecánicos" (5 virales y 3 nuestros, un fotograma cada 0,5 s): el mismo satélite oscuro todo el video (64–91 % de píxeles oscuros;
-  los virales 18–57 %), **0 fotos a pantalla completa y 0 video en los 14 Shorts de la fórmula directa**, 0–0,7 cortes duros cada 10 s (GeoFronteras 2,9;
-  Ñerd 2,2) y voz a 2,1–2,3 palabras/s (ellos 2,6–3,1).
-- Los guiones suenan a ficha de enciclopedia: fecha, nombre, cifra; sin diálogo, sin humor, sin una persona. Los virales traen citas y apartes.
-- Ninguno de los virales medidos usa video real: los separa el color, los personajes, el humor y el ritmo. El video real es diferenciación, no la fórmula probada.
-- Video libre de Chile y vecinos: Commons cubre bien lo turístico y mal lo específico (no hay un video del ferry de Primera Angostura ni de una aduana).
-- El primer borrador de cada guion nuevo tenía hechos mal (la Corte Suprema "confirmó" una condena que en realidad revocó; cifras solo de Wikipedia): el
-  revisor con web los atrapó antes de producir.
+- **Lectura del mes (API Analytics al 30-11, Shorts con ≥ 5 días):**
+
+  | Grupo | n | Mediana vistas | Engaged/vistas (≈ "se queda") | % visto | Subs/1.000 |
+  |---|---|---|---|---|---|
+  | Clásica 2–2,5 min | 32 | 1.433 | 58,6 % | 64,6 | 1,61 |
+  | Directa 70–90 s | 10 | 1.232 | 58,3 % | 66,6 | 2,00 |
+  | · con bandera con ojos | 5 | 1.195 | 59,0 % | 64,5 | 2,41 |
+  | · sin bandera | 5 | 1.263 | 57,6 % | 71,7 | 1,59 |
+  | Tema Chile + vecino | 16 | **1.878** (clásica 2.555 · directa 1.200) | 58,2 % | 69,1 | 2,07 |
+  | Tema LatAm | 10 | 1.302 | 58,0 % | 65,7 | 1,66 |
+  | Tema lejano | 16 | 1.243 | 58,9 % | 61,2 | 1,07 |
+
+  La fórmula directa no movió las vistas (y recorta horas: dura la mitad); la bandera con ojos, empate; el tema es lo que más pesa. Todo
+  se frena en 1.000–1.600: el feed prueba cada Short con un lote fijo y no lo empuja. Los 5 mejores del canal son clásicos de Chile +
+  vecino (Campo de Hielo 4.537, Bolivia armada 3.337, Silala 2.812, Picton-Lennox-Nueva 2.627, Laguna del Desierto 2.555).
+- **Largos:** noviembre 68 vistas y 3 h (Shorts: 69.198 vistas y 944 h). **0 vistas desde la página principal**; su tráfico es búsqueda,
+  video relacionado y enlaces desde Shorts. Iquique sin datos de Analytics aún (12 vistas públicas).
+- **Bug:** los créditos de fotos y clips se perdían cuando la descripción traía su propia lista de "Fuentes:" (`agregarCreditos` comparaba
+  solo esa línea). Los Shorts sin medios no lo notaban; con medios habría salido sin atribución (CC BY/BY-SA la exigen).
+- **Bug:** los runs a mano de `producir.yml` perdían la evidencia de licencias de los clips y la descripción con créditos (el guion pisaba
+  `<id>.json` en el artifact).
+- La API devuelve el estado viejo unos segundos después de `videos.update` (parecía que no había cambiado nada).
 
 ## Mejorado
-- Guion: narrador con punto de vista, cita real, frase larga encadenada + remate corto, remate con dilema en vez de moraleja; dos filtros por guion
-  (revisor de hechos + "detector de IA").
-- Voz: `vozRitmo` por guion (Short +18 %, largo +10 %).
-- Imagen: países a color pleno todo el video, fotos reales y extractos de video a pantalla completa con crédito en pantalla.
+- **Ushuaia `V9r7aHUI6Is` programado mié 02-12 20:00** (prueba real, ranura extra; `publishAt` 2026-12-02T23:00:00Z verificado): título
+  final sin "PRUEBA", tags, créditos con autor real (Heretiq) y nota CC BY-SA. Revisado entero (1 fotograma/s, audio sin silencios).
+- **5 Shorts del fin de semana re-hechos con el paquete dinámico** (`medios[]` + más cambios visuales + voz +18 %) con texto, título y
+  descripción idénticos (A/B limpio); renderizados en GitHub Actions desde la rama `dinamico-1204`, revisados con hoja de contacto y
+  audio, y reemplazados en Studio (ids en el JSON del plan y en `docs/DECISIONES.md`). Cambios visuales por 10 s: ≈ 2,5–3,4 → 4–7; tipos de
+  imagen: 2–3 → 5–7; ninguna foto < 3 s; video real ≤ 7 % del Short; descripciones con créditos completos.
+- Salitre: se quitó la foto del reactor de Oppau (BASF) por cesión de licencia dudosa.
 
 ## Herramientas exploradas
-- Wikimedia Commons (video, sin clave), NASA images-api (sin clave), NASA SVS, Internet Archive/Prelinger, Pexels, Pixabay, Coverr, Mixkit, Europeana,
-  Google Earth Studio, ESO, NOAA, Sentinel: licencias leídas en la página de cada fuente (`docs/LICENCIAS-VIDEO.md`).
-- Captura de fotogramas de Shorts ajenos con un Chromium headless propio (sin yt-dlp) y medición de cortes, luz y color (`lab/viral-lp-2026-11-26/scripts/`).
-- Render de un prototipo en la nube desde una rama aparte, sin tocar la cola de producción.
-- GPT para carátulas: 3 variantes del largo en 15 min.
+- YouTube Analytics `engagedViews` como aproximación por API del "se queda a ver" de Studio (sin piloto) y `insightTrafficSourceType` para
+  los largos.
+- NASA images-api (IceBridge Larsen C, dominio público) y clips de Commons CC BY 3.0 (canal Lemaire, dron de Arequipa) dentro de Shorts.
 
 ## Agregado
-- `scripts/lib/videos.mts`, `scripts/videos.mts`, `scripts/lib/medios.mts`, `src/plantillas/comun/visuales/Medios.tsx`, `medios[]` y `vozRitmo` en el esquema
-  (frontera y largo). Compatible: los guiones existentes validan y renderizan igual.
-- `docs/GUION.md` §4c, `docs/LICENCIAS-VIDEO.md`, dossiers de hechos en `contenido/investigacion/2026-11-26-*.md`.
-- Short candidato "Para llegar en auto a Ushuaia hay que salir de Argentina" y largo candidato "Chile tomó Lima en 3 días. A este general no lo atrapó nunca"
-  (guion v2, carátulas GPT A y C, versión para locución humana).
+- `scripts/metadatos.mts`: título/descripción/tags/fecha por API sin pisar el resto; `--sufijo " (versión anterior)"` y `--sin-fecha`.
+- `salida/tmp/reemplazar-0112.sh`: reemplazo seguro de un programado (sufijo al viejo → subir → verificar → viejo sin fecha).
+- `producir.yml` deja `<id>.bandeja.json` y `<id>.licencias.json` en el artifact; `registrar-nube.mts` los usa.
+- `scripts/lectura.mts`: lectura del mes por fórmula/tema (reutilizable el jue 03 y el lun 07).
+- Bloque "🔁 Mejora diaria" en el plan.
 
 ## Pendiente
-- Santiago: ver las dos piezas privadas; claves gratuitas de Pexels y Pixabay; decidir sobre CC BY-SA; grabar el Short con su voz; elegir carátula (A o C).
-- Lote de 10 Shorts (5 con medios, 5 sin) después de leer el lote "directa" el 03-12.
-- Integrar NASA SVS; adaptador de Qwen3 a `tiempos.json`; `medios[]` en `lugar` y `ruta`; llevar las reglas nuevas al generador semanal solo si el lote pasa el umbral.
-- Antes de publicar el largo: pasada de hechos por Sater (*Andean Tragedy*) y Memoria Chilena (varios datos tienen confianza media).
-
----
-
-# Revisión 2026-11-26 (noche) · ritual del jueves: semana 30-11 → 06-12
-
-Formato fijo (lo lee el panel): Detectado · Mejorado · Herramientas exploradas · Agregado · Pendiente.
-Regla vigente: "cerrar frentes" (fórmula directa tal cual, sin `medios[]` ni `vozRitmo`; lectura del lote el 03-12).
-
-## Detectado
-- Semana 23 → 29-11: todo publicado o programado con `publishAt` verificado por API (21:00 del 26-11).
-- Contingencia: CIJ Guyana c. Venezuela sin sentencia ni fecha (se espera ene-2027); zanjas en la frontera norte de Chile = tema
-  migratorio/político, no entra; efeméride Ayacucho 202 años (9-12) → sáb 05-12 18:00.
-- Revisor independiente: 11 de 15 guiones rechazados en ronda 1 (todos por hechos dichos con una sola fuente, cifras de prensa
-  como hecho o títulos que afirmaban una estimación: "Perú era superior", "10 veces más tanques"); 14 aprobados en ronda 2;
-  "10 centavos" quedó en 3,86 (giro flojo) → `contenido/reserva/`, lo reemplaza Isla de Aves.
-- Hoja de contacto del bebé antártico: el cuadro 0 no mostraba el sujeto (solo parches celestes) → área corregida y re-render.
-- `validar-guion` cuenta cada bandera emoji como 4 caracteres: dos títulos de 70 "visibles" pasaban de 70.
-- Piloto 8777 en el canal En Números Rojos con "Oops" pegajoso: `subir-studio-largo.mjs` se negó a subir (bien) y el clasificador
-  bloqueó navegar el piloto a mano. Ninguna subida esta noche.
-- Disco C: bajó de 10 a 6 GB libres durante la noche (renders descargados + voz y props del largo).
-
-## Mejorado
-- Nada en código ni plantillas (regla del día). Guiones corregidos según el revisor; cuadro 0 del bebé antártico.
-
-## Herramientas exploradas
-- Ninguna nueva. Extracción de fotogramas a medida con `fotogramaCrudo`/`componerFila` de `scripts/lib/fotogramas.mts` para mirar
-  un tramo concreto de un render (el "cuadro vacío" del Cristo era el vuelo Japón → Andes).
-
-## Agregado
-- 14 guiones de Shorts (fórmula directa) + 1 largo, con tabla de hechos (`contenido/verificaciones/`) y veredicto
-  (`salida/revisiones/guiones/`). 14 Shorts renderizados en la nube (`producir.yml`, 10 fragmentos) y en `salida/bandeja/`
-  (79–88 s), hojas de contacto en `salida/revisiones/hojas/`.
-- Largo "1975: Perú tenía más tanques. ¿Por qué no hubo guerra con Chile?" (8:57, apertura con escena en Tacna el 29-8-1975,
-  5 capítulos, mid-rolls ~3:44 y ~6:59), preparado (voz y props) sin rechazos.
-- `docs/PLAN-SEMANAL.md`: bloque "Hito del jue 2026-11-26" y JSON con la semana 30-11 → 06-12.
-
-## Pendiente
-- **Subir y programar los 14 Shorts** (ranuras 30-11 12:00 → 06-12 18:00) cuando el piloto quede en Línea Punteada (tope: dom 29-11),
-  con `flock -w 1800 /tmp/piloto.lock env LP_CANAL_ID=UCp05AZK18-TL8pp74ntbdUw node herramientas/navegador/subir-studio-largo.mjs <id> <fecha> <hora>`
-  y verificación con `scripts/programados.mts` / `reprogramar.mts`.
-- **Render del largo 1975**: local (`flock -w 7200 /tmp/bolita-render.lock env LINEA_LOCK_RENDER=/tmp/lp-largo-interno.lock npx tsx scripts/render-largo.mts contenido/borradores/largo-peru-1975.json --sin-preparar`)
-  solo con ≥ 8 GB libres en C: (hoy 6 GB: Santiago debe compactar el vhdx con `Downloads\compactar-wsl.ps1`). Carátula GPT lista y revisada
-  (`salida/caratulas/largo-peru-1975-b.png`, molde del nicho; la A con marca + subtítulo se descartó). Después: subir, pausas publicitarias, related video del tráiler → largo el dom 06-12 ≥ 19:00.
-- `docs/GUION.md` §10 usa "Perú era superior…" como título de ejemplo: el revisor lo rechazó por valorativo; cambiar el ejemplo
-  cuando se levante "cerrar frentes".
+- **Lecturas:** jue 03-12 (control a 72 h), lun 07-12 (dinámicos a 48–72 h) y final jue 10-12 (umbral: dinámico ≥ 1,5× directo o uno
+  ≥ 4.800).
+- Fijar comentario de Ushuaia el mié 02 al salir; related video y comentario del largo 1975 el dom 06.
+- Tokens OAuth vencen mié 02-12 ~22:30 (no renovados por este agente).
+- Decisión CC BY-SA (sigue en Santiago): los Shorts dinámicos usan fotos BY-SA con crédito y la nota "conservan esa licencia".
+- **Propuesta de largos (sin ejecutar; decide la sesión principal / Santiago):**
+  1. Diagnóstico: en noviembre los largos sacaron 68 vistas y 0 desde la página principal; el canal está clasificado por su público de
+     Shorts (que desliza), y YouTube no prueba nuestros largos en el inicio de nadie.
+  2. Los canales nuevos de largos que despegaron en el nicho (Archivo Vivo, Mecanismo Bélico, Batallas en el Mapa en sus inicios) no
+     publican Shorts: su primer público ya es de sesión larga.
+  3. Propuesta: abrir un **canal de marca hermano solo de largos** (misma cuenta; nombre tipo "Línea Punteada · Historia"), sin un solo
+     Short, y mover allí la serie de largos ("La Guerra del Pacífico en el mapa": Iquique, 1975, Lima 1881…) con temas nuevos, no
+     re-subidas (evita "reutilizado").
+  4. Cadencia: 1 largo por semana (render en `producir-largo.yml`, 16 min, sin costo), 12–14 min, carátula GPT del molde del nicho,
+     títulos con palabras que se buscan (la búsqueda es hoy la única fuente que trae vistas a nuestros largos).
+  5. LP sigue con Shorts y deja de gastar un largo dominical que nadie ve; desde LP, cada Short de historia enlaza (related video) al
+     largo del canal hermano.
+  6. Costo: un clic de Santiago (crear el canal, verificar teléfono, OAuth) y nada de dinero; cupo: el mismo largo semanal que ya se hace.
+  7. Medición: impresiones a 7 días ≥ 1.000 y CTR ≥ 4 % en los primeros 4 largos (hoy 16–93 impresiones).
+  8. Corte: si al 4.º largo (≈ 4 semanas) no se cumple, se cierra el experimento y los largos vuelven a LP solo como serie mensual.
+  9. Alternativa menor si no se quiere canal nuevo: sacar los largos del domingo (día de más Shorts) a un día propio y pedirle a GPT
+     carátulas A/B con "Test & compare" de Studio.
+  10. Riesgo: dividir esfuerzos; por eso el umbral corto y el corte a 4 semanas.

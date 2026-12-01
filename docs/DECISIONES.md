@@ -87,3 +87,31 @@
 - 2026-12-01 · **Largo 1975 programado: `y4wxbNrVtVo`, dom 06-12 19:00** (`publishAt` 2026-12-06T22:00:00Z verificado por API, 8:58,
   carátula GPT, descripción con capítulos). Studio no mostró el selector de hora → `reprogramar.mts` por API; de paso `reprogramar.mts`
   conserva los campos escribibles del status (antes `videos.update` los reemplazaba todos).
+- 2026-12-01 · **Lectura del mes (API Analytics, datos al 30-11; Shorts con ≥ 5 días):** la fórmula DIRECTA no superó a la clásica. Clásica
+  (2–2,5 min, n=32): mediana 1.433 vistas, 58,6 % "engaged/vistas" (aprox. del "se queda a ver" de Studio), 64,6 % visto, 1,61 subs/1.000.
+  Directa (70–90 s, n=10): mediana 1.232, 58,3 %, 66,6 %, 2,00 subs/1.000. Bandera con ojos: 1.195 vs 1.263 sin bandera (empate). El tema pesa
+  más que la fórmula: Chile + vecino mediana 1.878 (clásica 2.555) contra LatAm 1.302 y lejano 1.243 (lejano: 1,07 subs/1.000, la mitad). Casi
+  todos los Shorts se frenan en 1.000–1.600 (el feed los prueba con un tamaño fijo y no los empuja): ningún cambio del mes rompió ese techo.
+  Noviembre: Shorts 69.198 vistas y 944 h; largos 68 vistas y 3 h, **0 vistas desde la página principal** (su tráfico es búsqueda, video
+  relacionado y enlaces desde Shorts). Script: `scripts/lectura.mts`.
+- 2026-12-01 · **Ushuaia (prototipo con medios + `vozRitmo +18%`) sale como prueba real: `V9r7aHUI6Is`, mié 02-12 20:00** (ranura extra;
+  `publishAt` 2026-12-02T23:00:00Z verificado por API; título sin "PRUEBA", créditos corregidos y nota CC BY-SA). Revisado entero (hoja de 1
+  fotograma/s, sin silencios ≥ 0,8 s). Sus fotos duran ~2 s: es anterior a la regla de 3 s; se acepta por ser el prototipo.
+- 2026-12-01 · **A/B de la semana: paquete DINÁMICO vs fórmula directa.** Mismo guion (texto, título y descripción idénticos), cambia solo
+  la dirección: `medios[]` (fotos/pinturas/clips de licencia clara, cada foto ≥ 3 s), más planos/tarjetas/territorios (≈ 4–7 cambios por
+  10 s contra 2,5–3,4) y voz +18 %. Grupo DIRECTO (control): mar 01 → jue 03 (6 Shorts) + Cristo e Isla de Aves del lun 30. Grupo DINÁMICO:
+  vie 04 12:00 Confederación, vie 18:00 bebé antártico, sáb 12:00 Popper, sáb 18:00 Ayacucho, dom 12:00 Salitre (el tráiler del largo, dom
+  18:00, no se toca) + Ushuaia mié 20:00 como séptimo. Renders en GitHub Actions (`producir.yml` desde la rama `dinamico-1204`); los
+  programados viejos quedan privados sin fecha con "(versión anterior)". **Umbral:** mediana a 72 h del grupo dinámico ≥ 1,5× la del
+  directo, o algún Short ≥ 4.800 vistas → el paquete dinámico pasa a ser la fórmula de todos los Shorts. Si no, se descarta como palanca de
+  alcance (se puede mantener si mejora "engaged/vistas" ≥ 5 puntos) y se prueba otra palanca (cola en PLAN-SEMANAL "Mejora diaria").
+  **Lecturas:** jue 03-12 (control a 72 h: lun 30 → mar 01) y lun 07-12 (dinámico vie 04 → sáb 05 a 48–72 h); lectura final jue 10-12 (todo
+  a ≥ 72 h). Ojo con el sesgo: el grupo dinámico sale vie–dom (fin de semana) y tiene temas de historia; comparar también contra la
+  mediana de los fines de semana anteriores (sáb–dom 21–22 y 28–29-11).
+- 2026-12-01 · **Arreglos de flujo:** `agregarCreditos` perdía los créditos de fotos y clips cuando la descripción traía su propia lista
+  "Fuentes:" (comparaba solo esa primera línea): ahora reemplaza el bloque de fuentes por el de los créditos y agrega la nota CC BY-SA.
+  `producir.yml` deja en el artifact `<id>.bandeja.json` (descripción con créditos) y `<id>.licencias.json` (evidencia de licencias de los
+  clips); `registrar-nube.mts` copia la evidencia a `contenido/licencias-video/`. `scripts/metadatos.mts`: título/descripción/tags/fecha por
+  API conservando el resto, `--sufijo " (versión anterior)"` y `--sin-fecha` para retirar una versión sin borrarla (relee con reintentos: la
+  API devuelve el estado viejo unos segundos). Orden para reemplazar un programado: 1) sufijo al viejo (el subidor deduplica por título),
+  2) subir el nuevo con la misma fecha, 3) verificar `publishAt`, 4) `--sin-fecha` al viejo.

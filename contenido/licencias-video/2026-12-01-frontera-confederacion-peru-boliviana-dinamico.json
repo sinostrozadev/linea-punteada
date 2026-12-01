@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-01-frontera-confederacion-peru-boliviana-dinamico",
+  "generado": "2026-12-01T04:16:55.812Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "2-0": {
+      "clave": "[\"Drone view of Arequipa\",\"File:Drone view of Arequipa in Peru.webm\",\"\",6,3,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Drone view of Arequipa",
+        "archivo": "File:Drone view of Arequipa in Peru.webm",
+        "pie": "AREQUIPA HOY · PLAZA DE ARMAS Y EL MISTI",
+        "aparecerEn": "apoyaron",
+        "duracionSeg": 2.6,
+        "desdeSeg": 6,
+        "encuadre": "centro",
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-01-frontera-confederacion-peru-boliviana-dinamico/2-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 3,
+        "titulo": "Drone view of Arequipa in Peru",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Drone_view_of_Arequipa_in_Peru.webm",
+        "autor": "Jorge Lopez Linares",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Drone view of Arequipa in Peru.webm",
+        "titulo": "Drone view of Arequipa in Peru",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Drone_view_of_Arequipa_in_Peru.webm",
+        "autor": "Jorge Lopez Linares",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "clase": "atribucion",
+        "ancho": 1920,
+        "alto": 1080,
+        "duracion": 37.4,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Drone_view_of_Arequipa_in_Peru.webm/Drone_view_of_Arequipa_in_Peru.webm.1080p.vp9.webm",
+        "anchoDescarga": 1920,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3ADrone+view+of+Arequipa+in+Peru.webm",
+        "consultado": "2026-12-01T04:16:49.381Z",
+        "extmetadata": {
+          "DateTime": "2016-07-26 01:38:26",
+          "ObjectName": "Drone view of Arequipa in Peru",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "WebM videos|June 2016|Drone videos from Peru|Videos of 2016|Video display resolution 1920 x 1080|Videos without audio|Videos of Arequipa",
+          "Assessments": "",
+          "ImageDescription": "Drone view of Main Square in Arequipa, Peru. In this video, the audio has been removed from the original material, sections of it have been removed and it has been cropped.",
+          "DateTimeOriginal": "2016-06-30",
+          "Credit": "https://vimeo.com/172849822",
+          "Artist": "Jorge Lopez Linares",
+          "LicenseShortName": "CC BY 3.0",
+          "UsageTerms": "Creative Commons Attribution 3.0",
+          "AttributionRequired": "true",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-3.0"
+        },
+        "categorias": [
+          "Category:CC-BY-3.0",
+          "Category:Drone videos from Peru",
+          "Category:June 2016",
+          "Category:Video display resolution 1920 x 1080",
+          "Category:Videos of 2016",
+          "Category:Videos of Arequipa",
+          "Category:Videos without audio",
+          "Category:WebM videos"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/ce/Drone_view_of_Arequipa_in_Peru.webm/Drone_view_of_Arequipa_in_Peru.webm.1080p.vp9.webm",
+        "bytes": 23212758,
+        "sha256": "f0554470ef6e473fbaa736b6b9e932873cbd5a464ca87d8a04963f0d30b0ef5d"
+      },
+      "extracto": {
+        "desdeSeg": 6,
+        "duracionSeg": 3,
+        "formato": "vertical"
+      }
+    }
+  }
+}
