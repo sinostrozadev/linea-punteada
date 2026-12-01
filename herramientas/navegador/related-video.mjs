@@ -53,7 +53,7 @@ async function uno(short, largo) {
   await abrir(short);
   const antes = await relacionado();
   if (antes === null) return "SIN OPCION Related video en este Short";
-  if (antes && antes !== "None") return `YA TIENE (${antes.slice(0, 50)}): no se toca`;
+  if (antes && antes !== "None" && !process.env.FORZAR) return `YA TIENE (${antes.slice(0, 50)}): no se toca`;
   if (process.env.DRY) return `DRY: pondría "${tl.slice(0, 50)}"`;
   const ts = await titulo();
   await ev(`(()=>{const t=[...document.querySelectorAll("ytcp-dropdown-trigger")].find(e=>/Related video/.test(e.innerText));t.scrollIntoView();t.click();return 1})()`);
