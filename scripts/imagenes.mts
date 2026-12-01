@@ -135,8 +135,21 @@ export const textoCreditos = (imagenes: ImagenesResueltas): string => {
 
 /** Agrega los créditos a una descripción, antes de la línea final de hashtags si la hay. Idempotente. */
 export const agregarCreditos = (descripcion: string, creditos: string | undefined): string => {
-  if (!creditos || descripcion.includes(creditos.split('\n')[0])) return descripcion;
+  if (!creditos || descripcion.includes(creditos.trim())) return descripcion;
   const partes = descripcion.trimEnd().split('\n\n');
+  // Los créditos de preparar-* empiezan con su propio "Fuentes:" (más completo). Antes se comparaba solo la primera línea
+  // ("Fuentes:") y, si la descripción ya traía su lista de fuentes, los créditos de fotos y clips se perdían sin aviso (2026-12-01).
+  const iFuentes = partes.findIndex((p) => p.trimStart().startsWith('Fuentes:'));
+  if (creditos.trimStart().startsWith('Fuentes:') && iFuentes >= 0) {
+    const bysa = /CC BY-SA/.test(creditos) && !/conservan esa licencia/.test(creditos)
+      ? creditos.trim().replace('Voz sintetizada (contenido sintético).', 'Las fotos y extractos con licencia CC BY-SA conservan esa licencia. Voz sintetizada (contenido sintético).')
+      : creditos.trim();
+    partes.splice(iFuentes, 1, bysa);
+    // si los créditos ya traen su línea de "Voz sintetizada…", fuera la línea fija repetida del guion
+    const conVoz = /Voz sintetizada/.test(creditos);
+    return partes.filter((p, i) => !(conVoz && i > iFuentes && p.trimStart().startsWith('Voz sintetizada'))).join('\n\n');
+  }
+  if (descripcion.includes(creditos.split('\n')[0]) && !creditos.trimStart().startsWith('Fuentes:')) return descripcion;
   const ultima = partes[partes.length - 1];
   if (partes.length > 1 && /^#\S+(\s+#\S+)*$/.test(ultima.trim())) {
     partes.splice(partes.length - 1, 0, creditos);
