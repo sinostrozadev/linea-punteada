@@ -24,6 +24,9 @@ Shorts, Opus en el largo y su tráiler; veredictos en `salida/revisiones/guiones
 | dom 06-12 | Salitre | **Tráiler 1975** (bandera) | **LARGO "1975: Perú tenía más tanques. ¿Por qué no hubo guerra con Chile?"** (8:57) |
 
 **2026-11-27 madrugada: los 14 Shorts de la semana subidos y programados** (privados con `publishAt` verificado por API; ids en el JSON). Falta solo el largo y su render.
+**2026-12-01 madrugada: LARGO 1975 renderizado en la nube y programado** — `y4wxbNrVtVo`, dom 06-12 19:00 (`publishAt` 2026-12-06T22:00:00Z
+verificado por API), carátula GPT, 6 capítulos. Render: `producir-largo.yml` run 46563613615 (12 tramos, 16 min de pared). **Semana 30-11 → 06-12
+COMPLETA.** Pendiente el día de salida: comentario fijado, "related video" del tráiler `UJnyNDe-V-0` → `y4wxbNrVtVo` y pantalla final.
 Estado y ids: ver el bloque JSON (manda). Lo que falta para el domingo está en "Pendiente" de `salida/revisiones/2026-11-26.md`.
 
 ## ✅ 2026-11-19 (ritual del jueves) — semana 23 → 29-11 ASEGURADA (manda sobre lo de abajo)
@@ -1338,12 +1341,12 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
       "tipo": "evergreen",
       "serie": "La Guerra del Pacífico en el mapa",
       "contingencia": null,
-      "estado": "dirigido",
+      "estado": "programado",
       "guion": "contenido/borradores/largo-peru-1975.json",
-      "videoId": null,
+      "videoId": "y4wxbNrVtVo",
       "referente": "https://www.youtube.com/watch?v=XjDbQw-Qn7I",
       "porQue": "largo dominical (horas YPP); apertura con escena (Tacna, 29-8-1975); 8:57",
-      "bloqueo": "render local pendiente: disco C: con 6 GB libres (regla ≥ 8 GB); la plantilla largo no tiene render en la nube; carátula GPT lista (salida/caratulas/largo-peru-1975-b.png)"
+      "bloqueo": null
     }
   ]
 }

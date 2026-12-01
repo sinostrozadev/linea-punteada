@@ -25,7 +25,10 @@ const v = actual.data.items?.[0];
 if (!v) { console.error('video no encontrado o de otro canal:', videoId); process.exit(1); }
 console.log(`${videoId} · "${v.snippet?.title}" · estado ${v.status?.privacyStatus} · publishAt ${v.status?.publishAt ?? '-'}`);
 if (v.status?.privacyStatus !== 'private') { console.error('solo se reprograma un video privado programado (este no lo es)'); process.exit(1); }
-const r = await yt.videos.update({ part: ['status'], requestBody: { id: videoId, status: { privacyStatus: 'private', publishAt: cuando.toISOString(), selfDeclaredMadeForKids: false } } });
+const r = await yt.videos.update({ part: ['status'], requestBody: { id: videoId, status: {
+  // videos.update reemplaza TODO el status: se conservan los campos escribibles (si no, se pierden licencia, embebido, contenido sintético…).
+  ...Object.fromEntries(['embeddable', 'license', 'publicStatsViewable', 'containsSyntheticMedia'].filter((k) => (v.status as Record<string, unknown>)?.[k] !== undefined).map((k) => [k, (v.status as Record<string, unknown>)[k]])),
+  privacyStatus: 'private', publishAt: cuando.toISOString(), selfDeclaredMadeForKids: false } } });
 console.log(`✓ publishAt → ${r.data.status?.publishAt}`);
 for (const f of fs.readdirSync(DIR_BANDEJA).filter((x) => x.endsWith('.json'))) {
   const ruta = path.join(DIR_BANDEJA, f); const j = leerJson<Record<string, unknown>>(ruta);

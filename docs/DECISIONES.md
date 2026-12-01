@@ -70,3 +70,20 @@
 - 2026-11-26 · **Honestidad sobre el video real:** ninguno de los 5 virales medidos lo usa; es diferenciación, no la fórmula probada. Si "con medios" no supera a "sin medios" por ≥ 20 % en "se queda" o % visto, el video real queda solo para largos.
 - 2026-11-26 · **Dos piezas candidatas, privadas y sin fecha** (decide Santiago): Short "Para llegar en auto a Ushuaia hay que salir de Argentina" y largo "Chile tomó Lima en 3 días. A este general no lo atrapó nunca" (serie "La Guerra del Pacífico en el mapa", 12 min, `vozRitmo +10%`, carátula GPT del molde "época + topónimo + 2 palabras"). Temas elegidos con tabla de puntaje y outliers medidos el 25-11. Cada guion pasó dos filtros: revisor del canal (hechos con web + rúbrica) y un "detector de IA" (editor crítico que marca frases de plantilla).
 - 2026-11-26 · **Pendiente de decisión de Santiago: CC BY-SA.** Usar fotos o clips BY-SA dentro de un video es una adaptación según Creative Commons; el video debería declararse BY-SA en la descripción. El canal ya usaba fotos BY-SA; queda escrito y sin cambiar hasta que decida.
+- 2026-11-30 · **El largo se renderiza en GitHub Actions, no en el PC** (orden de Santiago: "renderízalos desde github, no dependas de mi pc";
+  el PC se suspende de noche y C: tenía 5–10 GB libres). Workflow nuevo `producir-largo.yml` (solo a mano, sin secretos): preparar →
+  12 tramos en paralelo → ensamblar; `render-largo.mts` ganó `--tramo A-B --salida` y `--ensamblar <dir>` (verifica que los tramos sumen
+  los frames exactos y mezcla el audio una sola vez sobre el reloj completo); `scripts/bajar-largo.mts <run>` lo deja en la bandeja.
+  **Medido con el largo de 1975 (8:57, 16.120 frames, run 46563613615): 16 min de pared en total** — preparar 6 min (370 s, la mayor parte
+  en bajar 124 texturas GIBS del globo), tramos de 44,8 s de video en 266–485 s cada uno (5,9–10,8 s de render por s de video; el más lento
+  manda), ensamblar + hoja < 1 min. En local eran 1,5–9 h. Revisión del mp4: voz en su segundo exacto en 3 puntos (0 ms, correlación
+  0,98–0,99), fotogramas idénticos a stills locales en 3 puntos (sin deriva tras 11 uniones), sin silencios ≥ 1,5 s. Detalle: el mp4 trae
+  16.119 frames (pierde el último cuadro del fundido a negro, 33 ms, inocuo). Cloud y local dan los mismos tiempos de voz (Edge TTS
+  determinista para el mismo texto: diferencia 0 en los 38 inicios).
+- 2026-11-30 · **Regla nueva del largo: ninguna foto pasa tan rápido que no se vea** (Santiago). `problemasDeRitmo` regla `foto`:
+  foto/polaroid ≥ 3 s en pantalla y, con pie, ≥ 1,5 s + 1 s cada 3 palabras (docs/GUION.md §10.7). La cazó en el largo de 1975: la foto del
+  Morro de Arica aparecía en la última palabra de su línea y se veía 1,3 s → ahora entra en "Según" y dura 4 s (verificado en el mp4).
+  Las 3 polaroids (3,5 s con nombre) cumplen.
+- 2026-12-01 · **Largo 1975 programado: `y4wxbNrVtVo`, dom 06-12 19:00** (`publishAt` 2026-12-06T22:00:00Z verificado por API, 8:58,
+  carátula GPT, descripción con capítulos). Studio no mostró el selector de hora → `reprogramar.mts` por API; de paso `reprogramar.mts`
+  conserva los campos escribibles del status (antes `videos.update` los reemplazaba todos).

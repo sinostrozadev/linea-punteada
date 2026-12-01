@@ -262,3 +262,8 @@ Argentina dejó de ser potencia?" 347 K; Orbi Explicando: Centroamérica 126 K; 
 6. Se mide contra los dos largos anteriores (Bushby `RMjYx4IUpjE`: 93 impresiones, CTR 3,2 %, 53 % a los 26 s; Panamericana
    `S5BF4K20624`: 16 impresiones): **impresiones y CTR a 7 días y % que sigue a los 30 s**. Meta: ≥ 1.000 impresiones, CTR ≥ 4 %,
    ≥ 65 % a los 30 s.
+7. **Ninguna imagen pasa tan rápido que no se alcance a ver** (orden de Santiago, 2026-11-30): toda `foto`/`polaroid` del largo
+   queda **≥ 3 s en pantalla**, y si lleva `pie`, ≥ 1,5 s + 1 s cada 3 palabras. Ojo con `aparecerEn` cerca del final de la línea:
+   la capa se corta cuando termina la línea aunque `duracionSeg` diga más (la foto del Morro en el largo de 1975 quedaba en 1,3 s).
+   Ponla en una palabra temprana o en una línea más larga. El validador lo rechaza (`problemasDeRitmo`, regla `foto`, en
+   `src/plantillas/largo/modelo.ts`; lo corre `preparar-largo.mts`, también en la nube).

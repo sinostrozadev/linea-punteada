@@ -126,4 +126,30 @@ de toda la sesión del piloto, así que quien lo use después debe re-asegurar s
 - Lanzar: `gh workflow run producir.yml -f guion=<texto o ruta> [-f fragmentos=10] [-f commit=true]`; seguir: `gh run watch <id>`; bajar: `gh run download <id> -D salida/nube/`. A mano NO commitea (solo artifact) salvo `commit=true`; cada run a mano es independiente (se pueden lanzar varios a la vez). schedule/push siguen APAGADOS salvo variable de repo `27 capas satelitales de 2880 px por frame=1`.
 - Medido 2026-11-13: x
 - Cuello de botella: el costo por frame del render (Short frontera 134,5 s @60 fps (8.070 frames, 27 capas satelitales), 10 fragmentos: **8 min 05 s** de pared (preparar 65 s, fragmentos 132-378 s, final 37 s); antes 1 runner: 22 min de render (23 min el job). mp4 verificado: 1080x1920@60, 134,47 s, h264+aac.); más fragmentos = más rápido (el reparto no es parejo: el más lento manda). Sin fragmentar, 4 vCPU rinden ~6,5 fps en frontera y ~2 fps en ritmo (swangle). Concurrency 4 vs 3 ≈ -14 %; `--gl`, calidad JPEG y escala no cambian nada (medido). Caché de Chrome y de mapas ahorra segundos, no minutos.
-- Pendiente: largos (`render-largo.mts` ya parte en tramos: falta mapearlos a la matriz; no hay guion largo commiteado para medir); lotes semanales (script que lance un run por guion); `maquina` sin medir.
+- Pendiente: lotes semanales (script que lance un run por guion); `maquina` sin medir. (Largos: resuelto, ver abajo.)
+
+### Largo en la nube (`producir-largo.yml`, desde 2026-11-30; orden de Santiago: "renderízalos desde GitHub, no dependas de mi PC")
+El largo 16:9 YA NO se renderiza en local (el PC se suspende de noche y tiene poco disco). Flujo, solo a mano y sin secretos:
+1. Guion largo commiteado en `contenido/borradores/largo-*.json` (envoltorio con `titulo`, `descripcion`, `miniatura`).
+2. `gh workflow run producir-largo.yml -f guion=contenido/borradores/largo-<x>.json [-f tramos=12] [-f escala=1] [-f commit=false]`
+   y `gh run watch <run>`.
+   - **preparar** (1 job): `preparar-largo.mts` en el runner (voz Edge TTS, cama + SFX, fotos de Commons, texturas GIBS del globo o
+     satélite; caché de mapas por guion). Aplica TODOS los rechazos del validador (duración, cámara, ritmo, regla `foto`): si rechaza,
+     no se renderiza nada. Reparte los frames en N tramos parejos (máx. 20 = jobs simultáneos del plan gratis).
+   - **tramo ×N** (matriz, 4 vCPU/16 GB cada uno, timeout 300 min): `render-largo.mts --tramo A-B --salida tramos/tramo-NN.mp4`
+     (h264 sin audio, concurrency 4, sin lock: `LINEA_NUBE=1`).
+   - **final**: `render-largo.mts --ensamblar tramos` une con `-c copy`, **verifica que los tramos sumen exactamente los frames del
+     video** (si no, aborta) y mezcla el audio UNA vez sobre el reloj completo (cama + cada línea de voz en su segundo, ffmpeg del
+     sistema) → no hay desincronización por tramo. Deja mp4 + json de bandeja (capítulos, créditos, `miniatura`) + hoja + props →
+     artifact `largo-<id>-<run>` (14 días).
+3. Bajar: `npx tsx scripts/bajar-largo.mts <run>` (mira el disco libre, baja SOLO ese artifact, MUEVE mp4/json a `salida/bandeja/` y
+   la hoja a `salida/revisiones/hojas/`, borra la carpeta temporal; no deja copias). Revisar (hoja de contacto completa, audio) y subir
+   con `herramientas/navegador/subir-studio-largo.mjs` bajo `flock -w 1800 /tmp/piloto.lock`; verificar `publishAt` con
+   `scripts/programados.mts`.
+- Ojo: la voz se regenera en el runner (mismo texto y locutor → mismo audio en la práctica); lo que se revisa y se sube es SIEMPRE el
+  mp4 de la nube, nunca una mezcla con props locales.
+- Tiempos medidos: ver `docs/DECISIONES.md` (2026-11-30).
+- Gotcha (2026-12-01): `subir-studio-largo.mjs` subió y dejó la carátula pero Studio no mostró el selector de HORA ("FALLO: selector de hora");
+  el video queda "Saved as private" con la subida completa. Arreglo: `npx tsx scripts/reprogramar.mts <id> 2026-12-06T19:00:00-03:00`
+  (API; ahora conserva license/embeddable/etc. del status) y salir del diálogo con `/ir` a `studio.youtube.com/video/<id>/edit` (sin guardar).
+
