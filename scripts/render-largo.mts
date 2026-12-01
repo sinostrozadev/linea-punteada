@@ -14,6 +14,11 @@
  * salida/pruebas/largo/<id>-muestra.mp4 (no toca la bandeja). --escala: escala del render (1 = 1920×1080).
  * --sin-lock: SOLO para pruebas cortas a escala reducida (concurrency 1, exige ≥ 4000 MB libres); el render final va con lock.
  * Variables: LINEA_CONCURRENCIA (2), LINEA_LOCK_RENDER (/tmp/bolita-render.lock), LINEA_RENDER_MAX_MIN (150, por tramo).
+ *
+ * Modos de la NUBE (.github/workflows/producir-largo.yml; LINEA_NUBE=1 → sin flock ni espera de RAM):
+ *   --tramo A-B --salida <x.mp4>  renderiza SOLO los frames A–B (inclusive, sin audio) y termina (un job de la matriz).
+ *   --ensamblar <dir>             no renderiza: une <dir>/*.mp4 (orden alfabético) y sigue con audio + bandeja (paso 3–4).
+ *                                 Exige que los tramos sumen exactamente duracionFrames (si no, aborta: desincronizaría).
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -24,12 +29,16 @@ import { DIR_BANDEJA, FFMPEG, escribirJson, memoriaDisponibleMb, type EntradaBan
 const RAIZ = process.cwd();
 const args = process.argv.slice(2);
 const valor = (n: string) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : undefined; };
-const rutaGuion = args.find((a, i) => !a.startsWith('--') && !['--escala', '--muestra'].includes(args[i - 1] ?? ''));
+const rutaGuion = args.find((a, i) => !a.startsWith('--') && !['--escala', '--muestra', '--tramo', '--salida', '--ensamblar'].includes(args[i - 1] ?? ''));
 if (!rutaGuion) { console.error('uso: npx tsx scripts/render-largo.mts <guion-largo.json> [--escala 0.5] [--muestra 10] [--sin-preparar] [--prueba]'); process.exit(2); }
 const escala = Number(valor('--escala') ?? '1');
 const muestra = valor('--muestra') ? Number(valor('--muestra')) : 0;
-const SIN_LOCK = args.includes('--sin-lock');
-const CONCURRENCIA = process.env.LINEA_CONCURRENCIA ?? (SIN_LOCK ? '1' : '2');
+const NUBE = process.env.LINEA_NUBE === '1';
+const SIN_LOCK = args.includes('--sin-lock') || NUBE;
+const TRAMO = valor('--tramo');
+const SALIDA_TRAMO = valor('--salida');
+const ENSAMBLAR = valor('--ensamblar');
+const CONCURRENCIA = process.env.LINEA_CONCURRENCIA ?? (NUBE ? '4' : SIN_LOCK ? '1' : '2');
 const LOCK = process.env.LINEA_LOCK_RENDER ?? '/tmp/bolita-render.lock';
 const MAX_MIN = parseInt(process.env.LINEA_RENDER_MAX_MIN ?? '150', 10);
 const TRAMO_SEG = 180;
@@ -47,7 +56,7 @@ const ffmpeg = async (argv: string[]) => {
 };
 const esperarRam = async () => {
   const limite = Date.now() + 30 * 60_000;
-  while (memoriaDisponibleMb() < 1500) {
+  while (!NUBE && memoriaDisponibleMb() < 1500) {
     if (Date.now() > limite) throw new Error('sin RAM (≥ 1500 MB) en 30 min');
     console.log(`  ⏳ RAM ${memoriaDisponibleMb()} MB < 1500: espero…`);
     await new Promise((r) => setTimeout(r, 20_000));
@@ -59,7 +68,7 @@ const envoltorio = crudo.plantilla ? crudo : null;
 const id: string = envoltorio ? envoltorio.props.id : crudo.id;
 
 // 1) preparar
-if (!args.includes('--sin-preparar')) {
+if (!args.includes('--sin-preparar') && !TRAMO && !ENSAMBLAR) {
   const c = await correr('npx', ['tsx', 'scripts/preparar-largo.mts', rutaGuion, ...(args.includes('--prueba') || muestra ? ['--prueba'] : [])], 30);
   if (c !== 0) { console.error('✗ preparar-largo rechazó el guion: no se renderiza.'); process.exit(1); }
 }
@@ -70,6 +79,21 @@ const caps = JSON.parse(fs.readFileSync(path.join(RAIZ, 'salida/trabajo', `${id}
 const props = JSON.parse(fs.readFileSync(rutaProps, 'utf8'));
 const huella = crypto.createHash('sha256').update(fs.readFileSync(rutaProps)).update(`${escala}|${muestra}`).digest('hex').slice(0, 12);
 const D = caps.duracionFrames, fps = caps.fps;
+
+// Nube: un solo tramo de la matriz.
+if (TRAMO) {
+  const [a, b] = TRAMO.split('-').map(Number);
+  if (!SALIDA_TRAMO || !(a >= 0) || !(b >= a) || b >= D) { console.error(`✗ --tramo ${TRAMO} inválido (0–${D - 1}) o falta --salida`); process.exit(2); }
+  fs.mkdirSync(path.dirname(path.resolve(SALIDA_TRAMO)), { recursive: true });
+  const t0 = Date.now();
+  console.log(`🎬 tramo ${a}–${b} (${((b - a + 1) / fps).toFixed(1)} s) · escala ${escala} · concurrency ${CONCURRENCIA}`);
+  const c = await correr(REMOTION, ['render', 'src/index.ts', 'Largo', path.resolve(SALIDA_TRAMO), `--props=${rutaProps}`, `--frames=${a}-${b}`,
+    '--muted', '--codec=h264', '--crf=18', '--x264-preset=veryfast', `--concurrency=${CONCURRENCIA}`, `--scale=${escala}`, '--timeout=180000', '--log=error']);
+  const seg = (Date.now() - t0) / 1000;
+  if (c !== 0) { console.error(`✗ el tramo falló (código ${c})`); process.exit(1); }
+  console.log(`⏱ tramo ${a}–${b}: ${seg.toFixed(0)} s de render para ${((b - a + 1) / fps).toFixed(1)} s de video (${(seg / ((b - a + 1) / fps)).toFixed(1)} s/s)`);
+  process.exit(0);
+}
 
 // 2) tramos [desde, hasta] (frames inclusive)
 type Tramo = { a: number; b: number };
@@ -96,7 +120,18 @@ console.log(`render ${id}: ${(D / fps).toFixed(1)} s, ${tramos.length} tramo(s) 
 
 const inicio = Date.now();
 const partes: string[] = [];
-for (const [i, t] of tramos.entries()) {
+if (ENSAMBLAR) {
+  // Tramos hechos en la nube: se verifica que cubran exactamente D frames (audio y video salen del mismo reloj).
+  partes.push(...fs.readdirSync(ENSAMBLAR).filter((f) => f.endsWith('.mp4')).sort().map((f) => path.resolve(ENSAMBLAR, f)));
+  if (!partes.length) { console.error(`✗ no hay tramos .mp4 en ${ENSAMBLAR}`); process.exit(1); }
+  const { duracionVideo } = await import('./lib/operacion.mjs');
+  let total = 0;
+  for (const p of partes) total += Math.round((await duracionVideo(p)) * fps);
+  console.log(`ensamblar ${partes.length} tramo(s): ${total} frames medidos vs ${D} esperados`);
+  if (Math.abs(total - D) > partes.length) { console.error(`✗ los tramos suman ${total} frames y el video necesita ${D}: falta o sobra un tramo, no se ensambla.`); process.exit(1); }
+  tramos = [{ a: 0, b: D - 1 }];
+}
+for (const [i, t] of (ENSAMBLAR ? [] : tramos).entries()) {
   const parte = path.join(dirTramos, `${huella}-${String(i).padStart(2, '0')}.mp4`);
   partes.push(parte);
   if (fs.existsSync(parte) && fs.statSync(parte).size > 10_000) { console.log(`  = tramo ${i + 1}/${tramos.length} ya renderizado`); continue; }
@@ -167,6 +202,6 @@ if (!muestra) {
   };
   escribirJson(path.join(DIR_BANDEJA, `${id}.json`), entrada);
   console.log(`bandeja → salida/bandeja/${id}.json (tipo largo, ${capitulos.length} capítulos)`);
-  fs.rmSync(dirTramos, { recursive: true, force: true });
+  if (!ENSAMBLAR) fs.rmSync(dirTramos, { recursive: true, force: true });
 }
 process.exit(0);

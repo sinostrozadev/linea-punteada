@@ -1,0 +1,236 @@
+# Render del LARGO 16:9 de Línea Punteada en la nube, POR TRAMOS en paralelo (docs/OPERACION.md § "Largo en la nube").
+# Solo a mano (workflow_dispatch). No necesita secretos: todo lo que baja es público (Edge TTS, NASA GIBS, Natural Earth, Commons).
+#   preparar (1 job)  : scripts/preparar-largo.mts <guion> → voz, cama + SFX, fotos, texturas del globo/satélite, props
+#                       (mismos rechazos que en local: si el validador rechaza, no se renderiza nada).
+#   tramo    (N jobs) : cada runner (4 vCPU, 16 GB) renderiza un rango de frames SIN audio (render-largo.mts --tramo).
+#   final    (1 job)  : render-largo.mts --ensamblar: une los tramos (-c copy, verifica que sumen exactamente los frames
+#                       del video), mezcla el audio UNA vez sobre el reloj completo (cama + cada línea en su segundo) y lo
+#                       pega → mp4 + json de bandeja + hoja; artifact "largo-<id>-<run>" (14 días).
+# Bajarlo a la bandeja local: npx tsx scripts/bajar-largo.mts <run>
+name: Producir largo
+
+on:
+  workflow_dispatch:
+    inputs:
+      guion:
+        description: 'Ruta del guion largo en el repo (ej. contenido/borradores/largo-peru-1975.json)'
+        required: true
+        type: string
+      tramos:
+        description: 'En cuántos runners paralelos se reparte el render (1–20; 12 por defecto)'
+        default: '12'
+        type: string
+      escala:
+        description: 'Escala del render (1 = 1920×1080; 0.5 solo para pruebas)'
+        default: '1'
+        type: string
+      commit:
+        description: 'Commitear el json de bandeja y la hoja como bot (por defecto NO: solo artifact)'
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: producir-largo-${{ github.run_id }}
+  cancel-in-progress: false
+
+env:
+  LINEA_NUBE: '1'
+  GUION: ${{ inputs.guion }}
+  ESCALA: ${{ inputs.escala || '1' }}
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      id: ${{ steps.datos.outputs.id }}
+      tramos: ${{ steps.datos.outputs.tramos }}
+      fecha: ${{ steps.datos.outputs.fecha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Dependencias
+        run: npm ci --no-audit --no-fund
+
+      - name: Caché de mapas e imágenes
+        uses: actions/cache@v4
+        with:
+          path: |
+            public/mapas
+            public/imagenes
+            public/videos
+          key: largo-mapas-${{ runner.os }}-${{ hashFiles(inputs.guion) }}
+          restore-keys: |
+            largo-mapas-${{ runner.os }}-
+
+      - name: Preparar (voz, sonido, fotos, globo/satélite, props)
+        run: |
+          [ -f "$GUION" ] || { echo "::error::No existe $GUION"; exit 1; }
+          inicio=$(date +%s)
+          npx tsx scripts/preparar-largo.mts "$GUION"
+          echo "⏱ preparar: $(( $(date +%s) - inicio )) s"
+
+      - name: Reparto en tramos
+        id: datos
+        run: |
+          id=$(node -e 'const g=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));console.log(g.plantilla?g.props.id:g.id)' "$GUION")
+          frames=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")).duracionFrames)' "salida/trabajo/$id.capitulos.json")
+          n="${{ inputs.tramos || '12' }}"
+          [ "$n" -ge 1 ] 2>/dev/null || n=12; [ "$n" -le 20 ] || n=20
+          tramos=$(node -e '
+            const [D,n]=process.argv.slice(1).map(Number); const t=[];
+            for(let i=0;i<n;i++){const a=Math.floor(i*D/n), b=Math.floor((i+1)*D/n)-1; t.push({i:String(i).padStart(2,"0"),a,b});}
+            console.log(JSON.stringify(t));' "$frames" "$n")
+          { echo "id=$id"; echo "tramos=$tramos"; echo "fecha=$(TZ=America/Santiago date +%F)"; } >> "$GITHUB_OUTPUT"
+          echo "Largo $id · $frames frames · $n tramo(s): $tramos"
+
+      - name: Dejar lo preparado para los tramos
+        uses: actions/upload-artifact@v4
+        with:
+          name: preparado
+          path: |
+            public/voz
+            public/audio/generado
+            public/mapas
+            public/imagenes
+            public/videos
+            salida/trabajo
+          retention-days: 2
+          if-no-files-found: ignore
+
+  tramo:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: true
+      matrix:
+        t: ${{ fromJSON(needs.preparar.outputs.tramos) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Fuentes del sistema (emoji a color de los íconos)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends fonts-noto-color-emoji > /dev/null
+          fc-list | grep -qi "Noto Color Emoji" && echo "✓ Noto Color Emoji"
+
+      - name: Dependencias
+        run: npm ci --no-audit --no-fund
+
+      - name: Caché del Chrome de Remotion
+        uses: actions/cache@v4
+        with:
+          path: node_modules/.remotion
+          key: chrome-remotion-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      - name: Chrome headless de Remotion
+        run: npx remotion browser ensure
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: preparado
+          path: .
+
+      - name: Renderizar el tramo ${{ matrix.t.i }} (frames ${{ matrix.t.a }}–${{ matrix.t.b }}, sin audio)
+        run: |
+          echo "CPU $(nproc) · RAM $(awk '/MemTotal/ {print int($2/1024)}' /proc/meminfo) MB · disco $(df -BG --output=avail . | tail -1)"
+          npx tsx scripts/render-largo.mts "$GUION" --sin-preparar --escala "$ESCALA" \
+            --tramo "${{ matrix.t.a }}-${{ matrix.t.b }}" --salida "tramos/tramo-${{ matrix.t.i }}.mp4"
+          ls -la tramos
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tramo-${{ matrix.t.i }}
+          path: tramos/
+          retention-days: 2
+          compression-level: 0
+
+  final:
+    needs: [preparar, tramo]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ID: ${{ needs.preparar.outputs.id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # ffmpeg completo del sistema para la mezcla (adelay/amix): el de Remotion es mínimo.
+      - name: ffmpeg del sistema
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg > /dev/null
+          ffmpeg -hide_banner -version | head -1
+
+      - name: Dependencias
+        run: npm ci --no-audit --no-fund
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: preparado
+          path: .
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tramo-*
+          path: tramos
+          merge-multiple: true
+
+      - name: Ensamblar (unir tramos + audio completo) y registrar en la bandeja
+        run: |
+          ls -la tramos
+          npx tsx scripts/render-largo.mts "$GUION" --sin-preparar --escala "$ESCALA" --ensamblar tramos
+          ls -la "salida/bandeja/$ID.mp4"
+
+      - name: Hoja de contacto
+        continue-on-error: true
+        run: npx tsx scripts/hojas.mts --ids "$ID"
+
+      - name: Reunir el resultado
+        if: always()
+        run: |
+          mkdir -p resultado
+          for x in "salida/bandeja/$ID.mp4" "salida/bandeja/$ID.json" "salida/revisiones/hojas/$ID.jpg" \
+                   "salida/trabajo/$ID.capitulos.json" "salida/trabajo/$ID.props.json"; do
+            [ -f "$x" ] && cp "$x" resultado/ || true
+          done
+          ls -la resultado
+
+      - name: Publicar resultado como artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: largo-${{ needs.preparar.outputs.id }}-${{ github.run_id }}
+          path: resultado/
+          retention-days: 14
+          compression-level: 0
+          if-no-files-found: warn
+
+      - name: Commit del estado
+        if: success() && inputs.commit
+        run: |
+          .github/scripts/commit-bot.sh "bot: largo $ID (nube)" "salida/bandeja/$ID.json" "salida/revisiones/hojas/$ID.jpg"

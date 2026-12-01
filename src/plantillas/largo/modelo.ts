@@ -119,9 +119,14 @@ export type ProblemaRitmo = { regla: string; t: number; donde: string; mensaje: 
  *    tarjeta de capítulo). Los micro-movimientos que agrega la plantilla NO cuentan.
  *  - plano: ningún capítulo > 150 s sin un plano nuevo del guion.
  *  - flash: ninguna capa de texto/foto < 1 s en pantalla.
+ *  - foto: toda foto/polaroid ≥ FOTO_MIN_SEG (3 s) en pantalla y, si lleva texto (pie), ≥ 1,5 s + 1 s cada 3 palabras,
+ *    para que se alcance a VER (regla de Santiago, 2026-11-30: "ninguna imagen debe pasar tan rápido que no se vea").
  *  - lectura: tarjetas, contextos y fuentes con ≥ 1 s por cada 3 palabras.
  *  - apertura: la voz de la apertura ≤ 20 s.
  */
+/** Mínimo en pantalla de una foto/polaroid del largo (s). */
+export const FOTO_MIN_SEG = 3;
+
 export const problemasDeRitmo = (g: GuionLargo, plan: Plan, m: ModeloLargo): ProblemaRitmo[] => {
   const out: ProblemaRitmo[] = [];
   const caps = capitulosEn(g, plan);
@@ -163,7 +168,10 @@ export const problemasDeRitmo = (g: GuionLargo, plan: Plan, m: ModeloLargo): Pro
   conTexto.forEach(({ c, tipo }) => {
     const dur = Math.min(c.hasta, fin) - c.desde;
     if (dur < 1) out.push({ regla: 'flash', t: c.desde, donde: donde(c.desde), mensaje: `${tipo} "${textoDe(c).slice(0, 30)}" dura ${dur.toFixed(2)} s (mín. 1)` });
-    else if (tipo === 'tarjeta' || tipo === 'contexto' || tipo === 'fuente') {
+    else if (tipo === 'foto' || tipo === 'polaroid') {
+      const minimo = Math.max(FOTO_MIN_SEG, 1.5 + contarPalabras(textoDe(c)) / 3);
+      if (dur < minimo) out.push({ regla: 'foto', t: c.desde, donde: donde(c.desde), mensaje: `${tipo} "${textoDe(c).slice(0, 30)}" dura ${dur.toFixed(1)} s en pantalla (mín. ${minimo.toFixed(1)} s para que se alcance a ver): ponla en una línea más larga o alarga su duracionSeg` });
+    } else if (tipo === 'tarjeta' || tipo === 'contexto' || tipo === 'fuente') {
       const palabras = contarPalabras(textoDe(c));
       if (dur < palabras / 3) out.push({ regla: 'lectura', t: c.desde, donde: donde(c.desde), mensaje: `${tipo} "${textoDe(c).slice(0, 30)}": ${palabras} palabras en ${dur.toFixed(1)} s (mín. 1 s cada 3 palabras); alarga duracionSeg o adelanta su palabra` });
     }
