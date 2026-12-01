@@ -301,6 +301,8 @@ jobs:
             id=$(basename "$mp4" .mp4)
             cp "$mp4" resultado/
             for x in "salida/bandeja/$id.json" "salida/revisiones/hojas/$id.jpg" "contenido/guiones/$id.json"; do [ -f "$x" ] && cp "$x" resultado/ || true; done
+            # json de bandeja (descripción con créditos) aparte: el guion pisa resultado/<id>.json
+            if [ -f "salida/bandeja/$id.json" ]; then cp "salida/bandeja/$id.json" "resultado/$id.bandeja.json"; fi
             # evidencia de licencias con otro nombre (el guion ya ocupa resultado/<id>.json)
             if [ -f "contenido/licencias-video/$id.json" ]; then cp "contenido/licencias-video/$id.json" "resultado/$id.licencias.json"; fi
           done
