@@ -1,0 +1,662 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-chiloe-1826",
+  "titulo": "Chiloé era de España cuando Bolivia ya era independiente 🇨🇱🇪🇸",
+  "descripcion": "Chiloé se incorporó a Chile recién en enero de 1826, con el Tratado de Tantauco, cuando Perú (1821) y Bolivia (1825) ya eran independientes. Desde 1767 el archipiélago dependía directamente del Virreinato del Perú, no de Santiago, y su capital militar era San Carlos, hoy Ancud. Chile intentó tomarlo en 1820 (rechazado en Agüi) y en 1824 (tras Mocopulli la expedición se retiró); en enero de 1826 Ramón Freire ganó en Pudeto y Bellavista, frente a Ancud, y el gobernador Antonio de Quintanilla capituló. El artículo 1 del tratado incorpora Chiloé a la República con los mismos derechos para sus habitantes. Pero la fortaleza del Real Felipe, en el Callao, resistió hasta el 23 de enero. Chiloé se hizo chilena por una capitulación: ¿fue una liberación o una anexión?\n\nFuentes:\nhttps://www.memoriachilena.gob.cl/602/w3-article-3335.html\nhttps://www.memoriachilena.gob.cl/602/w3-article-92790.html\nhttps://es.wikisource.org/wiki/Tratado_de_Tantauco\nhttps://es.wikipedia.org/wiki/Tratado_de_Tantauco\nhttps://www.academiahistoriamilitar.cl/academia/wp-content/uploads/2022/01/COMBATES-DE-PUDETO-Y-DE-BELLAVISTA.-ENERO-DE-1826.pdf\nhttps://es.wikipedia.org/wiki/Capitulaci%C3%B3n_de_Ayacucho\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#historia",
+    "#chile",
+    "#chiloe",
+    "#peru"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-chiloe-1826",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/Z51DtnpA9K8",
+    "cabecera": "CHILOÉ — LA ISLA DEL REY",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Chiloé se hizo chilena en enero de 1826, cuando Perú y Bolivia ya eran independientes. Hasta entonces, la isla seguía siendo del rey de España.",
+      "rotulo": "CHILOÉ",
+      "planos": [
+        {
+          "centro": [
+            -73.6,
+            -42.4
+          ],
+          "zoom": 6.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.5,
+            -24.0
+          ],
+          "zoom": 3.9,
+          "entrada": "zoom",
+          "en": "Perú",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -73.6,
+            -42.4
+          ],
+          "zoom": 6.9,
+          "entrada": "zoom",
+          "en": "Hasta",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "poligono": [
+            [
+              -74.1,
+              -41.78
+            ],
+            [
+              -73.5,
+              -41.8
+            ],
+            [
+              -73.4,
+              -42.3
+            ],
+            [
+              -73.5,
+              -43.0
+            ],
+            [
+              -73.7,
+              -43.4
+            ],
+            [
+              -74.3,
+              -43.3
+            ],
+            [
+              -74.2,
+              -42.5
+            ]
+          ],
+          "color": "amarillo",
+          "trama": "plena",
+          "etiqueta": "CHILOÉ",
+          "aparecerEn": 0,
+          "quedarse": 2
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "solida",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Peru",
+          "color": "violeta",
+          "trama": "plena",
+          "aparecerEn": "Perú",
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": "Bolivia",
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "ES",
+          "lon": -75.6,
+          "lat": -42.6,
+          "mirar": [
+            -73.8,
+            -42.5
+          ],
+          "expresion": "normal",
+          "escala": 1.1,
+          "aparecerEn": 0,
+          "desaparecerEn": "Perú"
+        },
+        {
+          "pais": "ES",
+          "lon": -75.6,
+          "lat": -42.6,
+          "mirar": [
+            -73.8,
+            -42.5
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.0,
+          "aparecerEn": "rey"
+        }
+      ],
+      "clave": [
+        "1826",
+        "Perú",
+        "Bolivia",
+        "España"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Chiloé no dependía de Santiago. Desde 1767 respondía directamente al virrey del Perú. Su capital militar era San Carlos, hoy Ancud.",
+        "rotulo": {
+          "texto": "1767",
+          "dice": "1767"
+        },
+        "planos": [
+          {
+            "centro": [
+              -74.0,
+              -27.0
+            ],
+            "zoom": 3.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.8,
+              -41.9
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "en": "San",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.04,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "virrey"
+          },
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          },
+          {
+            "lon": -73.83,
+            "lat": -41.87,
+            "texto": "ANCUD",
+            "tipo": "pin",
+            "aparecerEn": "Ancud"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Bandurria en Chiloé Silvestre.webm",
+            "buscar": "Bandurria Chiloé",
+            "pie": "BANDURRIA · CHILOÉ",
+            "aparecerEn": "Chiloé",
+            "duracionSeg": 4,
+            "desdeSeg": 2
+          }
+        ],
+        "clave": [
+          "Santiago",
+          "1767",
+          "Perú",
+          "Ancud"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile se independizó en 1818, pero Chiloé siguió con el rey. En 1820 una expedición chilena fue rechazada en Agüi. En 1824 Ramón Freire lo intentó de nuevo; tras el combate de Mocopulli, la expedición se retiró.",
+        "rotulo": {
+          "texto": "DOS DERROTAS",
+          "dice": "rechazada"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.85,
+              -41.86
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.75,
+              -42.2
+            ],
+            "zoom": 8.6,
+            "entrada": "paneo",
+            "en": "1824",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -73.87,
+            "lat": -41.82,
+            "texto": "AGÜI",
+            "tipo": "pin",
+            "aparecerEn": "Agüi"
+          },
+          {
+            "lon": -73.71,
+            "lat": -42.33,
+            "texto": "MOCOPULLI",
+            "tipo": "pin",
+            "aparecerEn": "Mocopulli"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Retrato del General Coronel Don Ramón Freire.jpg",
+            "buscar": "Ramón Freire retrato",
+            "pie": "RAMÓN FREIRE",
+            "aparecerEn": "1824",
+            "duracionSeg": 4,
+            "encuadre": "arriba"
+          }
+        ],
+        "clave": [
+          "1818",
+          "1820",
+          "1824",
+          "Mocopulli"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Mientras, Perú se independizó en 1821, el ejército del rey cayó en Ayacucho y Bolivia nació en 1825.",
+        "rotulo": {
+          "texto": "AYACUCHO",
+          "dice": "Ayacucho"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.5,
+              -22.0
+            ],
+            "zoom": 4.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.5,
+              -16.5
+            ],
+            "zoom": 4.6,
+            "entrada": "paneo",
+            "en": "Bolivia",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -74.22,
+            "lat": -13.16,
+            "texto": "AYACUCHO",
+            "tipo": "pin",
+            "aparecerEn": "Ayacucho"
+          },
+          {
+            "lon": -65.26,
+            "lat": -19.05,
+            "texto": "SUCRE",
+            "tipo": "pin",
+            "aparecerEn": "Bolivia"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1821–1825",
+            "sub": "PERÚ Y BOLIVIA, INDEPENDIENTES",
+            "tipo": "linea-tiempo",
+            "desde": "1821",
+            "hasta": "1825",
+            "aparecerEn": "1821",
+            "duracionSeg": 3.4
+          }
+        ],
+        "clave": [
+          "1821",
+          "Ayacucho",
+          "1825",
+          "España"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En enero de 1826 Freire volvió, ganó en Pudeto y Bellavista, frente a Ancud, y el gobernador Antonio de Quintanilla capituló.",
+        "rotulo": {
+          "texto": "ENERO DE 1826",
+          "dice": "enero"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.8,
+              -41.9
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -73.82,
+              -41.88
+            ],
+            "zoom": 10.0,
+            "entrada": "corte",
+            "en": "Pudeto",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -73.78,
+            "lat": -41.9,
+            "texto": "PUDETO",
+            "tipo": "pin",
+            "aparecerEn": "Pudeto"
+          },
+          {
+            "lon": -73.84,
+            "lat": -41.87,
+            "texto": "BELLAVISTA",
+            "tipo": "pin",
+            "aparecerEn": "Bellavista"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -73.8,
+            "lat": -41.88,
+            "icono": "⚔️",
+            "escala": 1.0,
+            "aparecerEn": "Ganó"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Firma de Antonio de Quintanilla.jpg",
+            "buscar": "Firma de Antonio de Quintanilla",
+            "pie": "FIRMA DE QUINTANILLA",
+            "aparecerEn": "ganó",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1826",
+          "Pudeto",
+          "Bellavista",
+          "Quintanilla"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "El Tratado de Tantauco incorporó Chiloé a Chile: sus habitantes serían ciudadanos chilenos, con los mismos derechos.",
+        "rotulo": {
+          "texto": "TANTAUCO",
+          "dice": "Tantauco"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.8,
+              -42.4
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -72.6,
+            "lat": -42.0,
+            "mirar": [
+              -73.8,
+              -42.3
+            ],
+            "expresion": "normal",
+            "escala": 1.0,
+            "aparecerEn": "incorporó"
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -74.1,
+                -41.78
+              ],
+              [
+                -73.5,
+                -41.8
+              ],
+              [
+                -73.4,
+                -42.3
+              ],
+              [
+                -73.5,
+                -43.0
+              ],
+              [
+                -73.7,
+                -43.4
+              ],
+              [
+                -74.3,
+                -43.3
+              ],
+              [
+                -74.2,
+                -42.5
+              ]
+            ],
+            "color": "rojo",
+            "trama": "plena",
+            "etiqueta": "CHILE",
+            "aparecerEn": "incorporó"
+          }
+        ],
+        "fuente": {
+          "texto": "Tratado de Tantauco, 1826, art. 1",
+          "dice": "Tratado"
+        },
+        "clave": [
+          "Tantauco",
+          "ciudadanos chilenos",
+          "mismos derechos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Y no era lo último de España: en el Callao, la fortaleza del Real Felipe resistió hasta el 23 de enero.",
+        "rotulo": {
+          "texto": "REAL FELIPE",
+          "dice": "Real"
+        },
+        "planos": [
+          {
+            "centro": [
+              -75.0,
+              -27.0
+            ],
+            "zoom": 3.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.14,
+              -12.06
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "Callao",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.15,
+            "lat": -12.06,
+            "texto": "CALLAO",
+            "tipo": "pin",
+            "aparecerEn": "Callao"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -75.5,
+            "lat": -10.5,
+            "mirar": [
+              -77.15,
+              -12.06
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "Callao"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Fortaleza del Real Felipe, Callao 05.jpg",
+            "buscar": "Fortaleza del Real Felipe Callao",
+            "pie": "REAL FELIPE · CALLAO HOY",
+            "aparecerEn": "Callao",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Callao",
+          "Real Felipe",
+          "23 de enero"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En Ancud, los cañones del fuerte de San Antonio todavía apuntan a la bahía.",
+        "rotulo": {
+          "texto": "SAN ANTONIO",
+          "dice": "Antonio"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.84,
+              -41.87
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Cañones Fuerte San Antonio, Ancud A74123720240109.jpg",
+            "buscar": "Cañones Fuerte San Antonio Ancud",
+            "pie": "FUERTE SAN ANTONIO · ANCUD",
+            "aparecerEn": "Ancud",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Ancud",
+          "cañones",
+          "bahía"
+        ]
+      }
+    ],
+    "remate": "Chiloé se hizo chilena por una capitulación. ¿Fue una liberación o una anexión?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -74.2,
+          -42.5
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -79.5,
+        "lat": -40.0,
+        "texto": "¿LIBERACIÓN?"
+      },
+      {
+        "lon": -79.5,
+        "lat": -46.0,
+        "texto": "¿O ANEXIÓN?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena: Chiloé colonial (1553-1826) — desde 1767 depende del Virreinato del Perú; San Carlos (Ancud) fundada en 1767",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-3335.html"
+      },
+      {
+        "texto": "Memoria Chilena: Guerras de independencia — tras dos expediciones fracasadas, Freire en 1826 obliga a Quintanilla a firmar Tantauco",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-92790.html"
+      },
+      {
+        "texto": "Texto del Tratado de Tantauco (Wikisource), art. 1 y ratificación de Freire, enero de 1826",
+        "url": "https://es.wikisource.org/wiki/Tratado_de_Tantauco"
+      },
+      {
+        "texto": "Academia de Historia Militar: combates de Pudeto y Bellavista, enero de 1826",
+        "url": "https://www.academiahistoriamilitar.cl/academia/wp-content/uploads/2022/01/COMBATES-DE-PUDETO-Y-DE-BELLAVISTA.-ENERO-DE-1826.pdf"
+      },
+      {
+        "texto": "Wikipedia: Tratado de Tantauco (firma 18-1-1826, ratificación 19-1; rendición del Real Felipe 23-1-1826)",
+        "url": "https://es.wikipedia.org/wiki/Tratado_de_Tantauco"
+      },
+      {
+        "texto": "Wikipedia: Capitulación de Ayacucho (Rodil resiste en el Real Felipe hasta enero de 1826)",
+        "url": "https://es.wikipedia.org/wiki/Capitulaci%C3%B3n_de_Ayacucho"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -73.6,
+        -42.4
+      ],
+      "zoomInicial": 6.6,
+      "zoomFinal": 6.0,
+      "paises": [
+        "Chile",
+        "Peru",
+        "Bolivia"
+      ],
+      "lineas": []
+    }
+  }
+}
