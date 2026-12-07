@@ -1,0 +1,650 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-huascar",
+  "titulo": "El Huáscar es peruano, pero flota en Chile desde 1879 🇵🇪🇨🇱",
+  "descripcion": "En Talcahuano, Chile, flota el Huáscar, un blindado construido en 1865 para la Armada del Perú y capturado por Chile en Angamos, en 1879.\nEn Iquique hundió a la Esmeralda y Arturo Prat murió en su cubierta; Miguel Grau rescató a los sobrevivientes y le escribió a la viuda de Prat. En Angamos murió Grau y Chile se quedó con el barco, que siguió peleando con bandera chilena. En 2016, cincuenta congresistas peruanos pidieron que Chile lo prestara 90 días por el bicentenario; en 2021, un candidato peruano prometió pedirlo de vuelta; el ministro de Defensa de Chile respondió que pertenece a la Armada chilena hace 142 años y honra a los mártires de los dos países. ¿Dónde debería estar?\n\nFuentes:\n- Wikipedia: Huáscar (ironclad) y Combate naval de Arica\n- Wikisource: carta de Grau a Carmela Carvajal y su respuesta (1879)\n- La República, 24-03-2021: respuesta del ministro Baldo Prokurica\n- La Tercera, 19-12-2022: el Huáscar en Arica y la muerte de Manuel Thomson\n- El Comercio (Perú): la muerte de Grau en Angamos\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#peru",
+    "#chile",
+    "#huascar"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-huascar",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "TALCAHUANO — EL HUÁSCAR",
+    "acento": "cian",
+    "gancho": {
+      "texto": "En Talcahuano, Chile, flota un barco de guerra peruano de 1865. Chile lo capturó en 1879, lo cuida como reliquia, y en Perú hay quienes lo quieren de vuelta.",
+      "rotulo": "HUÁSCAR",
+      "planos": [
+        {
+          "centro": [
+            -73.5,
+            -24.5
+          ],
+          "zoom": 4.0,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -73.2,
+            -33.0
+          ],
+          "zoom": 5.0,
+          "entrada": "zoom",
+          "en": "Chile",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -74.0,
+          "lat": -10.0,
+          "mirar": [
+            -73.1,
+            -36.7
+          ],
+          "expresion": "triste",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -77.0,
+          "lat": -33.0,
+          "mirar": [
+            -73.1,
+            -36.7
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -73.1,
+          "lat": -36.72,
+          "texto": "TALCAHUANO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Monitor Huáscar vista en lateral.jpg",
+          "buscar": "Monitor Huáscar vista en lateral",
+          "pie": "HUÁSCAR · TALCAHUANO",
+          "aparecerEn": "capturó",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "Talcahuano",
+        "1865",
+        "1879",
+        "reliquia"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "El Huáscar se construyó en Birkenhead, Inglaterra, para la Armada del Perú, y se lanzó al agua en 1865. Era un blindado con torre giratoria y espolón: un barco hecho para embestir.",
+        "rotulo": {
+          "texto": "1865",
+          "dice": "1865"
+        },
+        "planos": [
+          {
+            "centro": [
+              -76.5,
+              -13.5
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.15,
+            "lat": -12.05,
+            "texto": "CALLAO",
+            "tipo": "pin",
+            "aparecerEn": "Perú"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "BIRKENHEAD",
+            "sub": "INGLATERRA · LAIRD BROTHERS",
+            "tipo": "cifra",
+            "icono": "⚓",
+            "aparecerEn": "Birkenhead",
+            "duracionSeg": 3.2
+          }
+        ],
+        "clave": [
+          "Birkenhead",
+          "Perú",
+          "1865",
+          "espolón"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ironclads Huáscar e Independencia.jpg",
+            "buscar": "Ironclads Huáscar e Independencia",
+            "pie": "HUÁSCAR E INDEPENDENCIA",
+            "aparecerEn": "Era",
+            "duracionSeg": 4
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El 21 de mayo de 1879, frente a Iquique, el Huáscar hundió a la corbeta Esmeralda a espolonazos. Arturo Prat saltó al abordaje y murió en la cubierta del Huáscar. El almirante Miguel Grau mandó rescatar a los sobrevivientes chilenos.",
+        "rotulo": {
+          "texto": "IQUIQUE 1879",
+          "dice": "Iquique"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.6,
+              -19.8
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.3,
+              -20.2
+            ],
+            "zoom": 6.6,
+            "entrada": "corte",
+            "en": "Prat",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.15,
+            "lat": -20.21,
+            "texto": "IQUIQUE",
+            "tipo": "pin",
+            "aparecerEn": "Iquique"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Combate Naval Iquique-Thomas Somerscales.jpg",
+            "buscar": "Combate Naval Iquique Somerscales",
+            "pie": "IQUIQUE · ÓLEO DE SOMERSCALES",
+            "aparecerEn": "Esmeralda",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Arturo Prat por Boltz.jpg",
+            "buscar": "Arturo Prat retrato",
+            "pie": "ARTURO PRAT",
+            "aparecerEn": "Prat",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "21 de mayo",
+          "Iquique",
+          "Esmeralda",
+          "Prat"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Después, Grau le escribió a la viuda de Prat, Carmela Carvajal, y le envió la espada y otras pertenencias de su marido. Ella le contestó desde Valparaíso, agradecida. En Perú, a Grau lo llaman el Caballero de los Mares.",
+        "rotulo": {
+          "texto": "LA CARTA",
+          "dice": "escribió"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.6,
+              -19.8
+            ],
+            "zoom": 6.4,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.05
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "en": "Valparaíso",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.62,
+            "lat": -33.05,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Valparaíso"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Retrato de busto del Almirante Miguel Grau Seminario.jpg",
+            "buscar": "Miguel Grau Seminario retrato",
+            "pie": "MIGUEL GRAU",
+            "aparecerEn": "Grau",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Grau",
+          "Carmela Carvajal",
+          "espada",
+          "Caballero de los Mares"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El 8 de octubre de 1879, en Angamos, la escuadra chilena lo alcanzó. Un proyectil dio en la torre de mando y Grau murió en el acto. Le siguió en el mando Elías Aguirre, que también cayó. Chile capturó el barco.",
+        "rotulo": {
+          "texto": "ANGAMOS",
+          "dice": "Angamos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.8,
+              -23.0
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.6,
+              -23.05
+            ],
+            "zoom": 6.8,
+            "entrada": "corte",
+            "en": "Aguirre",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.6,
+            "lat": -23.05,
+            "texto": "PUNTA ANGAMOS",
+            "tipo": "pin",
+            "aparecerEn": "Angamos"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:THOMAS SOMERSCALES Combate de Angamos Óleo sobre tela 89,5 x 130 cm.jpg",
+            "buscar": "Somerscales Combate de Angamos",
+            "pie": "ANGAMOS · ÓLEO DE SOMERSCALES",
+            "aparecerEn": "proyectil",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "8 OCT. 1879",
+            "sub": "MUERE GRAU · CHILE CAPTURA EL HUÁSCAR",
+            "tipo": "cifra",
+            "icono": "⚓",
+            "aparecerEn": "capturó",
+            "duracionSeg": 2.5
+          }
+        ],
+        "clave": [
+          "8 de octubre",
+          "Angamos",
+          "Grau",
+          "Elías Aguirre"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: el Huáscar siguió peleando, con bandera chilena. En 1880, frente a Arica, combatió contra otro barco peruano, el Manco Cápac, y murió a bordo su nuevo comandante chileno, Manuel Thomson.",
+        "rotulo": {
+          "texto": "CON BANDERA CHILENA",
+          "dice": "bandera"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.6,
+              -19.6
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.4,
+              -18.6
+            ],
+            "zoom": 7.0,
+            "entrada": "corte",
+            "en": "Arica",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -72.5,
+            "lat": -19.5,
+            "mirar": [
+              -70.32,
+              -18.48
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.8,
+            "aparecerEn": "bandera"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.32,
+            "lat": -18.48,
+            "texto": "ARICA",
+            "tipo": "pin",
+            "aparecerEn": "Arica"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:21 monitor Manco Cápac (Archivo Histórico de Marina).jpg",
+            "buscar": "monitor Manco Cápac",
+            "pie": "MONITOR MANCO CÁPAC",
+            "aparecerEn": "combatió",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "bandera chilena",
+          "1880",
+          "Manco Cápac",
+          "Thomson"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 2016, cincuenta congresistas peruanos presentaron una moción para pedirle a Chile que lo prestara noventa días por el bicentenario; después, varios retiraron su firma. En 2021, el candidato presidencial Yonhy Lescano prometió pedirlo de vuelta: dijo que sería un gesto muy importante para el Perú. Según el ministro de Defensa de Chile, el barco pertenece a la Armada chilena hace 142 años y honra a los mártires de los dos países.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "142 AÑOS",
+          "dice": "142"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.5,
+              -24.5
+            ],
+            "zoom": 4.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.3,
+              -27.0
+            ],
+            "zoom": 4.2,
+            "entrada": "corte",
+            "en": "ministro",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -74.0,
+            "lat": -10.0,
+            "mirar": [
+              -73.1,
+              -36.7
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Lescano"
+          },
+          {
+            "pais": "CL",
+            "lon": -77.0,
+            "lat": -33.0,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "ministro"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Huascar en Talcahuano 01.jpg",
+            "buscar": "Huascar en Talcahuano",
+            "pie": "PLACA A GRAU · HUÁSCAR",
+            "aparecerEn": "ministro",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Min. de Defensa de Chile · 24-03-2021",
+          "dice": "Defensa"
+        },
+        "clave": [
+          "2016",
+          "noventa días",
+          "Lescano",
+          "142 años"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy está amarrado en Talcahuano como museo flotante de la Armada de Chile. En su cubierta, una placa de la Armada chilena recuerda a Grau.",
+        "rotulo": {
+          "texto": "MUSEO FLOTANTE",
+          "dice": "museo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.1,
+              -36.72
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.1,
+              -36.7
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "en": "placa",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Panoramica del RH Huáscar, Talcahuano.JPG",
+            "buscar": "Panoramica Huáscar Talcahuano",
+            "pie": "HUÁSCAR · TALCAHUANO",
+            "aparecerEn": "amarrado",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Talcahuano",
+          "museo flotante",
+          "Grau"
+        ]
+      }
+    ],
+    "remate": "¿El Huáscar debe quedarse en Talcahuano, o volver al Perú?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -73.5,
+          -24.5
+        ],
+        "zoom": 4.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -77.5,
+        "lat": -36.0,
+        "texto": "¿TALCAHUANO?"
+      },
+      {
+        "lon": -72.0,
+        "lat": -11.0,
+        "texto": "¿O EL CALLAO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Wikipedia: Huáscar (ironclad) — Laird, Birkenhead, 1865; Iquique, Angamos, museo en Talcahuano",
+        "url": "https://en.wikipedia.org/wiki/Hu%C3%A1scar_(ironclad)"
+      },
+      {
+        "texto": "Wikisource: carta de condolencias de Miguel Grau a Carmela Carvajal (1879)",
+        "url": "https://es.wikisource.org/wiki/Carta_de_condolencias_de_Miguel_Grau_Seminario_a_Carmela_Carvajal_vda._de_Prat"
+      },
+      {
+        "texto": "Wikisource: carta de Carmela Carvajal a Miguel Grau (Valparaíso, 1879)",
+        "url": "https://es.wikisource.org/wiki/Carta_de_Carmela_Carvajal_de_Prat_a_Miguel_Grau"
+      },
+      {
+        "texto": "El Comercio (Perú): 1879, la muerte de Grau en Angamos",
+        "url": "https://elcomercio.pe/bicentenario/1879-la-muerte-de-grau-1979-cien-anos-de-la-muerte-de-miguel-grau-bicentenario-noticia/"
+      },
+      {
+        "texto": "La Tercera, 19-12-2022: el día en que el Huáscar peleó por Chile y la muerte de Manuel Thomson",
+        "url": "https://www.latercera.com/culto/2022/12/19/el-dia-en-que-el-huascar-peleo-por-chile-y-el-tragico-fin-de-su-comandante/"
+      },
+      {
+        "texto": "Wikipedia: Combate naval de Arica (1880), Huáscar contra el Manco Cápac",
+        "url": "https://en.wikipedia.org/wiki/Naval_Battle_of_Arica"
+      },
+      {
+        "texto": "La República, 24-03-2021: el ministro de Defensa de Chile responde a Yonhy Lescano",
+        "url": "https://larepublica.pe/mundo/2021/03/24/chile-ratifica-que-no-devolvera-huascar-a-peru-tras-declaracion-de-lescano"
+      },
+      {
+        "texto": "CNN Chile, 2021: el candidato peruano pedirá el regreso del Huáscar",
+        "url": "https://www.cnnchile.com/mundo/candidato-peruano-pedira-regreso-huascar/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 10,
+      "centro": [
+        -73.5,
+        -24.5
+      ],
+      "zoomInicial": 4.0,
+      "zoomFinal": 4.2,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "viaje",
+          "puntos": [
+            [
+              -77.15,
+              -12.05
+            ],
+            [
+              -76.5,
+              -15.0
+            ],
+            [
+              -72.5,
+              -18.0
+            ],
+            [
+              -70.3,
+              -20.2
+            ],
+            [
+              -70.6,
+              -23.05
+            ],
+            [
+              -71.8,
+              -30.0
+            ],
+            [
+              -73.1,
+              -36.72
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 5,
+          "dice": "142",
+          "etiqueta": "CALLAO → TALCAHUANO"
+        }
+      ]
+    }
+  }
+}
