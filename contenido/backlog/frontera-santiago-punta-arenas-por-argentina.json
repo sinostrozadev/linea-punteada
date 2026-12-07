@@ -1,8 +1,8 @@
 {
   "plantilla": "frontera",
   "id": "2026-12-07-frontera-santiago-punta-arenas-por-argentina",
-  "titulo": "Para ir en auto de Santiago a Punta Arenas hay que salir de Chile 🇨🇱🇦🇷",
-  "descripcion": "Para ir en auto de Santiago a Punta Arenas sin subirse a un barco hay que pasar por Argentina: unos 3.000 kilómetros.\nLa Carretera Austral (Ruta 7) se empezó a construir en 1976, necesita barcazas desde la salida de Puerto Montt y termina en Villa O'Higgins, cuyo último tramo se abrió en el año 2000. La ruta sin barcos cruza la cordillera (por ejemplo por el paso Cardenal Samoré) y vuelve a Chile por el paso Integración Austral. Con barco, hay ferry de Puerto Montt a Puerto Natales y, desde 2016, una barcaza subsidiada entre Puerto Yungay y Natales. Es el espejo de Ushuaia. ¿Chile debería pagar su propio camino?\n\nFuentes:\n- Wikipedia / chile.travel: Carretera Austral (largo, barcazas, fin en Villa O'Higgins)\n- Discurso del presidente Ricardo Lagos en Villa O'Higgins, 31-03-2000\n- Gobierno de Argentina: Paso Integración Austral\n- Mundo Marítimo: servicio subsidiado Puerto Yungay–Puerto Natales (2016)\n- CPI Chile y DF (2026): iniciativa \"Ruta Chile por Chile\"\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "titulo": "En auto a Punta Arenas sin barco hay que salir de Chile 🇨🇱🇦🇷",
+  "descripcion": "Para ir en auto de Santiago a Punta Arenas sin subirse a un barco hay que pasar por Argentina: unos 3.000 kilómetros.\nLa Carretera Austral (Ruta 7) se empezó a construir en 1976, necesita barcazas desde la salida de Puerto Montt y termina en Villa O'Higgins, cuyo último tramo se abrió en el año 2000. La ruta sin barcos cruza la cordillera (por ejemplo por el paso Cardenal Samoré) y vuelve a Chile por el paso Integración Austral. Con barco, hay ferry de Puerto Montt a Puerto Natales y, desde 2016, una barcaza subsidiada entre Puerto Yungay y Natales. Es el revés de Ushuaia. ¿Chile debería pagar su propio camino?\n\nFuentes:\n- Wikipedia / chile.travel: Carretera Austral (largo, barcazas, fin en Villa O'Higgins)\n- Discurso del presidente Ricardo Lagos en Villa O'Higgins, 31-03-2000\n- Gobierno de Argentina: Paso Integración Austral\n- Mundo Marítimo: servicio subsidiado Puerto Yungay–Puerto Natales (2016)\n- CPI Chile y DF (2026): iniciativa \"Ruta Chile por Chile\"\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
   "hashtags": [
     "#shorts",
     "#geografia",
@@ -22,37 +22,139 @@
       "texto": "Para ir en auto de Santiago a Punta Arenas sin subirte a un barco, hay que salir de Chile. Son unos 3.000 kilómetros, y buena parte es Argentina.",
       "rotulo": "PUNTA ARENAS",
       "planos": [
-        { "centro": [-70.0, -43.5], "zoom": 4.2, "entrada": "corte", "deriva": 0.2 },
-        { "centro": [-69.6, -45.0], "zoom": 4.4, "entrada": "zoom", "en": "Argentina", "deriva": 0.2 }
+        {
+          "centro": [
+            -70.0,
+            -43.5
+          ],
+          "zoom": 4.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.6,
+            -45.0
+          ],
+          "zoom": 4.4,
+          "entrada": "zoom",
+          "en": "Argentina",
+          "deriva": 0.2
+        }
       ],
       "areas": [
-        { "pais": "Chile", "color": "rojo", "trama": "plena", "aparecerEn": 0, "quedarse": "siempre" },
-        { "pais": "Argentina", "color": "azul", "trama": "plena", "aparecerEn": 0, "quedarse": "siempre" }
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
       ],
       "banderas": [
-        { "pais": "CL", "lon": -76.5, "lat": -40.0, "mirar": [-70.92, -53.16], "expresion": "sorpresa", "escala": 1.0, "aparecerEn": 0, "quedarse": 0 },
-        { "pais": "AR", "lon": -65.5, "lat": -40.0, "mirar": "camara", "expresion": "normal", "escala": 1.0, "aparecerEn": 0, "quedarse": 0 }
+        {
+          "pais": "CL",
+          "lon": -76.5,
+          "lat": -40.0,
+          "mirar": [
+            -70.92,
+            -53.16
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -65.5,
+          "lat": -40.0,
+          "mirar": "camara",
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
       ],
       "etiquetas": [
-        { "lon": -70.65, "lat": -33.45, "texto": "SANTIAGO", "tipo": "pin", "aparecerEn": 0, "quedarse": 0 },
-        { "lon": -70.92, "lat": -53.16, "texto": "PUNTA ARENAS", "tipo": "pin", "aparecerEn": 0, "quedarse": 0 }
+        {
+          "lon": -70.65,
+          "lat": -33.45,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.92,
+          "lat": -53.16,
+          "texto": "PUNTA ARENAS",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
       ],
       "tarjetas": [
-        { "texto": "3.000 KM", "sub": "POR TIERRA, CRUZANDO ARGENTINA", "tipo": "cifra", "icono": "🚗", "aparecerEn": "3.000", "duracionSeg": 3.5 }
+        {
+          "texto": "3.000 KM",
+          "sub": "POR TIERRA, CRUZANDO ARGENTINA",
+          "tipo": "cifra",
+          "icono": "🚗",
+          "aparecerEn": "3.000",
+          "duracionSeg": 3.5
+        }
       ],
-      "clave": ["Santiago", "Punta Arenas", "3.000", "Argentina"]
+      "clave": [
+        "Santiago",
+        "Punta Arenas",
+        "3.000",
+        "Argentina"
+      ]
     },
     "escenas": [
       {
         "tipo": "mito",
         "texto": "La Ruta 5 te lleva hasta Puerto Montt. Ahí empieza la Carretera Austral, la Ruta 7, que se empezó a construir en 1976 para unir la Patagonia chilena por tierra.",
-        "rotulo": { "texto": "RUTA 7", "dice": "Austral" },
+        "rotulo": {
+          "texto": "RUTA 7",
+          "dice": "Austral"
+        },
         "planos": [
-          { "centro": [-71.6, -37.5], "zoom": 5.0, "entrada": "zoom", "deriva": 0.2 },
-          { "centro": [-72.9, -41.5], "zoom": 6.4, "entrada": "zoom", "en": "Puerto", "deriva": 0.2 }
+          {
+            "centro": [
+              -71.6,
+              -37.5
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.9,
+              -41.5
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "en": "Puerto",
+            "deriva": 0.2
+          }
         ],
         "etiquetas": [
-          { "lon": -72.94, "lat": -41.47, "texto": "PUERTO MONTT", "tipo": "pin", "aparecerEn": "Puerto" }
+          {
+            "lon": -72.94,
+            "lat": -41.47,
+            "texto": "PUERTO MONTT",
+            "tipo": "pin",
+            "aparecerEn": "Puerto"
+          }
         ],
         "medios": [
           {
@@ -64,22 +166,80 @@
             "duracionSeg": 4
           }
         ],
-        "clave": ["Ruta 5", "Puerto Montt", "Carretera Austral", "1976"]
+        "clave": [
+          "Ruta 5",
+          "Puerto Montt",
+          "Carretera Austral",
+          "1976"
+        ]
       },
       {
         "tipo": "acto",
         "texto": "Pero la Ruta 7 no es continua. A la salida de Puerto Montt ya hay una barcaza. Más al sur, entre Hornopirén y Caleta Gonzalo, otra travesía de varias horas por los fiordos. Sin barco, el auto no pasa.",
-        "rotulo": { "texto": "SIN BARCO, NO", "dice": "barco" },
+        "rotulo": {
+          "texto": "SIN BARCO, NO",
+          "dice": "barco"
+        },
         "planos": [
-          { "centro": [-72.7, -41.9], "zoom": 7.4, "entrada": "zoom", "deriva": 0.2 },
-          { "centro": [-72.5, -42.3], "zoom": 8.0, "entrada": "zoom", "en": "Hornopirén", "deriva": 0.2 }
+          {
+            "centro": [
+              -72.7,
+              -41.9
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.5,
+              -42.3
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "en": "Hornopirén",
+            "deriva": 0.2
+          }
         ],
         "etiquetas": [
-          { "lon": -72.43, "lat": -41.97, "texto": "HORNOPIRÉN", "tipo": "pin", "aparecerEn": "Hornopirén" },
-          { "lon": -72.56, "lat": -42.56, "texto": "CALETA GONZALO", "tipo": "pin", "aparecerEn": "Gonzalo" }
+          {
+            "lon": -72.43,
+            "lat": -41.97,
+            "texto": "HORNOPIRÉN",
+            "tipo": "pin",
+            "aparecerEn": "Hornopirén"
+          },
+          {
+            "lon": -72.6,
+            "lat": -42.37,
+            "texto": "CALETA GONZALO",
+            "tipo": "pin",
+            "aparecerEn": "Gonzalo"
+          }
         ],
         "iconos": [
-          { "lon": -72.6, "lat": -42.2, "icono": "⛴️", "ruta": [[-72.45, -41.98], [-72.6, -42.25], [-72.56, -42.54]], "duracionSeg": 4, "escala": 0.8, "aparecerEn": "travesía" }
+          {
+            "lon": -72.55,
+            "lat": -42.15,
+            "icono": "⛴️",
+            "ruta": [
+              [
+                -72.45,
+                -41.98
+              ],
+              [
+                -72.58,
+                -42.15
+              ],
+              [
+                -72.6,
+                -42.37
+              ]
+            ],
+            "duracionSeg": 4,
+            "escala": 0.8,
+            "aparecerEn": "travesía"
+          }
         ],
         "medios": [
           {
@@ -91,22 +251,66 @@
             "duracionSeg": 4
           }
         ],
-        "clave": ["no es continua", "barcaza", "Hornopirén", "Caleta Gonzalo"]
+        "clave": [
+          "no es continua",
+          "barcaza",
+          "Hornopirén",
+          "Caleta Gonzalo"
+        ]
       },
       {
         "tipo": "acto",
         "texto": "Y donde termina, en Villa O'Higgins, a más de 1.200 kilómetros de Puerto Montt, el camino choca con un lago y con el Campo de Hielo Sur. Ese último tramo se abrió recién en el año 2000.",
-        "rotulo": { "texto": "FIN DEL CAMINO", "dice": "termina" },
+        "rotulo": {
+          "texto": "FIN DEL CAMINO",
+          "dice": "termina"
+        },
         "planos": [
-          { "centro": [-72.6, -46.0], "zoom": 5.8, "entrada": "zoom", "deriva": 0.2 },
-          { "centro": [-72.8, -48.8], "zoom": 7.0, "entrada": "zoom", "en": "Villa", "deriva": 0.2 }
+          {
+            "centro": [
+              -72.6,
+              -46.0
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.8,
+              -48.8
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "en": "Villa",
+            "deriva": 0.2
+          }
         ],
         "etiquetas": [
-          { "lon": -72.56, "lat": -48.47, "texto": "VILLA O'HIGGINS", "tipo": "pin", "aparecerEn": "Villa" },
-          { "lon": -73.4, "lat": -49.6, "texto": "CAMPO DE HIELO SUR", "tipo": "region", "aparecerEn": "Campo" }
+          {
+            "lon": -72.56,
+            "lat": -48.47,
+            "texto": "VILLA O'HIGGINS",
+            "tipo": "pin",
+            "aparecerEn": "Villa"
+          },
+          {
+            "lon": -73.4,
+            "lat": -49.6,
+            "texto": "CAMPO DE HIELO SUR",
+            "tipo": "region",
+            "aparecerEn": "Campo"
+          }
         ],
         "tarjetas": [
-          { "texto": "2000", "sub": "ÚLTIMO TRAMO HASTA VILLA O'HIGGINS", "tipo": "cifra", "icono": "🚧", "aparecerEn": "2000", "duracionSeg": 2.5 }
+          {
+            "texto": "2000",
+            "sub": "ÚLTIMO TRAMO HASTA VILLA O'HIGGINS",
+            "tipo": "cifra",
+            "icono": "🚧",
+            "aparecerEn": "2000",
+            "duracionSeg": 2.5
+          }
         ],
         "medios": [
           {
@@ -118,22 +322,74 @@
             "duracionSeg": 4
           }
         ],
-        "clave": ["Villa O'Higgins", "1.200", "Campo de Hielo Sur", "2000"]
+        "clave": [
+          "Villa O'Higgins",
+          "1.200",
+          "Campo de Hielo Sur",
+          "2000"
+        ]
       },
       {
         "tipo": "acto",
-        "texto": "La ruta sin barcos es otra: cruzar la cordillera, por ejemplo por el paso Cardenal Samoré, bajar por la Patagonia argentina y volver a Chile por el paso Integración Austral, que según el gobierno argentino une Río Gallegos con Punta Arenas.",
+        "texto": "La ruta sin barcos es otra: cruzar la cordillera, por ejemplo por el paso Cardenal Samoré, bajar por la Patagonia argentina y volver a Chile por el paso Integración Austral, que según el gobierno argentino une Río Gallegos con Punta Arenas. Dos cruces de frontera, con los papeles del auto incluidos.",
         "fuenteEnVoz": true,
-        "rotulo": { "texto": "POR ARGENTINA", "dice": "argentina" },
+        "rotulo": {
+          "texto": "POR ARGENTINA",
+          "dice": "argentina"
+        },
         "planos": [
-          { "centro": [-70.5, -46.0], "zoom": 4.6, "entrada": "zoom", "deriva": 0.2 },
-          { "centro": [-71.6, -41.0], "zoom": 6.0, "entrada": "zoom", "en": "Samoré", "deriva": 0.2 },
-          { "centro": [-70.0, -52.2], "zoom": 5.8, "entrada": "zoom", "en": "Integración", "deriva": 0.2 }
+          {
+            "centro": [
+              -72.6,
+              -47.5
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.6,
+              -41.0
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "en": "Samoré",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.0,
+              -52.2
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "en": "Integración",
+            "deriva": 0.2
+          }
         ],
         "etiquetas": [
-          { "lon": -71.85, "lat": -40.71, "texto": "CARDENAL SAMORÉ", "tipo": "pin", "aparecerEn": "Samoré" },
-          { "lon": -69.22, "lat": -51.62, "texto": "RÍO GALLEGOS", "tipo": "pin", "aparecerEn": "Gallegos" },
-          { "lon": -69.52, "lat": -52.14, "texto": "INTEGRACIÓN AUSTRAL", "tipo": "pin", "aparecerEn": "Integración" }
+          {
+            "lon": -71.85,
+            "lat": -40.71,
+            "texto": "CARDENAL SAMORÉ",
+            "tipo": "pin",
+            "aparecerEn": "Samoré"
+          },
+          {
+            "lon": -69.22,
+            "lat": -51.62,
+            "texto": "RÍO GALLEGOS",
+            "tipo": "pin",
+            "aparecerEn": "Gallegos"
+          },
+          {
+            "lon": -69.52,
+            "lat": -52.14,
+            "texto": "INTEGRACIÓN AUSTRAL",
+            "tipo": "pin",
+            "aparecerEn": "Integración"
+          }
         ],
         "medios": [
           {
@@ -145,37 +401,139 @@
             "duracionSeg": 4
           }
         ],
-        "fuente": { "texto": "Gobierno de Argentina · Paso Integración Austral", "dice": "gobierno" },
-        "clave": ["Cardenal Samoré", "Patagonia argentina", "Integración Austral"]
+        "fuente": {
+          "texto": "Gobierno de Argentina · Paso Integración Austral",
+          "dice": "gobierno"
+        },
+        "clave": [
+          "Cardenal Samoré",
+          "Patagonia argentina",
+          "Integración Austral"
+        ]
       },
       {
         "tipo": "giro",
-        "texto": "Y aquí está el giro: es el espejo exacto de Ushuaia. Allá, los argentinos cruzan Chile para llegar a su isla. Acá, los chilenos cruzan Argentina para llegar a Magallanes.",
-        "rotulo": { "texto": "EL ESPEJO", "dice": "espejo" },
+        "texto": "Y aquí está el giro: es el revés de Ushuaia. Allá, los argentinos cruzan Chile para llegar a su propia isla. Acá, los chilenos cruzan Argentina para llegar a Magallanes, que es Chile.",
+        "rotulo": {
+          "texto": "AL REVÉS",
+          "dice": "revés"
+        },
         "planos": [
-          { "centro": [-69.0, -53.5], "zoom": 5.6, "entrada": "zoom", "deriva": 0.2 },
-          { "centro": [-70.0, -47.0], "zoom": 4.6, "entrada": "zoom", "en": "chilenos", "deriva": 0.2 }
+          {
+            "centro": [
+              -69.0,
+              -53.5
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.0,
+              -47.0
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "en": "chilenos",
+            "deriva": 0.2
+          }
         ],
         "banderas": [
-          { "pais": "AR", "lon": -66.5, "lat": -52.0, "mirar": [-68.3, -54.8], "expresion": "normal", "escala": 0.9, "aparecerEn": "argentinos" },
-          { "pais": "CL", "lon": -75.5, "lat": -50.0, "mirar": [-70.92, -53.16], "expresion": "sorpresa", "escala": 0.9, "aparecerEn": "chilenos" }
+          {
+            "pais": "AR",
+            "lon": -66.5,
+            "lat": -52.0,
+            "mirar": [
+              -68.3,
+              -54.8
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "argentinos"
+          },
+          {
+            "pais": "CL",
+            "lon": -75.5,
+            "lat": -50.0,
+            "mirar": [
+              -70.92,
+              -53.16
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "chilenos"
+          }
         ],
         "etiquetas": [
-          { "lon": -68.3, "lat": -54.8, "texto": "USHUAIA", "tipo": "pin", "aparecerEn": "Ushuaia" }
+          {
+            "lon": -68.3,
+            "lat": -54.8,
+            "texto": "USHUAIA",
+            "tipo": "pin",
+            "aparecerEn": "Ushuaia"
+          }
         ],
-        "clave": ["espejo", "Ushuaia", "Magallanes"]
+        "clave": [
+          "revés",
+          "Ushuaia",
+          "Magallanes"
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Población de pinguinos en Faro del Fin del mundo en Ushuaia.webm",
+            "buscar": "pinguinos faro Ushuaia",
+            "pie": "CANAL BEAGLE · USHUAIA",
+            "aparecerEn": "Ushuaia",
+            "duracionSeg": 4,
+            "desdeSeg": 1
+          }
+        ]
       },
       {
         "tipo": "acto",
-        "texto": "Si aceptas el barco, la respuesta cambia. Un ferry sale de Puerto Montt y llega a Puerto Natales en unos tres días de canales. Y desde 2016, una barcaza subsidiada une Puerto Yungay con Natales en unas 41 horas, si el mar deja.",
-        "rotulo": { "texto": "CON BARCO", "dice": "barco" },
+        "texto": "Si aceptas el barco, la respuesta cambia, y el auto viaja en la bodega. Un ferry sale de Puerto Montt y llega a Puerto Natales en unos tres días de canales. Y desde 2016, una barcaza subsidiada une Puerto Yungay con Natales en unas 41 horas, si el mar deja.",
+        "rotulo": {
+          "texto": "CON BARCO",
+          "dice": "barco"
+        },
         "planos": [
-          { "centro": [-74.0, -46.5], "zoom": 5.0, "entrada": "zoom", "deriva": 0.2 },
-          { "centro": [-73.6, -49.8], "zoom": 5.8, "entrada": "zoom", "en": "2016", "deriva": 0.2 }
+          {
+            "centro": [
+              -74.0,
+              -46.5
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.6,
+              -49.8
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "en": "2016",
+            "deriva": 0.2
+          }
         ],
         "etiquetas": [
-          { "lon": -72.51, "lat": -51.73, "texto": "PUERTO NATALES", "tipo": "pin", "aparecerEn": "Natales" },
-          { "lon": -72.98, "lat": -47.93, "texto": "PUERTO YUNGAY", "tipo": "pin", "aparecerEn": "Yungay" }
+          {
+            "lon": -72.51,
+            "lat": -51.73,
+            "texto": "PUERTO NATALES",
+            "tipo": "pin",
+            "aparecerEn": "Natales"
+          },
+          {
+            "lon": -72.98,
+            "lat": -47.93,
+            "texto": "PUERTO YUNGAY",
+            "tipo": "pin",
+            "aparecerEn": "Yungay"
+          }
         ],
         "medios": [
           {
@@ -190,66 +548,347 @@
             "tipo": "foto",
             "archivo": "File:2019-03-12 01 CRUX AUSTRALIS - IMO 9471161 - Puerto Natales, Chile.jpg",
             "buscar": "Crux Australis Puerto Natales",
-            "pie": "BARCAZA · PUERTO NATALES, 2019",
+            "pie": "BARCAZA · NATALES, 2019",
             "aparecerEn": "2016",
             "duracionSeg": 4
           }
         ],
-        "clave": ["ferry", "Puerto Natales", "2016", "41 horas"]
+        "clave": [
+          "ferry",
+          "Puerto Natales",
+          "2016",
+          "41 horas"
+        ]
       },
       {
         "tipo": "hoy",
-        "texto": "En febrero de 2026, camioneros de Magallanes, Aysén y Los Lagos le pidieron al gobierno una ruta «Chile por Chile»: abastecer el extremo sur sin cruzar a Argentina.",
-        "rotulo": { "texto": "CHILE POR CHILE", "dice": "Chile#2" },
+        "texto": "En febrero de 2026, camioneros de Magallanes, Aysén y Los Lagos se reunieron con la ministra de Obras Públicas para impulsar una ruta «Chile por Chile»: abastecer el sur por territorio nacional.",
+        "rotulo": {
+          "texto": "CHILE POR CHILE",
+          "dice": "Chile"
+        },
         "planos": [
-          { "centro": [-72.0, -47.0], "zoom": 4.8, "entrada": "zoom", "deriva": 0.2 }
+          {
+            "centro": [
+              -72.0,
+              -47.0
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.0,
+              -45.6
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "en": "abastecer",
+            "deriva": 0.2
+          }
         ],
         "iconos": [
-          { "lon": -72.0, "lat": -45.6, "icono": "🚛", "escala": 1.1, "aparecerEn": "camioneros" }
+          {
+            "lon": -72.0,
+            "lat": -45.6,
+            "icono": "🚛",
+            "escala": 1.1,
+            "aparecerEn": "camioneros"
+          }
         ],
         "medios": [
           {
-            "tipo": "video",
-            "archivo": "File:Windmills in Chilean Patagonia.webm",
-            "buscar": "Windmills in Chilean Patagonia",
-            "pie": "PATAGONIA CHILENA",
+            "tipo": "foto",
+            "archivo": "File:Carretera Austral - Leones.JPG",
+            "buscar": "Carretera Austral Leones",
+            "pie": "RUTA 7 · AYSÉN",
             "aparecerEn": "camioneros",
             "duracionSeg": 4
           }
         ],
-        "clave": ["2026", "camioneros", "Chile por Chile"]
+        "clave": [
+          "2026",
+          "camioneros",
+          "Chile por Chile",
+          "territorio nacional"
+        ]
       }
     ],
     "remate": "¿Chile debería pagar su propio camino, o seguir cruzando por Argentina?",
     "rematePlanos": [
-      { "centro": [-70.0, -45.0], "zoom": 4.4, "entrada": "zoom", "deriva": 0.2 }
+      {
+        "centro": [
+          -70.0,
+          -45.0
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
     ],
     "remateEtiquetas": [
-      { "lon": -76.0, "lat": -47.0, "texto": "¿CAMINO PROPIO?" },
-      { "lon": -66.0, "lat": -44.0, "texto": "¿O POR ARGENTINA?" }
+      {
+        "lon": -76.0,
+        "lat": -47.0,
+        "texto": "¿CAMINO PROPIO?"
+      },
+      {
+        "lon": -66.0,
+        "lat": -44.0,
+        "texto": "¿O POR ARGENTINA?"
+      }
     ],
     "fuentes": [
-      { "texto": "Wikipedia: Carretera Austral (1.240 km, inicio de obras en 1976, barcazas, último tramo a Villa O'Higgins en 2000)", "url": "https://en.wikipedia.org/wiki/Carretera_Austral" },
-      { "texto": "Chile.travel (Sernatur): Carretera Austral, más de 1.200 km con tramos en barcaza hasta Villa O'Higgins", "url": "https://www.chile.travel/donde-ir/destino/carretera-austral/" },
-      { "texto": "Discurso del presidente Ricardo Lagos en Villa O'Higgins, 31-03-2000 (tramo Río Bravo–Villa O'Higgins)", "url": "https://arle.udp.cl/uploads/r/null/8/d/b/8dbcbc12c0f060ae74887de30196d2a3bf3b95e1dd00665850e4ef411ff5217a/198968.pdf" },
-      { "texto": "Gobierno de Argentina: Centro de frontera Integración Austral (Río Gallegos–Punta Arenas)", "url": "https://www.argentina.gob.ar/interior/centros-de-frontera/integracion-austral" },
-      { "texto": "Mundo Marítimo: barcaza subsidiada Puerto Yungay–Puerto Natales, operación desde 2016", "url": "https://mundomaritimo.cl/noticias/barcaza-crux-australis-facilita-el-transporte-de-carga-entre-aysen-y-magallanes" },
-      { "texto": "CPI Chile, 03-02-2026: camioneros de Los Lagos, Aysén y Magallanes y la iniciativa \"Ruta Chile por Chile\"", "url": "https://cpichile.org/ministra-mop-se-reune-con-gremios-de-camioneros-de-magallanes-los-lagos-y-aysen-para-tratar-la-iniciativa-ruta-chile-por-chile/" },
-      { "texto": "DF Regiones, 01-06-2026: Plan Ruta Austral y la reunión de transportistas de febrero de 2026", "url": "https://www.df.cl/regiones/magallanes/inversion-de-800-mil-millones-para-plan-ruta-austral-apunta-a-transformar" }
+      {
+        "texto": "Wikipedia: Carretera Austral (1.240 km, inicio de obras en 1976, barcazas, último tramo a Villa O'Higgins en 2000)",
+        "url": "https://en.wikipedia.org/wiki/Carretera_Austral"
+      },
+      {
+        "texto": "Chile.travel (Sernatur): Carretera Austral, más de 1.200 km con tramos en barcaza hasta Villa O'Higgins",
+        "url": "https://www.chile.travel/donde-ir/destino/carretera-austral/"
+      },
+      {
+        "texto": "Discurso del presidente Ricardo Lagos en Villa O'Higgins, 31-03-2000 (tramo Río Bravo–Villa O'Higgins)",
+        "url": "https://arle.udp.cl/uploads/r/null/8/d/b/8dbcbc12c0f060ae74887de30196d2a3bf3b95e1dd00665850e4ef411ff5217a/198968.pdf"
+      },
+      {
+        "texto": "Gobierno de Argentina: Centro de frontera Integración Austral (Río Gallegos–Punta Arenas)",
+        "url": "https://www.argentina.gob.ar/interior/centros-de-frontera/integracion-austral"
+      },
+      {
+        "texto": "Mundo Marítimo: barcaza subsidiada Puerto Yungay–Puerto Natales, operación desde 2016",
+        "url": "https://mundomaritimo.cl/noticias/barcaza-crux-australis-facilita-el-transporte-de-carga-entre-aysen-y-magallanes"
+      },
+      {
+        "texto": "CPI Chile, 03-02-2026: camioneros de Los Lagos, Aysén y Magallanes y la iniciativa \"Ruta Chile por Chile\"",
+        "url": "https://cpichile.org/ministra-mop-se-reune-con-gremios-de-camioneros-de-magallanes-los-lagos-y-aysen-para-tratar-la-iniciativa-ruta-chile-por-chile/"
+      },
+      {
+        "texto": "DF Regiones, 01-06-2026: Plan Ruta Austral y la reunión de transportistas de febrero de 2026",
+        "url": "https://www.df.cl/regiones/magallanes/inversion-de-800-mil-millones-para-plan-ruta-austral-apunta-a-transformar"
+      }
     ],
     "mapa": {
       "fondo": "satelite",
       "mes": 1,
-      "centro": [-70.0, -43.5],
+      "centro": [
+        -70.0,
+        -43.5
+      ],
       "zoomInicial": 4.2,
       "zoomFinal": 4.4,
-      "paises": ["Chile", "Argentina"],
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
       "lineas": [
-        { "id": "ruta5", "puntos": [[-70.65, -33.45], [-71.6, -36.6], [-72.6, -38.7], [-73.0, -40.6], [-72.94, -41.47]], "color": "celeste", "estilo": "solida", "dibujarEn": 0, "dice": "Ruta", "etiqueta": "RUTA 5" },
-        { "id": "ruta7", "puntos": [[-72.94, -41.47], [-72.45, -41.98], [-72.56, -42.56], [-72.71, -42.92], [-72.4, -43.9], [-72.07, -45.57], [-72.6, -46.6], [-72.98, -47.93], [-72.56, -48.47]], "color": "amarillo", "estilo": "solida", "dibujarEn": 0, "dice": "Austral", "etiqueta": "RUTA 7" },
-        { "id": "por-argentina", "puntos": [[-72.94, -41.47], [-71.85, -40.71], [-71.31, -41.13], [-71.0, -44.0], [-70.9, -46.6], [-70.3, -48.8], [-69.9, -50.3], [-69.22, -51.62], [-69.52, -52.14], [-70.92, -53.16]], "color": "coral", "estilo": "punteada", "dibujarEn": 3, "dice": "cruzar", "etiqueta": "POR ARGENTINA" },
-        { "id": "ferry-montt", "puntos": [[-72.94, -41.47], [-73.4, -42.3], [-74.0, -43.8], [-74.6, -45.5], [-75.4, -46.8], [-75.1, -48.3], [-74.4, -49.6], [-73.9, -50.9], [-72.51, -51.73]], "color": "celeste", "estilo": "punteada", "dibujarEn": 5, "dice": "ferry", "etiqueta": "FERRY" },
-        { "id": "barcaza-yungay", "puntos": [[-72.98, -47.93], [-73.6, -47.8], [-74.3, -48.4], [-74.4, -49.6], [-73.9, -50.9], [-72.51, -51.73]], "color": "amarillo", "estilo": "punteada", "dibujarEn": 5, "dice": "2016", "etiqueta": "BARCAZA" }
+        {
+          "id": "ruta5",
+          "puntos": [
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -71.6,
+              -36.6
+            ],
+            [
+              -72.6,
+              -38.7
+            ],
+            [
+              -73.0,
+              -40.6
+            ],
+            [
+              -72.94,
+              -41.47
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "Ruta",
+          "etiqueta": "RUTA 5"
+        },
+        {
+          "id": "ruta7",
+          "puntos": [
+            [
+              -72.94,
+              -41.47
+            ],
+            [
+              -72.45,
+              -41.98
+            ],
+            [
+              -72.6,
+              -42.37
+            ],
+            [
+              -72.71,
+              -42.92
+            ],
+            [
+              -72.4,
+              -43.9
+            ],
+            [
+              -72.07,
+              -45.57
+            ],
+            [
+              -72.6,
+              -46.6
+            ],
+            [
+              -72.98,
+              -47.93
+            ],
+            [
+              -72.56,
+              -48.47
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "Austral",
+          "etiqueta": "RUTA 7"
+        },
+        {
+          "id": "por-argentina",
+          "puntos": [
+            [
+              -72.94,
+              -41.47
+            ],
+            [
+              -71.85,
+              -40.71
+            ],
+            [
+              -71.31,
+              -41.13
+            ],
+            [
+              -71.0,
+              -44.0
+            ],
+            [
+              -70.9,
+              -46.6
+            ],
+            [
+              -70.3,
+              -48.8
+            ],
+            [
+              -69.9,
+              -50.3
+            ],
+            [
+              -69.22,
+              -51.62
+            ],
+            [
+              -69.52,
+              -52.14
+            ],
+            [
+              -70.92,
+              -53.16
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 3,
+          "dice": "cruzar",
+          "etiqueta": "POR ARGENTINA"
+        },
+        {
+          "id": "ferry-montt",
+          "puntos": [
+            [
+              -72.94,
+              -41.47
+            ],
+            [
+              -73.4,
+              -42.3
+            ],
+            [
+              -74.0,
+              -43.8
+            ],
+            [
+              -74.6,
+              -45.5
+            ],
+            [
+              -75.4,
+              -46.8
+            ],
+            [
+              -75.1,
+              -48.3
+            ],
+            [
+              -74.4,
+              -49.6
+            ],
+            [
+              -73.9,
+              -50.9
+            ],
+            [
+              -72.51,
+              -51.73
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "punteada",
+          "dibujarEn": 5,
+          "dice": "ferry",
+          "etiqueta": "FERRY"
+        },
+        {
+          "id": "barcaza-yungay",
+          "puntos": [
+            [
+              -72.98,
+              -47.93
+            ],
+            [
+              -73.6,
+              -47.8
+            ],
+            [
+              -74.3,
+              -48.4
+            ],
+            [
+              -74.4,
+              -49.6
+            ],
+            [
+              -73.9,
+              -50.9
+            ],
+            [
+              -72.51,
+              -51.73
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 5,
+          "dice": "2016",
+          "etiqueta": "BARCAZA"
+        }
       ]
     }
   }
