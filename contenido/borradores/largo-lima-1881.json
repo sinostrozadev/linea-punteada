@@ -206,7 +206,7 @@
       ]
     },
     "apertura": {
-      "texto": "Lima, 17 de enero de 1881. Entra el ejército chileno, con la guerra ganada. A pocas cuadras, en la celda de un cura, se esconde un coronel peruano con el fémur atravesado por una bala. Lo van a buscar tres años. No lo van a encontrar.",
+      "texto": "Lima, 17 de enero de 1881. Entra el ejército chileno, con la guerra ganada. A pocas cuadras, en la celda de un cura, se esconde un coronel peruano con una pierna atravesada por una bala. Lo van a buscar tres años. No lo van a encontrar.",
       "planos": [
         {
           "centro": [
@@ -330,7 +330,7 @@
             ]
           },
           {
-            "texto": "En diciembre de 1880 Chile desembarca al sur de Lima con unos veinticinco mil hombres. Tiene el mar, los barcos y el telégrafo. La costa es plana y la capital está ahí, a un par de días de marcha.",
+            "texto": "En diciembre de 1880 Chile desembarca al sur de Lima con más de veinticinco mil hombres. Tiene el mar, los barcos y el telégrafo. La costa es plana y la capital está ahí, a un par de días de marcha.",
             "planos": [
               {
                 "centro": [
@@ -651,7 +651,7 @@
             ]
           },
           {
-            "texto": "Esa noche, en Lima, saquean soldados peruanos dispersos y turbas, sobre todo a los comerciantes chinos. Y el orden lo ponen bomberos extranjeros, con fusiles, en una capital sin gobierno.",
+            "texto": "Esa noche, en Lima, saquean soldados peruanos dispersos y turbas, sobre todo a los comerciantes chinos. Y el orden lo ponen voluntarios extranjeros, con fusiles, en una capital sin gobierno.",
             "planos": [
               {
                 "centro": [
@@ -669,7 +669,7 @@
                 ],
                 "zoom": 12.2,
                 "entrada": "corte",
-                "en": "bomberos",
+                "en": "voluntarios",
                 "deriva": 0.2
               }
             ],
@@ -684,8 +684,8 @@
               }
             ],
             "contexto": {
-              "texto": "BOMBEROS EXTRANJEROS",
-              "dice": "bomberos"
+              "texto": "GUARDIA DE EXTRANJEROS",
+              "dice": "voluntarios"
             }
           },
           {
@@ -916,7 +916,7 @@
             }
           },
           {
-            "texto": "En Miraflores una bala le perforó el fémur derecho. Cuando los chilenos preguntan por él, los curas de San Pedro lo esconden en su convento.",
+            "texto": "En Miraflores una bala le atravesó la pierna. Lo atienden en el hospital que los jesuitas improvisaron junto a la iglesia de San Pedro, y ahí lo esconden cuando los chilenos preguntan por él.",
             "planos": [
               {
                 "centro": [
@@ -934,7 +934,7 @@
                 ],
                 "zoom": 12.2,
                 "entrada": "zoom",
-                "en": "convento",
+                "en": "iglesia",
                 "deriva": 0.2
               }
             ],
@@ -944,7 +944,7 @@
                 "buscar": "Iglesia de San Pedro Lima Perú 2015 07 28 DD 85",
                 "archivo": "File:Iglesia de San Pedro, Lima, Perú, 2015-07-28, DD 85.JPG",
                 "pie": "IGLESIA DE SAN PEDRO, LIMA · HOY",
-                "aparecerEn": "Cuando",
+                "aparecerEn": "jesuitas",
                 "duracionSeg": 3.8
               }
             ],
@@ -965,8 +965,8 @@
               }
             ],
             "contexto": {
-              "texto": "FÉMUR DERECHO",
-              "dice": "fémur"
+              "texto": "HERIDO EN MIRAFLORES",
+              "dice": "pierna"
             }
           },
           {
@@ -1051,7 +1051,7 @@
             }
           },
           {
-            "texto": "El 15 de abril, todavía cojo, Cáceres sale de la ciudad rumbo a Jauja.",
+            "texto": "En abril, todavía cojo, Cáceres sale de la ciudad rumbo a Jauja.",
             "tramo": [
               0,
               6
@@ -1069,16 +1069,16 @@
             ],
             "tarjetas": [
               {
-                "texto": "15-4-1881",
+                "texto": "ABR 1881",
                 "sub": "CÁCERES SALE DE LIMA",
                 "tipo": "cifra",
-                "aparecerEn": "15",
+                "aparecerEn": "abril",
                 "duracionSeg": 3.4
               }
             ]
           },
           {
-            "texto": "Ojo con la fecha: ese mismo día sale de Lima la primera expedición chilena a la sierra. Suben casi juntos. Unos, a buscar un ejército. Los otros, a cobrarles a los pueblos.",
+            "texto": "Y por esos mismos días sale de Lima la primera expedición chilena a la sierra. Suben casi juntos. Unos, a buscar un ejército. Los otros, a cobrarles a los pueblos.",
             "tramo": [
               6,
               6
@@ -1142,8 +1142,8 @@
               }
             ],
             "contexto": {
-              "texto": "EL MISMO DÍA",
-              "dice": "mismo"
+              "texto": "LOS MISMOS DÍAS",
+              "dice": "mismos"
             }
           }
         ],
@@ -1443,7 +1443,7 @@
             ]
           },
           {
-            "texto": "Lo frenó Chile: lo mandaron de vuelta y una corte marcial lo condenó por quedarse con dinero. Después la Corte Suprema, en Santiago, le levantó la pena.",
+            "texto": "Lo frenó Chile: lo mandaron de vuelta y una corte marcial lo condenó por quedarse con dinero. Después el caso llegó a la Corte Suprema, en Santiago.",
             "planos": [
               {
                 "centro": [
@@ -1778,7 +1778,7 @@
             }
           },
           {
-            "texto": "En el camino lo agarra una tormenta en plena cordillera, y de su ejército llegan unos cuatrocientos, hambrientos y en harapos.",
+            "texto": "En el camino lo agarra una tormenta en plena cordillera, y de su ejército llegan unos pocos cientos, hambrientos y en harapos.",
             "tramo": [
               14,
               17
@@ -1811,19 +1811,10 @@
                 "icono": "❄️",
                 "aparecerEn": "tormenta"
               }
-            ],
-            "tarjetas": [
-              {
-                "texto": "400",
-                "sub": "LLEGAN A AYACUCHO",
-                "tipo": "cifra",
-                "aparecerEn": "cuatrocientos",
-                "duracionSeg": 3.4
-              }
             ]
           },
           {
-            "texto": "Parecía el final. Pero en ese valle los soldados chilenos empiezan a morir, y no de balas: tifus, viruela, frío. Cuando su comandante, Estanislao del Canto, saca la cuenta, anota 154 bajas en combate. Y 277 por enfermedad.",
+            "texto": "Parecía el final. Pero en ese valle los soldados chilenos empiezan a morir, y no de balas: tifus, viruela, frío. Cuando su comandante, Estanislao del Canto, saca la cuenta, la enfermedad le ha costado más hombres que el combate.",
             "planos": [
               {
                 "centro": [
@@ -1873,25 +1864,6 @@
               "duracionSeg": 3.8,
               "lado": "izquierda"
             },
-            "tarjetas": [
-              {
-                "texto": "BAJAS CHILENAS",
-                "sub": "VALLE DEL MANTARO, 1882",
-                "tipo": "barras",
-                "barras": [
-                  {
-                    "etiqueta": "COMBATE",
-                    "valor": 154
-                  },
-                  {
-                    "etiqueta": "ENFERMEDAD",
-                    "valor": 277
-                  }
-                ],
-                "aparecerEn": "154",
-                "duracionSeg": 5
-              }
-            ],
             "contexto": {
               "texto": "NO DE BALAS",
               "dice": "balas"
@@ -2173,7 +2145,7 @@
             }
           },
           {
-            "texto": "Lo que sí está escrito es lo que vino después. La división chilena llega ese mediodía y, como castigo, manda quemar el pueblo entero.",
+            "texto": "Lo que sí está escrito es lo que vino después. La división chilena llega a media mañana del día siguiente y, como castigo, manda quemar el pueblo entero.",
             "planos": [
               {
                 "centro": [
@@ -2200,7 +2172,7 @@
             }
           },
           {
-            "texto": "En Chile, el 9 de julio es el Día de la Bandera: ese día juran los soldados. Del incendio del día siguiente se habla bastante menos.",
+            "texto": "En Chile, el 9 de julio es el Día de la Bandera: ese día juran los soldados. Del incendio del día 10 se habla bastante menos.",
             "planos": [
               {
                 "centro": [
@@ -2233,7 +2205,7 @@
             ]
           },
           {
-            "texto": "La trampa, eso sí, falló por un hombre: el coronel que tenía que volar el puente no lo voló. Los chilenos cruzaron y bajaron a Lima con casi quinientos enfermos, setenta de ellos en camilla.",
+            "texto": "La trampa, eso sí, falló por un hombre: el coronel que tenía que volar el puente no logró volarlo. Los chilenos cruzaron y bajaron a Lima con cientos de enfermos, muchos en camilla.",
             "planos": [
               {
                 "centro": [
@@ -2261,7 +2233,7 @@
                 "lat": -11.52,
                 "icono": "💥",
                 "tachado": true,
-                "aparecerEn": "voló"
+                "aparecerEn": "volarlo"
               },
               {
                 "lon": -75.9,
@@ -2287,15 +2259,6 @@
                 ],
                 "duracionSeg": 5,
                 "aparecerEn": "cruzaron"
-              }
-            ],
-            "tarjetas": [
-              {
-                "texto": "500",
-                "sub": "ENFERMOS DE VUELTA A LIMA",
-                "tipo": "cifra",
-                "aparecerEn": "quinientos",
-                "duracionSeg": 3.4
               }
             ]
           },
@@ -2573,7 +2536,7 @@
             ]
           },
           {
-            "texto": "Semanas de marcha por la sierra, y aquí cruza la Cordillera Blanca por Llanganuco: un paso a cuatro mil setecientos metros, al lado del Huascarán, con cañones, mulas y muchos soldados sin zapatos.",
+            "texto": "Semanas de marcha por la sierra, y aquí cruza la Cordillera Blanca por Llanganuco: un paso a cuatro mil setecientos metros, al lado del Huascarán, con mulas y muchos soldados sin zapatos.",
             "tramo": [
               27,
               31
@@ -2605,7 +2568,7 @@
                 ],
                 "zoom": 10.4,
                 "entrada": "corte",
-                "en": "cañones",
+                "en": "mulas",
                 "deriva": 0.2
               }
             ],
@@ -2656,7 +2619,7 @@
             ]
           },
           {
-            "texto": "Detrás de él va una división chilena de casi tres mil hombres. Le pierde el rastro, da la vuelta y regresa a Lima. Su propio jefe anotó 571 bajas, entre enfermos y desertores. Sin disparar un tiro.",
+            "texto": "Lo busca una división chilena de casi tres mil hombres. Le pierde el rastro, da la vuelta y regresa a Lima. Según el parte de su propio jefe, perdió 571 hombres. Sin disparar un tiro.",
             "planos": [
               {
                 "centro": [
@@ -2708,7 +2671,7 @@
             "tarjetas": [
               {
                 "texto": "571",
-                "sub": "BAJAS SIN DISPARAR UN TIRO",
+                "sub": "HOMBRES PERDIDOS SIN COMBATIR",
                 "tipo": "cifra",
                 "aparecerEn": "571",
                 "duracionSeg": 3.4
@@ -2742,7 +2705,7 @@
             }
           },
           {
-            "texto": "El 10 de julio de 1883 llega a Huamachuco con unos mil cuatrocientos hombres agotados, pocas balas y ninguna bayoneta. Enfrente, el coronel Alejandro Gorostiaga, con más o menos los mismos, pero con todo lo demás.",
+            "texto": "El 10 de julio de 1883 llega a Huamachuco con unos mil cuatrocientos hombres agotados, pocas balas y ninguna bayoneta. Enfrente, el coronel Alejandro Gorostiaga, con más hombres y con todo lo demás.",
             "tramo": [
               31,
               36
@@ -2860,7 +2823,7 @@
             }
           },
           {
-            "texto": "Cinco días después fusilan a un coronel de 29 años, Leoncio Prado, hijo de un expresidente. Lo que sabemos de su último minuto lo contaron los oficiales chilenos que lo fusilaron: pidió una taza de café y dio él mismo la señal, golpeando la taza con la cuchara.",
+            "texto": "Cinco días después fusilan a un coronel de 29 años, Leoncio Prado, hijo de un expresidente. Lo que sabemos de su último minuto lo contó un oficial chileno que estuvo ahí: pidió una taza de café y dio él mismo la señal, golpeando la taza con la cuchara.",
             "planos": [
               {
                 "centro": [
@@ -2878,7 +2841,7 @@
                 ],
                 "zoom": 11.1,
                 "entrada": "corte",
-                "en": "oficiales",
+                "en": "oficial",
                 "deriva": 0.2
               },
               {
@@ -2919,8 +2882,8 @@
               }
             ],
             "fuente": {
-              "texto": "Relato de los oficiales chilenos, años después",
-              "dice": "contaron"
+              "texto": "Relato del capitán chileno Rafael Benavente",
+              "dice": "contó"
             }
           },
           {
@@ -3170,7 +3133,7 @@
             }
           },
           {
-            "texto": "Tres días después, el ejército chileno sale de Lima. Nadie había calculado cuánto se iba a quedar: fueron dos años y nueve meses.",
+            "texto": "Días después, Chile le entrega Lima a Iglesias, casi tres años después de haber entrado. Sus últimos soldados dejan el Perú recién en agosto de 1884.",
             "planos": [
               {
                 "centro": [
@@ -3188,7 +3151,7 @@
                 ],
                 "zoom": 10.1,
                 "entrada": "corte",
-                "en": "Nadie",
+                "en": "agosto",
                 "deriva": 0.2
               }
             ],
@@ -3199,7 +3162,7 @@
                 "archivo": "File:Callao-2020 01 08-02.webm",
                 "fuente": "commons",
                 "pie": "EL CALLAO · HOY",
-                "aparecerEn": "sale",
+                "aparecerEn": "entrega",
                 "duracionSeg": 3.4,
                 "desdeSeg": 2
               }
@@ -3211,7 +3174,7 @@
                 "tipo": "linea-tiempo",
                 "desde": "ENE 1881",
                 "hasta": "OCT 1883",
-                "aparecerEn": "Nadie",
+                "aparecerEn": "casi",
                 "duracionSeg": 4.5
               }
             ]
@@ -3426,33 +3389,46 @@
     },
     "fuentes": [
       {
-        "texto": "Wikipedia: Campaña de la Breña",
-        "url": "https://es.wikipedia.org/wiki/Campa%C3%B1a_de_la_Bre%C3%B1a"
-      },
-      {
-        "texto": "Wikipedia: Ocupación de Lima",
-        "url": "https://es.wikipedia.org/wiki/Ocupaci%C3%B3n_de_Lima"
-      },
-      {
-        "texto": "Wikipedia: Andrés Avelino Cáceres",
-        "url": "https://es.wikipedia.org/wiki/Andr%C3%A9s_Avelino_C%C3%A1ceres"
-      },
-      {
-        "texto": "Wikipedia: Combate de La Concepción",
-        "url": "https://es.wikipedia.org/wiki/Combate_de_La_Concepci%C3%B3n"
-      },
-      {
-        "texto": "Wikipedia: Batalla de Huamachuco",
-        "url": "https://es.wikipedia.org/wiki/Batalla_de_Huamachuco"
-      },
-      {
-        "texto": "Wikipedia: Tratado de Ancón",
-        "url": "https://es.wikipedia.org/wiki/Tratado_de_Anc%C3%B3n"
-      },
-      {
         "texto": "Memoria Chilena: Campaña de la Sierra",
         "url": "https://www.memoriachilena.gob.cl/602/w3-article-92672.html"
+      },
+      {
+        "texto": "Biblioteca Nacional del Perú, revista Fénix: Cáceres y la Breña",
+        "url": "https://revistafenix.bnp.gob.pe/index.php/fenix/article/download/82/1969/76"
+      },
+      {
+        "texto": "La Tercera, 17-01-2024: la ocupación chilena de Lima",
+        "url": "https://www.latercera.com/culto/2024/01/17/la-polemica-ocupacion-chilena-de-lima-saqueos-fusilamientos-y-matrimonios-de-chilenos-y-peruanas/"
+      },
+      {
+        "texto": "La Tercera, 23-11-2023: la expedición Letelier",
+        "url": "https://www.latercera.com/culto/2023/11/23/penas-de-muerte-robos-y-abusos-contra-la-poblacion-asi-fue-la-expedicion-letelier-a-la-sierra-del-peru/"
+      },
+      {
+        "texto": "Revista de Estudios Histórico-Jurídicos: el proceso Letelier",
+        "url": "https://www.rehj.cl/index.php/rehj/article/view/1361"
+      },
+      {
+        "texto": "La Tercera, 09-07-2020: el combate de La Concepción",
+        "url": "https://www.latercera.com/culto/2020/07/09/atrapados-muertos-y-mutilados-las-historias-del-mitico-combate-de-la-concepcion-y-el-brujo-de-los-andes"
+      },
+      {
+        "texto": "El Comercio (Perú): Champeaux y la Guardia Urbana de extranjeros",
+        "url": "https://elcomercio.pe/luces/recordando-a-louis-marie-de-champeaux-noticia/"
+      },
+      {
+        "texto": "Wikisource: Grito de Montán (1882)",
+        "url": "https://es.wikisource.org/wiki/Grito_de_Mont%C3%A1n"
+      },
+      {
+        "texto": "Radio U. de Chile, 2017: los libros devueltos a la Biblioteca Nacional del Perú",
+        "url": "https://radio.uchile.cl/2017/07/31/chile-peru-los-libros-de-la-verguenza/"
+      },
+      {
+        "texto": "W. F. Sater, Andean Tragedy (2007), vía resumen de la campaña de la Breña",
+        "url": "https://andeantragedy.blogspot.com/2009/03/brena-campaign-1881-1883.html"
       }
-    ]
+    ],
+    "descripcion": "En enero de 1881 Chile tomó Lima en tres días de batalla y todos dieron la guerra por terminada. Pero un coronel peruano herido, Andrés Avelino Cáceres, escapó a la sierra y durante casi tres años llevó al ejército chileno por los Andes: donde se acababa el tren, la altura, el tifus y los campesinos peleaban por él.\n\nSeguimos en el mapa su recorrido de Lima a Huamachuco, contamos las dos versiones en cada punto disputado (Miraflores, Concepción, Huamachuco) y cómo terminó cada uno tras el Tratado de Ancón. Mapa propio; recorrido y posiciones aproximadas. Voz sintetizada."
   }
 }
