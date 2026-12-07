@@ -1,0 +1,809 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-valdivia-1960",
+  "titulo": "Valdivia 1960: el terremoto que mató gente en Argentina 🇨🇱🇦🇷",
+  "descripcion": "El terremoto más fuerte medido por instrumentos fue en Valdivia, Chile, el 22 de mayo de 1960: magnitud 9,5. Murieron más de 1.600 personas en Chile según las cifras más bajas. Al otro lado de los Andes, en Bariloche, el sismo hizo deslizarse el fondo del lago Nahuel Huapi (CONICET) y la ola destruyó un muelle y mató a dos personas: el primer tsunami en un lago documentado en Argentina; su altura varía según la fuente. El tsunami del Pacífico llegó unas 15 horas después a Hawái (61 muertos en Hilo) y siguió hasta Japón (más de cien muertos). En Chile, derrumbes taparon el desagüe del lago Riñihue: el ingeniero Raúl Sáez propuso abrir un canal para bajarlo de a poco y cientos de paleros cavaron a pala durante unos dos meses. ¿Qué te sorprende más: la ola que cruzó el Pacífico, o la que salió de un lago en Argentina?\n\nFuentes:\nhttps://webarchive.library.unt.edu/eot2008/20090109060417/http://earthquake.usgs.gov/regional/world/events/1960_05_22.php\nhttps://www.memoriachilena.gob.cl/602/w3-article-98075.html\nhttps://es.wikipedia.org/wiki/Terremoto_de_Valdivia_de_1960\nhttps://www.conicet.gov.ar/tsunamis-en-lagos-mitos-y-verdades-de-un-fenomeno-que-provoca-desconcierto-en-la-patagonia/\nhttps://www.lanacion.com.ar/revista-lugares/el-tsunami-que-sacudio-bariloche-en-1960-con-una-la-ola-de-mas-de-cinco-metros-desde-el-lago-nahuel-nid04032025/\nhttps://www.cultura.gob.cl/actualidad/palero-de-la-operacion-rinihue-revela-como-fue-lo-sucedido-en-los-lagos-en-1960/\nhttps://ri.conicet.gov.ar/bitstream/11336/2840/1/Beigt_et_al___2013.pdf\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#historia",
+    "#chile",
+    "#valdivia",
+    "#terremoto"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-valdivia-1960",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/watch?v=kLklN9-qllA",
+    "cabecera": "VALDIVIA — 22 DE MAYO DE 1960",
+    "acento": "cian",
+    "gancho": {
+      "texto": "El terremoto más fuerte jamás medido fue en Valdivia, Chile, en 1960: magnitud 9,5. Y una de sus olas mató gente en Argentina, al otro lado de la cordillera.",
+      "rotulo": "9,5",
+      "planos": [
+        {
+          "centro": [
+            -72.5,
+            -40.2
+          ],
+          "zoom": 6.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -72.5,
+            -40.2
+          ],
+          "zoom": 7.0,
+          "entrada": "corte",
+          "deriva": 0.2,
+          "en": "magnitud"
+        },
+        {
+          "centro": [
+            -71.6,
+            -40.8
+          ],
+          "zoom": 7.2,
+          "entrada": "paneo",
+          "deriva": 0.2,
+          "en": "Argentina"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "solida",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -75.0,
+          "lat": -40.0,
+          "mirar": [
+            -73.25,
+            -39.81
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.0,
+          "aparecerEn": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -69.6,
+          "lat": -40.6,
+          "mirar": [
+            -71.31,
+            -41.13
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.0,
+          "aparecerEn": "Argentina"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -73.25,
+          "lat": -39.81,
+          "texto": "VALDIVIA",
+          "tipo": "pin",
+          "aparecerEn": "Valdivia"
+        },
+        {
+          "lon": -71.31,
+          "lat": -41.13,
+          "texto": "BARILOCHE",
+          "tipo": "pin",
+          "aparecerEn": "Argentina"
+        }
+      ],
+      "clave": [
+        "Valdivia",
+        "9,5",
+        "Argentina"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Entre Valdivia y Bariloche está la cordillera de los Andes, con volcanes de más de dos mil metros. Ningún tsunami del Pacífico puede cruzarla.",
+        "rotulo": {
+          "texto": "LOS ANDES",
+          "dice": "Andes"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.1,
+              -40.5
+            ],
+            "zoom": 7.2,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.1,
+              -40.5
+            ],
+            "zoom": 7.8,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Ningún"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -73.25,
+            "lat": -39.81,
+            "texto": "VALDIVIA",
+            "tipo": "pin",
+            "aparecerEn": "Valdivia"
+          },
+          {
+            "lon": -71.31,
+            "lat": -41.13,
+            "texto": "BARILOCHE",
+            "tipo": "pin",
+            "aparecerEn": "Bariloche"
+          },
+          {
+            "lon": -72.1,
+            "lat": -40.55,
+            "texto": "LOS ANDES",
+            "tipo": "region",
+            "aparecerEn": "cordillera"
+          }
+        ],
+        "clave": [
+          "Valdivia",
+          "Bariloche",
+          "Andes"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Fue el día después de otro gran sismo en Concepción. Empezó pasadas las tres de la tarde y duró varios minutos. En Chile murieron más de mil seiscientas personas, según las cifras más bajas. Y dos días después, el volcán Puyehue entró en erupción.",
+        "rotulo": {
+          "texto": "+1.600",
+          "dice": "seiscientas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.0,
+              -39.2
+            ],
+            "zoom": 7.4,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.0,
+              -39.6
+            ],
+            "zoom": 7.6,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "murieron"
+          },
+          {
+            "centro": [
+              -72.1,
+              -40.55
+            ],
+            "zoom": 7.8,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "volcán"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -73.05,
+            "lat": -38.24,
+            "icono": "💥",
+            "escala": 1.1,
+            "aparecerEn": "Empezó"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Valdivia after earthquake, 1960.jpg",
+            "buscar": "Valdivia after earthquake 1960",
+            "pie": "VALDIVIA · MAYO DE 1960",
+            "aparecerEn": "Empezó",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "tres de la tarde",
+          "mil seiscientas"
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.12,
+            "lat": -40.52,
+            "texto": "PUYEHUE",
+            "tipo": "pin",
+            "aparecerEn": "Puyehue"
+          },
+          {
+            "lon": -73.05,
+            "lat": -36.82,
+            "texto": "CONCEPCIÓN",
+            "tipo": "pin",
+            "aparecerEn": "Concepción"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Pero el terremoto también sacudió a Bariloche, y el lago Nahuel Huapi levantó su propia ola. Según el CONICET, el sismo hizo deslizarse el fondo del lago. La ola entró a la ciudad, destruyó un muelle y mató a dos personas.",
+        "rotulo": {
+          "texto": "BARILOCHE",
+          "dice": "Bariloche"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.6,
+              -40.9
+            ],
+            "zoom": 7.8,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.35,
+              -41.08
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Nahuel"
+          },
+          {
+            "centro": [
+              -71.35,
+              -41.08
+            ],
+            "zoom": 9.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "muelle"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -70.4,
+            "lat": -40.6,
+            "mirar": [
+              -71.31,
+              -41.13
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "Bariloche"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.31,
+            "lat": -41.13,
+            "texto": "BARILOCHE",
+            "tipo": "pin",
+            "aparecerEn": "Bariloche"
+          },
+          {
+            "lon": -71.5,
+            "lat": -40.95,
+            "texto": "NAHUEL HUAPI",
+            "tipo": "region",
+            "aparecerEn": "Huapi"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Atardecer en Dina Huapi.webm",
+            "buscar": "Atardecer en Dina Huapi",
+            "pie": "LAGO NAHUEL HUAPI · HOY",
+            "aparecerEn": "lago",
+            "duracionSeg": 4.5,
+            "desdeSeg": 2
+          }
+        ],
+        "clave": [
+          "Bariloche",
+          "Nahuel Huapi",
+          "dos personas"
+        ],
+        "fuenteEnVoz": true,
+        "fuente": {
+          "texto": "CONICET · Beigt et al., 2013",
+          "dice": "CONICET"
+        }
+      },
+      {
+        "tipo": "acto",
+        "texto": "Fue el primer tsunami en un lago documentado en Argentina. Su altura varía según la fuente: de dos a más de cinco metros.",
+        "rotulo": {
+          "texto": "PRIMERO EN ARGENTINA",
+          "dice": "Argentina"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.35,
+              -41.08
+            ],
+            "zoom": 9.4,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.4,
+              -41.0
+            ],
+            "zoom": 9.6,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "altura"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -71.0,
+            "lat": -41.2,
+            "mirar": [
+              -71.4,
+              -41.05
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.8,
+            "aparecerEn": "primer"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Vista aérea de Bariloche y la Catedral.jpg",
+            "buscar": "Vista aérea de Bariloche",
+            "pie": "BARILOCHE · HOY",
+            "aparecerEn": "Fue",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2–5 M",
+            "sub": "ALTURA DE LA OLA · SEGÚN LA FUENTE",
+            "tipo": "cifra",
+            "icono": "🌊",
+            "aparecerEn": "dos",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "primer tsunami",
+          "Argentina",
+          "según la fuente"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Unas quince horas después, el tsunami llegó a Hawái. En Hilo las olas pasaron los diez metros: 61 muertos. Siguió hasta Japón, al otro lado del Pacífico: más de cien muertos.",
+        "rotulo": {
+          "texto": "15 HORAS",
+          "dice": "quince"
+        },
+        "planos": [
+          {
+            "centro": [
+              -115.0,
+              -10.0
+            ],
+            "zoom": 2.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -155.09,
+              19.72
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Hilo"
+          },
+          {
+            "centro": [
+              -140.0,
+              5.0
+            ],
+            "zoom": 2.3,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Japón"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -155.09,
+            "lat": 19.72,
+            "texto": "HILO",
+            "tipo": "pin",
+            "aparecerEn": "Hilo"
+          },
+          {
+            "lon": -120.0,
+            "lat": -15.0,
+            "texto": "OCÉANO PACÍFICO",
+            "tipo": "mar",
+            "aparecerEn": "Pacífico"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Hilo Monument Tsunami.jpg",
+            "buscar": "Hilo Monument Tsunami",
+            "pie": "MEMORIAL DEL TSUNAMI · HILO",
+            "aparecerEn": "tsunami",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "video",
+            "archivo": "File:Chile-tsunami-20100227-NCTR-wave-propagation.ogv",
+            "buscar": "Chile tsunami 2010 wave propagation NOAA",
+            "pie": "SIMULACIÓN NOAA · TSUNAMI 2010",
+            "aparecerEn": "Siguió",
+            "duracionSeg": 4.5,
+            "desdeSeg": 20
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "+100",
+            "sub": "MUERTOS EN JAPÓN · 1960",
+            "tipo": "cifra",
+            "icono": "🌊",
+            "aparecerEn": "cien",
+            "duracionSeg": 2.6
+          }
+        ],
+        "clave": [
+          "quince horas",
+          "61",
+          "Japón"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En Chile, derrumbes taparon el desagüe del lago Riñihue, y el agua empezó a subir. Si el tapón cedía de golpe, la crecida bajaría por el río hacia los pueblos y hacia Valdivia.",
+        "rotulo": {
+          "texto": "RIÑIHUE",
+          "dice": "Riñihue"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.6,
+              -39.8
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.7,
+              -39.8
+            ],
+            "zoom": 7.8,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "tapón"
+          },
+          {
+            "centro": [
+              -72.9,
+              -39.8
+            ],
+            "zoom": 8.0,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "río"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.45,
+            "lat": -39.8,
+            "texto": "LAGO RIÑIHUE",
+            "tipo": "region",
+            "aparecerEn": "Riñihue"
+          },
+          {
+            "lon": -73.25,
+            "lat": -39.81,
+            "texto": "VALDIVIA",
+            "tipo": "pin",
+            "aparecerEn": "Valdivia"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Lago Riñihue - Flickr - cristian.carrere.jpg",
+            "buscar": "Lago Riñihue",
+            "pie": "LAGO RIÑIHUE · HOY",
+            "aparecerEn": "Derrumbes",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Riñihue",
+          "tapón",
+          "Valdivia"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: el lago no se vació con máquinas. El ingeniero Raúl Sáez propuso abrir un canal para bajarlo de a poco. Las máquinas se hundían en el barro, así que cientos de paleros cavaron a pala durante unos dos meses.",
+        "rotulo": {
+          "texto": "A PALA",
+          "dice": "pala"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.5,
+              -39.77
+            ],
+            "zoom": 8.4,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.5,
+              -39.77
+            ],
+            "zoom": 9.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "paleros"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Raul Saez Saez.jpg",
+            "buscar": "Raul Saez Saez",
+            "pie": "RAÚL SÁEZ, INGENIERO",
+            "aparecerEn": "ingeniero",
+            "duracionSeg": 4,
+            "encuadre": "arriba"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2 MESES",
+            "sub": "CIENTOS DE PALEROS A PALA",
+            "tipo": "cifra",
+            "icono": "⛏️",
+            "aparecerEn": "paleros",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Raúl Sáez",
+          "canal",
+          "dos meses"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hubo zonas inundadas, pero se evitó la gran crecida. Lo llamaron el Riñihuazo, y hoy los paleros tienen su monumento. En Bariloche, en cambio, según el CONICET el riesgo sigue latente.",
+        "rotulo": {
+          "texto": "RIÑIHUAZO",
+          "dice": "Riñihuazo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.9,
+              -39.8
+            ],
+            "zoom": 9.4,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.85,
+              -39.8
+            ],
+            "zoom": 9.6,
+            "entrada": "paneo",
+            "en": "Riñihuazo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.35,
+              -41.08
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Bariloche"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:EsculturaPalerodelRiñihuazo.jpg",
+            "buscar": "Escultura Palero del Riñihuazo",
+            "pie": "MONUMENTO A LOS PALEROS",
+            "aparecerEn": "Hubo",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Riñihuazo",
+          "monumento",
+          "Bariloche"
+        ]
+      }
+    ],
+    "remate": "¿Cuál fue la mayor hazaña de 1960: el Riñihuazo, o que Bariloche resistiera su propio tsunami?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -72.3,
+          -40.5
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72.45,
+        "lat": -39.8,
+        "texto": "¿EL RIÑIHUAZO?"
+      },
+      {
+        "lon": -71.3,
+        "lat": -41.13,
+        "texto": "¿O BARILOCHE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "USGS, Historic Earthquakes: Chile 1960, M 9.5; 61 muertos en Hawái y 138 en Japón (archivo)",
+        "url": "https://webarchive.library.unt.edu/eot2008/20090109060417/http://earthquake.usgs.gov/regional/world/events/1960_05_22.php"
+      },
+      {
+        "texto": "Memoria Chilena: Terremoto del 22 de mayo de 1960, Valdivia (tacos en el río San Pedro)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-98075.html"
+      },
+      {
+        "texto": "Wikipedia: Terremoto de Valdivia de 1960 (15:11, tsunami a Hawái ~15 h, Riñihuazo, Raúl Sáez)",
+        "url": "https://es.wikipedia.org/wiki/Terremoto_de_Valdivia_de_1960"
+      },
+      {
+        "texto": "CONICET: tsunamis en lagos; el lagomoto del Nahuel Huapi de 1960 (muelle destruido, dos muertos)",
+        "url": "https://www.conicet.gov.ar/tsunamis-en-lagos-mitos-y-verdades-de-un-fenomeno-que-provoca-desconcierto-en-la-patagonia/"
+      },
+      {
+        "texto": "La Nación (Argentina), 04-03-2025: el tsunami que sacudió Bariloche en 1960",
+        "url": "https://www.lanacion.com.ar/revista-lugares/el-tsunami-que-sacudio-bariloche-en-1960-con-una-la-ola-de-mas-de-cinco-metros-desde-el-lago-nahuel-nid04032025/"
+      },
+      {
+        "texto": "Ministerio de las Culturas: palero de la operación Riñihue (dos meses de trabajo)",
+        "url": "https://www.cultura.gob.cl/actualidad/palero-de-la-operacion-rinihue-revela-como-fue-lo-sucedido-en-los-lagos-en-1960/"
+      },
+      {
+        "texto": "Beigt et al. (2013), CONICET: deslizamientos subacuáticos del lago Nahuel Huapi y el tsunami de 1960",
+        "url": "https://ri.conicet.gov.ar/bitstream/11336/2840/1/Beigt_et_al___2013.pdf"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 5,
+      "centro": [
+        -72.5,
+        -39.8
+      ],
+      "zoomInicial": 6.4,
+      "zoomFinal": 7.0,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "tsunami",
+          "puntos": [
+            [
+              -74.0,
+              -39.8
+            ],
+            [
+              -95.0,
+              -20.0
+            ],
+            [
+              -125.0,
+              5.0
+            ],
+            [
+              -155.09,
+              19.72
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "tsunami",
+          "etiqueta": "TSUNAMI · 15 H"
+        },
+        {
+          "id": "san-pedro",
+          "puntos": [
+            [
+              -72.5,
+              -39.77
+            ],
+            [
+              -72.65,
+              -39.83
+            ],
+            [
+              -72.81,
+              -39.86
+            ],
+            [
+              -73.0,
+              -39.83
+            ],
+            [
+              -73.25,
+              -39.81
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 5,
+          "dice": "río",
+          "etiqueta": "RÍO ABAJO"
+        }
+      ]
+    }
+  }
+}
