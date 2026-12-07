@@ -1042,14 +1042,15 @@
               "texto": "LA RESISTENCIA",
               "dice": "resistencia"
             },
-            "polaroid": {
-              "buscar": "Antonia Moreno Leyva retrato",
-              "archivo": "File:AntoniaMoreno.jpg",
-              "pie": "Antonia Moreno, esposa de Cáceres",
-              "aparecerEn": "Antonia",
-              "duracionSeg": 3.8,
-              "lado": "derecha"
-            }
+            "tarjetas": [
+              {
+                "texto": "ANTONIA MORENO",
+                "sub": "ESPOSA DE CÁCERES",
+                "tipo": "cifra",
+                "aparecerEn": "Antonia",
+                "duracionSeg": 3.4
+              }
+            ]
           },
           {
             "texto": "En abril, todavía cojo, Cáceres sale de la ciudad rumbo a Jauja.",
