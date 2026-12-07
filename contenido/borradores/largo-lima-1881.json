@@ -10,7 +10,7 @@
     "#peru",
     "#chile"
   ],
-  "miniatura": "salida/caratulas/lima-1881.png",
+  "miniatura": "salida/caratulas/lima-1881-c.png",
   "props": {
     "id": "largo-lima-1881",
     "vozRitmo": "+4%",
@@ -206,7 +206,7 @@
       ]
     },
     "apertura": {
-      "texto": "Lima, 17 de enero de 1881. Entra el ejército chileno, con la guerra ganada. A pocas cuadras, en la celda de un cura, hay un coronel peruano con el fémur atravesado por una bala. Lo están buscando. No lo van a encontrar. Ni ese día, ni en los tres años que siguen.",
+      "texto": "Lima, 17 de enero de 1881. Entra el ejército chileno, con la guerra ganada. A pocas cuadras, en la celda de un cura, se esconde un coronel peruano con el fémur atravesado por una bala. Lo van a buscar tres años. No lo van a encontrar.",
       "planos": [
         {
           "centro": [
@@ -234,7 +234,7 @@
           ],
           "zoom": 12.3,
           "entrada": "corte",
-          "en": "buscando",
+          "en": "buscar",
           "deriva": 0.2
         },
         {
@@ -244,7 +244,7 @@
           ],
           "zoom": 8.6,
           "entrada": "zoom",
-          "en": "siguen",
+          "en": "encontrar",
           "deriva": -0.2
         }
       ],
@@ -255,7 +255,7 @@
           "archivo": "File:Entrada del ejército chileno a Lima (1881).jpg",
           "pie": "ENTRADA CHILENA A LIMA · 1881",
           "aparecerEn": 0,
-          "duracionSeg": 3.4
+          "duracionSeg": 3.5
         },
         {
           "tipo": "foto",
@@ -263,7 +263,7 @@
           "archivo": "File:Iglesia de San Pedro, Lima, Perú, 2015-07-28, DD 84.JPG",
           "pie": "IGLESIA DE SAN PEDRO, LIMA · HOY",
           "aparecerEn": "cura",
-          "duracionSeg": 2.4
+          "duracionSeg": 3.8
         }
       ],
       "etiquetas": [
@@ -281,7 +281,7 @@
           "lat": -12.046,
           "radio": 120,
           "aparecerEn": "coronel",
-          "duracionSeg": 2.4
+          "duracionSeg": 3
         }
       ],
       "tarjetas": [
@@ -330,7 +330,7 @@
             ]
           },
           {
-            "texto": "En diciembre de 1880 Chile desembarca al sur de Lima con unos veinticinco mil hombres. Tiene el mar, tiene los barcos, tiene el telégrafo. El desierto peruano es plano y la capital está ahí, a un par de días de marcha.",
+            "texto": "En diciembre de 1880 Chile desembarca al sur de Lima con unos veinticinco mil hombres. Tiene el mar, los barcos y el telégrafo. La costa es plana y la capital está ahí, a un par de días de marcha.",
             "planos": [
               {
                 "centro": [
@@ -348,7 +348,7 @@
                 ],
                 "zoom": 9.3,
                 "entrada": "corte",
-                "en": "desierto",
+                "en": "costa",
                 "deriva": 0.2
               }
             ],
@@ -359,7 +359,7 @@
                 "archivo": "File:Cuartel general chileno en Lurín.jpg",
                 "pie": "CUARTEL GENERAL CHILENO EN LURÍN · 1881",
                 "aparecerEn": "desembarca",
-                "duracionSeg": 3
+                "duracionSeg": 3.8
               },
               {
                 "tipo": "video",
@@ -368,7 +368,7 @@
                 "fuente": "commons",
                 "pie": "EL MAR DESDE EL MORRO SOLAR · HOY",
                 "aparecerEn": "mar",
-                "duracionSeg": 3.6,
+                "duracionSeg": 4,
                 "desdeSeg": 120
               }
             ],
@@ -456,16 +456,8 @@
                 "buscar": "Batalla de chorrillos morro solar by Lisle",
                 "archivo": "File:Batalla de chorrillos - morro solar by Lisle.jpg",
                 "pie": "MORRO SOLAR TRAS LA BATALLA · 1881",
-                "aparecerEn": "Chorrillos",
-                "duracionSeg": 3
-              },
-              {
-                "tipo": "foto",
-                "buscar": "Batalla de chorrilos Hacienda San Juan",
-                "archivo": "File:Batalla de chorrilos - Hacienda San Juan.jpg",
-                "pie": "HACIENDA SAN JUAN · FOTO DE LISLE, 1881",
-                "aparecerEn": "tarde",
-                "duracionSeg": 2.4
+                "aparecerEn": "ataca",
+                "duracionSeg": 4
               }
             ],
             "etiquetas": [
@@ -495,7 +487,7 @@
             ]
           },
           {
-            "texto": "El 15, en Miraflores, hay una tregua. Los diplomáticos extranjeros están reunidos con el presidente peruano cuando alguien dispara. Nunca se aclaró quién: cada país culpa al otro hasta hoy. Esa tarde pelean abogados, empleados de ministerio, gente de Lima con fusil prestado. Pierden.",
+            "texto": "El 15, en Miraflores, hay una tregua. Los diplomáticos extranjeros están reunidos con el presidente peruano cuando alguien dispara. Cada lado culpa al otro hasta hoy. Esa tarde pelean abogados, empleados de ministerio, gente de Lima con fusil prestado. Pierden.",
             "planos": [
               {
                 "centro": [
@@ -513,7 +505,7 @@
                 ],
                 "zoom": 11.7,
                 "entrada": "corte",
-                "en": "Nunca",
+                "en": "culpa",
                 "deriva": 0.2
               },
               {
@@ -542,15 +534,15 @@
                 "archivo": "File:Asalto reducto 2 batalla de miraflores.jpg",
                 "pie": "ASALTO AL REDUCTO 2, MIRAFLORES · 1881",
                 "aparecerEn": "dispara",
-                "duracionSeg": 2.8
+                "duracionSeg": 3.8
               },
               {
                 "tipo": "foto",
                 "buscar": "El tercer reducto",
                 "archivo": "File:El tercer reducto.jpg",
-                "pie": "EL TERCER REDUCTO · PINTURA DE LEPIANI, 1894",
+                "pie": "TERCER REDUCTO · LEPIANI, 1894",
                 "aparecerEn": "abogados",
-                "duracionSeg": 3
+                "duracionSeg": 4
               }
             ],
             "etiquetas": [
@@ -564,7 +556,7 @@
             ],
             "contexto": {
               "texto": "¿QUIÉN DISPARÓ?",
-              "dice": "aclaró"
+              "dice": "culpa"
             }
           },
           {
@@ -615,7 +607,7 @@
                 "archivo": "File:22D0502 - (Vista de Chorrillos destruido por los Chilenos ).jpg",
                 "pie": "CHORRILLOS DESTRUIDO · FOTO COURRET, 1881",
                 "aparecerEn": "saqueados",
-                "duracionSeg": 3.2
+                "duracionSeg": 3.5
               },
               {
                 "tipo": "foto",
@@ -623,7 +615,7 @@
                 "archivo": "File:Chorrillos War Ruins 1881.jpg",
                 "pie": "RUINAS DE CHORRILLOS · 1881",
                 "aparecerEn": "control",
-                "duracionSeg": 2.6
+                "duracionSeg": 3.3
               }
             ],
             "etiquetas": [
@@ -659,7 +651,7 @@
             ]
           },
           {
-            "texto": "Esa noche, en Lima, saquean soldados peruanos dispersos y turbas, sobre todo a los comerciantes chinos. Y quienes ponen orden son bomberos italianos, franceses y británicos, con fusiles, patrullando una capital sin gobierno.",
+            "texto": "Esa noche, en Lima, saquean soldados peruanos dispersos y turbas, sobre todo a los comerciantes chinos. Y el orden lo ponen bomberos extranjeros, con fusiles, en una capital sin gobierno.",
             "planos": [
               {
                 "centro": [
@@ -688,7 +680,7 @@
                 "archivo": "File:09F0108 - (Vista de edificaciones destruidas durante la Guerra del Pacífico).jpg",
                 "pie": "EDIFICIOS DESTRUIDOS · FOTO COURRET",
                 "aparecerEn": "saquean",
-                "duracionSeg": 3
+                "duracionSeg": 3.3
               }
             ],
             "contexto": {
@@ -715,8 +707,8 @@
                 "buscar": "Bandera Chile Palacio Lima Perú",
                 "archivo": "File:Bandera Chile Palacio Lima Perú.JPG",
                 "pie": "PALACIO DE GOBIERNO, LIMA · 1881",
-                "aparecerEn": "entran",
-                "duracionSeg": 3
+                "aparecerEn": 0,
+                "duracionSeg": 3.6
               }
             ]
           },
@@ -924,7 +916,7 @@
             }
           },
           {
-            "texto": "En Miraflores una bala le perforó el fémur derecho. Lo atiende un médico en un colegio convertido en hospital, y cuando los chilenos preguntan por él, los curas del convento de San Pedro lo meten en la celda del padre superior.",
+            "texto": "En Miraflores una bala le perforó el fémur derecho. Cuando los chilenos preguntan por él, los curas de San Pedro lo esconden en su convento.",
             "planos": [
               {
                 "centro": [
@@ -952,8 +944,8 @@
                 "buscar": "Iglesia de San Pedro Lima Perú 2015 07 28 DD 85",
                 "archivo": "File:Iglesia de San Pedro, Lima, Perú, 2015-07-28, DD 85.JPG",
                 "pie": "IGLESIA DE SAN PEDRO, LIMA · HOY",
-                "aparecerEn": "celda",
-                "duracionSeg": 3
+                "aparecerEn": "Cuando",
+                "duracionSeg": 3.8
               }
             ],
             "etiquetas": [
@@ -1007,13 +999,13 @@
                 "buscar": "Iglesia de San Pedro Lima Perú 2015 07 28 DD 88",
                 "archivo": "File:Iglesia de San Pedro, Lima, Perú, 2015-07-28, DD 88.JPG",
                 "pie": "IGLESIA DE SAN PEDRO, LIMA · HOY",
-                "aparecerEn": "ocupada",
-                "duracionSeg": 2.6
+                "aparecerEn": "Ahí",
+                "duracionSeg": 3.8
               }
             ]
           },
           {
-            "texto": "Mientras tanto, su esposa, Antonia Moreno, hace algo todavía más arriesgado: junta fusiles, munición y plata, a escondidas, en plena Lima, para una resistencia que todavía no existe.",
+            "texto": "Mientras tanto, su esposa, Antonia Moreno, junta fusiles, munición y plata a escondidas, en plena Lima, para una resistencia que todavía no existe.",
             "planos": [
               {
                 "centro": [
@@ -1022,6 +1014,16 @@
                 ],
                 "zoom": 12.2,
                 "entrada": "corte",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -77.03,
+                  -12.046
+                ],
+                "zoom": 11.9,
+                "entrada": "zoom",
+                "en": "plata",
                 "deriva": 0.2
               },
               {
@@ -1038,6 +1040,14 @@
             "contexto": {
               "texto": "LA RESISTENCIA",
               "dice": "resistencia"
+            },
+            "polaroid": {
+              "buscar": "Antonia Moreno Leyva retrato",
+              "archivo": "File:AntoniaMoreno.jpg",
+              "pie": "Antonia Moreno, esposa de Cáceres",
+              "aparecerEn": "Antonia",
+              "duracionSeg": 3.8,
+              "lado": "derecha"
             }
           },
           {
@@ -1068,7 +1078,7 @@
             ]
           },
           {
-            "texto": "Ojo con la fecha, porque ese mismo día sale de Lima la primera expedición chilena a la sierra. Suben casi juntos. Unos, a buscar un ejército para pelear. Los otros, a cobrarles a los pueblos.",
+            "texto": "Ojo con la fecha: ese mismo día sale de Lima la primera expedición chilena a la sierra. Suben casi juntos. Unos, a buscar un ejército. Los otros, a cobrarles a los pueblos.",
             "tramo": [
               6,
               6
@@ -1206,8 +1216,8 @@
                 "buscar": "N° 153 Línea del Callao a la Oroya gran puente de Verrugas t",
                 "archivo": "File:N° 153. Línea del Callao a la Oroya, gran puente de Verrugas (tomado de abajo).png",
                 "pie": "PUENTE DE VERRUGAS · FOTO GARREAUD, ÉPOCA",
-                "aparecerEn": "puentes",
-                "duracionSeg": 2.8
+                "aparecerEn": "trepa",
+                "duracionSeg": 3.8
               }
             ],
             "etiquetas": [
@@ -1252,7 +1262,7 @@
             ]
           },
           {
-            "texto": "En 1881 llegaba hasta un pueblo llamado Chicla, a tres mil setecientos metros de altura. Ahí se acababan los rieles, y un poco más arriba, en Casapalca, se acababa el telégrafo.",
+            "texto": "En 1881 los rieles llegaban hasta un pueblo llamado Chicla, a tres mil setecientos metros de altura. Ahí se acababa el tren.",
             "planos": [
               {
                 "centro": [
@@ -1269,8 +1279,8 @@
                   -11.65
                 ],
                 "zoom": 10.2,
-                "entrada": "paneo",
-                "en": "Casapalca",
+                "entrada": "zoom",
+                "en": "Ahí",
                 "deriva": 0.2
               }
             ],
@@ -1290,13 +1300,6 @@
                 "texto": "CHICLA · 3.730 M",
                 "tipo": "pin",
                 "aparecerEn": "Chicla"
-              },
-              {
-                "lon": -76.23,
-                "lat": -11.65,
-                "texto": "CASAPALCA · 4.150 M",
-                "tipo": "pin",
-                "aparecerEn": "Casapalca"
               }
             ],
             "medios": [
@@ -1305,8 +1308,8 @@
                 "buscar": "N° 180 Línea del Callao á la Oroya Vista general de Chicla",
                 "archivo": "File:N° 180. Línea del Callao á la Oroya, Vista general de Chicla (...).png",
                 "pie": "VISTA DE CHICLA · FOTO DE ÉPOCA",
-                "aparecerEn": "rieles",
-                "duracionSeg": 2.8
+                "aparecerEn": "Chicla",
+                "duracionSeg": 3.8
               }
             ],
             "iconos": [
@@ -1315,12 +1318,12 @@
                 "lat": -11.7,
                 "icono": "tren",
                 "tachado": true,
-                "aparecerEn": "rieles"
+                "aparecerEn": "tren"
               }
             ]
           },
           {
-            "texto": "De ahí para adelante, todo lo que había hecho ganar a Chile dejaba de servir. No hay barcos a cuatro mil metros. No hay tren. Hay mulas, senderos, y un aire tan delgado que un soldado de la costa se marea al cargar su propio fusil.",
+            "texto": "De ahí para arriba, lo que había hecho ganar a Chile dejaba de servir. No hay barcos a cuatro mil metros. No hay tren. Hay mulas, senderos, y un aire tan delgado que un soldado de la costa se marea al cargar su propio fusil.",
             "planos": [
               {
                 "centro": [
@@ -1384,7 +1387,7 @@
                 "archivo": "File:FCCA GE C30-7 Chinchan - Ticlio.jpg",
                 "pie": "EL TREN CERCA DE TICLIO · HOY",
                 "aparecerEn": "delgado",
-                "duracionSeg": 2.6
+                "duracionSeg": 3.8
               }
             ]
           },
@@ -1440,7 +1443,7 @@
             ]
           },
           {
-            "texto": "Quien lo frenó fue Chile: su jefe lo mandó de vuelta y una corte marcial, en Lima, lo condenó por quedarse con dinero. Después la Corte Suprema, en Santiago, le levantó la pena.",
+            "texto": "Lo frenó Chile: lo mandaron de vuelta y una corte marcial lo condenó por quedarse con dinero. Después la Corte Suprema, en Santiago, le levantó la pena.",
             "planos": [
               {
                 "centro": [
@@ -1559,8 +1562,8 @@
                 "buscar": "Montoneros al servicio de Cáceres",
                 "archivo": "File:Montoneros al servicio de Cáceres.jpg",
                 "pie": "MONTONEROS DE CÁCERES · ARCHIVO COURRET",
-                "aparecerEn": "sacó",
-                "duracionSeg": 3.2
+                "aparecerEn": "nada",
+                "duracionSeg": 3.6
               }
             ]
           }
@@ -1724,7 +1727,7 @@
             ]
           },
           {
-            "texto": "Y casi lo consiguen. En febrero lo alcanzan en Pucará. Hay combate, lo tienen ahí, a tiro de fusil… y se les escurre hacia el sur, hacia Ayacucho, con lo que le queda.",
+            "texto": "Y casi lo consiguen. En febrero lo alcanzan en Pucará. Hay combate, lo tienen a tiro de fusil… y se les escurre hacia Ayacucho con lo que le queda.",
             "tramo": [
               12,
               14
@@ -1820,7 +1823,7 @@
             ]
           },
           {
-            "texto": "Cualquiera habría dicho que se acabó. Pero en ese valle los soldados chilenos empiezan a morir, y no de balas: tifus, viruela, frío. Cuando su comandante, Estanislao del Canto, saca la cuenta, anota 154 bajas en combate. Y 277 por enfermedad.",
+            "texto": "Parecía el final. Pero en ese valle los soldados chilenos empiezan a morir, y no de balas: tifus, viruela, frío. Cuando su comandante, Estanislao del Canto, saca la cuenta, anota 154 bajas en combate. Y 277 por enfermedad.",
             "planos": [
               {
                 "centro": [
@@ -1859,7 +1862,7 @@
                 "archivo": "File:Río Mantaro visto desde Llocllapampa.jpg",
                 "pie": "RÍO MANTARO · HOY",
                 "aparecerEn": "valle",
-                "duracionSeg": 2.6
+                "duracionSeg": 3.3
               }
             ],
             "polaroid": {
@@ -1955,7 +1958,7 @@
             ]
           },
           {
-            "texto": "Mientras tanto Cáceres vuelve. Con otro ejército, y con miles de campesinos que no tienen fusil: tienen lanzas, tienen hondas y conocen cada quebrada. Su plan es una trampa: cerrarles el valle por arriba y por abajo, y volar el único puente de salida, el de La Oroya.",
+            "texto": "Mientras tanto Cáceres vuelve, con otro ejército y miles de campesinos sin fusil: con lanzas, con hondas, y conociendo cada quebrada. Su trampa: cerrarles el valle y volar el único puente de salida, el de La Oroya.",
             "tramo": [
               17,
               19
@@ -2014,7 +2017,7 @@
             }
           },
           {
-            "texto": "Julio de 1882. En el pueblo de Concepción hay una compañía chilena: 77 hombres, varios con tifus, al mando del capitán Ignacio Carrera Pinto.",
+            "texto": "Julio de 1882. En el pueblo de Concepción hay una compañía chilena al mando del capitán Ignacio Carrera Pinto: 77 hombres, varios con tifus.",
             "tramo": [
               19,
               21
@@ -2085,9 +2088,9 @@
                 "tipo": "foto",
                 "buscar": "Combate de la Concepción",
                 "archivo": "File:Combate de la Concepción.jpg",
-                "pie": "LA CONCEPCIÓN · PINTURA DE L. F. ROJAS",
+                "pie": "LA CONCEPCIÓN · ÓLEO DE ROJAS",
                 "aparecerEn": "atacan",
-                "duracionSeg": 3.4
+                "duracionSeg": 4
               }
             ],
             "contexto": {
@@ -2161,7 +2164,7 @@
                 "archivo": "File:Los Heroes de La Concepción.jpg",
                 "pie": "LOS CUATRO OFICIALES DE CONCEPCIÓN · RETRATOS",
                 "aparecerEn": "cargan",
-                "duracionSeg": 3
+                "duracionSeg": 3.8
               }
             ],
             "contexto": {
@@ -2399,7 +2402,7 @@
         "titulo": "LA MARCHA AL NORTE",
         "bloques": [
           {
-            "texto": "Miguel Iglesias es general, peruano, y peleó en Chorrillos. En agosto de 1882, desde una hacienda en Cajamarca, dice en voz alta lo que muchos pensaban y nadie decía: esto está perdido. Hay que firmar la paz, aunque cueste territorio, antes de que no quede país.",
+            "texto": "Miguel Iglesias es general, peruano, y peleó en Chorrillos. En agosto de 1882, desde una hacienda en Cajamarca, dice en voz alta lo que muchos pensaban: esto está perdido. Hay que firmar la paz, aunque cueste territorio, antes de que no quede país.",
             "planos": [
               {
                 "centro": [
@@ -2502,7 +2505,7 @@
             ]
           },
           {
-            "texto": "El punto es que ahora Chile tiene con quién firmar, y a Cáceres le queda una sola jugada: ir a buscar a Iglesias. Al norte.",
+            "texto": "Ahora Chile tiene con quién firmar. A Cáceres le queda una sola jugada: ir a buscar a Iglesias, al norte.",
             "planos": [
               {
                 "centro": [
@@ -2570,7 +2573,7 @@
             ]
           },
           {
-            "texto": "Semanas de marcha por la sierra, y aquí, para pasar al otro lado, cruza la Cordillera Blanca por Llanganuco: un paso a cuatro mil setecientos metros, al lado del Huascarán, con cañones, con mulas y con muchos soldados sin zapatos.",
+            "texto": "Semanas de marcha por la sierra, y aquí cruza la Cordillera Blanca por Llanganuco: un paso a cuatro mil setecientos metros, al lado del Huascarán, con cañones, mulas y muchos soldados sin zapatos.",
             "tramo": [
               27,
               31
@@ -2638,7 +2641,7 @@
                 "archivo": "File:Huascaran.JPG",
                 "pie": "NEVADO HUASCARÁN · HOY",
                 "aparecerEn": "paso",
-                "duracionSeg": 2.4
+                "duracionSeg": 3.4
               },
               {
                 "tipo": "video",
@@ -2649,16 +2652,6 @@
                 "aparecerEn": "Huascarán",
                 "duracionSeg": 4,
                 "desdeSeg": 4
-              },
-              {
-                "tipo": "video",
-                "buscar": "Stream in the Huascarán National Park Peru",
-                "archivo": "File:Stream in the Huascarán National Park - Peru.webm",
-                "fuente": "commons",
-                "pie": "PARQUE NACIONAL HUASCARÁN · HOY",
-                "aparecerEn": "zapatos",
-                "duracionSeg": 3,
-                "desdeSeg": 3
               }
             ]
           },
@@ -2738,9 +2731,9 @@
             "polaroid": {
               "buscar": "Busto Andrés Avelino Cáceres",
               "archivo": "File:Busto Andrés Avelino Cáceres.jpg",
-              "pie": "Busto de Cáceres, \"el Brujo de los Andes\"",
+              "pie": "Cáceres, \"el Brujo de los Andes\"",
               "aparecerEn": "Brujo",
-              "duracionSeg": 3.8,
+              "duracionSeg": 4.5,
               "lado": "izquierda"
             },
             "contexto": {
@@ -2867,7 +2860,7 @@
             }
           },
           {
-            "texto": "Cinco días después fusilan a un coronel de 29 años, Leoncio Prado, hijo de un expresidente. Lo que sabemos de su último minuto lo contaron, muchos años más tarde, los oficiales chilenos que lo fusilaron: que pidió una taza de café, y que dio él mismo la señal, golpeando la taza con la cuchara.",
+            "texto": "Cinco días después fusilan a un coronel de 29 años, Leoncio Prado, hijo de un expresidente. Lo que sabemos de su último minuto lo contaron los oficiales chilenos que lo fusilaron: pidió una taza de café y dio él mismo la señal, golpeando la taza con la cuchara.",
             "planos": [
               {
                 "centro": [
@@ -3062,7 +3055,7 @@
             ]
           },
           {
-            "texto": "Tarapacá pasa a Chile para siempre. Tacna y Arica, por diez años, y después se vota. Esa votación, que ya contamos en otro video, no ocurrió nunca.",
+            "texto": "Tarapacá pasa a Chile para siempre. Tacna y Arica, por diez años, y después se vota. Esa votación no ocurrió nunca.",
             "planos": [
               {
                 "centro": [
@@ -3224,7 +3217,7 @@
             ]
           },
           {
-            "texto": "Iglesias, el que firmó, gobierna un par de años y cae. Lo derriba una guerra civil, y el que la gana es Cáceres.",
+            "texto": "Iglesias, el que firmó, gobierna un par de años y lo derriba una guerra civil. La gana Cáceres.",
             "planos": [
               {
                 "centro": [
@@ -3246,15 +3239,6 @@
                 "deriva": 0.2
               }
             ],
-            "polaroid": {
-              "buscar": "Monumento al mariscal Andrés Avelino Cáceres en Lima",
-              "archivo": "File:Monumento al mariscal Andrés Avelino Cáceres en Lima.jpg",
-              "pie": "Monumento al mariscal Cáceres, Lima (hoy)",
-              "aparecerEn": "Cáceres",
-              "duracionSeg": 3.8,
-              "anio": "1886",
-              "lado": "derecha"
-            },
             "contexto": {
               "texto": "GUERRA CIVIL",
               "dice": "civil"
@@ -3321,7 +3305,7 @@
                 "archivo": "File:Don Ricardo Palma en el saloncito de la Dirección de la Biblioteca (1906).jpg",
                 "pie": "PALMA EN LA BIBLIOTECA NACIONAL · 1906",
                 "aparecerEn": "Biblioteca",
-                "duracionSeg": 3.2
+                "duracionSeg": 3.8
               }
             ],
             "tarjetas": [
