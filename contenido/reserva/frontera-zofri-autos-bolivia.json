@@ -1,0 +1,704 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-zofri-autos-bolivia",
+  "titulo": "Autos con el volante al revés: de Japón a Iquique y a Bolivia 🇨🇱🇧🇴",
+  "descripcion": "Bolivia no tiene costa, pero muchos de sus autos usados llegan por mar: de Japón a la Zona Franca de Iquique, en Chile, donde se le cambia el volante de lado, y de ahí al altiplano. En 2008, según la propia ZOFRI, unos cien mil autos usados fueron a Bolivia. Ese diciembre, Bolivia prohibió los de más de cinco años; en 2014 bajó el tope a un año desde 2016. Las compras legales cayeron y creció el contrabando de autos sin papeles, los «chutos». Bolivia legalizó casi 72 mil en 2011 y el debate volvió en 2026. Una tramitadora lo resumió a Los Tiempos en 2023: «Todo es legal hasta la frontera». ¿Quién debería frenar el cruce: solo Bolivia, o también Chile?\n\nFuentes:\n- EFE vía eju.tv, 16-12-2008: Felipe Pérez Walker (ZOFRI): 140.000 autos usados vendidos en 2008, 70 % a Bolivia; la restricción afecta al 97 %: https://eju.tv/?p=9079\n- Mundo Marítimo, 09-07-2010: según la Aduana Nacional de Bolivia, autos usados desde Chile 136.051 (2008) → 51.889 (2009), −62 %: https://www.mundomaritimo.cl/noticias/importacion-boliviana-de-automoviles-usados-desde-chile-cae-62\n- Decreto Supremo 29836 (Bolivia), 03-12-2008: prohíbe autos 87.03 de más de 5 años (luego 4 y 3): https://www.lexivox.org/norms/BO-DS-29836.html\n- Diario Financiero, 06-01-2009: importadores bolivianos bloquean Tambo Quemado; cientos de camiones chilenos varados: https://www.df.cl/economia-y-politica/bolivia-levanta-bloqueo-de-importadores-de-autos-en-frontera\n- Decreto Supremo 2232 (Bolivia), 31-12-2014: desde 2016, prohibidos los 87.03 de más de 1 año; prohibidos los reacondicionados de volante en el extranjero: https://www.lexivox.org/norms/BO-DS-N2232.xhtml\n- Los Tiempos vía eju.tv, 30-04-2023: autos usados de Japón, cambio de volante en Chile; una tramitadora: «Todo es legal hasta la frontera»; Darío Blanco (Usuarios ZOFRI): los tribunales chilenos devuelven lo incautado: https://eju.tv/2023/04/bolivia-es-destino-del-51-de-ventas-al-extranjero-de-la-zona-franca-de-iquique/\n- Iquique Hoy / BioBioChile, 16-03-2026: ruta de los chutos, pasos no habilitados cerca del salar de Coipasa; promesa de Rodrigo Paz; Cámara Automotor Boliviana: https://www.iquiquehoy.cl/2026/03/16/de-zofri-a-bolivia-asi-opera-la-ruta-del-contrabando-de-vehiculos-en-el-norte-de-chile/\n- Ley 133 (Bolivia), 08-06-2011: saneamiento de vehículos indocumentados: https://www.lexivox.org/norms/BO-L-N133.html\n- eju.tv: la Aduana cerró el saneamiento con 71.995 vehículos nacionalizados: https://eju.tv/?p=175812\n- El Post, 30-08-2026: nacionalizar autos chutos, la promesa y la posición de la Cámara Automotor Boliviana: https://elpost.com.bo/2026/08/30/nacionalizar-autos-chutos-una-promesa-sin-numeros-firmes/\n\nFotos y video: «Colt01» (CC BY-SA 3.0); «Mall ZOFRI» (CC BY 2.0); «Vista panorámica del salar de Coipasa» (panoramio, CC BY-SA 3.0); «Car carrier 01», Koffermejia (CC BY-SA 4.0); «Lost between the Atacama Desert and the Andes», Nomadik Footprints (CC BY 3.0), Wikimedia Commons.\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#bolivia",
+    "#chile",
+    "#iquique",
+    "#fronteras"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-zofri-autos-bolivia",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/JdUCY8-PSU8",
+    "cabecera": "IQUIQUE — LOS AUTOS DE BOLIVIA",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Autos japoneses con el volante al otro lado cruzan el Pacífico hasta Iquique, en Chile, y terminan en Bolivia, a casi 4.000 metros. Según la Zona Franca, en 2008 fueron unos cien mil.",
+      "rotulo": "IQUIQUE",
+      "planos": [
+        {
+          "centro": [
+            -68.4,
+            -19.0
+          ],
+          "zoom": 5.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.14,
+            -20.21
+          ],
+          "zoom": 8.4,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "Iquique"
+        },
+        {
+          "centro": [
+            -68.4,
+            -19.0
+          ],
+          "zoom": 5.6,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Bolivia"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -66.5,
+          "lat": -17.6,
+          "mirar": [
+            -70.14,
+            -20.21
+          ],
+          "expresion": "normal",
+          "escala": 1.2,
+          "aparecerEn": 0,
+          "desaparecerEn": "Iquique"
+        },
+        {
+          "pais": "CL",
+          "lon": -71.6,
+          "lat": -21.6,
+          "mirar": [
+            -66.5,
+            -17.6
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "desaparecerEn": "Iquique"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.14,
+          "lat": -20.21,
+          "texto": "IQUIQUE",
+          "tipo": "pin",
+          "aparecerEn": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Colt01.jpg",
+          "buscar": "steering wheel right side",
+          "pie": "VOLANTE A LA DERECHA",
+          "aparecerEn": "volante",
+          "duracionSeg": 4
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "≈100.000",
+          "sub": "AUTOS USADOS A BOLIVIA · 2008",
+          "tipo": "cifra",
+          "icono": "🚗",
+          "aparecerEn": "cien",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "volante al otro lado",
+        "4.000 metros",
+        "cien mil"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Vienen usados de Japón, donde se maneja por la izquierda. En Iquique les pasan el volante al otro lado.",
+        "rotulo": {
+          "texto": "JAPÓN",
+          "dice": "Japón"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.14,
+              -20.21
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.14,
+              -20.21
+            ],
+            "zoom": 9.8,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "pasan"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "JAPÓN → IQUIQUE",
+            "sub": "CRUZAN EL PACÍFICO",
+            "tipo": "cifra",
+            "icono": "🚢",
+            "aparecerEn": "Japón",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Car carrier 01.webm",
+            "buscar": "Car carrier",
+            "pie": "BARCO PORTAAUTOS",
+            "aparecerEn": "usados",
+            "duracionSeg": 4,
+            "desdeSeg": 3
+          }
+        ],
+        "clave": [
+          "Japón",
+          "izquierda",
+          "volante"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En diciembre de 2008, Bolivia prohibió los autos de más de cinco años. Según la Zona Franca, eso dejaba fuera al 97 por ciento.",
+        "rotulo": {
+          "texto": "5 AÑOS",
+          "dice": "cinco"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.13,
+              -20.19
+            ],
+            "zoom": 11.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.13,
+              -20.19
+            ],
+            "zoom": 11.8,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Según"
+          },
+          {
+            "centro": [
+              -70.125,
+              -20.185
+            ],
+            "zoom": 12.0,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "97"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.13,
+            "lat": -20.19,
+            "texto": "ZOFRI",
+            "tipo": "pin",
+            "aparecerEn": "Zona"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Mall ZOFRI.jpg",
+            "buscar": "Mall ZOFRI Iquique",
+            "pie": "ZOFRI · IQUIQUE",
+            "aparecerEn": "diciembre",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "97 %",
+            "sub": "DE LOS AUTOS QUEDABA FUERA",
+            "tipo": "cifra",
+            "icono": "🚫",
+            "aparecerEn": "97",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "2008",
+          "cinco años",
+          "97 por ciento"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Los importadores bloquearon la frontera. En 2009, según la aduana boliviana, las compras desde Chile cayeron 62 por ciento.",
+        "rotulo": {
+          "texto": "−62 %",
+          "dice": "62"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.6,
+              -19.2
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.05,
+              -18.3
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "frontera"
+          },
+          {
+            "centro": [
+              -69.05,
+              -18.3
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "aduana"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.05,
+            "lat": -18.3,
+            "texto": "TAMBO QUEMADO",
+            "tipo": "pin",
+            "aparecerEn": "frontera"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.0,
+            "lat": -18.34,
+            "icono": "🚧",
+            "escala": 1.0,
+            "aparecerEn": "bloquearon"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "−62 %",
+            "sub": "COMPRAS DESDE CHILE · 2009",
+            "tipo": "cifra",
+            "icono": "📉",
+            "aparecerEn": "cayeron",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "bloquearon",
+          "aduana boliviana",
+          "62 por ciento"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 2014, otro decreto apretó más: desde 2016, solo autos de hasta un año, y nada con el volante cambiado en el extranjero.",
+        "rotulo": {
+          "texto": "1 AÑO",
+          "dice": "año"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.6,
+              -17.6
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.6,
+              -17.6
+            ],
+            "zoom": 7.0,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "2016"
+          },
+          {
+            "centro": [
+              -68.15,
+              -16.5
+            ],
+            "zoom": 7.2,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "volante"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.15,
+            "lat": -16.5,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": "decreto"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "HASTA 1 AÑO",
+            "sub": "TOPE DE ANTIGÜEDAD DESDE 2016",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "solo",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "2014",
+          "un año",
+          "volante cambiado"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Muchos siguen llegando sin papeles: en Bolivia les dicen chutos. Según Carabineros, cruzan de noche por pasos no habilitados, cerca del salar de Coipasa. Una tramitadora lo resumió en 2023: «Todo es legal hasta la frontera».",
+        "rotulo": {
+          "texto": "CHUTOS",
+          "dice": "chutos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.0,
+              -19.6
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.35,
+              -19.35
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "noche"
+          },
+          {
+            "centro": [
+              -68.35,
+              -19.35
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Coipasa"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -67.9,
+            "lat": -19.0,
+            "mirar": [
+              -68.64,
+              -19.27
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "chutos",
+            "desaparecerEn": "Carabineros"
+          },
+          {
+            "pais": "CL",
+            "lon": -69.6,
+            "lat": -19.9,
+            "mirar": [
+              -68.64,
+              -19.27
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "chutos",
+            "desaparecerEn": "Carabineros"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.35,
+            "lat": -19.35,
+            "texto": "SALAR DE COIPASA",
+            "tipo": "contexto",
+            "aparecerEn": "Coipasa"
+          },
+          {
+            "lon": -68.64,
+            "lat": -19.27,
+            "texto": "COLCHANE",
+            "tipo": "pin",
+            "aparecerEn": "pasos"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Lost between the Atacama Desert and the Andes.webm",
+            "buscar": "Bolivia altiplano",
+            "pie": "ALTIPLANO BOLIVIANO",
+            "aparecerEn": "noche",
+            "duracionSeg": 4,
+            "desdeSeg": 10
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Vista panorámica del salr de Coipasa. - panoramio.jpg",
+            "buscar": "Salar de Coipasa",
+            "pie": "SALAR DE COIPASA",
+            "aparecerEn": "tramitadora",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "sin papeles",
+          "chutos",
+          "legal hasta la frontera"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En 2011, Bolivia legalizó casi setenta y dos mil, y Rodrigo Paz promete legalizar los demás. En Chile, según usuarios de la ZOFRI, los jueces devuelven lo incautado: allí no es delito.",
+        "rotulo": {
+          "texto": "72 MIL",
+          "dice": "setenta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.8,
+              -17.4
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.8,
+              -17.4
+            ],
+            "zoom": 6.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Rodrigo"
+          },
+          {
+            "centro": [
+              -69.0,
+              -19.6
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Chile"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "71.995",
+            "sub": "AUTOS LEGALIZADOS EN 2011",
+            "tipo": "cifra",
+            "icono": "📋",
+            "aparecerEn": "setenta",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "2011",
+          "setenta y dos mil",
+          "no es delito"
+        ]
+      }
+    ],
+    "remate": "¿Quién debe frenar este cruce: Bolivia, o también Chile?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.6,
+          -19.0
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -66.6,
+        "lat": -17.6,
+        "texto": "¿BOLIVIA?"
+      },
+      {
+        "lon": -70.6,
+        "lat": -20.8,
+        "texto": "¿TAMBIÉN CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "EFE vía eju.tv, 16-12-2008: Felipe Pérez Walker (ZOFRI): 140.000 autos usados vendidos en 2008, 70 % a Bolivia; la restricción afecta al 97 %",
+        "url": "https://eju.tv/?p=9079"
+      },
+      {
+        "texto": "Mundo Marítimo, 09-07-2010: según la Aduana Nacional de Bolivia, autos usados desde Chile 136.051 (2008) → 51.889 (2009), −62 %",
+        "url": "https://www.mundomaritimo.cl/noticias/importacion-boliviana-de-automoviles-usados-desde-chile-cae-62"
+      },
+      {
+        "texto": "Decreto Supremo 29836 (Bolivia), 03-12-2008: prohíbe autos 87.03 de más de 5 años (luego 4 y 3)",
+        "url": "https://www.lexivox.org/norms/BO-DS-29836.html"
+      },
+      {
+        "texto": "Diario Financiero, 06-01-2009: importadores bolivianos bloquean Tambo Quemado; cientos de camiones chilenos varados",
+        "url": "https://www.df.cl/economia-y-politica/bolivia-levanta-bloqueo-de-importadores-de-autos-en-frontera"
+      },
+      {
+        "texto": "Decreto Supremo 2232 (Bolivia), 31-12-2014: desde 2016, prohibidos los 87.03 de más de 1 año; prohibidos los reacondicionados de volante en el extranjero",
+        "url": "https://www.lexivox.org/norms/BO-DS-N2232.xhtml"
+      },
+      {
+        "texto": "Los Tiempos vía eju.tv, 30-04-2023: autos usados de Japón, cambio de volante en Chile; una tramitadora: «Todo es legal hasta la frontera»; Darío Blanco (Usuarios ZOFRI): los tribunales chilenos devuelven lo incautado",
+        "url": "https://eju.tv/2023/04/bolivia-es-destino-del-51-de-ventas-al-extranjero-de-la-zona-franca-de-iquique/"
+      },
+      {
+        "texto": "Iquique Hoy / BioBioChile, 16-03-2026: ruta de los chutos, pasos no habilitados cerca del salar de Coipasa; promesa de Rodrigo Paz; Cámara Automotor Boliviana",
+        "url": "https://www.iquiquehoy.cl/2026/03/16/de-zofri-a-bolivia-asi-opera-la-ruta-del-contrabando-de-vehiculos-en-el-norte-de-chile/"
+      },
+      {
+        "texto": "Ley 133 (Bolivia), 08-06-2011: saneamiento de vehículos indocumentados",
+        "url": "https://www.lexivox.org/norms/BO-L-N133.html"
+      },
+      {
+        "texto": "eju.tv: la Aduana cerró el saneamiento con 71.995 vehículos nacionalizados",
+        "url": "https://eju.tv/?p=175812"
+      },
+      {
+        "texto": "El Post, 30-08-2026: nacionalizar autos chutos, la promesa y la posición de la Cámara Automotor Boliviana",
+        "url": "https://elpost.com.bo/2026/08/30/nacionalizar-autos-chutos-una-promesa-sin-numeros-firmes/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 6,
+      "centro": [
+        -68.4,
+        -19.0
+      ],
+      "zoomInicial": 5.6,
+      "zoomFinal": 6.2,
+      "paises": [
+        "Bolivia",
+        "Chile",
+        "Peru"
+      ],
+      "lineas": [
+        {
+          "id": "ruta",
+          "puntos": [
+            [
+              -70.14,
+              -20.21
+            ],
+            [
+              -69.9,
+              -20.0
+            ],
+            [
+              -69.4,
+              -19.75
+            ],
+            [
+              -69.0,
+              -19.5
+            ],
+            [
+              -68.64,
+              -19.27
+            ],
+            [
+              -68.0,
+              -18.9
+            ],
+            [
+              -67.1,
+              -17.97
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "Iquique",
+          "etiqueta": "IQUIQUE → BOLIVIA"
+        },
+        {
+          "id": "chutos",
+          "puntos": [
+            [
+              -68.75,
+              -19.45
+            ],
+            [
+              -68.55,
+              -19.4
+            ],
+            [
+              -68.35,
+              -19.35
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "pasos",
+          "etiqueta": "PASOS NO HABILITADOS"
+        }
+      ]
+    }
+  }
+}

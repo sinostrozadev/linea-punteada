@@ -1,0 +1,835 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-bolivia-puerto-arica",
+  "titulo": "Bolivia no tiene mar, pero tiene puerto: está en Arica, Chile 🇧🇴🇨🇱",
+  "descripcion": "Bolivia no tiene costa desde la guerra de 1879, pero unas tres de cada cuatro toneladas que mueve el puerto chileno de Arica son bolivianas. La razón es el Tratado de Paz y Amistad firmado en Santiago el 20 de octubre de 1904: Bolivia reconoció la soberanía chilena sobre el litoral y Chile se comprometió a pagar 300.000 libras, a construir a su costa el ferrocarril Arica–La Paz (inaugurado en 1913) y a dar a Bolivia el más amplio y libre tránsito comercial por su territorio y sus puertos, a perpetuidad, con agentes aduaneros bolivianos en ellos. Bolivia reclama que la concesión privada del puerto y los paros de aduana encarecen ese tránsito; Chile responde que libre tránsito no significa servicios gratuitos. ¿A Bolivia le basta el libre tránsito, o necesita mar propio?\n\nFuentes:\nhttps://cooperativa.cl/noticias/pais/relaciones-exteriores/bolivia/texto-completo-del-tratado-de-paz-y-amistad-de-1/2004-10-20/100031.html\nhttps://www.icj-cij.org/case/153\nhttps://aspb.gob.bo/wp-content/uploads/2025/07/Presentacion-RPDC-Final-2024-.pdf\nhttps://www.df.cl/regiones/arica-y-parinacota/puerto-de-arica-esta-cerrando-un-ano-record-operando-al-limite-de-su\nhttps://www.emol.com/noticias/internacional/2012/04/29/538068/bolivia-denuncia-que-chile-viola-tratado-sobre-libre-transito-portuario.html\nhttps://www.t13.cl/noticia/politica/chile-acusa-bolivia-realizar-gran-negocio-puertos-chilenos-costa-importadores\n\nFotos: «Puerto de Arica», Eduardo Woo (CC BY 2.0); «Puerto de Arica 2008», Cuidro (CC BY-SA 3.0); «Tacna y Arica» (1925), película de propaganda del gobierno de Chile, dominio público.\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#historia",
+    "#bolivia",
+    "#chile",
+    "#arica"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-bolivia-puerto-arica",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/JdUCY8-PSU8",
+    "cabecera": "ARICA — EL PUERTO DE BOLIVIA",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Bolivia no tiene mar, pero el puerto chileno de Arica trabaja sobre todo para Bolivia: unas tres de cada cuatro toneladas que mueve son bolivianas.",
+      "rotulo": "ARICA",
+      "planos": [
+        {
+          "centro": [
+            -67.5,
+            -18.8
+          ],
+          "zoom": 5.0,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.3,
+            -18.48
+          ],
+          "zoom": 8.2,
+          "entrada": "zoom",
+          "en": "chileno",
+          "deriva": 0.3
+        },
+        {
+          "centro": [
+            -70.31,
+            -18.47
+          ],
+          "zoom": 9.4,
+          "entrada": "corte",
+          "en": "toneladas",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -64.8,
+          "lat": -17.0,
+          "mirar": [
+            -70.3,
+            -18.48
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.2,
+          "aparecerEn": 0,
+          "desaparecerEn": "chileno"
+        },
+        {
+          "pais": "CL",
+          "lon": -72.8,
+          "lat": -22.5,
+          "mirar": [
+            -64.8,
+            -17.0
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "desaparecerEn": "chileno"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.31,
+          "lat": -18.48,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": "Arica"
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Puerto de Arica (8209208561).jpg",
+          "buscar": "Puerto de Arica",
+          "pie": "PUERTO DE ARICA · HOY",
+          "aparecerEn": "trabaja",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "Bolivia",
+        "Arica",
+        "tres de cada cuatro"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Bolivia perdió su costa en la guerra que empezó en 1879. En 1884 solo hubo una tregua. La paz definitiva se firmó en Santiago el 20 de octubre de 1904.",
+        "rotulo": {
+          "texto": "1904",
+          "dice": "1904"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.6,
+              -22.6
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -70.4,
+              -23.4
+            ],
+            "zoom": 7.0,
+            "entrada": "corte",
+            "en": "1884",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "en": "Santiago",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -70.2,
+                -21.4
+              ],
+              [
+                -68.6,
+                -21.4
+              ],
+              [
+                -68.0,
+                -22.5
+              ],
+              [
+                -67.2,
+                -23.5
+              ],
+              [
+                -67.6,
+                -25.0
+              ],
+              [
+                -68.5,
+                -25.4
+              ],
+              [
+                -70.6,
+                -25.4
+              ],
+              [
+                -70.45,
+                -23.6
+              ],
+              [
+                -70.3,
+                -22.5
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "rayas",
+            "etiqueta": "COSTA BOLIVIANA HASTA 1879",
+            "aparecerEn": "costa",
+            "quedarse": 1
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.4,
+            "lat": -23.65,
+            "texto": "ANTOFAGASTA",
+            "tipo": "pin",
+            "aparecerEn": "guerra"
+          },
+          {
+            "lon": -70.25,
+            "lat": -22.55,
+            "texto": "COBIJA",
+            "tipo": "pin",
+            "aparecerEn": "guerra"
+          },
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          }
+        ],
+        "clave": [
+          "costa",
+          "1879",
+          "1904"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En ese tratado, Bolivia reconoció como chilenos, para siempre, los territorios ocupados. A cambio, Chile le pagó trescientas mil libras esterlinas, en dos cuotas, y se comprometió a construirle un tren hasta La Paz.",
+        "rotulo": {
+          "texto": "PARA SIEMPRE",
+          "dice": "siempre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.0,
+              -24.0
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.0,
+              -24.0
+            ],
+            "zoom": 5.9,
+            "entrada": "corte",
+            "en": "cambio",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.6,
+              -19.8
+            ],
+            "zoom": 6.1,
+            "entrada": "zoom",
+            "en": "Paz",
+            "deriva": 0.3
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "£300.000",
+            "sub": "Y UN TREN HASTA LA PAZ",
+            "tipo": "cifra",
+            "icono": "💷",
+            "aparecerEn": "trescientas",
+            "duracionSeg": 3.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Plano provisorio frontera Chile-bolivia 1904.jpg",
+            "buscar": "Plano provisorio frontera Chile Bolivia 1904",
+            "pie": "PLANO DE FRONTERA · 1904",
+            "aparecerEn": "tratado",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "para siempre",
+          "trescientas mil",
+          "tren"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Según el texto del tratado, Chile le dio además el más amplio y libre tránsito comercial por su territorio y sus puertos, a perpetuidad. Y Bolivia puede tener sus propios agentes de aduana en ellos.",
+        "rotulo": {
+          "texto": "LIBRE TRÁNSITO",
+          "dice": "tránsito"
+        },
+        "fuenteEnVoz": true,
+        "planos": [
+          {
+            "centro": [
+              -70.3,
+              -18.48
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -70.32,
+              -18.47
+            ],
+            "zoom": 10.2,
+            "entrada": "corte",
+            "en": "perpetuidad",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.32,
+              -18.47
+            ],
+            "zoom": 10.8,
+            "entrada": "corte",
+            "en": "agentes",
+            "deriva": 0.3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.32,
+            "lat": -18.47,
+            "icono": "🛃",
+            "escala": 1.0,
+            "aparecerEn": "aduana"
+          }
+        ],
+        "fuente": {
+          "texto": "Tratado de Paz y Amistad, 1904, arts. VI y VII",
+          "dice": "Según"
+        },
+        "clave": [
+          "libre tránsito",
+          "perpetuidad",
+          "aduana"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El tren de Arica a La Paz se inauguró en 1913. Unos 440 kilómetros, subiendo desde el nivel del mar hasta más de cuatro mil metros. Lo pagó Chile, y en 1928 el tramo boliviano pasó a manos de Bolivia.",
+        "rotulo": {
+          "texto": "1913",
+          "dice": "1913"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.4,
+              -17.7
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.4,
+              -17.7
+            ],
+            "zoom": 7.4,
+            "entrada": "corte",
+            "en": "kilómetros",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.7,
+              -17.1
+            ],
+            "zoom": 6.9,
+            "entrada": "paneo",
+            "en": "1928",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.15,
+            "lat": -16.5,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": "Paz"
+          },
+          {
+            "lon": -69.45,
+            "lat": -17.6,
+            "texto": "CHARAÑA",
+            "tipo": "pin",
+            "aparecerEn": "kilómetros"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "+4.000 m",
+            "sub": "EL TREN SUBE AL ALTIPLANO",
+            "tipo": "cifra",
+            "icono": "🚂",
+            "aparecerEn": "metros",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ferrocarril-Arica-La-Paz.jpg",
+            "buscar": "Ferrocarril Arica La Paz",
+            "pie": "MAPA DEL FERROCARRIL",
+            "aparecerEn": "tren",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1913",
+          "440",
+          "1928"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: en 1904, Arica todavía no era chilena del todo. El tratado de Ancón, de 1883, prometía un plebiscito con Perú que nunca se hizo. Recién en 1929 quedó en Chile.",
+        "rotulo": {
+          "texto": "1929",
+          "dice": "1929"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.1,
+              -18.1
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -70.28,
+              -18.3
+            ],
+            "zoom": 8.6,
+            "entrada": "corte",
+            "en": "1929",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "pais": "Peru",
+            "color": "violeta",
+            "trama": "plena",
+            "aparecerEn": "Perú",
+            "quedarse": "siempre"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -71.3,
+            "lat": -16.8,
+            "mirar": [
+              -70.3,
+              -18.48
+            ],
+            "expresion": "enojo",
+            "escala": 0.9,
+            "aparecerEn": "plebiscito"
+          },
+          {
+            "pais": "CL",
+            "lon": -71.5,
+            "lat": -19.6,
+            "mirar": [
+              -71.3,
+              -16.8
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "plebiscito"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.25,
+            "lat": -18.01,
+            "texto": "TACNA",
+            "tipo": "pin",
+            "aparecerEn": "Perú"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Tacna y Arica (1925).webm",
+            "buscar": "Tacna y Arica 1925",
+            "pie": "PROPAGANDA CHILENA · 1925",
+            "aparecerEn": "giro",
+            "duracionSeg": 4.5,
+            "desdeSeg": 300
+          }
+        ],
+        "clave": [
+          "1904",
+          "plebiscito",
+          "1929"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Bolivia dice que el tránsito se encareció cuando Chile entregó el puerto a una empresa privada, y que los paros de aduana lo bloquean. Chile responde que libre tránsito no significa servicios gratis, que la carga boliviana tiene almacenaje gratuito y que cumple el tratado.",
+        "rotulo": {
+          "texto": "¿QUIÉN CUMPLE?",
+          "dice": "cumple"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.32,
+              -18.47
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.32,
+              -18.47
+            ],
+            "zoom": 10.4,
+            "entrada": "corte",
+            "en": "paros",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.27,
+              -18.5
+            ],
+            "zoom": 10.6,
+            "entrada": "paneo",
+            "en": "responde",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.27,
+              -18.5
+            ],
+            "zoom": 11.0,
+            "entrada": "corte",
+            "en": "almacenaje",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -70.0,
+            "lat": -18.2,
+            "mirar": [
+              -70.32,
+              -18.47
+            ],
+            "expresion": "enojo",
+            "escala": 0.8,
+            "aparecerEn": "Bolivia"
+          },
+          {
+            "pais": "CL",
+            "lon": -70.55,
+            "lat": -18.75,
+            "mirar": [
+              -70.0,
+              -18.2
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "Chile#2"
+          }
+        ],
+        "clave": [
+          "empresa privada",
+          "paros",
+          "gratis"
+        ],
+        "iconos": [
+          {
+            "lon": -70.31,
+            "lat": -18.47,
+            "icono": "🏢",
+            "escala": 0.9,
+            "aparecerEn": "privada"
+          },
+          {
+            "lon": -70.29,
+            "lat": -18.45,
+            "icono": "🛃",
+            "escala": 0.9,
+            "aparecerEn": "aduana"
+          },
+          {
+            "lon": -70.3,
+            "lat": -18.49,
+            "icono": "📦",
+            "escala": 0.9,
+            "aparecerEn": "almacenaje"
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy Bolivia tiene su propia agencia portuaria, con agentes en Arica y en Antofagasta: en 2024 registró en Arica más de un millón de toneladas. Su Constitución declara irrenunciable el acceso al Pacífico. Y cada 23 de marzo, el país celebra el Día del Mar.",
+        "rotulo": {
+          "texto": "DÍA DEL MAR",
+          "dice": "Mar"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.2,
+              -18.5
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.2,
+              -18.5
+            ],
+            "zoom": 8.6,
+            "entrada": "corte",
+            "en": "millón",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.5,
+              -17.5
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "en": "Constitución",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.4,
+              -16.9
+            ],
+            "zoom": 5.8,
+            "entrada": "paneo",
+            "en": "marzo",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "+1 MILLÓN",
+            "sub": "TONELADAS BOLIVIANAS · 2024",
+            "tipo": "cifra",
+            "icono": "📦",
+            "aparecerEn": "millón",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "agencia",
+          "millón",
+          "Día del Mar"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Puerto de Arica 2008 702.jpg",
+            "buscar": "Puerto de Arica 2008",
+            "pie": "PUERTO DE ARICA",
+            "aparecerEn": "agencia",
+            "duracionSeg": 4
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.15,
+            "lat": -16.5,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": "marzo"
+          }
+        ]
+      }
+    ],
+    "remate": "¿A Bolivia le basta el libre tránsito, o necesita mar propio?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.0,
+          -19.5
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -64.5,
+        "lat": -16.5,
+        "texto": "¿LIBRE TRÁNSITO?"
+      },
+      {
+        "lon": -73.5,
+        "lat": -21.5,
+        "texto": "¿O MAR PROPIO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Tratado de Paz y Amistad Chile–Bolivia, 20-10-1904: texto completo (arts. II, III, IV, VI y VII)",
+        "url": "https://cooperativa.cl/noticias/pais/relaciones-exteriores/bolivia/texto-completo-del-tratado-de-paz-y-amistad-de-1/2004-10-20/100031.html"
+      },
+      {
+        "texto": "Corte Internacional de Justicia, caso 153 (Bolivia c. Chile): antecedentes del tratado de 1904, ferrocarril inaugurado en 1913 y Tratado de Lima de 1929",
+        "url": "https://www.icj-cij.org/case/153"
+      },
+      {
+        "texto": "ASP-B (Bolivia), rendición de cuentas 2024: 1.200.807 t por Arica",
+        "url": "https://aspb.gob.bo/wp-content/uploads/2025/07/Presentacion-RPDC-Final-2024-.pdf"
+      },
+      {
+        "texto": "Diario Financiero, 10-12-2025: el 75 % de la carga del puerto de Arica es boliviana",
+        "url": "https://www.df.cl/regiones/arica-y-parinacota/puerto-de-arica-esta-cerrando-un-ano-record-operando-al-limite-de-su"
+      },
+      {
+        "texto": "Emol, 29-04-2012: Bolivia denuncia que Chile viola el tratado en materia de libre tránsito (privatización, tarifas)",
+        "url": "https://www.emol.com/noticias/internacional/2012/04/29/538068/bolivia-denuncia-que-chile-viola-tratado-sobre-libre-transito-portuario.html"
+      },
+      {
+        "texto": "T13: la Cancillería chilena, 'libre tránsito no significa gratuidad en los servicios portuarios'",
+        "url": "https://www.t13.cl/noticia/politica/chile-acusa-bolivia-realizar-gran-negocio-puertos-chilenos-costa-importadores"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 3,
+      "centro": [
+        -67.5,
+        -18.8
+      ],
+      "zoomInicial": 5.0,
+      "zoomFinal": 5.6,
+      "paises": [
+        "Bolivia",
+        "Chile",
+        "Peru"
+      ],
+      "lineas": [
+        {
+          "id": "ferrocarril",
+          "puntos": [
+            [
+              -70.31,
+              -18.48
+            ],
+            [
+              -69.95,
+              -18.3
+            ],
+            [
+              -69.65,
+              -17.95
+            ],
+            [
+              -69.45,
+              -17.6
+            ],
+            [
+              -68.95,
+              -17.05
+            ],
+            [
+              -68.45,
+              -16.75
+            ],
+            [
+              -68.15,
+              -16.5
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 3,
+          "dice": "tren",
+          "etiqueta": "ARICA–LA PAZ"
+        },
+        {
+          "id": "concordia",
+          "fronteraEntre": [
+            "Chile",
+            "Peru"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 4,
+          "dice": "1929",
+          "etiqueta": "LÍNEA DE 1929"
+        }
+      ]
+    }
+  }
+}

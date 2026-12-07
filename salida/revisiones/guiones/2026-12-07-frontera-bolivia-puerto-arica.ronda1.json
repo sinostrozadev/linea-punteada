@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-07-frontera-bolivia-puerto-arica",
+  "canal": "linea-punteada",
+  "titulo": "Bolivia no tiene mar, pero tiene puerto: está en Arica, Chile 🇧🇴🇨🇱",
+  "ranura": "2026-12-09T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "hechos": false,
+    "andamiaje_prohibido_en_C": true,
+    "licencias": false,
+    "neutralidad": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 300 palabras, ~132,1 s, titulo 66 chars, schema+formula+camara OK",
+    "camara": "16 planos en 131,6 s, 8,22 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 3,
+    "giro": 4,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.57,
+  "motivos": [
+    "Hechos: sin errores. Comprobado en DF 10-12-2025 ('Del total movilizado, el 75% corresponde a carga boliviana'); el resto coincide con la tabla (tratado 1904 arts. II, III, IV, VI, VII; CIJ: tren 1913, Lima 1929; ASP-B 1.200.807 t; Día del Mar 23-3). El 75 % es cifra de prensa y la voz la dice como 'unas tres de cada cuatro': aceptable. Posturas de Bolivia y Chile atribuidas, sin opinion.",
+    "BLOQUEANTE de formula (brief C: sin andamiaje): la escena del giro abre con 'Y aquí está el giro:' y la escena 1 esta etiquetada 'mito' sin ser un mito. Es justo la frase de plantilla que el brief prohibe; baja variedad.",
+    "Licencias OK (CC BY 2.0, PD, PD, PD, CC BY-SA 3.0; los dos CC requieren credito en descripcion). Pero 'Tacna y Arica (1925)' es, segun Commons, una pelicula de propaganda encargada por el gobierno chileno: el pie 'FILME DE 1925' la presenta como documento neutro en un tema Chile/Peru. Ademas 'Ferrocarril-Arica-La-Paz.jpg' es un mapa, no una foto.",
+    "Ritmo: 8,2 s/plano y solo 2 cortes en 132 s; varias escenas tienen un unico zoom sostenido, y la escena 'hoy' (final) no tiene ningun medio ni cambio de imagen: supera el limite de 8 s sin cambio visual del brief. En la escena 1 el plano 'en Santiago' esta centrado en lat -26,5 (Atacama), no en Santiago: la imagen contradice la voz.",
+    "Tarjeta '+4.000 M' es ambigua (metros vs millones). Parecido viral: la paradoja del gancho es fuerte y comparable a Ushuaia, pero el cuerpo es una clase de historia en cronologia (1879 > 1904 > 1913 > 1929) y el dilema Chile-vecino aparece recien al minuto 1:45."
+  ],
+  "cambios": [
+    "Giro (escenas[4].texto): quitar 'Y aquí está el giro:'. Ej.: 'Pero en 1904 Arica todavía no era chilena del todo. El tratado de Ancón, de 1883, prometía un plebiscito con Perú que nunca se hizo. Recién en 1929 quedó en Chile.' Cambiar escenas[0].tipo 'mito' a 'acto' (o reformular como mito real).",
+    "Medio de escenas[4]: el filme de 1925 es propaganda chilena. Cambiar el pie a 'PROPAGANDA CHILENA · 1925' (cabe en 28 car.) o reemplazarlo por otro clip/foto neutral de Tacna-Arica; verificar desdeSeg 300 con scripts/videos.mts.",
+    "Escena 'hoy' (escenas[6]): agregar un medio >=4 s (ej. foto de puerto/aduana de Arica o ASP-B si la licencia lo permite) o dividir con un 2.º corte; hoy ~25 s de voz sin cambio de imagen. Revisar tambien que escenas[1], [2] y [5] no pasen de 8 s sin cambio visual: sumar planos con 'entrada: corte' (objetivo: >=6 cortes, ~5-6 s/plano).",
+    "escenas[0].planos[1]: 'en: Santiago' esta centrado en [-70.2,-26.5]. Centrar en [-70.65,-33.45] (zoom ~5) con pin 'SANTIAGO', o quitar la mencion espacial y mantener el plano en la costa.",
+    "Tarjeta escenas[3].tarjetas[0].texto '+4.000 M' -> '+4.000 m' o '4.257 M. SNM' sin ambiguedad; sub 'EL TREN SUBE AL ALTIPLANO' esta bien.",
+    "Ferrocarril: el archivo es un mapa; poner tipo 'foto' esta bien, pero el pie 'MAPA DEL FERROCARRIL' es mas honesto que 'FERROCARRIL ARICA–LA PAZ'.",
+    "Opcional para subir parecido_viral: mover el dilema (libre transito vs mar propio) al primer tercio con una frase puente tras el tratado, para que la rivalidad se sienta antes del minuto 1:45; la descripcion debe acreditar a los autores de las dos fotos CC."
+  ],
+  "hechos_dudosos": [
+    "75 % de carga boliviana: prensa (DF 75 %, Mundo Maritimo 76 %, Los Tiempos 81 %); dicho como 'unas tres de cada cuatro', OK.",
+    "Plazos de almacenaje gratuito discrepan entre fuentes: la voz no da dias, correcto."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-07",
+  "fuentes_revisor": [
+    "https://www.df.cl/regiones/arica-y-parinacota/puerto-de-arica-esta-cerrando-un-ano-record-operando-al-limite-de-su",
+    "https://commons.wikimedia.org/wiki/File:Tacna_y_Arica_(1925).webm",
+    "https://commons.wikimedia.org/wiki/File:Ferrocarril-Arica-La-Paz.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plano_provisorio_frontera_Chile-bolivia_1904.jpg"
+  ]
+}

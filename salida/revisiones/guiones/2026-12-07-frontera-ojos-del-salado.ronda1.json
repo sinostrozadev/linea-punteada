@@ -1,0 +1,70 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-07-frontera-ojos-del-salado",
+  "titulo": "El volcán más alto del mundo es de Chile y de Argentina 🇨🇱🇦🇷",
+  "ranura": "vie 2026-12-11 12:00 (tipo D, directa)",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": [
+    "No existe tabla de hechos para este guion en contenido/verificaciones/ (ni .md ni .json con 'ojos'/'salado'; solo hay menciones sueltas en VERIFICACION-largo-bolivia-mar.md y forma-de-chile.md). El BRIEF la exige: sin tabla no hay trazabilidad de las ~12 cifras.",
+    "Duración: validar-guion estima ~106 s (sin cierre) para una fórmula D de 70–90 s. 219 palabras caben en el rango de palabras, pero el tiempo estimado excede el tope por ~15–20 s. Hay que recortar.",
+    "'El volcán más alto del mundo' se afirma como hecho en título, gancho y remate, pero el propio guion cuenta que el IGN argentino (vía argentina.gob.ar/node/150612) corona al Pissis (6.882 m) y pone al Ojos segundo. Tema con disputa = ambas versiones; el título/gancho toma partido."
+  ],
+  "maquina": {
+    "validar-guion": "OK: schema + fórmula + cámara; 219 palabras; ~106,2 s estimados; título 60 caracteres",
+    "camara": "12 planos en 106,6 s (8,88 s/plano), 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "ritmo_camara": 3,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 3
+  },
+  "promedio": 3.29,
+  "motivos": {
+    "gancho": "Lugar nombrado y número en la primera frase ('casi 6.900'), paradoja clara ('cada país le da otra altura'). Pierde un punto: la paradoja real es de 14 m, poco visceral, y el 'más alto del mundo' es discutido.",
+    "claridad": "Ocho cifras de altura en ~80 s (6.893, 6.879, 7.084, 6.885, 6.882, 6.891, 6.793, 6.721). Hay tres controversias encadenadas (Chile vs Argentina, 1956, Pissis 1994/2007) y el espectador no sabe cuál es la pregunta hasta el final. El 6.885 de 1956 y el 6.882 del Pissis suenan casi iguales.",
+    "ritmo_camara": "Cámara limpia (0 errores, 8,9 s/plano), medios de 4 s, pies cortos. Pero ~106 s contra 70–90 s de la fórmula D; la escena 'Porsche' (hoy) añade ~9 s sin servir a la disputa.",
+    "giro": "El giro útil (2007: el Ojos gana por ~100 m) llega en la escena 5, pero la escena 6 (fumarolas) y la 7 (Porsche) son datos curiosos sueltos; el cierre no vuelve a la tensión de la altura ni a la frontera. Sin inversión final tipo Ushuaia (simetría).",
+    "variedad": "Sin andamiaje ('dicen que', 'la verdad es más rara'). Conectores propios ('Y no está dormido del todo'). Bien.",
+    "cierre": "'¿Más chileno o más argentino?' no divide de verdad: la disputa del guion es de ALTURA/ranking (Ojos vs Pissis), no de pertenencia; la cumbre ya está partida por la frontera, así que la pregunta no se desprende de lo contado y no invita a tomar bando. Ushuaia preguntaba algo práctico y concreto.",
+    "parecido_viral": "Frente a Ushuaia (paradoja práctica que se entiende en una frase y rivalidad cruzada) esto es una lista de mediciones. Tiene rivalidad Chile/Argentina y medios reales, pero es más 'dato curioso' que 'dilema'. Estimo un rendimiento cercano al promedio del canal (1.000–1.600) más que al de Ushuaia."
+  },
+  "hechos": [
+    {"afirmacion": "Ojos del Salado: frontera Chile–Argentina cruza la cumbre; oeste Atacama, este Catamarca", "veredicto": "correcto", "fuente": "https://en.wikipedia.org/wiki/Ojos_del_Salado (frontera E-O sobre la cumbre; Catamarca / Atacama)"},
+    {"afirmacion": "Resolución oficial chilena: 6.893 m", "veredicto": "cifra correcta (IGM Chile 6.893 en Andeshandbook; Wikipedia 6.893 como valor principal). No pude abrir la norma BCN 252086 (Ley Chile devolvió 'Este proceso demora demasiado'): la atribución a 'una resolución' no quedó verificada por mí; sí el 6.893 de IGM.", "fuente": "https://www.andeshandbook.org/montanismo/cerro/8/Ojos_del_Salado ; https://en.wikipedia.org/wiki/Ojos_del_Salado"},
+    {"afirmacion": "IGN Argentina publica 6.879 m", "veredicto": "correcto según Andeshandbook (IGN Argentina 6.879); Wikipedia/GVP también da 6.879. Fuente secundaria: falta el enlace directo al IGN.", "fuente": "https://www.andeshandbook.org/montanismo/cerro/8/Ojos_del_Salado"},
+    {"afirmacion": "1956: cordada chilena midió 7.084 m con barómetro, 'más que el Aconcagua'", "veredicto": "correcto (Gajardo, 7.084; Wikipedia añade que la prensa lo dio por válido y que el barómetro no es fiable)", "fuente": "https://www.andeshandbook.org/montanismo/cerro/8/Ojos_del_Salado ; https://en.wikipedia.org/wiki/Ojos_del_Salado"},
+    {"afirmacion": "'Meses después' una expedición estadounidense lo bajó a unos 6.885", "veredicto": "cifra correcta (AAC 1956, 6.885,5 ±3). 'Meses después' NO está respaldado: Andeshandbook dice 'later that year'/'ese mismo año' y no precisa el intervalo. Cambiar a 'ese mismo año'.", "fuente": "https://www.andeshandbook.org/montanismo/cerro/8/Ojos_del_Salado ; https://en.wikipedia.org/wiki/Ojos_del_Salado"},
+    {"afirmacion": "1994: expedición argentina midió con GPS el Pissis: 6.882, más alto que el Ojos", "veredicto": "correcto (Wikipedia Monte Pissis: 1994 Argentine expedition, GPS, 6.882 m). Ojo: la fuente oficial argentina que hoy da 6.882 es el IGN (argentina.gob.ar/node/150612), no solo 'una expedición'.", "fuente": "https://en.wikipedia.org/wiki/Monte_Pissis ; https://www.argentina.gob.ar/node/150612"},
+    {"afirmacion": "'Una página de la agencia espacial argentina todavía corona al Pissis'", "veredicto": "correcto en sustancia: la página (CONAE, imagen Landsat-8) en argentina.gob.ar dice 'según datos oficiales del IGN ... el volcán más alto del mundo con 6.882 msnm' y pone al Ojos segundo. Es mejor decir que lo dice el IGN, que es institucional, en vez de 'una página'.", "fuente": "https://www.argentina.gob.ar/node/150612"},
+    {"afirmacion": "2007: expedición conjunta midió Ojos ~6.891 y Pissis ~6.793; casi 100 m a favor del Ojos", "veredicto": "correcto pero PROVISIONAL: Wikipedia dice 'provisionally found'; la expedición era chileno-argentino-europea con privados (Reuter, 'A la Búsqueda del Techo de América'), el IGM Chile validó; la cifra del Pissis varía según la fuente (6.762–6.793; es.wikipedia 6.792). Decir 'unos' y 'provisionalmente' o 'una expedición de montañistas y científicos'. 'Conjunta' es aceptable pero no es medición oficial de ningún Estado.", "fuente": "https://en.wikipedia.org/wiki/Monte_Pissis ; http://andesinternacional.blogspot.com/2007/05/phillipe-reuter-el-ojos-del-salado-es.html ; https://www.desnivel.com/alpinismo/ojos-del-salado-el-volcan-mas-alto-del-mundo/ (no verificado el contenido: archive.org no abrió)"},
+    {"afirmacion": "Fumarolas con gases de azufre en el cráter", "veredicto": "correcto (fumarolas sulfurosas desde 1937, también en el cráter de la cumbre)", "fuente": "https://en.wikipedia.org/wiki/Ojos_del_Salado ; https://www.andeshandbook.org/montanismo/cerro/8/Ojos_del_Salado"},
+    {"afirmacion": "Última erupción conocida hace más de mil años", "veredicto": "correcto: ~750 d.C. ±250 años (GVP 2021), o sea ~1.270 años (rango 1.000–1.500). Ojo: Wikipedia nota columnas de vapor y ceniza en nov-1993 que podrían ser otro evento; 'conocida' lo salva.", "fuente": "https://en.wikipedia.org/wiki/Ojos_del_Salado"},
+    {"afirmacion": "Dic-2023: Porsche 911 modificado subió hasta 6.721 m, récord de altura en auto", "veredicto": "correcto (Guinness: 6.721 m, 2-12-2023; Porsche Newsroom igual). Algunas webs dan 6.734; usar 6.721 que es lo oficial. 'Por sus faldas' es impreciso: subió por la cresta oeste hasta cerca de la cumbre; cambiar a 'por su ladera'. Es decir, ni 'dic de 2023' es falso (2 dic).", "fuente": "http://www.guinnessworldrecords.com/world-records/driving-to-the-highest-altitude-by-car ; https://newsroom.porsche.com/en/2023/products/porsche-911-sets-new-altitude-world-record-chile-ojos-del-salado-34626.html"},
+    {"afirmacion": "'El volcán más alto del mundo' (título, gancho, remate)", "veredicto": "disputado en el propio guion: el consenso internacional lo da como volcán ACTIVO más alto, pero el IGN argentino corona al Pissis (que además es 100 % argentino). Afirmarlo sin calificar contradice la escena 4.", "fuente": "https://www.argentina.gob.ar/node/150612 ; https://en.wikipedia.org/wiki/Monte_Pissis"}
+  ],
+  "medios": {
+    "licencias": "OK: Ojos 2004a CC BY-SA 4.0; Monte Pissis (bobvillarreal) CC BY-SA 4.0; sulfur 2010 CC BY-SA 2.0; looming big 2010 CC BY-SA 2.0. Todas permitidas. Verificadas en la API de Commons.",
+    "notas": "Pie 'OJOS DEL SALADO · 2004' correcto con la fecha de la foto. 'AZUFRE EN LA CUMBRE' coincide con la descripción. 'LAS FALDAS DEL VOLCÁN' es una foto de 2010, sin año en el pie: bien (no la hace pasar por la del Porsche). Cada medio con duracionSeg 4. Atribución CC BY-SA a incluir donde corresponda."
+  },
+  "cambios": [
+    {"antes": "Título: El volcán más alto del mundo es de Chile y de Argentina 🇨🇱🇦🇷", "despues": "p. ej. 'El volcán activo más alto del mundo está partido entre Chile y Argentina 🇨🇱🇦🇷' (≤ 70 chars con banderas a 4 c/u) y 'volcán activo más alto' en gancho y remate, o dejar explícita la disputa Pissis en el gancho.", "motivo": "BLOQUEANTE: hecho disputado dicho como cierto; el guion mismo lo desmiente en la escena 4."},
+    {"antes": "Entrega sin tabla de hechos", "despues": "Crear contenido/verificaciones/ojos-del-salado.md con afirmación · fuente 1 · fuente 2 · confianza para las cifras de arriba (el IGN con enlace directo; BCN 252086 con el texto citado).", "motivo": "BLOQUEANTE: exigido por el BRIEF."},
+    {"antes": "Escena 'hoy': Porsche 911 (≈ 28 palabras con rótulo y tarjeta)", "despues": "Eliminar la escena 6 (hoy/Porsche) o la de fumarolas; dejar solo una de las dos y cerrar con una vuelta a la disputa (p. ej. 'Y aun así, en Argentina siguen publicando que el más alto es el Pissis'). Meta: ≤ 195 palabras y ~85–90 s estimados.", "motivo": "BLOQUEANTE de duración (106 s en fórmula D de 70–90 s) y mejora el giro: las dos últimas escenas son datos sueltos sin conexión con la rivalidad."},
+    {"antes": "Meses después, una expedición estadounidense lo bajó a unos 6.885.", "despues": "Ese mismo año, una expedición estadounidense lo bajó a unos 6.885.", "motivo": "Exactitud: 'meses después' no está en ninguna fuente."},
+    {"antes": "una expedición conjunta midió los dos: el Ojos, unos 6.891; el Pissis, unos 6.793.", "despues": "En 2007, una expedición chileno-argentina-europea midió los dos, y provisionalmente dio unos 6.891 al Ojos y unos 6.793 al Pissis.", "motivo": "Exactitud: medición provisional y privada; la cifra del Pissis varía entre fuentes (6.762–6.793). Ajustar también la tarjeta '≈ 100 M · MEDICIÓN DE 2007' a 'PROVISIONAL'."},
+    {"antes": "Una página de la agencia espacial argentina todavía corona al Pissis.", "despues": "El Instituto Geográfico Nacional de Argentina todavía lo publica como el más alto: Pissis, 6.882.", "motivo": "Más exacto y más fuerte (es dato institucional, no una página perdida); además es la cifra que sostiene la simetría Chile/Argentina."},
+    {"antes": "Remate: ¿El volcán más alto del mundo es más chileno o más argentino?", "despues": "Remate que se desprenda de lo contado, p. ej. '¿Quién debería tener la última palabra sobre la altura: Chile, Argentina o una medición neutral?' o '¿El Ojos debe llamarse el más alto aunque Argentina cuente al Pissis?'", "motivo": "La pregunta actual no divide: nada en el guion discute de quién es el Ojos (la frontera lo parte por la mitad). Debe poner a las dos audiencias a elegir bando."},
+    {"antes": "Cifras: 6.893, 6.879, 7.084, 6.885, 6.882, 6.891, 6.793, 6.721", "despues": "Reducir a las que sostienen la historia: 6.893 vs 6.879 (disputa), 7.084 (anécdota 1956), 6.882 (Pissis), ~100 m (2007). Quitar 6.885 de voz (dejarlo en rótulo si hace falta) y el 6.793/6.891 de la voz (dejarlos en la tarjeta).", "motivo": "Claridad: ocho cifras casi iguales en 80 s se confunden."},
+    {"antes": "Porsche: 'subió por sus faldas hasta 6.721 metros'", "despues": "Si se conserva: 'subió por su ladera hasta 6.721 metros' (y en fuentes dejar solo Guinness; Porsche como segunda).", "motivo": "Exactitud menor: llegó cerca de la cumbre por la cresta oeste, no 'por las faldas'. No es bloqueante."}
+  ],
+  "riesgos": [
+    "Trato parejo Chile/Argentina: hoy bien repartido (cifra chilena 6.893 vs argentina 6.879; Pissis argentino). No hay burla. Mantenerlo al recortar.",
+    "BCN 252086 y Desnivel (archive.org) no se pudieron abrir desde esta revisión: la atribución 'resolución oficial chilena' y el texto de Desnivel (100 m) dependen de la tabla de hechos del autor; el 100 m sí quedó respaldado por Wikipedia y por el blog de la expedición.",
+    "Medios: licencias OK; falta confirmar visualmente que la foto del Pissis (2012) y la del Ojos (2004) estén en el encuadre correcto tras el render."
+  ]
+}

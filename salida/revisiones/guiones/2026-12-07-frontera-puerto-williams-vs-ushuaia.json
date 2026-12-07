@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-07-frontera-puerto-williams-vs-ushuaia",
+  "canal": "linea-punteada",
+  "titulo": "Puerto Williams o Ushuaia: ¿cuál es la ciudad más austral? 🇨🇱🇦🇷",
+  "ranura": "2026-12-07T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": false,
+    "B2": false,
+    "B3": false,
+    "B6": false,
+    "B7": false,
+    "B-legal": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 217 palabras, ~94,7 s, schema + fórmula + cámara OK",
+    "camara": "14 planos en 95,1 s, 6,79 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 1 aplicada: escena 5 ahora dice 'otros sostienen que es más un asentamiento administrativo, con mayoría de personal de la Armada' (fiel a Emol/El Dínamo, sin forma de réplica institucional); escena 6 ahora dice 'según el censo argentino, una localidad de menos de dos mil habitantes cuenta como rural' (regla, no veredicto); pie de escena 2 sin 'HOY'; foto de escena 5 cambiada a 'Otoño en la ciudad de Ushuaia' (neutral, CC BY-SA, sin cartel político); tabla de hechos existe en contenido/verificaciones/puerto-williams-vs-ushuaia.md (le actualicé 2 líneas para que coincida con el guion).",
+    "Sin problemas nuevos: 0 errores y 0 avisos de cámara, validador OK, 217 palabras.",
+    "No bloqueantes: (1) las dos fotos de Puerto Williams (escenas 2 y 4) siguen siendo casi la misma toma, pero están separadas por una escena y con pies distintos; (2) la descripción aún dice 'la respuesta argentina' (descripcion y fuente de Emol/El Dínamo): suavizar a 'el debate argentino' si hay tiempo; (3) no se recortó el gancho (94 s vs 70-90 s de la fórmula D): tolerable."
+  ],
+  "cambios": []
+}

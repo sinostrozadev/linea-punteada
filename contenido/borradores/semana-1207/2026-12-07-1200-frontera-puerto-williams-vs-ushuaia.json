@@ -1,0 +1,573 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-puerto-williams-vs-ushuaia",
+  "titulo": "Puerto Williams o Ushuaia: ¿cuál es la ciudad más austral? 🇨🇱🇦🇷",
+  "descripcion": "Puerto Williams (Chile) está más al sur que Ushuaia (Argentina), pero tiene menos de dos mil habitantes contra unos 80 mil. ¿Cuál es la ciudad más austral del mundo?\nUshuaia nació en 1884 como subprefectura argentina; Puerto Williams, en 1953, como base naval chilena llamada Puerto Luisa. En marzo de 2019 el INE de Chile cambió su criterio: es ciudad la entidad urbana de más de 5.000 habitantes o la que es capital regional o provincial, y Puerto Williams es capital de la Provincia Antártica Chilena. En Argentina, en cambio, el censo llama rural a toda localidad de menos de 2.000 habitantes. ¿Tú qué dices?\n\nFuentes:\n- CNN Chile / BioBioChile (2019): nuevo criterio del INE y Puerto Williams ciudad\n- El Dínamo y Emol (2025): mensaje del presidente Boric y la respuesta argentina\n- INDEC: población urbana = localidades de 2.000 o más habitantes\n- Gobierno de Argentina: fundación de Ushuaia (1884)\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#ushuaia"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-puerto-williams-vs-ushuaia",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/watch?v=4vNyBy_Bfm0",
+    "cabecera": "CANAL BEAGLE — LA MÁS AUSTRAL",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Puerto Williams, en Chile, está más al sur que Ushuaia, pero tiene menos de dos mil habitantes. Ushuaia tiene unos 80 mil. Y las dos dicen ser la ciudad más austral del mundo.",
+      "rotulo": "¿LA MÁS AUSTRAL?",
+      "planos": [
+        {
+          "centro": [
+            -68.0,
+            -54.6
+          ],
+          "zoom": 7.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.0,
+            -54.85
+          ],
+          "zoom": 8.4,
+          "entrada": "zoom",
+          "en": "Ushuaia",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -68.6,
+          "lat": -54.15,
+          "mirar": [
+            -67.62,
+            -54.93
+          ],
+          "expresion": "enojo",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -67.4,
+          "lat": -55.35,
+          "mirar": [
+            -68.3,
+            -54.8
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -67.62,
+          "lat": -54.93,
+          "texto": "PUERTO WILLIAMS",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -68.3,
+          "lat": -54.8,
+          "texto": "USHUAIA",
+          "tipo": "pin",
+          "aparecerEn": "Ushuaia",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:2019-11-18 Ushuaia Panorama.jpg",
+          "buscar": "Ushuaia panorama",
+          "pie": "USHUAIA · HOY",
+          "aparecerEn": "80",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "Puerto Williams",
+        "dos mil",
+        "80 mil"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Se miran a través del canal Beagle. Ushuaia, en la orilla argentina de Tierra del Fuego. Puerto Williams, enfrente, en la isla Navarino, un poco más cerca de la Antártida.",
+        "rotulo": {
+          "texto": "CANAL BEAGLE",
+          "dice": "Beagle"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.0,
+              -54.88
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.7,
+              -55.05
+            ],
+            "zoom": 8.6,
+            "entrada": "paneo",
+            "en": "Navarino",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.0,
+            "lat": -54.87,
+            "texto": "CANAL BEAGLE",
+            "tipo": "mar",
+            "aparecerEn": "Beagle"
+          },
+          {
+            "lon": -68.3,
+            "lat": -54.45,
+            "texto": "TIERRA DEL FUEGO",
+            "tipo": "region",
+            "aparecerEn": "Tierra"
+          },
+          {
+            "lon": -67.7,
+            "lat": -55.12,
+            "texto": "ISLA NAVARINO",
+            "tipo": "region",
+            "aparecerEn": "Navarino"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Población de pinguinos en Faro del Fin del mundo en Ushuaia.webm",
+            "buscar": "pinguinos faro Ushuaia",
+            "pie": "CANAL BEAGLE · USHUAIA",
+            "aparecerEn": "canal",
+            "duracionSeg": 4,
+            "desdeSeg": 1
+          }
+        ],
+        "clave": [
+          "canal Beagle",
+          "Ushuaia",
+          "Puerto Williams",
+          "Navarino"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Ushuaia nació en 1884 como subprefectura argentina y hoy se vende como la ciudad del Fin del Mundo. Puerto Williams nació en 1953 como base naval chilena, con otro nombre: Puerto Luisa.",
+        "rotulo": {
+          "texto": "1884 VS. 1953",
+          "dice": "1884"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.3,
+              -54.82
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.62,
+              -54.93
+            ],
+            "zoom": 9.4,
+            "entrada": "paneo",
+            "en": "Williams",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1884",
+            "sub": "USHUAIA · SUBPREFECTURA ARGENTINA",
+            "tipo": "cifra",
+            "icono": "🇦🇷",
+            "aparecerEn": "1884",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:.00 0499 City of Puerto Williams in Tierra del Fuego (Chile).jpg",
+            "buscar": "Puerto Williams",
+            "pie": "PUERTO WILLIAMS",
+            "aparecerEn": "Williams",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1884",
+          "Fin del Mundo",
+          "1953",
+          "Puerto Luisa"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Durante décadas, para la estadística chilena fue un pueblo. En marzo de 2019 el INE cambió la regla: ciudad es lo que pasa de cinco mil habitantes, o lo que es capital regional o provincial.",
+        "rotulo": {
+          "texto": "LA REGLA",
+          "dice": "regla"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.62,
+              -54.93
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.62,
+              -54.93
+            ],
+            "zoom": 10.4,
+            "entrada": "corte",
+            "en": "cinco",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "5.000 HAB.",
+            "sub": "O CAPITAL REGIONAL O PROVINCIAL",
+            "tipo": "cifra",
+            "icono": "🏙️",
+            "aparecerEn": "cinco",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "INE Chile · criterio de ciudad, marzo 2019",
+          "dice": "INE"
+        },
+        "clave": [
+          "pueblo",
+          "2019",
+          "cinco mil",
+          "capital"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Puerto Williams es la capital de la Provincia Antártica Chilena. Ascendió. Hasta la prensa argentina tituló que desplazaba a Ushuaia como la más austral.",
+        "rotulo": {
+          "texto": "ASCENDIÓ",
+          "dice": "Ascendió"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.62,
+              -54.93
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.0,
+              -54.85
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "prensa",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -67.4,
+            "lat": -55.3,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": 0
+          },
+          {
+            "pais": "AR",
+            "lon": -68.6,
+            "lat": -54.4,
+            "mirar": [
+              -67.62,
+              -54.93
+            ],
+            "expresion": "triste",
+            "escala": 0.9,
+            "aparecerEn": "prensa"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:-00 2289 Puerto Williams - Chile.jpg",
+            "buscar": "Puerto Williams Chile",
+            "pie": "ISLA NAVARINO · CHILE",
+            "aparecerEn": "Ascendió",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "La Nación y Clarín, 2019 (vía BioBioChile)",
+          "dice": "prensa"
+        },
+        "clave": [
+          "capital",
+          "Ascendió",
+          "prensa argentina"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 2025, el presidente Boric lo escribió en X: «La ciudad más austral del planeta es Puerto Williams». En Argentina, otros sostienen que es más un asentamiento administrativo, con mayoría de personal de la Armada.",
+        "rotulo": {
+          "texto": "2025",
+          "dice": "2025"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.0,
+              -54.85
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.3,
+              -54.8
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "en": "Argentina",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -67.62,
+            "lat": -54.98,
+            "icono": "📱",
+            "escala": 1.0,
+            "aparecerEn": "escribió"
+          },
+          {
+            "lon": -67.5,
+            "lat": -54.9,
+            "icono": "⚓",
+            "escala": 0.9,
+            "aparecerEn": "Armada"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Otoño en la ciudad de Ushuaia.jpg",
+            "buscar": "Ushuaia imagen de la ciudad",
+            "pie": "USHUAIA",
+            "aparecerEn": "Argentina",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Emol, 08-07-2025",
+          "dice": "Boric"
+        },
+        "clave": [
+          "2025",
+          "Boric",
+          "Armada"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Y según el censo argentino, una localidad de menos de dos mil habitantes cuenta como rural.",
+        "rotulo": {
+          "texto": "RURAL",
+          "dice": "rural"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.62,
+              -54.93
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "< 2.000",
+            "sub": "RURAL EN EL CENSO ARGENTINO",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "USHUAIA",
+                "valor": 80000
+              },
+              {
+                "etiqueta": "P. WILLIAMS",
+                "valor": 1900
+              }
+            ],
+            "aparecerEn": "censo",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "censo argentino",
+          "dos mil",
+          "rural"
+        ]
+      }
+    ],
+    "remate": "¿Cuál es la ciudad más austral del mundo: Ushuaia o Puerto Williams?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.0,
+          -54.85
+        ],
+        "zoom": 8.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -68.3,
+        "lat": -54.55,
+        "texto": "¿USHUAIA?"
+      },
+      {
+        "lon": -67.62,
+        "lat": -55.2,
+        "texto": "¿O PUERTO WILLIAMS?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "CNN Chile, 2019: el INE define ciudad como más de 5.000 habitantes, salvo capitales regionales o provinciales; Puerto Williams cambia de categoría",
+        "url": "https://www.cnnchile.com/pais/por-que-puerto-williams-pasara-a-ser-la-ciudad-mas-austral-de-chile/"
+      },
+      {
+        "texto": "BioBioChile, 30-05-2019: criterio del INE desde marzo de 2019 y titulares de La Nación y Clarín",
+        "url": "https://www.biobiochile.cl/noticias/nacional/region-de-magallanes/2019/05/30/argentinos-admiten-derrota-reconocen-a-puerto-williams-como-la-ciudad-mas-austral-del-mundo.shtml"
+      },
+      {
+        "texto": "Emol, 08-07-2025: mensaje del presidente Boric sobre Puerto Williams",
+        "url": "https://www.emol.com/noticias/Nacional/2025/07/08/1171619/boric-polemica-ushuaia-puerto-williams.html"
+      },
+      {
+        "texto": "El Dínamo, 09-07-2025: el debate, la postura argentina y las poblaciones",
+        "url": "https://www.eldinamo.cl/pais/2025/07/09/puerto-williams-o-ushuaia-boric-reaviva-debate-con-argentina-y-esta-es-la-explicacion-sobre-la-ciudad-mas-austral-del-mundo/"
+      },
+      {
+        "texto": "Naciones Unidas, metadatos del censo argentino 2010: urbano = localidades de 2.000 o más habitantes",
+        "url": "https://mdgs.un.org/unsd/demographic-social/products/dyb/documents/metadata/AmericaSouth/Census/Argentina-2010-2010round-PC-Metadata.pdf"
+      },
+      {
+        "texto": "Gobierno de Argentina: la subprefectura de Lasserre (1884), evento fundacional de Ushuaia",
+        "url": "https://www.argentina.gob.ar/armada/coronel-de-marina-augusto-lasserre"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -68.0,
+        -54.6
+      ],
+      "zoomInicial": 7.4,
+      "zoomFinal": 8.4,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "beagle",
+          "puntos": [
+            [
+              -69.2,
+              -54.88
+            ],
+            [
+              -68.6,
+              -54.86
+            ],
+            [
+              -68.0,
+              -54.88
+            ],
+            [
+              -67.4,
+              -54.92
+            ],
+            [
+              -66.8,
+              -54.97
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "Beagle",
+          "etiqueta": "CANAL BEAGLE"
+        }
+      ]
+    }
+  }
+}

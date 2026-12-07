@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-07-frontera-valdivia-1960",
+ "canal": "linea-punteada",
+ "titulo": "Valdivia 1960: el terremoto más fuerte jamás medido 🇨🇱🇦🇷",
+ "ranura": "2026-12-10 18:00 (C, clásica 110–140 s)",
+ "ronda": 1,
+ "aprobado": false,
+ "bloqueantes": {"B1": true, "B2": true, "B3": false, "B4": true, "B5": true, "B6": true, "B7": true},
+ "maquina": {
+  "validar": "315 palabras, ~127,2 s estimados, título 56 chars, schema + fórmula + cámara OK",
+  "camara": "22 planos en 126,7 s (5,76 s/plano), 4 cortes, 0 errores, 0 avisos",
+  "verificacion": "NO existe tabla de hechos en contenido/verificaciones/ (ningún archivo 'valdivia'; solo hay menciones sueltas en chile-argentina-larga.md). El brief exige tabla (afirmación · fuente 1 · fuente 2 · confianza). Por eso B3 falla por procedimiento, no por un error de hecho encontrado. Verifiqué yo con web: Wikipedia ES (15:11, Concepción 21-05, Puyehue a 2 días, 1.655–2.000 muertos en Chile, Hilo ~10 m y 61 muertos, ~15 h, Japón 139, Sáez, bulldozers hundidos, paleros, ~2 meses) y CONICET (Bariloche 1960: ola ~2 m, muelle desaparecido, 2 muertos, 'primer y único tsunami lacustre documentado'). Todo cuadra. Licencias Commons: PD, CC BY-SA, CC BY 3.0, CC BY 2.0, CC0, CC BY-SA (OK); EsculturaPaleroRiñihuazo.jpg no la pude consultar."
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 3,
+  "cierre": 3,
+  "parecido_viral": 3
+ },
+ "promedio": 3.57,
+ "motivos": [
+  "No aprobado: sin tabla de hechos (B3) y promedio 3,57 < 4. Ningún puntaje bajo 3.",
+  "Gancho 4: número (9,5) y lugar en la primera frase, pero la paradoja es 'récord mundial', no una contradicción Chile-vecino que se entienda en una frase como Ushuaia.",
+  "Parecido viral 3: la fórmula de la semana exige rivalidad/paradoja práctica Chile+vecino. Argentina entra solo por 1 escena (lagomoto de Bariloche) y desaparece; el remate (ingeniero vs paleros) es 100 % chileno y no genera el choque Chile/Argentina que movió a Ushuaia. Aun así el área azul de Argentina en el cuadro 0 promete algo que el guion no cumple.",
+  "Cierre 3: el dilema ingeniero/paleros es honesto y sin postura, pero divide poco: nadie defiende a uno contra otro, y no interpela a ningún vecino. Además la voz lo presenta como 'el ingeniero que lo planeó' vs 'los paleros que cavaron': enmarca falsa dicotomía.",
+  "Variedad 3: usa 'Y aquí está el giro:' (permitido en C) y la escena 1 'Aun así, ese temblor golpeó a las dos ciudades' es un conector forzado para meter Bariloche; 'En Chile faltaba lo peor' es muleta de tanda.",
+  "Imprecisión menor (no bloqueante): 'bajando los tapones uno por uno' no describe bien el plan de Sáez (canal de desagüe para bajar el lago de a poco). La clave 'dos meses' del giro no aparece en el texto de esa escena (sí en la de 'hoy'). 'ese temblor golpeó a las dos ciudades': a Bariloche la golpeó la ola del lago, no la sacudida.",
+  "'lago subió más de veinte metros' no está en las fuentes citadas que pude leer (Wikipedia da 24 m de altura del tapón y 20 millones de m3 por metro): ponerlo como estimación con fuente o quitarlo. 'mil seiscientas, según las cifras más bajas' correcto (1.655–2.000).",
+  "Medios: el clip del lobo marino (RÍO CALLE CALLE · VALDIVIA HOY) cae sobre 'Según el Ministerio de las Culturas' y no ilustra nada del Riñihuazo; es relleno. La foto 'Valdivia after earthquake' va con aparecerEn 'Empezó' pero la voz habla de las 15:00; ok. Pies ≤ 28 chars cumplen."
+ ],
+ "cambios": [
+  "Crear contenido/verificaciones/valdivia-1960.md con afirmación · fuente 1 · fuente 2 · confianza (USGS y Memoria Chilena/BCN como primarias; Wikipedia no cuenta como fuente única). Incluir 61 Hawái / 138-139 Japón, 15:11, Puyehue, Nahuel Huapi (2 muertos, muelle) y Riñihue.",
+  "Dar peso real a Argentina: ampliar la escena de Bariloche (primer y único tsunami lacustre documentado en Argentina; ola ~2 m según CONICET, La Nación habla de >5 m: decir 'dos metros según CONICET' o 'varía según la fuente'), o reformular el remate hacia el vecino ('¿Es Valdivia el único desastre chileno que cruzó los Andes?'). Si no, reconocer que este tema no cumple la fórmula Chile+vecino.",
+  "Cambiar el remate a un dilema que realmente divida o dejar claro que ambos merecen crédito; evitar 'el que lo planeó' vs 'los que cavaron' como oposición.",
+  "escenas[0].texto: reemplazar 'ese temblor golpeó a las dos ciudades' por 'el terremoto sacudió a las dos, y en Bariloche llegó además una ola' (o similar) para exactitud.",
+  "escenas[4] 'subió más de veinte metros': citar fuente o rebajar a 'subió decenas de metros según los ingenieros' solo si hay fuente; si no, quitar la cifra.",
+  "escenas[5].texto: 'bajando los tapones uno por uno' -> 'abriendo un canal para bajar el nivel del lago de a poco'; añadir 'dos meses' o quitar 'dos meses' de la clave del giro.",
+  "escenas[6].medios[0]: cambiar el clip del lobo marino por un medio que ilustre el Riñihuazo (p. ej. foto histórica del Riñihue) o eliminarlo y alargar la escultura a 4,5 s.",
+  "Confirmar licencia de File:EsculturaPalerodelRiñihuazo.jpg en Commons (la consulta a la API falló) antes de renderizar."
+ ],
+ "revisor": "sonnet",
+ "fecha": "2026-12-07T00:00:00.000Z"
+}

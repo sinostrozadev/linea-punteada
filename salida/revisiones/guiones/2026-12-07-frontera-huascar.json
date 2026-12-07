@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-07-frontera-huascar",
+ "canal": "linea-punteada",
+ "titulo": "El Huáscar es peruano, pero flota en Chile desde 1879 🇵🇪🇨🇱",
+ "ranura": "2026-12-08 18:00",
+ "ronda": 2,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "validar": "OK: 318 palabras, ~139,8 s, título 58 chars (62 UTF-16, <=70), schema+fórmula+cámara OK",
+  "camara": "16 planos en 139,3 s, 6 cortes, 0 errores, 0 avisos",
+  "voz": "~140 s estimados, sobre los 110 s de la nube"
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 4,
+  "cierre": 4,
+  "parecido_viral": 4
+ },
+ "promedio": 4.0,
+ "motivos": [
+  "Ronda 1 resuelta: tabla de hechos creada (contenido/verificaciones/huascar.md), etiqueta del mapa y palabras corregidas, 0 avisos de cámara, foto/grabado Huáscar e Independencia añadido (PD, existe en Commons), superlativo 'blindado más antiguo' eliminado, postura peruana añadida.",
+  "Verificado con web la moción de 2016: existió (presentada el 10-06-2016, ~50 congresistas, retorno temporal 90 días por el bicentenario; El Comercio, Radio Altura, Infogate). PERO varios firmantes retiraron su firma (Fuerza Popular; la vicepresidenta del Congreso dijo que más de la mitad), la canciller la calificó de desacertada y exmarinos se opusieron. El guion dice solo 'presentaron una moción', cierto pero incompleto: presenta como respaldo amplio algo que se desinfló.",
+  "La tabla fecha la moción en RPP 11-10-2016; las fuentes consultadas la ubican en junio de 2016. Corregir la fecha/fuente en la tabla (el guion solo dice 2016, correcto).",
+  "Prat 'saltó al abordaje y murió en la cubierta del Huáscar': correcto."
+ ],
+ "cambios": [
+  "OBLIGATORIO (exactitud, una frase): en escenas[5].texto agregar que luego varios firmantes retiraron su apoyo, p. ej. 'En 2016, cincuenta congresistas peruanos presentaron una moción para pedirle a Chile que lo prestara noventa días por el bicentenario; después, varios retiraron su firma.' Mantener >=300 palabras (318 hoy) y correr validar-guion otra vez.",
+  "Tabla huascar.md: corregir la fecha de la moción (10-06-2016; El Comercio / Radio Altura) y anotar el retiro de firmas.",
+  "Recomendado: reemplazar 'Alta' por nota del retiro de firmas en la fila de 2016."
+ ],
+ "revisor": "sonnet",
+ "fecha": "2026-12-07"
+}

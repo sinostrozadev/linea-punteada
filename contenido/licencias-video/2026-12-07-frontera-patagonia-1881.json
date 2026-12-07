@@ -1,0 +1,90 @@
+{
+  "id": "2026-12-07-frontera-patagonia-1881",
+  "generado": "2026-12-07T04:14:59.987Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "3-0": {
+      "clave": "[\"Punta Arenas Cerro de la Cruz\",\"File:PuntaArenas vom Cerro-de-la-Cruz.webm\",\"\",70,4.4,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Punta Arenas Cerro de la Cruz",
+        "archivo": "File:PuntaArenas vom Cerro-de-la-Cruz.webm",
+        "pie": "EL ESTRECHO DESDE PUNTA ARENAS",
+        "aparecerEn": "Rosas",
+        "duracionSeg": 4,
+        "desdeSeg": 70,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-patagonia-1881/3-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.4,
+        "titulo": "PuntaArenas vom Cerro-de-la-Cruz",
+        "pagina": "https://commons.wikimedia.org/wiki/File:PuntaArenas_vom_Cerro-de-la-Cruz.webm",
+        "autor": "Opa Gerhard-1",
+        "licencia": "CC0",
+        "licenciaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:PuntaArenas vom Cerro-de-la-Cruz.webm",
+        "titulo": "PuntaArenas vom Cerro-de-la-Cruz",
+        "pagina": "https://commons.wikimedia.org/wiki/File:PuntaArenas_vom_Cerro-de-la-Cruz.webm",
+        "autor": "Opa Gerhard-1",
+        "licencia": "CC0",
+        "licenciaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "clase": "libre",
+        "ancho": 854,
+        "alto": 480,
+        "duracion": 209.4,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/PuntaArenas_vom_Cerro-de-la-Cruz.webm/PuntaArenas_vom_Cerro-de-la-Cruz.webm.480p.vp9.webm",
+        "anchoDescarga": 854,
+        "altoDescarga": 480
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3APuntaArenas+vom+Cerro-de-la-Cruz.webm",
+        "consultado": "2026-12-07T04:14:56.177Z",
+        "extmetadata": {
+          "DateTime": "2025-09-19 20:41:26",
+          "ObjectName": "PuntaArenas vom Cerro-de-la-Cruz",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "CC-Zero|Self-published work|Files with coordinates missing SDC location of creation|All media needing categories as of 2025|Media needing categories as of 19 September 2025",
+          "Assessments": "",
+          "GPSLatitude": "-53.159190",
+          "GPSLongitude": "-70.915380",
+          "GPSMapDatum": "WGS-84",
+          "ImageDescription": "Punta Arenas seen from Cerro de la Cruz",
+          "DateTimeOriginal": "2025-03",
+          "Credit": "Own work",
+          "Artist": "Opa Gerhard-1",
+          "LicenseShortName": "CC0",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "AttributionRequired": "false",
+          "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc0"
+        },
+        "categorias": [
+          "Category:All media needing categories as of 2025",
+          "Category:CC-Zero",
+          "Category:Files with coordinates missing SDC location of creation",
+          "Category:Media needing categories as of 19 September 2025",
+          "Category:Self-published work"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d4/PuntaArenas_vom_Cerro-de-la-Cruz.webm/PuntaArenas_vom_Cerro-de-la-Cruz.webm.480p.vp9.webm",
+        "bytes": 24143374,
+        "sha256": "3efdcafe332845c4c04a4e02cbfc81d4015d207c05b7012f295b05b9b1bcabbf"
+      },
+      "extracto": {
+        "desdeSeg": 70,
+        "duracionSeg": 4.4,
+        "formato": "vertical"
+      }
+    }
+  }
+}

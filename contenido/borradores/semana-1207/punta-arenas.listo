@@ -1,0 +1,11 @@
+PUNTA ARENAS LISTO
+
+Ronda 2 aplicada (2026-12-07): tabla de hechos existe y actualizada; título "En auto a Punta Arenas sin barco hay que salir de Chile 🇨🇱🇦🇷" (60 c.; 64 contando banderas a 4);
+"espejo exacto" → "es el revés de Ushuaia"; escena 6 según CPI (reunión con la ministra, "por territorio nacional"); molinos fuera → foto Ruta 7 Leones (4 s);
+video del Beagle/Ushuaia en el giro; pie barcaza ≤ 28; Caleta Gonzalo en -42,37/-72,60 (etiqueta, ícono y línea ruta7); R3 arreglado (0 avisos).
+validar: 311 palabras, schema + fórmula + cámara OK. camara: 18 planos, 0 errores, 0 avisos.
+
+PENDIENTE QUE NO PUEDO RESOLVER DESDE EL GUION: "Y aquí está el giro:" SIGUE. Es obligatorio en el esquema de la fórmula `clasica`
+(guion.ts: el texto del "giro" debe empezar por "Y aquí está el giro"; exactamente 1 giro), y `clasica` es la única que acepta 300–330 palabras.
+Opciones: (a) aceptarlo así; (b) agregar en src/plantillas/comun/guion.ts una fórmula larga sin andamiaje (p. ej. directa con 270–330 palabras);
+(c) recortarlo a ≤ 230 palabras y pasarlo a `directa` (pierde el brazo C del A/B). Díganme cuál y lo hago.

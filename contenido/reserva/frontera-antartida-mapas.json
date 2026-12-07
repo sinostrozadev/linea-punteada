@@ -1,0 +1,727 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-antartida-mapas",
+  "titulo": "Tres países dibujan el mismo pedazo de Antártida 🇨🇱🇦🇷🇬🇧",
+  "descripcion": "Chile, Argentina y el Reino Unido reclaman sectores antárticos que se superponen entre los meridianos 53° y 74° oeste, y cada uno lo dibuja en sus mapas oficiales: en Argentina el mapa bicontinental es obligatorio en las escuelas desde 2010 y en Chile los mapas importados que muestran las fronteras necesitan autorización de la DIFROL. Chile y Argentina se reconocieron mutuamente frente a Londres en 1941-1948 y postergaron su propio límite. En 1952, en Bahía Esperanza, una partida argentina obligó a reembarcar a un grupo británico (según relatos británicos, con disparos sobre sus cabezas) y Buenos Aires dijo que su comandante actuó por error; en 1955 el Reino Unido llevó a ambos a la Corte de La Haya, que archivó los casos en 1956. El Tratado Antártico de 1959 congeló los reclamos sin borrarlos. ¿De quién debería ser?\n\nFuentes:\nhttps://www.argentina.gob.ar/normativa/nacional/norma-175020/texto\nhttps://www.bcn.cl/leychile/navegar?idNorma=4499\nhttps://www.bcn.cl/leychile/navegar?idNorma=1017683\nhttps://www.cancilleria.gob.ar/en/news/releases/argentina-and-chile-antarctica-analysis-occasion-bicentenary-crossing-andes\nhttps://api.parliament.uk/historic-hansard/written-answers/1952/feb/20/falkland-islands-dependencies-hope-bay\nhttps://icj-cij.org/case/27\nhttps://www.ats.aq/e/antarctictreaty.html\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#antartida",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#fronteras"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-antartida-mapas",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/F2VoOweP8DA",
+    "cabecera": "ANTÁRTIDA — LA CUÑA DE TRES DUEÑOS",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Chile, Argentina y el Reino Unido dibujan la misma cuña de la Antártida, de 21 grados de ancho, en sus mapas oficiales. Y los tres la pintan como propia.",
+      "rotulo": "LA MISMA CUÑA",
+      "planos": [
+        {
+          "centro": [
+            -62.0,
+            -66.0
+          ],
+          "zoom": 4.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "poligono": [
+            [
+              -74,
+              -60
+            ],
+            [
+              -53,
+              -60
+            ],
+            [
+              -53,
+              -78
+            ],
+            [
+              -74,
+              -78
+            ]
+          ],
+          "color": "violeta",
+          "trama": "plena",
+          "etiqueta": "LA CUÑA",
+          "etiquetaEn": [
+            -63.5,
+            -72
+          ],
+          "aparecerEn": 0,
+          "quedarse": 1
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -80.0,
+          "lat": -67.0,
+          "mirar": [
+            -63.5,
+            -70.0
+          ],
+          "expresion": "normal",
+          "escala": 0.9,
+          "aparecerEn": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -45.0,
+          "lat": -64.0,
+          "mirar": [
+            -63.5,
+            -70.0
+          ],
+          "expresion": "normal",
+          "escala": 0.9,
+          "aparecerEn": "Argentina"
+        },
+        {
+          "pais": "GB",
+          "lon": -45.0,
+          "lat": -71.0,
+          "mirar": [
+            -63.5,
+            -70.0
+          ],
+          "expresion": "enojo",
+          "escala": 0.9,
+          "aparecerEn": "Reino"
+        }
+      ],
+      "clave": [
+        "Chile",
+        "Argentina",
+        "Reino Unido"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "En Argentina es ley desde 2010: las escuelas usan el mapa bicontinental, con su sector antártico a la misma escala. En Chile, un mapa importado con las fronteras del país necesita permiso de la Dirección Nacional de Fronteras y Límites del Estado.",
+        "rotulo": {
+          "texto": "ES LEY",
+          "dice": "ley"
+        },
+        "planos": [
+          {
+            "centro": [
+              -62.0,
+              -66.0
+            ],
+            "zoom": 4.4,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -65.0,
+              -66.5
+            ],
+            "zoom": 4.4,
+            "entrada": "paneo",
+            "en": "Chile",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Mapa político bicontinental de Argentina.jpg",
+            "buscar": "Mapa bicontinental Argentina",
+            "pie": "MAPA BICONTINENTAL · IGN",
+            "aparecerEn": "escuelas",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "LEY 26.651",
+            "sub": "MAPA BICONTINENTAL OBLIGATORIO · 2010",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "2010",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "ley",
+          "bicontinental",
+          "permiso"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Londres trazó su sector en 1908; Chile, el suyo en 1940; Argentina, en 1946. Y en una cuña se pisan los tres: tres dueños en el papel, hasta el Polo Sur.",
+        "rotulo": {
+          "texto": "1908 · 1940 · 1946",
+          "dice": "1908"
+        },
+        "planos": [
+          {
+            "centro": [
+              -55.0,
+              -67.0
+            ],
+            "zoom": 4.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -63.5,
+              -68.0
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "en": "cuña",
+            "deriva": 0.3
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -80,
+                -60
+              ],
+              [
+                -20,
+                -60
+              ],
+              [
+                -20,
+                -78
+              ],
+              [
+                -80,
+                -78
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "rayas",
+            "etiqueta": "REINO UNIDO",
+            "etiquetaEn": [
+              -30,
+              -74
+            ],
+            "aparecerEn": "Londres",
+            "quedarse": 0
+          },
+          {
+            "poligono": [
+              [
+                -90,
+                -60
+              ],
+              [
+                -53,
+                -60
+              ],
+              [
+                -53,
+                -78
+              ],
+              [
+                -90,
+                -78
+              ]
+            ],
+            "color": "rojo",
+            "trama": "rayas",
+            "etiqueta": "CHILE",
+            "etiquetaEn": [
+              -84,
+              -74
+            ],
+            "aparecerEn": "Chile",
+            "quedarse": 0
+          },
+          {
+            "poligono": [
+              [
+                -74,
+                -60
+              ],
+              [
+                -25,
+                -60
+              ],
+              [
+                -25,
+                -78
+              ],
+              [
+                -74,
+                -78
+              ]
+            ],
+            "color": "azul",
+            "trama": "rayas",
+            "etiqueta": "ARGENTINA",
+            "etiquetaEn": [
+              -38,
+              -66
+            ],
+            "aparecerEn": "Argentina",
+            "quedarse": 0
+          },
+          {
+            "poligono": [
+              [
+                -74,
+                -60
+              ],
+              [
+                -53,
+                -60
+              ],
+              [
+                -53,
+                -78
+              ],
+              [
+                -74,
+                -78
+              ]
+            ],
+            "color": "violeta",
+            "trama": "plena",
+            "etiqueta": "LOS TRES",
+            "etiquetaEn": [
+              -63.5,
+              -72
+            ],
+            "aparecerEn": "cuña",
+            "quedarse": 0
+          }
+        ],
+        "clave": [
+          "1908",
+          "1940",
+          "1946"
+        ],
+        "cotas": [
+          {
+            "desde": [
+              -74,
+              -61.5
+            ],
+            "hasta": [
+              -53,
+              -61.5
+            ],
+            "texto": "53°–74° O",
+            "aparecerEn": "cuña"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Rothera-01.jpg",
+            "buscar": "Rothera Research Station",
+            "pie": "BASE ROTHERA (REINO UNIDO)",
+            "aparecerEn": "Londres",
+            "duracionSeg": 4
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile y Argentina firmaron declaraciones conjuntas en 1941, 1947 y 1948: frente a Londres, la Antártida sudamericana era de los dos. La línea entre ellos la dejaron para después. Todavía no existe.",
+        "rotulo": {
+          "texto": "SIN LÍNEA",
+          "dice": "línea"
+        },
+        "planos": [
+          {
+            "centro": [
+              -63.5,
+              -66.0
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -80.0,
+            "lat": -67.0,
+            "mirar": [
+              -45.0,
+              -64.0
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Chile"
+          },
+          {
+            "pais": "AR",
+            "lon": -45.0,
+            "lat": -64.0,
+            "mirar": [
+              -80.0,
+              -67.0
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Argentina"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1941 · 47 · 48",
+            "sub": "DECLARACIONES CHILE–ARGENTINA",
+            "tipo": "cifra",
+            "icono": "🤝",
+            "aparecerEn": "declaraciones",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1948",
+          "Londres",
+          "línea"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El 1 de febrero de 1952, un grupo británico desembarcó en Bahía Esperanza para reabrir su base. Una partida argentina lo obligó a volver al barco; según relatos británicos, disparando una ametralladora sobre sus cabezas. Buenos Aires dijo después que su comandante había actuado por error.",
+        "rotulo": {
+          "texto": "1952",
+          "dice": "1952"
+        },
+        "planos": [
+          {
+            "centro": [
+              -57.0,
+              -63.4
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -56.99,
+              -63.4
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "en": "partida",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -56.99,
+            "lat": -63.4,
+            "texto": "BAHÍA ESPERANZA",
+            "tipo": "pin",
+            "aparecerEn": "Esperanza"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Base Esperanza, Antártida Argentina.jpg",
+            "buscar": "Base Esperanza Antártida",
+            "pie": "BAHÍA ESPERANZA · BASE HOY",
+            "aparecerEn": "desembarcó",
+            "duracionSeg": 4
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -56.6,
+            "lat": -63.2,
+            "icono": "🚢",
+            "escala": 0.9,
+            "aparecerEn": "barco"
+          }
+        ],
+        "clave": [
+          "1952",
+          "Esperanza",
+          "error"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1955 el Reino Unido demandó a los dos ante la Corte Internacional de Justicia. Ninguno de los dos aceptó su jurisdicción, y en 1956 la Corte archivó los casos.",
+        "rotulo": {
+          "texto": "LA HAYA",
+          "dice": "Corte"
+        },
+        "fuenteEnVoz": true,
+        "planos": [
+          {
+            "centro": [
+              -60.0,
+              -65.5
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:International Court of Justice HQ 2006.jpg",
+            "buscar": "International Court of Justice",
+            "pie": "CORTE INTERNACIONAL",
+            "aparecerEn": "demandó",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "CIJ · Antarctica (UK c. Chile), orden 16-03-1956",
+          "dice": "archivó"
+        },
+        "clave": [
+          "1955",
+          "Corte",
+          "1956"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: la disputa no la resolvió un juez, sino un congelador. En 1959, los tres firmaron el Tratado Antártico con otros nueve países, entre ellos Estados Unidos y la Unión Soviética. No le da la razón a nadie: prohíbe ampliar los reclamos o crear otros, pero no los borra.",
+        "rotulo": {
+          "texto": "CONGELADO",
+          "dice": "congelador"
+        },
+        "planos": [
+          {
+            "centro": [
+              -62.0,
+              -67.0
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -63.5,
+              -69.0
+            ],
+            "zoom": 4.6,
+            "entrada": "corte",
+            "en": "prohíbe",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1959",
+            "sub": "TRATADO ANTÁRTICO · 12 PAÍSES",
+            "tipo": "cifra",
+            "icono": "❄️",
+            "aparecerEn": "Tratado",
+            "duracionSeg": 4
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -63.5,
+            "lat": -70.0,
+            "icono": "❄️",
+            "escala": 1.4,
+            "aparecerEn": "congelador"
+          }
+        ],
+        "clave": [
+          "congelador",
+          "1959",
+          "borra"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Dentro de esa cuña funcionan la base argentina Esperanza, la chilena Frei y la británica Rothera. Cada una en territorio propio según su mapa, ajeno según los otros dos.",
+        "rotulo": {
+          "texto": "TRES BASES",
+          "dice": "base"
+        },
+        "planos": [
+          {
+            "centro": [
+              -62.5,
+              -65.3
+            ],
+            "zoom": 4.9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -74,
+                -60
+              ],
+              [
+                -53,
+                -60
+              ],
+              [
+                -53,
+                -78
+              ],
+              [
+                -74,
+                -78
+              ]
+            ],
+            "color": "violeta",
+            "trama": "solida",
+            "aparecerEn": 0,
+            "quedarse": 1
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -56.99,
+            "lat": -63.4,
+            "texto": "ESPERANZA",
+            "tipo": "pin",
+            "aparecerEn": "Esperanza"
+          },
+          {
+            "lon": -58.96,
+            "lat": -62.2,
+            "texto": "FREI",
+            "tipo": "pin",
+            "aparecerEn": "Frei"
+          },
+          {
+            "lon": -68.13,
+            "lat": -67.57,
+            "texto": "ROTHERA",
+            "tipo": "pin",
+            "aparecerEn": "Rothera"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Base Presidente Eduardo Frei Montalva.jpg",
+            "buscar": "Base Presidente Eduardo Frei",
+            "pie": "BASE FREI (CHILE)",
+            "aparecerEn": "Frei",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Esperanza",
+          "Frei",
+          "Rothera"
+        ]
+      }
+    ],
+    "remate": "¿De quién debería ser esa cuña: de Chile, de Argentina, del Reino Unido o de nadie?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -62.0,
+          -67.0
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -63.5,
+        "lat": -62.5,
+        "texto": "¿DE QUIÉN?"
+      },
+      {
+        "lon": -63.5,
+        "lat": -74.0,
+        "texto": "¿DE NADIE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Ley argentina 26.651 (2010): uso obligatorio del mapa bicontinental del IGN en el sistema educativo",
+        "url": "https://www.argentina.gob.ar/normativa/nacional/norma-175020/texto"
+      },
+      {
+        "texto": "DFL 83 de 1979 (Chile): estatuto de la DIFROL, autorización de mapas referidos a los límites",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=4499"
+      },
+      {
+        "texto": "BCN Chile: Decreto 1747 de 1940, fija el Territorio Chileno Antártico (53° a 90° O)",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=1017683"
+      },
+      {
+        "texto": "Cancillería argentina: declaraciones conjuntas 1941, 1947 y 1948 con Chile; postergación de la demarcación antártica",
+        "url": "https://www.cancilleria.gob.ar/en/news/releases/argentina-and-chile-antarctica-analysis-occasion-bicentenary-crossing-andes"
+      },
+      {
+        "texto": "Hansard, 20-02-1952 y 03-03-1952: incidente de Hope Bay (Bahía Esperanza)",
+        "url": "https://api.parliament.uk/historic-hansard/written-answers/1952/feb/20/falkland-islands-dependencies-hope-bay"
+      },
+      {
+        "texto": "Wikipedia: Hope Bay incident (relato británico de los disparos de ametralladora)",
+        "url": "https://en.wikipedia.org/wiki/Hope_Bay_incident"
+      },
+      {
+        "texto": "Corte Internacional de Justicia: Antarctica (Reino Unido c. Chile), caso 27; archivado el 16-03-1956",
+        "url": "https://icj-cij.org/case/27"
+      },
+      {
+        "texto": "Secretaría del Tratado Antártico: texto del Tratado (art. IV)",
+        "url": "https://www.ats.aq/e/antarctictreaty.html"
+      },
+      {
+        "texto": "Wikipedia: Territorial claims in Antarctica (sectores de 1908, 1940 y 1946)",
+        "url": "https://en.wikipedia.org/wiki/Territorial_claims_in_Antarctica"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -62.0,
+        -66.0
+      ],
+      "zoomInicial": 4.4,
+      "zoomFinal": 4.4,
+      "lineas": []
+    }
+  }
+}

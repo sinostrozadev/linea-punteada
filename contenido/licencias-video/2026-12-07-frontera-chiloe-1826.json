@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-07-frontera-chiloe-1826",
+  "generado": "2026-12-07T04:10:59.931Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "1-0": {
+      "clave": "[\"Bandurria Chiloé\",\"File:Bandurria en Chiloé Silvestre.webm\",\"\",2,4.4,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Bandurria Chiloé",
+        "archivo": "File:Bandurria en Chiloé Silvestre.webm",
+        "pie": "BANDURRIA · CHILOÉ",
+        "aparecerEn": "Chiloé",
+        "duracionSeg": 4,
+        "desdeSeg": 2,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-chiloe-1826/1-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.4,
+        "titulo": "Bandurria en Chiloé Silvestre",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bandurria_en_Chilo%C3%A9_Silvestre.webm",
+        "autor": "Ferferval",
+        "licencia": "CC BY 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Bandurria en Chiloé Silvestre.webm",
+        "titulo": "Bandurria en Chiloé Silvestre",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bandurria_en_Chilo%C3%A9_Silvestre.webm",
+        "autor": "Ferferval",
+        "licencia": "CC BY 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+        "clase": "atribucion",
+        "ancho": 720,
+        "alto": 1080,
+        "duracion": 11.2,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0e/Bandurria_en_Chilo%C3%A9_Silvestre.webm/Bandurria_en_Chilo%C3%A9_Silvestre.webm.1080p.vp9.webm",
+        "anchoDescarga": 720,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3ABandurria+en+Chilo%C3%A9+Silvestre.webm",
+        "consultado": "2026-12-07T04:10:53.038Z",
+        "extmetadata": {
+          "DateTime": "2025-07-19 03:00:41",
+          "ObjectName": "Bandurria en Chiloé Silvestre",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Self-published work|All media needing categories as of 2025|Media needing categories as of 19 July 2025",
+          "Assessments": "",
+          "ImageDescription": "Bandurria residente del centro Chiloé Silvestre",
+          "DateTimeOriginal": "2023-11-24",
+          "Credit": "Own work",
+          "Artist": "Ferferval",
+          "LicenseShortName": "CC BY 4.0",
+          "UsageTerms": "Creative Commons Attribution 4.0",
+          "AttributionRequired": "true",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-4.0"
+        },
+        "categorias": [
+          "Category:All media needing categories as of 2025",
+          "Category:CC-BY-4.0",
+          "Category:Media needing categories as of 19 July 2025",
+          "Category:Self-published work"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0e/Bandurria_en_Chilo%C3%A9_Silvestre.webm/Bandurria_en_Chilo%C3%A9_Silvestre.webm.1080p.vp9.webm",
+        "bytes": 5180977,
+        "sha256": "e78e20fbefcf56a887b6092ff876ca52a0c6544072312d0cdbd987bb0e3c48bb"
+      },
+      "extracto": {
+        "desdeSeg": 2,
+        "duracionSeg": 4.4,
+        "formato": "vertical"
+      }
+    }
+  }
+}

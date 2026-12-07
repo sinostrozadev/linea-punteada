@@ -1,0 +1,35 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-07-frontera-tacna-1929",
+  "titulo": "Tacna volvió a Perú y Arica quedó en Chile. ¿Dónde cortaron? 🇵🇪🇨🇱",
+  "ranura": "reserva (tipo D, sin ranura)",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": [],
+  "maquina": {
+    "validar-guion": "OK: 228 palabras, ~92 s estimados (sobre el rango D de 70–90 s; el validador no lo marca), título 65 caracteres",
+    "camara": "15 planos en 92,4 s, 6,16 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {"gancho": 4, "claridad": 3, "ritmo_camara": 4, "giro": 3, "variedad": 3, "cierre": 4, "parecido_viral": 3},
+  "promedio": 3.43,
+  "motivos": {
+    "gancho": "Paradoja completa con lugares y año; 'muelle, aduana y estación que Chile construyó para Perú' es concreto y ya no afirma 'dentro del puerto'. Aún nombra el absurdo en la 2.ª frase, no en la 1.ª.",
+    "claridad": "Las dos primeras escenas siguen siendo mecánica de tratado (Concordia, dos veces '10 km' con referentes distintos) que un espectador sin contexto retiene poco. El resto se sigue bien.",
+    "ritmo_camara": "0 errores y 0 avisos, 5 fotos de 4 s, nada estático. Se pasó ~2 s del rango D; el validador lo acepta.",
+    "giro": "Corregido el encuadre (recepción formal 1999, 'Chile ya las había construido') y añadida la otra versión. Pero el giro quedó sin golpe: es una aclaración, no una inversión con cifra.",
+    "variedad": "Sigue siendo exposición de artículos del tratado; la escena de libre tránsito es correcta pero abstracta; no hay andamiaje de plantilla.",
+    "cierre": "'¿Fue demasiado, o era lo justo por quedarse con Arica?' es un dilema honesto que divide a ambos lados y se apoya en la escena anterior. Cuidado menor: 'demasiado' puede leerse con un sesgo chileno.",
+    "parecido_viral": "Mejor arranque que en ronda 1, pero sigue más cerca de una clase de historia que de la paradoja práctica de Ushuaia."
+  },
+  "verificacion_ronda2": {
+    "cambios_ronda1_aplicados": "Sí: giro reescrito sin 'recién' ni bandera de sorpresa; crítica peruana atribuida de forma genérica; gancho sin 'dentro del puerto'; 'el protocolo del tratado'; monumento del Morro eliminado; 'paralela al tren'; remate nuevo; Arco Parabólico sustituido por File:Puerto de Arica (8209208561).jpg (CC BY 2.0, existe); pie 'TACNA · PROCESIÓN, HOY'; créditos CC en la descripción.",
+    "critica_vidal_ramirez": "NO la pude confirmar. El PUCP Ius et Veritas está bloqueado a mi herramienta (Anubis) y no hallé fuente accesible que muestre a Vidal Ramírez diciendo que el muelle quedó fuera de los 1.575 m. Lo que sí está respaldado: el texto del art. 5 fija 1.575 m; críticos peruanos (Benavides Correa; La Mula) sostienen que las obras no están dentro de esa distancia. Además Revista Marina (Chile) cita a Vidal Ramírez en 1993 hablando de la importancia del muelle de Arica, y afirma que la Convención de 1993 dio por cumplidas las obligaciones. La voz dice solo 'algunos juristas peruanos sostienen', que se sostiene con Benavides Correa; la tabla debería citar a esa fuente (o una abierta) en lugar de atribuir a Vidal Ramírez, salvo que el autor tenga el texto a mano."
+  },
+  "cambios": [
+    {"antes": "Fila 6b de la tabla: atribuida a Vidal Ramírez (PUCP)", "despues": "Citar a Alfonso Benavides Correa (con enlace verificable) u otra fuente abierta; quitar el nombre de Vidal Ramírez si no se puede mostrar el pasaje. Añadir que la Convención de 1993 da por cumplidas las obras (versión chilena) en la tabla.", "motivo": "OBLIGATORIO para cerrar B3: la atribución nominal no está verificada."},
+    {"antes": "Perú recibió esas obras formalmente en 1999, con un acta firmada en Lima: Chile ya las había construido. Algunos juristas peruanos sostienen que el muelle no quedó a la distancia de la bahía que fijaba el tratado.", "despues": "Hacer el giro con cifra: p. ej. 'Perú aprobó esas obras entre 1965 y 1986 y las recibió formalmente en 1999.' y luego la crítica, y una sola frase de la versión chilena ('Chile dice que cumplió').", "motivo": "Recomendado: da inversión real al giro y equilibra las dos versiones (criterio B6)."},
+    {"antes": "Escenas 1 y 2 (Concordia / 10 km del Lluta / 10 km del tren)", "despues": "Fundir en una sola escena y ganar ~10 s para quedar en ≤ 90 s; dejar un solo '10 km'.", "motivo": "Recomendado: claridad y duración dentro del rango D."},
+    {"antes": "Hoy Perú usa ese muelle.", "despues": "Añadir a la tabla de hechos una fuente de uso actual (p. ej. ENAPU/Terminal peruano en Arica) o decir 'Perú recibió ese muelle'.", "motivo": "Menor: la afirmación de uso actual no tiene fila en la tabla."}
+  ],
+  "notas": "No aprobado en ronda 2: promedio 3,43 (<4), sin bloqueantes de hecho gracias a las correcciones, pero con una atribución nominal sin verificar y un giro todavía débil. No se editó el guion."
+}

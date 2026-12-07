@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-07-frontera-valdivia-1960",
+ "canal": "linea-punteada",
+ "titulo": "Valdivia 1960: el terremoto más fuerte jamás medido 🇨🇱🇦🇷",
+ "ranura": "2026-12-10 18:00 (C, clásica 110–140 s)",
+ "ronda": 2,
+ "aprobado": false,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "validar": "324 palabras, ~130,5 s, título 60 chars, schema + fórmula + cámara OK",
+  "camara": "25 planos en 130,0 s (5,20 s/plano), 5 cortes, 0 errores, 0 avisos",
+  "verificacion": "Tabla valdivia-1960.md existe y es sólida. Verifiqué con web: CONICET dice que los sedimentos a >80 m se deslizaron por el sismo y la ola fue de dos metros (La Nación/Jornada dan más de 5-7: el guion dice 'de dos a más de cinco', correcto); 'primer tsunami lacustre documentado' correcto. Licencias Commons confirmadas: NOAA .ogv dominio público (74 s), Bariloche aérea CC BY 3.0."
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 4,
+  "cierre": 3,
+  "parecido_viral": 4
+ },
+ "promedio": 3.86,
+ "motivos": [
+  "Ronda 2: se aplicaron los cambios 1-4, 6, 7, 8 de la ronda 1; B3 ya pasa. Sin bloqueantes. Promedio 3,86 < 4 por el cierre.",
+  "Gancho 4: 9,5 y Chile en la primera frase, pero la paradoja con Argentina (ola que mató gente) llega recién en la segunda frase. Parecido viral 4: ahora Argentina es central y hay choque 'Pacífico vs lago'; sigue sin rivalidad directa como Ushuaia.",
+  "Cierre 3: '¿Qué te sorprende más: la ola del Pacífico o la del lago?' es una encuesta de preferencia, no un dilema que divida a Chile y Argentina. Es honesta, pero débil frente a la regla del brief (pregunta-dilema que divide).",
+  "Hechos: 'todavía se estudia el fondo del lago por si vuelve a pasar' sobrepasa a CONICET, que dice que el riesgo sigue latente y que hacen falta modelados/planificación, no un estudio activo del fondo. Matizar.",
+  "Medios: el clip NOAA es la simulación del tsunami de 2010 sobre una línea que habla de 1960. El pie lo aclara, pero 4,5 s sobre 'Hawái/Japón' puede leerse como 1960. Aceptable; si hay alternativa de 1960 (mapa de tiempos de viaje NOAA), mejor."
+ ],
+ "cambios": [
+  "escenas[7].texto: cambiar 'todavía se estudia el fondo del lago por si vuelve a pasar' por 'según el CONICET, el riesgo de que se repita sigue latente'.",
+  "remate: reemplazar por un dilema que divida, p. ej. '¿Cuál fue la mayor hazaña de 1960: el Riñihuazo chileno, o que Bariloche sobreviviera su propio tsunami?' o una pregunta Chile/Argentina equivalente (y ajustar remateEtiquetas).",
+  "Opcional: gancho, mover 'en Argentina' a la primera frase.",
+  "Opcional: considerar sustituir el clip NOAA 2010 por material de 1960 si existe en dominio público."
+ ],
+ "revisor": "sonnet",
+ "fecha": "2026-12-07T00:00:00.000Z"
+}

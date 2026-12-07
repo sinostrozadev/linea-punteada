@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-07-frontera-huascar",
+ "canal": "linea-punteada",
+ "titulo": "El Huáscar es peruano, pero flota en Chile desde 1879 🇵🇪🇨🇱",
+ "ranura": "2026-12-08 18:00",
+ "ronda": 1,
+ "aprobado": false,
+ "bloqueantes": {
+  "B1": false,
+  "B2": true,
+  "B3": false,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "validar": "2 errores: (a) props.mapa.lineas[0].etiqueta 'DEL CALLAO A TALCAHUANO' = 23 caracteres, máx 22; (b) 293 palabras habladas, el zod exige 300–480",
+  "camara": "16 planos en 128,2 s (8,01 s/plano), 1 corte, 0 errores, 6 avisos R3 (diente de sierra de zoom en escenas 0,1,2,4)",
+  "voz": "~128,7 s estimados con +12 %; sobre los 110 s que exige la nube, pero con solo 293 palabras queda margen corto: al subir a >=320 palabras (AVISO 3) crece"
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "ritmo_camara": 3,
+  "giro": 3,
+  "variedad": 3,
+  "cierre": 4,
+  "parecido_viral": 4
+ },
+ "promedio": 3.57,
+ "motivos": [
+  "BLOQUEANTE B3: no existe tabla de hechos del Huáscar en contenido/verificaciones/ (solo hay una de Lima 1881 que lo menciona de pasada). El brief exige tabla afirmación/fuente1/fuente2/confianza. Sin ella no puedo aprobar aunque los hechos que revisé estén bien.",
+  "BLOQUEANTE B1/validador: 2 errores (etiqueta del mapa de 23 caracteres; 293 palabras vs mínimo 300). Con el +12 % no hay riesgo de nube por duración, pero el zod no lo deja pasar.",
+  "Hechos que contrasté (web + Commons): Prokurica dijo 'hace 142 años' y que honra a mártires chilenos y peruanos (Emol, El Mostrador, La República, 24-03-2021); captura en Angamos 8-10-1879; Esmeralda hundida el 21-05-1879, Grau rescata sobrevivientes y escribe a Carmela Carvajal; muerte de Thomson en Arica 1880. Sin errores de hecho encontrados en lo que revisé. Faltan por documentar en tabla: Birkenhead/Laird 1865, 'Caballero de los Mares', espada enviada, Elías Aguirre sucede y cae, placa a Grau en cubierta, y 'uno de los blindados más antiguos a flote' (superlativo sin fuente en el guion: suavizar o citar).",
+  "Lescano: las fuentes dicen que pediría la devolución 'si sale presidente'; el texto dice 'prometió pedirlo de vuelta', ok, pero B6 queda a medias: la postura peruana es solo un candidato de 2021; no hay voz institucional peruana (Marina de Guerra / Congreso). Para disputa viva conviene una línea de lado peruano más que un candidato.",
+  "Licencias de medios: las 8 imágenes existen en Commons y son PD, CC BY-SA 3.0/4.0 (permitidas). 'PLACA A GRAU' es correcto para Huascar en Talcahuano 01 (descripción: lugar donde cayó Grau, homenaje de la Armada de Chile). Ojo: Prat, Grau y el óleo son retratos/pinturas, hay solo fotos y óleos (pocos tipos distintos de imagen; brief pide >= 4 tipos).",
+  "Ritmo/cámara: 6 avisos R3 por zooms que suben y bajan en planos seguidos (escenas 0-2 y 4). Es el patrón que Santiago marcó como desorientador. Escena 1 (1865) lleva solo mapa + tarjeta ~14 s sin foto: hay tramo largo sin imagen real, y la Armada de Perú aparece solo en un mapa.",
+  "Gancho: paradoja completa y lugar nombrado en la primera frase (Talcahuano, 1865, 1879); el número cae temprano. Es largo (30+ palabras) pero entiende en una frase; sin la rivalidad práctica de Ushuaia, más museo que dilema cotidiano.",
+  "Giro: 'Y aquí está el giro' está permitido en C; el giro (siguió peleando con bandera chilena, Thomson muere a bordo) es bueno pero llega en escena 5 de 7 y la frase es de plantilla; variedad media.",
+  "Cierre: pregunta-dilema simétrica y honesta que divide ('¿debe quedarse en Talcahuano, o volver al Perú?'). Bien."
+ ],
+ "cambios": [
+  "CREAR contenido/verificaciones/2026-12-07-frontera-huascar.md con tabla afirmación·fuente1·fuente2·confianza para TODAS las cifras/fechas/nombres (Laird Birkenhead 1865, 21-05-1879, 8-10-1879, Aguirre, Thomson 1880, carta y espada, Caballero de los Mares, 142 años, placa, museo flotante). Primarias: Wikisource cartas, Armada de Chile/Museo, Biblioteca Nacional.",
+  "props.mapa.lineas[0].etiqueta 'DEL CALLAO A TALCAHUANO' -> <=22 caracteres, p. ej. 'CALLAO → TALCAHUANO'.",
+  "Subir a >=300 palabras habladas (ideal 320+): añadir 1-2 frases de la postura peruana institucional (p. ej. Perú reivindica el barco como patrimonio / Marina de Guerra) en escena 'hoy' o antes de la 2021, para equilibrar B6.",
+  "gancho/escenas: quitar o fuentear 'uno de los blindados más antiguos que siguen a flote'; si no hay fuente, reemplazar por 'está amarrado como museo flotante'.",
+  "R3: aplanar zooms en escenas[0].planos[1], escenas[1].planos[0..1], escenas[2].planos[0], escenas[4].planos[0..1] (mantener |Δ|<0,5 entre planos seguidos o hacer cambio >=3).",
+  "escenas[0] (1865): agregar medio (foto/grabado del Huáscar en construcción o botadura, Commons PD) para no quedar ~14 s solo con mapa; evaluar variar tipos de imagen (grabado, foto, óleo, documento).",
+  "Opcional: el 'giro' llega tarde; considerar subir la ironía (el barco peruano peleó contra otro barco peruano) a la escena 3 y reducir 'Y aquí está el giro' a una frase propia manteniendo la exigencia del zod."
+ ],
+ "revisor": "sonnet",
+ "fecha": "2026-12-07"
+}

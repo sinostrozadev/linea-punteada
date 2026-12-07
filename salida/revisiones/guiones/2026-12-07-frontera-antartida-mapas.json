@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-07-frontera-antartida-mapas",
+  "canal": "linea-punteada",
+  "titulo": "Tres países dibujan el mismo pedazo de Antártida 🇨🇱🇦🇷🇬🇧",
+  "ranura": "2026-12-12T18:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-titulo": false,
+    "B3": false,
+    "B-tabla": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 308 palabras, ~138,7 s, titulo 61 UTF-16, schema+formula+camara OK",
+    "camara": "13 planos en 138,2 s, 10,63 s/plano, 3 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 3,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Ronda 1 resuelta: titulo 61; escena Esperanza fiel al Hansard (reembarco forzado, ametralladora atribuida a 'relatos britanicos', 'actuo por error', sin fragata); tabla antartida-mapas.md completa con 2 fuentes por fila (declaraciones 1941/47/48 y DIFROL art. 2 g incluidas); pies <=28; foto de Frei en 'Frei'; sectores fusionados. Sin bloqueantes.",
+    "No alcanza el umbral: promedio 3.71 (< 4). ritmo_camara 3: 10,6 s/plano; las escenas 3 (declaraciones, ~12 s) y 6 (giro, ~16 s) no tienen foto/clip, solo areas/tarjeta/icono, y el mapa queda casi fijo (3 cortes en 138 s); la foto de Rothera aparece con la palabra 'Londres' (pie la nombra, pero ilustra una frase de 1908). parecido_viral 3: sigue siendo tema abstracto (meridianos, Reino Unido de tercero) frente al 'cruzar por Chile' de Ushuaia; el gancho ahora trae '21 grados' pero no un lugar concreto.",
+    "Menor: tabla dice Ley 26.651 'sancionada nov-2010'; fue sancionada 20-10-2010 y publicada 16-11-2010 (corregir la tabla, la voz solo dice 'desde 2010', ok)."
+  ],
+  "cambios": [
+    "RITMO: dar un medio visual (foto/clip real de licencia permitida) a la escena 6 (giro/Tratado, p. ej. firma/delegados 1959 de Commons o la Antartida) y a la 3 (p. ej. documento/Cancilleria o Bahia Esperanza ya usada en otro tramo no); con pies <=28 y >=4 s. Meta: ningun tramo >8 s solo con mapa estatico.",
+    "RITMO: sumar al menos un plano con zoom/desplazamiento real en la escena 6 y/o 7 (hoy mismo centro y zoom 4.4 en varios planos).",
+    "Rothera: mover aparecerEn de 'Londres' a una palabra de la escena 7 ('Rothera') o dejar la foto en el plano 'hoy'; asi no ilustra 1908.",
+    "VIRAL (opcional): nombrar un lugar concreto en el gancho (p. ej. 'la Antartida frente a Tierra del Fuego/Peninsula Antartica') y/o ver si el dilema final puede enfocarse en Chile vs Argentina, como Ushuaia.",
+    "TABLA: corregir 'sancionada nov-2010' a 'sancionada 20-10-2010, publicada 16-11-2010'."
+  ]
+}

@@ -1,0 +1,858 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-arica-tacna-cruce",
+  "titulo": "52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪",
+  "descripcion": "Miles de chilenos cruzan de Arica a Tacna para atenderse: solo el Hospital de la Solidaridad de Tacna dice haber atendido a más de 52.600 chilenos en 2023, sobre todo en oftalmología y odontología. Las dos ciudades fueron peruanas hasta la Guerra del Pacífico; el Tratado de Lima de 1929 dejó Tacna en Perú y Arica en Chile, y Tacna celebra cada 28 de agosto su regreso al Perú. Desde 1931 un convenio permite cruzar con salvoconducto, y el tren de 1856 que une ambas ciudades lo administra Tacna, también en su tramo chileno. ¿Ventaja de tener un vecino o una falla que Chile debería arreglar?\n\nFuentes:\n- SISOL (Perú), 23-04-2024: el Hospital de la Solidaridad de Tacna atendió a más de 52.600 chilenos en 2023; más pedido: oftalmología y odontología: https://www.gob.pe/institucion/sisol/noticias/942895-hospital-de-la-solidaridad-recibe-autoridades-de-antofagasta-ante-gran-demanda-de-chilenos\n- Tratado de Lima (1929), arts. 2 y 7: Tacna al Perú, Arica a Chile; servidumbre del ferrocarril: https://es.wikisource.org/wiki/Tratado_de_Lima\n- Diario Oficial, Res. 245 exenta del Registro Civil (2024): salvoconducto Arica–Tacna, Convenio de 1931 (D.S. 174): https://www.diariooficial.interior.gob.cl/publicaciones/2024/07/03/43890/01/2512703.pdf\n- ChileAtiende: Salvoconducto Arica–Tacna, viajar a Tacna sin pasaporte: https://chileatiende.gob.cl/fichas/13915-salvoconducto-arica-tacna\n- Revista de Geografía Norte Grande: más de 6 millones de entradas y salidas por Chacalluta en 2016 (PDI): https://www.redalyc.org/pdf/300/30051164008.pdf\n- El Morro de Arica: casi un millón de ingresos y salidas en enero–febrero de 2024 en Santa Rosa (Migraciones Tacna): https://elmorrodearica.cl/tacna-casi-un-millon-de-ingresos-y-salidas-en-flujo-de-dos-meses-en-la-frontera-con-chile/\n- Liberona, Tapia y Contreras (2017), Geopolítica(s): movilidad por salud entre Arica y Tacna: https://revistas.ucm.es/index.php/GEOP/article/view/56122\n- Andina, 22-07-2025: Migraciones, los meses de mayor flujo en Santa Rosa siguen las vacaciones chilenas: https://andina.pe/agencia/noticia-fiestas-patrias-migraciones-refuerza-control-para-atender-flujo-visitantes-tacna-1038095.aspx\n- Ministerio del Interior (2024): Chacalluta 24/7 desde mayo: https://interior.gob.cl/noticias/2024/03/07/ministra-toha-confirma-que-pasos-fronterizos-de-colchane-chacalluta-y-chungara-funcionaran-24-7-a-partir-de-mayo/\n- Gobierno de Chile, consulado en Tacna (22-05-2024): comienza la atención 24/7 en Chacalluta y Santa Rosa desde el 15 de mayo: https://www.chile.gob.cl/tacna/noticias/comienza-la-atencion-24-7-en-la-puerta-de-entrada-norte-de-chile\n- RPP: historia de la Procesión de la Bandera de Tacna (1901; cada 28 de agosto): https://rpp.pe/lima/actualidad/tacna-y-la-historia-de-la-procesion-de-la-bandera-noticia-720475\n- El Peruano: el tren Tacna–Arica, 62 km, administrado por el Gobierno Regional de Tacna: https://www.elperuano.pe/noticia/199500-tren-tacna-arica-conoce-la-historia-de-nuestro-ferrocarril-turistico-que-hoy-reanudo-operaciones\n\nFotos y video: «Morro de Arica desde la playa» (CC BY-SA 3.0); «Primera procesión de la bandera peruana en Tacna, 1901» (dominio público); «Desfile y procesión de la bandera» (CC BY 2.0); «CF Chacalluta 01» (CC BY 3.0 CL); «Paseo Civico de Tacna» (CC0); «Essalud Tacna» (panoramio, CC BY-SA 3.0); «Autovagón 261…» y «Ferrocarril Tacna-Arica» (CC BY-SA 4.0); «Arica vista del Morro» (CC BY-SA 4.0); «Crab Time Lapse in Arica», Medullaoblongata Projekt (CC BY-SA 4.0), Wikimedia Commons.\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#fronteras",
+    "#chile",
+    "#peru",
+    "#arica"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-arica-tacna-cruce",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "ARICA — TACNA: AL DENTISTA EN PERÚ",
+    "acento": "coral",
+    "gancho": {
+      "texto": "En Arica hay hospitales y dentistas, pero en 2023 más de cincuenta y dos mil chilenos se atendieron en un solo hospital de Tacna, en Perú.",
+      "rotulo": "TACNA",
+      "planos": [
+        {
+          "centro": [
+            -70.28,
+            -18.25
+          ],
+          "zoom": 8.0,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.31,
+            -18.48
+          ],
+          "zoom": 9.6,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "dentistas"
+        },
+        {
+          "centro": [
+            -70.25,
+            -18.01
+          ],
+          "zoom": 9.6,
+          "entrada": "paneo",
+          "deriva": 0.2,
+          "en": "Tacna"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "violeta",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -70.05,
+          "lat": -17.85,
+          "mirar": [
+            -70.31,
+            -18.48
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "desaparecerEn": "dentistas"
+        },
+        {
+          "pais": "CL",
+          "lon": -70.0,
+          "lat": -18.62,
+          "mirar": [
+            -70.25,
+            -18.01
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "desaparecerEn": "dentistas"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.31,
+          "lat": -18.48,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": 0
+        },
+        {
+          "lon": -70.25,
+          "lat": -18.01,
+          "texto": "TACNA",
+          "tipo": "pin",
+          "aparecerEn": 0
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "+52.600",
+          "sub": "CHILENOS EN UN HOSPITAL · 2023",
+          "tipo": "cifra",
+          "icono": "🏥",
+          "aparecerEn": "cincuenta",
+          "duracionSeg": 3.2
+        }
+      ],
+      "clave": [
+        "Arica",
+        "cincuenta y dos mil",
+        "Tacna"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Hasta la guerra que empezó en 1879, las dos ciudades eran peruanas. En 1880, Chile las ocupó. El Tratado de Lima de 1929 las partió: Tacna volvió al Perú y Arica quedó en Chile.",
+        "rotulo": {
+          "texto": "1929",
+          "dice": "1929"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.2,
+              -18.25
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.2,
+              -18.25
+            ],
+            "zoom": 9.1,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "1880"
+          },
+          {
+            "centro": [
+              -70.36,
+              -18.35
+            ],
+            "zoom": 9.6,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "1929"
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -70.65,
+                -17.75
+              ],
+              [
+                -69.6,
+                -17.3
+              ],
+              [
+                -69.45,
+                -17.75
+              ],
+              [
+                -69.6,
+                -18.35
+              ],
+              [
+                -69.9,
+                -18.95
+              ],
+              [
+                -70.35,
+                -19.0
+              ],
+              [
+                -70.6,
+                -18.4
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "rayas",
+            "etiqueta": "TACNA Y ARICA · PERÚ",
+            "aparecerEn": "peruanas",
+            "quedarse": 0
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Morro de Arica desde la playa.JPG",
+            "buscar": "Morro de Arica",
+            "pie": "MORRO DE ARICA · HOY",
+            "aparecerEn": "guerra",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "video",
+            "archivo": "File:Crab Time Lapse in Arica.webm",
+            "buscar": "Crab Time Lapse in Arica",
+            "pie": "COSTA DE ARICA · HOY",
+            "aparecerEn": "Lima",
+            "duracionSeg": 4,
+            "desdeSeg": 10
+          }
+        ],
+        "clave": [
+          "1879",
+          "1880",
+          "1929"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Durante la ocupación, Tacna sacó en procesión una bandera peruana; la primera vez fue en 1901. Hoy se repite cada 28 de agosto, el día en que Tacna volvió al Perú en 1929.",
+        "rotulo": {
+          "texto": "28 DE AGOSTO",
+          "dice": "agosto"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.25,
+              -18.01
+            ],
+            "zoom": 10.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.25,
+              -18.01
+            ],
+            "zoom": 11.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "1901"
+          },
+          {
+            "centro": [
+              -70.248,
+              -18.008
+            ],
+            "zoom": 11.4,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "agosto"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -70.1,
+            "lat": -17.92,
+            "mirar": [
+              -70.25,
+              -18.01
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "bandera",
+            "desaparecerEn": "agosto"
+          },
+          {
+            "pais": "CL",
+            "lon": -70.1,
+            "lat": -18.15,
+            "mirar": [
+              -70.25,
+              -18.01
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "bandera",
+            "desaparecerEn": "agosto"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Primera procesión de la bandera peruana en Tacna, 1901.png",
+            "buscar": "Procesión de la bandera Tacna 1901",
+            "pie": "PRIMERA PROCESIÓN · 1901",
+            "aparecerEn": "procesión",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Desfile y procesión de la bandera.jpg",
+            "buscar": "Procesión de la bandera Tacna",
+            "pie": "TACNA · 28 DE AGOSTO DE 2017",
+            "aparecerEn": "repite",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "bandera peruana",
+          "1901",
+          "28 de agosto"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Dos años después, Chile aprobó un convenio para el tránsito de pasajeros entre Tacna y Arica. Según el Registro Civil de Chile, el salvoconducto de ese convenio sigue vigente: cuesta unos dos dólares y permite ir a Tacna sin pasaporte.",
+        "rotulo": {
+          "texto": "SALVOCONDUCTO",
+          "dice": "salvoconducto"
+        },
+        "fuenteEnVoz": true,
+        "planos": [
+          {
+            "centro": [
+              -70.33,
+              -18.33
+            ],
+            "zoom": 10.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.33,
+              -18.33
+            ],
+            "zoom": 10.8,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Registro"
+          },
+          {
+            "centro": [
+              -70.31,
+              -18.25
+            ],
+            "zoom": 10.8,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "dólares"
+          }
+        ],
+        "fuente": {
+          "texto": "Registro Civil, Res. 245 exenta (2024); D.S. 174 de 1931",
+          "dice": "Según"
+        },
+        "iconos": [
+          {
+            "lon": -70.33,
+            "lat": -18.33,
+            "icono": "🛂",
+            "escala": 1.0,
+            "aparecerEn": "convenio"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "US$ 2",
+            "sub": "SALVOCONDUCTO · SIN PASAPORTE",
+            "tipo": "cifra",
+            "icono": "🪪",
+            "aparecerEn": "dos",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "convenio",
+          "salvoconducto",
+          "sin pasaporte"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 2017, Aduanas lo llamó el paso terrestre con más pasajeros de Chile: la PDI había contado más de seis millones de entradas y salidas en 2016. Y solo en enero y febrero de 2024, Migraciones del Perú registró casi un millón en Santa Rosa.",
+        "rotulo": {
+          "texto": "6 MILLONES",
+          "dice": "millones"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.33,
+              -18.33
+            ],
+            "zoom": 11.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.33,
+              -18.33
+            ],
+            "zoom": 11.8,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "PDI"
+          },
+          {
+            "centro": [
+              -70.32,
+              -18.29
+            ],
+            "zoom": 11.6,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Migraciones"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.33,
+            "lat": -18.33,
+            "texto": "CHACALLUTA",
+            "tipo": "pin",
+            "aparecerEn": "paso"
+          },
+          {
+            "lon": -70.32,
+            "lat": -18.29,
+            "texto": "SANTA ROSA",
+            "tipo": "pin",
+            "aparecerEn": "Migraciones"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:CF Chacalluta 01.jpg",
+            "buscar": "Complejo fronterizo Chacalluta",
+            "pie": "COMPLEJO CHACALLUTA",
+            "aparecerEn": "paso",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "+6 MILLONES",
+            "sub": "ENTRADAS Y SALIDAS · PDI 2016",
+            "tipo": "cifra",
+            "icono": "🚶",
+            "aparecerEn": "seis",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "más pasajeros",
+          "seis millones",
+          "casi un millón"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "¿A qué van los chilenos? Según el Hospital de la Solidaridad de Tacna, lo que más le piden es oftalmología y odontología. Un estudio de 2017 sobre ariqueños que cruzan por salud describe especialistas rápidos y precios asequibles.",
+        "rotulo": {
+          "texto": "ODONTOLOGÍA",
+          "dice": "odontología"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.25,
+              -18.01
+            ],
+            "zoom": 11.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.25,
+              -18.01
+            ],
+            "zoom": 12.7,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Solidaridad"
+          },
+          {
+            "centro": [
+              -70.245,
+              -18.006
+            ],
+            "zoom": 12.9,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "estudio"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.25,
+            "lat": -18.012,
+            "icono": "🦷",
+            "escala": 1.0,
+            "aparecerEn": "odontología"
+          },
+          {
+            "lon": -70.24,
+            "lat": -18.005,
+            "icono": "👓",
+            "escala": 1.0,
+            "aparecerEn": "oftalmología"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Paseo Civico de Tacna.jpg",
+            "buscar": "Paseo Civico Tacna",
+            "pie": "TACNA · HOY",
+            "aparecerEn": "chilenos",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Essalud Tacna - panoramio.jpg",
+            "buscar": "Essalud Tacna",
+            "pie": "ESSALUD · TACNA",
+            "aparecerEn": "estudio",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Hospital de la Solidaridad",
+          "oftalmología",
+          "precios asequibles"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: el tren que une las dos ciudades desde 1856, con 62 kilómetros de vía, lo administra el gobierno regional de Tacna, también en suelo chileno. El tratado de 1929 le dio al Perú el derecho más amplio de servidumbre sobre su tramo en Chile.",
+        "rotulo": {
+          "texto": "TREN PERUANO",
+          "dice": "tren"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.28,
+              -18.25
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.28,
+              -18.25
+            ],
+            "zoom": 10.3,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "62"
+          },
+          {
+            "centro": [
+              -70.31,
+              -18.48
+            ],
+            "zoom": 10.6,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "chileno"
+          },
+          {
+            "centro": [
+              -70.31,
+              -18.48
+            ],
+            "zoom": 11.3,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "servidumbre"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -70.0,
+            "lat": -17.95,
+            "mirar": [
+              -70.31,
+              -18.48
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "giro",
+            "desaparecerEn": "62"
+          },
+          {
+            "pais": "CL",
+            "lon": -69.95,
+            "lat": -18.7,
+            "mirar": [
+              -70.25,
+              -18.01
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "giro",
+            "desaparecerEn": "62"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Autovagón 261, del Ferrocarril Tacna-Arica, en la estación-museo de Tacna, Perú.jpg",
+            "buscar": "Autovagón 261 Tacna",
+            "pie": "AUTOVAGÓN TACNA–ARICA",
+            "aparecerEn": "tren",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Ferrocarril Tacna-Arica.jpg",
+            "buscar": "Ferrocarril Tacna-Arica",
+            "pie": "TREN TACNA–ARICA",
+            "aparecerEn": "tratado",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1856",
+          "gobierno regional de Tacna",
+          "servidumbre"
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.31,
+            "lat": -18.48,
+            "texto": "ESTACIÓN ARICA",
+            "tipo": "pin",
+            "aparecerEn": "chileno"
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Desde el 15 de mayo de 2024, Chacalluta y Santa Rosa atienden las veinticuatro horas. Según Migraciones del Perú, los meses más llenos son enero, febrero, marzo, julio y diciembre: los de las vacaciones chilenas.",
+        "rotulo": {
+          "texto": "24 HORAS",
+          "dice": "veinticuatro"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.33,
+              -18.33
+            ],
+            "zoom": 11.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.33,
+              -18.33
+            ],
+            "zoom": 11.9,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "veinticuatro"
+          },
+          {
+            "centro": [
+              -70.32,
+              -18.29
+            ],
+            "zoom": 11.9,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Migraciones"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Arica vista del Morro.jpg",
+            "buscar": "Arica vista del Morro",
+            "pie": "ARICA · HOY",
+            "aparecerEn": "Chacalluta",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "veinticuatro horas",
+          "enero",
+          "diciembre"
+        ],
+        "tarjetas": [
+          {
+            "texto": "ENE·FEB·JUL·DIC",
+            "sub": "LOS MESES MÁS LLENOS",
+            "tipo": "cifra",
+            "icono": "📅",
+            "aparecerEn": "enero",
+            "duracionSeg": 3.5
+          }
+        ]
+      }
+    ],
+    "remate": "Que tantos de Arica se atiendan en Tacna, ¿es la ventaja de tener un vecino o una falla que Chile debería arreglar?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70.28,
+          -18.25
+        ],
+        "zoom": 8.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.05,
+        "lat": -17.85,
+        "texto": "¿VENTAJA DE VECINO?"
+      },
+      {
+        "lon": -70.0,
+        "lat": -18.75,
+        "texto": "¿O FALLA DE CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "SISOL (Perú), 23-04-2024: el Hospital de la Solidaridad de Tacna atendió a más de 52.600 chilenos en 2023; más pedido: oftalmología y odontología",
+        "url": "https://www.gob.pe/institucion/sisol/noticias/942895-hospital-de-la-solidaridad-recibe-autoridades-de-antofagasta-ante-gran-demanda-de-chilenos"
+      },
+      {
+        "texto": "Tratado de Lima (1929), arts. 2 y 7: Tacna al Perú, Arica a Chile; servidumbre del ferrocarril",
+        "url": "https://es.wikisource.org/wiki/Tratado_de_Lima"
+      },
+      {
+        "texto": "Diario Oficial, Res. 245 exenta del Registro Civil (2024): salvoconducto Arica–Tacna, Convenio de 1931 (D.S. 174)",
+        "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/07/03/43890/01/2512703.pdf"
+      },
+      {
+        "texto": "ChileAtiende: Salvoconducto Arica–Tacna, viajar a Tacna sin pasaporte",
+        "url": "https://chileatiende.gob.cl/fichas/13915-salvoconducto-arica-tacna"
+      },
+      {
+        "texto": "Revista de Geografía Norte Grande: más de 6 millones de entradas y salidas por Chacalluta en 2016 (PDI)",
+        "url": "https://www.redalyc.org/pdf/300/30051164008.pdf"
+      },
+      {
+        "texto": "El Morro de Arica: casi un millón de ingresos y salidas en enero–febrero de 2024 en Santa Rosa (Migraciones Tacna)",
+        "url": "https://elmorrodearica.cl/tacna-casi-un-millon-de-ingresos-y-salidas-en-flujo-de-dos-meses-en-la-frontera-con-chile/"
+      },
+      {
+        "texto": "Liberona, Tapia y Contreras (2017), Geopolítica(s): movilidad por salud entre Arica y Tacna",
+        "url": "https://revistas.ucm.es/index.php/GEOP/article/view/56122"
+      },
+      {
+        "texto": "Andina, 22-07-2025: Migraciones, los meses de mayor flujo en Santa Rosa siguen las vacaciones chilenas",
+        "url": "https://andina.pe/agencia/noticia-fiestas-patrias-migraciones-refuerza-control-para-atender-flujo-visitantes-tacna-1038095.aspx"
+      },
+      {
+        "texto": "Ministerio del Interior (2024): Chacalluta 24/7 desde mayo",
+        "url": "https://interior.gob.cl/noticias/2024/03/07/ministra-toha-confirma-que-pasos-fronterizos-de-colchane-chacalluta-y-chungara-funcionaran-24-7-a-partir-de-mayo/"
+      },
+      {
+        "texto": "Gobierno de Chile, consulado en Tacna (22-05-2024): comienza la atención 24/7 en Chacalluta y Santa Rosa desde el 15 de mayo",
+        "url": "https://www.chile.gob.cl/tacna/noticias/comienza-la-atencion-24-7-en-la-puerta-de-entrada-norte-de-chile"
+      },
+      {
+        "texto": "RPP: historia de la Procesión de la Bandera de Tacna (1901; cada 28 de agosto)",
+        "url": "https://rpp.pe/lima/actualidad/tacna-y-la-historia-de-la-procesion-de-la-bandera-noticia-720475"
+      },
+      {
+        "texto": "El Peruano: el tren Tacna–Arica, 62 km, administrado por el Gobierno Regional de Tacna",
+        "url": "https://www.elperuano.pe/noticia/199500-tren-tacna-arica-conoce-la-historia-de-nuestro-ferrocarril-turistico-que-hoy-reanudo-operaciones"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -70.28,
+        -18.25
+      ],
+      "zoomInicial": 8.0,
+      "zoomFinal": 8.6,
+      "paises": [
+        "Peru",
+        "Chile",
+        "Bolivia"
+      ],
+      "lineas": [
+        {
+          "id": "concordia",
+          "fronteraEntre": [
+            "Chile",
+            "Peru"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 1,
+          "dice": "1929",
+          "etiqueta": "LÍNEA DE 1929"
+        },
+        {
+          "id": "tren",
+          "puntos": [
+            [
+              -70.31,
+              -18.475
+            ],
+            [
+              -70.32,
+              -18.4
+            ],
+            [
+              -70.33,
+              -18.3
+            ],
+            [
+              -70.3,
+              -18.15
+            ],
+            [
+              -70.25,
+              -18.01
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 6,
+          "dice": "tren",
+          "etiqueta": "TREN TACNA–ARICA"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-07-frontera-puerto-williams-vs-ushuaia",
+  "generado": "2026-12-07T03:35:29.433Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "1-0": {
+      "clave": "[\"pinguinos faro Ushuaia\",\"File:Población de pinguinos en Faro del Fin del mundo en Ushuaia.webm\",\"\",1,4.4,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "pinguinos faro Ushuaia",
+        "archivo": "File:Población de pinguinos en Faro del Fin del mundo en Ushuaia.webm",
+        "pie": "CANAL BEAGLE · USHUAIA",
+        "aparecerEn": "canal",
+        "duracionSeg": 4,
+        "desdeSeg": 1,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-puerto-williams-vs-ushuaia/1-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.4,
+        "titulo": "Población de pinguinos en Faro del Fin del mundo en Ushuaia",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Poblaci%C3%B3n_de_pinguinos_en_Faro_del_Fin_del_mundo_en_Ushuaia.webm",
+        "autor": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+        "licencia": "CC BY-SA 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Población de pinguinos en Faro del Fin del mundo en Ushuaia.webm",
+        "titulo": "Población de pinguinos en Faro del Fin del mundo en Ushuaia",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Poblaci%C3%B3n_de_pinguinos_en_Faro_del_Fin_del_mundo_en_Ushuaia.webm",
+        "autor": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+        "licencia": "CC BY-SA 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "clase": "atribucion",
+        "ancho": 608,
+        "alto": 1080,
+        "duracion": 11,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/Poblaci%C3%B3n_de_pinguinos_en_Faro_del_Fin_del_mundo_en_Ushuaia.webm/Poblaci%C3%B3n_de_pinguinos_en_Faro_del_Fin_del_mundo_en_Ushuaia.webm.1080p.vp9.webm",
+        "anchoDescarga": 608,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3APoblaci%C3%B3n+de+pinguinos+en+Faro+del+Fin+del+mundo+en+Ushuaia.webm",
+        "consultado": "2026-12-07T03:35:25.425Z",
+        "extmetadata": {
+          "DateTime": "2025-12-10 03:42:24",
+          "ObjectName": "Población de pinguinos en Faro del Fin del mundo en Ushuaia",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Ushuaia|Self-published work|Uploaded via Campaign:wsc-ar|Images from Wiki Science Competition 2025 in Argentina|Non-photographic media from Wiki Science Competition 2025",
+          "Assessments": "",
+          "ImageDescription": "Penguin population at the End of the World Lighthouse in Ushuaia",
+          "DateTimeOriginal": "2025-12-10",
+          "Credit": "Own work",
+          "Artist": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+          "LicenseShortName": "CC BY-SA 4.0",
+          "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+          "AttributionRequired": "true",
+          "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-sa-4.0"
+        },
+        "categorias": [
+          "Category:CC-BY-SA-4.0",
+          "Category:Images from Wiki Science Competition 2025 in Argentina",
+          "Category:Non-photographic media from Wiki Science Competition 2025",
+          "Category:Self-published work",
+          "Category:Uploaded via Campaign:wsc-ar",
+          "Category:Ushuaia"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/Poblaci%C3%B3n_de_pinguinos_en_Faro_del_Fin_del_mundo_en_Ushuaia.webm/Poblaci%C3%B3n_de_pinguinos_en_Faro_del_Fin_del_mundo_en_Ushuaia.webm.1080p.vp9.webm",
+        "bytes": 4588317,
+        "sha256": "457af6d45ef1ce8d8b6804142180bf2cd36be8712f51bdf1d4633f86ac1d8c30"
+      },
+      "extracto": {
+        "desdeSeg": 1,
+        "duracionSeg": 4.4,
+        "formato": "vertical"
+      }
+    }
+  }
+}

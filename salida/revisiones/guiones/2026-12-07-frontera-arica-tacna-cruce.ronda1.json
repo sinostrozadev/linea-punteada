@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-07-frontera-arica-tacna-cruce",
+  "canal": "linea-punteada",
+  "titulo": "Chilenos que van al dentista en Perú: Arica y Tacna 🇨🇱🇵🇪",
+  "ranura": "2026-12-12T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-tabla-de-hechos": true,
+    "B-descripcion-sobrecalifica": true,
+    "B-dato-vencido-dicho-como-hoy": false
+  },
+  "maquina": {
+    "validar_guion": "OK: schema + fórmula + cámara; 315 palabras, ~136 s estimados, título 56 chars",
+    "camara": "23 planos en 135,9 s, 5,91 s/plano, 8 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Hechos verificados con web: Tratado de Lima arts. 2, 5, 6, 7 (Tacna al Perú, Arica a Chile, línea paralela al tren a 10 km, servidumbre 'más amplia' sobre el tramo chileno); salvoconducto = equivalente a US$2 (ChileAtiende $1.960 ene-2026; Diario Oficial jul-2026 $1.870), vigente; 24/7 en Chacalluta y Santa Rosa desde el 15-05-2024 (gob. de Chile + cancillería peruana; la nota de Interior que cita el guion solo lo ANUNCIA para Chacalluta, sin Santa Rosa); tren de 62 km administrado por el Gobierno Regional de Tacna (El Peruano); Chacalluta 'mayor tránsito de pasajeros' y >6 M en 2016 (Aduana, nota de 2017). No encontré errores de hecho en la voz.",
+    "BLOQUEANTE de proceso: la tabla de hechos NO existe. contenido/verificaciones/arica-tacna-cruce.md no está (solo tacna-1929.md y bolivia-puerto-arica.md). Las fuentes están en props.fuentes, pero sin tabla (afirmación · fuente 1 · fuente 2 · confianza) no hay trazabilidad ni confianza por afirmación (p. ej. '52.600', 'casi un millón' de ene-feb 2024, 'estudio de 2017: controles y segundas opiniones, especialistas rápidos, precios bajos', 'a comprar').",
+    "BLOQUEANTE en la descripción: 'buena parte de quienes la cruzan van al médico' contradice las propias cifras (52.600 atendidos en un hospital vs 6 millones de cruces: <1 %). Es un hecho dicho sin respaldo en un campo público. El título 'al dentista' tampoco es lo que dice la fuente (oftalmología y odontología; lo más pedido a UN hospital).",
+    "Escena 3 dice 'hoy es el paso terrestre con más pasajeros de Chile' atribuido a Aduanas, pero la fuente es de 2017 (datos 2016) y el '6 millones' también es 2016. Dicho en presente es un dato de 9 años. Atribuir con fecha ('en 2017 Aduanas lo llamó…') o conseguir cifra reciente.",
+    "Gancho sólido (paradoja clara, lugar nombrado, número a los pocos segundos, ‘cincuenta y dos mil’ en la 1.ª frase) pero a diferencia de Ushuaia no hay rivalidad ni tensión Chile–vecino: es cooperación/comodidad, el tema no divide hasta el remate. Parecido al molde moderado.",
+    "Giro débil para el brazo C: 'el cruce también va al revés' (peruanos a trabajar en Azapa/Lluta) es un matiz, no una vuelta; y la misma escena apila un segundo dato distinto (tren, servidumbre, 62 km, 1856, GORE Tacna) → dos ideas en un tramo de ~20 s. Lo mejor del guion (el tren administrado por Perú en suelo chileno, con servidumbre del tratado) está enterrado como segunda mitad.",
+    "Cierre: pregunta-dilema honesta que divide ('¿ventaja de tener un vecino o una falla que Chile debería arreglar?'). 'Falla que Chile debería arreglar' presupone que es falla del sistema de salud chileno; aceptable como polo del dilema, sin tomar partido. Redacción 'Que Arica se atienda en Tacna' es algo torpe en voz.",
+    "Medios: 5 fotos + 1 clip, todos ≥ 4 s, pies cortos y honestos ('MORRO DE ARICA · HOY', 'TACNA · HOY'); licencias permitidas. Reparos: Chacalluta 01 y 02 se repiten (variedad); el clip 'At the dentist' es de Uganda (james wasswa) y aunque el pie dice 'UNA CONSULTA DENTAL' (neutral, correcto), suma poco; ninguna imagen de Tacna hospital. Escena 2 sin foto (solo tarjeta) y escena 5 con 4 planos en 20 s está ajustada.",
+    "Cámara y duración: 135,9 s estimados (≥ 110 s requeridos para C), 0 errores. 'Y aquí está el giro:' permitido por AVISO 2. Voz +8 % según AVISO 3."
+  ],
+  "cambios": [
+    "Crear contenido/verificaciones/arica-tacna-cruce.md con tabla (afirmación · fuente 1 · fuente 2 · confianza) para TODAS las cifras/fechas/nombres: 52.600, 1880, 1929, 1931 y salvoconducto US$2, '+6 M', 'casi un millón' ene-feb 2024, estudio 2017, Azapa/Lluta, tren 62 km/1856/GORE Tacna/servidumbre art. 7, 24/7 desde 15-05-2024, meses de mayor flujo.",
+    "Descripción: eliminar 'buena parte de quienes la cruzan van al médico' (cifras dicen <1 %); reformular: 'miles de chilenos cruzan a atenderse; solo un hospital de Tacna atendió a más de 52.600 en 2023'. Considerar título que diga 'se atienden' u 'oftalmología y dentista' en vez de implicar que es el motivo del cruce.",
+    "Escena 3: quitar 'hoy' o fecharlo ('En 2017 Aduanas lo calificó como el paso terrestre con más pasajeros de Chile'); ubicar el '6 millones' como 2016 también en voz (ya lo dice) y buscar un dato 2024–2025 del flujo anual si existe.",
+    "Escena 5 (giro): separar y subir el tren. Opción: dejar solo el tren (62 km desde 1856, hoy administrado por el Gobierno Regional de Tacna sobre territorio chileno por la servidumbre del tratado de 1929) como giro, y mover o recortar lo de los trabajadores peruanos a una línea corta. Verificar que es correcto decir 'lo administra' en presente (servicio con suspensiones; El Peruano/Correo; hay controversia de competencias MTC–GORE 2013).",
+    "Escena 6: la fuente de Interior solo anuncia 24/7 para Chacalluta; citar en `fuentes` la fuente que sí confirma Chacalluta y Santa Rosa desde el 15-05-2024 (portal chile.gob.cl/tacna 'Comienza la atención 24/7…' o cancillería/Andina).",
+    "Escena 4: respaldar 'a comprar' o quitarlo; atribuir el estudio de 2017 con autor en voz si hay espacio ('Según un estudio de 2017…' ya está) y confirmar en Liberona et al. que 'segundas opiniones/especialistas rápidos/precios bajos' están en el texto.",
+    "Variedad: reemplazar la 2.ª foto de Chacalluta (CF Chacalluta 02) por otra de Tacna/Arica (p. ej. estación o vista de Arica) y, si existe con licencia, foto del hospital o del complejo Santa Rosa; reconsiderar el clip de Uganda por algo ligado al lugar.",
+    "Cierre: pulir la redacción de voz del remate ('¿Que Arica se atienda en Tacna…?' → 'Que tantos de Arica se atiendan en Tacna, ¿es la ventaja de tener un vecino o una falla que Chile debería arreglar?')."
+  ]
+}

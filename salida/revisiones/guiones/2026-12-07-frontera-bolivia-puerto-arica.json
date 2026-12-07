@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-07-frontera-bolivia-puerto-arica",
+  "canal": "linea-punteada",
+  "titulo": "Bolivia no tiene mar, pero tiene puerto: está en Arica, Chile 🇧🇴🇨🇱",
+  "ranura": "2026-12-09T18:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "hechos": false,
+    "licencias": false,
+    "neutralidad": false,
+    "voz_real_menor_110s_nube": true
+  },
+  "maquina": {
+    "validar_guion": "OK: 300 palabras, ~132 s estimados, schema OK",
+    "camara": "26 planos en 131,6 s, 5,06 s/plano, 11 cortes, 0 errores, 0 avisos",
+    "titulo_utf16": 70,
+    "tarjetas": "solo 'cifra' (OK)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 1 corregida: ritmo 5,06 s/plano y 11 cortes; pie del filme = 'PROPAGANDA CHILENA · 1925'; pie del mapa honesto; tarjeta '+4.000 m'; plano Santiago arreglado; escena 'hoy' con medio. 'Y aquí está el giro:' y tipo 'mito' aceptados por orden del orquestador (zod de clasica).",
+    "Hechos y licencias sin cambios: OK (DF 75 %, tratado, CIJ, ASP-B).",
+    "BLOQUEANTE mecanico (AVISO 3): vozRitmo '+12%' con 300 palabras da ~109 s de voz real y la nube rechaza clasicos < 110 s. La estimacion del validador (132 s) no lo detecta.",
+    "Menor: la escena 5 (Bolivia dice / Chile responde, ~14 s) perdio su foto: 4 planos de mapa sin medio; ok por ritmo, pero una foto del terminal ayudaria."
+  ],
+  "cambios": [
+    "props.vozRitmo '+12%' -> '+8%' (o subir a >= 320 palabras). Con +8 % y 300 palabras ~113 s; con esto queda aprobado sin nueva ronda.",
+    "Opcional: reponer medio en escenas[5] (File:Puerto de Arica 2008 702.jpg, CC BY-SA 3.0, pie 'TERMINAL DE ARICA', 4 s, aparecerEn 'encareció')."
+  ],
+  "hechos_dudosos": [
+    "75 % de carga boliviana: prensa (DF 75 %, Mundo Maritimo 76 %, Los Tiempos 81 %); dicho como 'unas tres de cada cuatro', OK.",
+    "Plazos de almacenaje gratuito discrepan entre fuentes: la voz no da dias, correcto."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-07",
+  "fuentes_revisor": [
+    "https://www.df.cl/regiones/arica-y-parinacota/puerto-de-arica-esta-cerrando-un-ano-record-operando-al-limite-de-su",
+    "https://commons.wikimedia.org/wiki/File:Tacna_y_Arica_(1925).webm",
+    "https://commons.wikimedia.org/wiki/File:Ferrocarril-Arica-La-Paz.jpg",
+    "https://commons.wikimedia.org/wiki/File:Plano_provisorio_frontera_Chile-bolivia_1904.jpg"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-07-frontera-tacna-1929",
+  "titulo": "Tacna volvió a Perú y Arica quedó en Chile. ¿Dónde cortaron? 🇵🇪🇨🇱",
+  "ranura": "reserva (tipo D, sin ranura)",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": [
+    "B3/B6 (exactitud y equilibrio): la escena giro 'Las obras se entregaron recién en 1999. Setenta años después de firmado el tratado' con bandera de sorpresa sugiere que Chile tardó 70 años en construir. El Acta de Ejecución (13-11-1999, art. 1 y 4) dice que Chile 'ha construido a su costo' las obras y que el Perú las 'recibe a plena satisfacción'; su art. 1 cita notas diplomáticas de 1965 a 1986 en que el Perú aprobó ubicación y construcción. Lo que ocurrió en 1999 es la recepción formal, no la construcción. Además hay una versión peruana crítica (que las obras no están dentro de los 1.575 m de la bahía que fija el art. 5) y el guion no la nombra. Disputa sin sus dos versiones y con encuadre de demora = bloqueante."
+  ],
+  "maquina": {
+    "validar-guion": "OK: 196 palabras, ~80,8 s, título 65 caracteres (69 unidades UTF-16, bajo el tope de 70 de la nube, con 1 de margen)",
+    "camara": "14 planos en 81,2 s, 5,80 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "ritmo_camara": 4,
+    "giro": 2,
+    "variedad": 3,
+    "cierre": 3,
+    "parecido_viral": 3
+  },
+  "promedio": 3.14,
+  "motivos": {
+    "gancho": "Paradoja completa en dos frases, lugares y año (1929) en las primeras 24 palabras; el muelle peruano dentro de Arica es una buena rareza. Resta: 'dentro del puerto' es más fuerte que lo que dice el Acta (el malecón está 'dentro de 1.575 m de la bahía', y críticos peruanos lo discuten) y la 2.ª frase llega tarde frente al 'Ushuaia' que nombra el absurdo en la primera.",
+    "claridad": "Dos escenas explican mecánica de tratado (Concordia, 10 km del Lluta, 10 km del tren) que un espectador sin contexto no retiene: dos veces '10 km' con referentes distintos. La escena 5 junta dos hechos sin relación (libre tránsito y monumento a la concordia) y el monumento no se muestra ni se dice si existe.",
+    "ritmo_camara": "0 errores y 0 avisos, 4 fotos de 4 s, nada estático > 8 s. Resta: la escena 4 (giro) no tiene imagen real y la 5 pone el Arco Parabólico de Tacna mientras la voz habla del Morro de Arica y del libre tránsito.",
+    "giro": "El giro declarado ('70 años') es el punto débil: parece demora de Chile pero es recepción formal tras construcción anterior (bloqueante). El giro real y más fuerte (el muelle, aduana y estación peruanos DENTRO de Arica, operados hoy por el Perú) ya se usó como gancho y no escala ni se invierte al final.",
+    "variedad": "Estructura de explicación de artículos del tratado (art. 2, 5, 6, 11), más de archivo que de anécdota. Los remates de escena son ok y no hay andamiaje de plantilla, pero la última escena ('cada 28 de agosto… procesión') es un cierre de calendario sin conexión con el hilo.",
+    "cierre": "'¿Quién quedó mejor en 1929: Perú con Tacna, o Chile con Arica?' es honesto y sin postura, pero es un dilema difuso (¿mejor en qué?) y mira a 1929; Ushuaia dividía con una decisión de hoy ('¿pagar su barco o seguir cruzando?'). La escena hoy (procesión) no prepara la pregunta.",
+    "parecido_viral": "Se parece al molde en lugar nombrado + rivalidad vecina + medios reales + pregunta final, pero le falta la paradoja práctica que se entiende en una frase y que moviera a comentar; el cuerpo es expositivo. Referente 'Tacna/Arica' (10,7 K) es un tema de curiosidad histórica, no de rivalidad actual."
+  },
+  "hechos": [
+    {"afirmacion": "Tratado de Lima (3-6-1929): Tacna al Perú, Arica a Chile; reincorporación el 28-8-1929", "veredicto": "correcto", "fuente": "Texto del tratado (Wikisource/Congreso del Perú); El Peruano ('el 28 de agosto de 1929 Tacna fue oficialmente reincorporada al Perú')"},
+    {"afirmacion": "Concordia en la costa, 10 km al norte del puente del Lluta; línea paralela a la vía de la sección chilena del ferrocarril Arica–La Paz, a 10 km", "veredicto": "correcto (art. 2: 'distante diez kilómetros al Norte del puente del Río Lluta'; 'paralela a la vía de la sección chilena del Ferrocarril de Arica a La Paz'). 'Por eso la frontera sigue el trazado del tren' es una simplificación aceptable pero no literal: la línea se separa del tren y la fija la comisión mixta.", "fuente": "Tratado art. 2 (Wikisource, verificado)"},
+    {"afirmacion": "Chile pagó seis millones de dólares", "veredicto": "correcto (art. 6, al canjearse ratificaciones)", "fuente": "Tratado art. 6"},
+    {"afirmacion": "Chile se comprometió a construir en Arica, a su costo, malecón de atraque, edificio para la agencia aduanera peruana y estación terminal del ferrocarril a Tacna", "veredicto": "correcto (art. 5; el texto dice 'malecón de atraque para vapores de calado'; la voz dice 'muelle', aceptable)", "fuente": "Tratado art. 5; Acta de Ejecución art. 1 (Wikisource)"},
+    {"afirmacion": "Las obras se entregaron recién en 1999, setenta años después", "veredicto": "IMPRECISO/ENGAÑOSO: correcto solo como recepción formal por el Perú (Acta de 13-11-1999, art. 4 'recibe a plena satisfacción'). El Acta art. 1 dice que Chile 'ha construido' las obras y cita notas peruanas de 1965 a 1986 que aprobaron su ubicación y construcción. No hay fuente de que Chile las construyera en 1999. Crítica peruana: las obras no estarían dentro de los 1.575 m de la bahía (Benavides Correa; La Mula).", "fuente": "https://es.wikisource.org/wiki/Acta_de_Ejecuci%C3%B3n_del_Art%C3%ADculo_Quinto_del_Tratado_de_Lima_de_1929_y_Reglamento ; SUNAT informe 061-2025 (PDF no legible por mi herramienta; confirmo solo vía el Acta)"},
+    {"afirmacion": "El tratado da a Perú 'el más absoluto libre tránsito de personas y mercaderías' por territorio chileno", "veredicto": "correcto en la letra (Protocolo Complementario art. 2, que el texto original cita junto a 'armamentos'). Ojo: es del PROTOCOLO complementario, no del tratado propiamente tal; el Protocolo lo ata a las operaciones de embarque/desembarque en Arica, no a un tránsito irrestricto general. 'El mismo tratado' es aceptable como rótulo, pero recomiendo 'el protocolo del tratado'.", "fuente": "Protocolo Complementario art. 2 (Wikisource)"},
+    {"afirmacion": "El tratado ordenó levantar en el Morro de Arica un monumento simbólico a la concordia", "veredicto": "correcto (art. 11; 'ambos gobiernos acuerdan erigir… un monumento simbólico cuyo proyecto deberán acordar'); la voz dice 'ordenó', cuando es 'acordaron erigir', y no se dice si se hizo", "fuente": "Tratado art. 11"},
+    {"afirmacion": "Cada 28 de agosto Tacna celebra con la Procesión de la Bandera", "veredicto": "correcto", "fuente": "El Peruano (97.º aniversario, 'Solemne Procesión de la Bandera Nacional'); Andina"}
+  ],
+  "medios": [
+    {"archivo": "File:Línea del Tren Visviri.jpg", "veredicto": "existe, CC BY-SA 4.0. Visviri es el extremo norte de la vía, lejos del trazado Concordia–Arica del texto; el pie 'VÍA ARICA–LA PAZ · VISVIRI' es honesto."},
+    {"archivo": "File:Ferrocarril Tacna-Arica.jpg", "veredicto": "existe, CC BY-SA 4.0. Muestra un autocarril actual (n.º 261) en patio de maniobras; el pie 'TREN TACNA–ARICA' es correcto como actualidad, pero la voz habla de la estación que Chile 'se comprometió a construir' en 1929: no es una imagen de época."},
+    {"archivo": "File:Arco Parabólico Tacna.jpg", "veredicto": "existe, CC BY 3.0. Pie correcto, pero el Arco es un monumento de Tacna y la voz habla del Morro de Arica y del libre tránsito: la imagen no ilustra lo que se dice."},
+    {"archivo": "File:Procesión de la bandera.jpg", "veredicto": "existe, CC BY 2.0. Gran bandera peruana con multitud; hay cientos de rostros reconocibles (funcionarios, uniformados). Es evento público y la licencia lo permite, pero el pie debería decir el año y que es una foto actual y no solo 'PROCESIÓN DE LA BANDERA'."}
+  ],
+  "cambios": [
+    {"antes": "Las obras se entregaron recién en 1999. Setenta años después de firmado el tratado.", "despues": "El Perú recibió esas obras formalmente en 1999, con un acta firmada en Lima, que dice que Chile ya las había construido. Hoy las usa el Perú.", "motivo": "OBLIGATORIO (bloqueante B3/B6). Quitar 'recién', la bandera de 'sorpresa' y la lectura de demora de Chile. Si se quiere mantener el giro de los 70 años, que sea objetivo: 'Perú las recibió en 1999, setenta años después del tratado'. Añadir una sola frase con la otra versión: 'Algunos juristas peruanos dicen que no cumplen lo del tratado.' (fuentes: Benavides Correa; La Mula; verificar con una fuente académica antes de ponerla)."},
+    {"antes": "Pero dentro del puerto de Arica hay un muelle construido para Perú.", "despues": "Pero en Arica hay un muelle, una aduana y una estación que Chile construyó para Perú.", "motivo": "OBLIGATORIO (exactitud). 'Dentro del puerto' no lo respalda el Acta (que habla de 1.575 m de la bahía y es lo que discute Perú). 'Una aduana y una estación' sube el 'qué' de la paradoja y lo adelanta al gancho."},
+    {"antes": "El mismo tratado le da a Perú el más absoluto libre tránsito de personas y mercaderías por territorio chileno. Y ordenó levantar en el Morro de Arica un monumento a la concordia.", "despues": "El protocolo del tratado le da a Perú el más absoluto libre tránsito de personas y mercaderías por territorio chileno, para llegar a ese muelle. Y ambos países acordaron un monumento en el Morro.", "motivo": "Recomendado fuerte. Corrige 'mismo tratado' (es el Protocolo), 'ordenó' (fue 'acordaron erigir') y amarra el libre tránsito a la paradoja. Mejor aún: eliminar el monumento (no se dice si existe, no escala) y usar los 10 s para algo que sostenga el giro."},
+    {"antes": "Y cada 28 de agosto, Tacna celebra su vuelta al Perú con una procesión de la bandera por sus calles.", "despues": "Hoy, Perú usa ese muelle y Tacna celebra cada 28 de agosto su vuelta con la Procesión de la Bandera.", "motivo": "Recomendado. La escena hoy debe conectar con el remate; se cumple la regla 'huella hoy visible' del criterio de cierre (§2)."},
+    {"antes": "¿Quién quedó mejor en 1929: Perú con Tacna, o Chile con Arica?", "despues": "Chile le construyó un puerto a Perú en su propia ciudad. ¿Debió hacerlo, o fue lo justo por Tacna?", "motivo": "Recomendado. Pasa del juicio abstracto de 1929 a un dilema práctico y divisorio como el de Ushuaia, sin tomar partido ('debió' vs 'justo' da a cada lado su argumento)."},
+    {"antes": "Pie: PROCESIÓN DE LA BANDERA", "despues": "Pie: TACNA · PROCESIÓN, HOY", "motivo": "Recomendado. Distingue foto actual; ≤ 28 caracteres."},
+    {"antes": "Imagen 'Arco Parabólico Tacna' en la escena del libre tránsito / Morro", "despues": "Cambiar por una imagen de Arica (Morro de Arica o el puerto) con licencia permitida; reservar el Arco para otra escena o quitarlo.", "motivo": "Recomendado. La imagen debe corresponder a lo que dice la voz (criterio de medios del REVISOR)."},
+    {"antes": "Por eso la frontera sigue el trazado del tren.", "despues": "Por eso la frontera se dibuja paralela al tren.", "motivo": "Menor. Más fiel al art. 2 ('paralela a la vía') que 'sigue el trazado'."}
+  ],
+  "notas": "No aprobado en ronda 1: promedio 3,14 (<4) y un bloqueante de encuadre. Los hechos base (Concordia, 10 km, US$ 6 millones, obras del art. 5, Acta de 13-11-1999, 28 de agosto) están bien respaldados con fuente primaria (tratado, protocolo y acta en Wikisource); no pude abrir el PDF de SUNAT ni el de PUCP con mi herramienta, así que confirmé 1999 solo por el Acta y la tabla de hechos no es contrastada con esas dos. No se tocó el guion."
+}

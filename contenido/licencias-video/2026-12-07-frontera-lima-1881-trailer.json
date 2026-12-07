@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-07-frontera-lima-1881-trailer",
+  "generado": "2026-12-07T04:15:40.802Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "2-0": {
+      "clave": "[\"Andean region puna\",\"File:THE ANDEAN REGION- A PLACE TO CONSERVE.webm\",\"commons\",2,4.9,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Andean region puna",
+        "archivo": "File:THE ANDEAN REGION- A PLACE TO CONSERVE.webm",
+        "fuente": "commons",
+        "pie": "PUNA ANDINA · HOY",
+        "aparecerEn": "Sube",
+        "duracionSeg": 4.5,
+        "desdeSeg": 2,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-lima-1881-trailer/2-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.9,
+        "titulo": "THE ANDEAN REGION- A PLACE TO CONSERVE",
+        "pagina": "https://commons.wikimedia.org/wiki/File:THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm",
+        "autor": "Wetlands International",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:THE ANDEAN REGION- A PLACE TO CONSERVE.webm",
+        "titulo": "THE ANDEAN REGION- A PLACE TO CONSERVE",
+        "pagina": "https://commons.wikimedia.org/wiki/File:THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm",
+        "autor": "Wetlands International",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "clase": "atribucion",
+        "ancho": 854,
+        "alto": 480,
+        "duracion": 12.83,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ed/THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm/THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm.480p.vp9.webm",
+        "anchoDescarga": 854,
+        "altoDescarga": 480
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3ATHE+ANDEAN+REGION-+A+PLACE+TO+CONSERVE.webm",
+        "consultado": "2026-12-07T04:15:34.373Z",
+        "extmetadata": {
+          "DateTime": "2026-10-15 10:54:59",
+          "ObjectName": "THE ANDEAN REGION- A PLACE TO CONSERVE",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Videos from YouTube|License review needed (video)|Videos of 2018|Uploaded with video2commons",
+          "Assessments": "",
+          "ImageDescription": "The Puna is a vast area of arid grasslands hidden away at altitude in the Andes. It is remote and removed from most people’s daily lives, far from most big cities and sits in the shadow of some of the Andes highest peaks. Straddling the borders of Argentina, Bolivia, Chile and Peru. Sitting above 3500m it is high enough to take your breath away, and lack of oxygen is not the only reason! It is a landscape of rugged beauty at an epic scale. Here the development of the Andes Mountains is laid bare before you; improbable geological convulsions exposed and rearranged by water and wind. Framed by an azure blue sky, the rocks give the landscape a rich and varied palette, a spectrum of mineral colours that changes continuously with the sun’s daily passage. Nestled between the hills and mountains lie oases of calm and life. Vibrant blue wetland lagoons give homes to rare and often endangered flamingos, ducks, wading birds and geese surrounded in the wet season by verdant green pastures. Arranged around them are communities whose way of life have been inextricably tied to them for hundreds, even thousands of years. More about the story: https://impakter.com/andean-region-place-conserve/ This a Wetlands International story Video credit: Wetlands International/Chris Baker www.wetlands.org",
+          "DateTimeOriginal": "2018-09-06",
+          "Credit": "YouTube : THE ANDEAN REGION: A PLACE TO CONSERVE – View/save archived versions on archive.org",
+          "Artist": "Wetlands International",
+          "LicenseShortName": "CC BY 3.0",
+          "UsageTerms": "Creative Commons Attribution 3.0",
+          "AttributionRequired": "true",
+          "Attribution": "Wetlands International",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-3.0"
+        },
+        "categorias": [
+          "Category:CC-BY-3.0",
+          "Category:License review needed (video)",
+          "Category:Uploaded with video2commons",
+          "Category:Videos from YouTube",
+          "Category:Videos of 2018"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ed/THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm/THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm.480p.vp9.webm",
+        "bytes": 1446952,
+        "sha256": "2bac99fd4230413f5cca1b2529927e09fdbcca89ad9b70fa31ef3058a5ae5f91"
+      },
+      "extracto": {
+        "desdeSeg": 2,
+        "duracionSeg": 4.9,
+        "formato": "vertical"
+      }
+    },
+    "4-0": {
+      "clave": "[\"Huascarán 3D\",\"File:Huascarán orbit with path names, PeakNav 3D terrain render.webm\",\"commons\",4,4.9,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Huascarán 3D",
+        "archivo": "File:Huascarán orbit with path names, PeakNav 3D terrain render.webm",
+        "fuente": "commons",
+        "pie": "HUASCARÁN · RELIEVE EN 3D",
+        "aparecerEn": "Cordillera",
+        "duracionSeg": 4.5,
+        "desdeSeg": 4,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-lima-1881-trailer/4-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.9,
+        "titulo": "Huascarán orbit with path names, PeakNav 3D terrain render",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Huascar%C3%A1n_orbit_with_path_names,_PeakNav_3D_terrain_render.webm",
+        "autor": "Upabjojr",
+        "licencia": "CC BY 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Huascarán orbit with path names, PeakNav 3D terrain render.webm",
+        "titulo": "Huascarán orbit with path names, PeakNav 3D terrain render",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Huascar%C3%A1n_orbit_with_path_names,_PeakNav_3D_terrain_render.webm",
+        "autor": "Upabjojr",
+        "licencia": "CC BY 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+        "clase": "atribucion",
+        "ancho": 854,
+        "alto": 480,
+        "duracion": 36,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1c/Huascar%C3%A1n_orbit_with_path_names%2C_PeakNav_3D_terrain_render.webm/Huascar%C3%A1n_orbit_with_path_names%2C_PeakNav_3D_terrain_render.webm.480p.vp9.webm",
+        "anchoDescarga": 854,
+        "altoDescarga": 480
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3AHuascar%C3%A1n+orbit+with+path+names%2C+PeakNav+3D+terrain+render.webm",
+        "consultado": "2026-12-07T04:15:37.676Z",
+        "extmetadata": {
+          "DateTime": "2026-10-21 13:44:53",
+          "ObjectName": "Huascarán orbit with path names, PeakNav 3D terrain render",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Huascarán|Self-published work",
+          "Assessments": "",
+          "ImageDescription": "Huascarán (6,768 m, Cordillera Blanca, Peru): one full turn round the summit, with the names and numbers of the paths drawn on the trails. PeakNav 3D terrain render.",
+          "DateTimeOriginal": "2026-10-10",
+          "Credit": "Own work",
+          "Artist": "Upabjojr",
+          "LicenseShortName": "CC BY 4.0",
+          "UsageTerms": "Creative Commons Attribution 4.0",
+          "AttributionRequired": "true",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-4.0"
+        },
+        "categorias": [
+          "Category:CC-BY-4.0",
+          "Category:Huascarán",
+          "Category:Self-published work"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1c/Huascar%C3%A1n_orbit_with_path_names%2C_PeakNav_3D_terrain_render.webm/Huascar%C3%A1n_orbit_with_path_names%2C_PeakNav_3D_terrain_render.webm.480p.vp9.webm",
+        "bytes": 4525164,
+        "sha256": "7639f9cb07aa9fec5816a93f6d374f2530c21f438608848a08601dde042ff966"
+      },
+      "extracto": {
+        "desdeSeg": 4,
+        "duracionSeg": 4.9,
+        "formato": "vertical"
+      }
+    }
+  }
+}

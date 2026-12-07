@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-07-frontera-pisco-chile-peru",
+  "canal": "linea-punteada",
+  "titulo": "Pisco es ciudad en Perú y pueblo en Chile: ¿de quién es? 🇵🇪🇨🇱",
+  "ranura": "2026-12-08T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B-hechos": false,
+    "B-referente": false,
+    "B-legal": false,
+    "B-opinion": false
+  },
+  "maquina": {
+    "validar_guion": "201 palabras, ~84,9 s, título 65 UTF-16, OK",
+    "camara": "12 planos en 85,3 s, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: se aplicaron los cambios. Referente = Ushuaia V9r7aHUI6Is (molde propio, anotado en la tabla). Escena 5 ya no dice conviven y atribuye al fallo de Delhi (2025) que cada país venda con su origen en etiqueta. Remate en dos polos: ¿de Perú o de Chile?. Gancho recortado a 2 frases. Foto de Plaza de Armas reemplazada por carta antigua del puerto de Pisco (BnF/Gallica, dominio público, pie de 25 caracteres).",
+    "Pendiente menor no bloqueante: la escena hoy sigue presente (corta, una foto de Pisco Sour de 4 s); aceptable."
+  ],
+  "cambios": [],
+  "hechos_dudosos": [
+    "'Y pisco, en quechua, sería un ave': hipotesis (Cieza de Leon 1550 citado en Dialnet); la voz usa 'seria', correcto, mantener el condicional.",
+    "Fallo de India 2025: la cobertura localizada es casi toda chilena (BioBio, T13, DF, Emol); no se hallo texto de la sentencia ni cobertura peruana principal. Atribuir en voz o mantener la redaccion minima 'revoco la exclusividad'.",
+    "Lacoste/1733: Perú (Gutierrez) discute si 'pisco' era contenido u origen de las botijas; la voz ya dice 'en Peru lo discuten', suficiente."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-07",
+  "fuentes_revisor": [
+    "https://www.biobiochile.cl/noticias/nacional/chile/2025/07/12/historico-fallo-de-la-justicia-en-india-otorgo-denominacion-de-origen-al-pisco-chileno.shtml",
+    "https://www.t13.cl/noticia/tendencias/historico-fallo-corte-india-permite-registro-chilean-pisco-revoca-exclusividad-14-7-2025",
+    "https://www.ex-ante.cl/politica/pablo-lacoste-historiador-la-industria-peruana-esta-usando-a-la-unesco-pero-el-pisco-nacio-en-chile/",
+    "https://www.diarioeldia.cl/noticias/2016/08/27/33319-pablo-lacoste-autor-del-libro-el-pisco-naci-en-chile-en-peru-no-tienen-ningun-derecho-a-poner-en-duda-la-existencia-de-los-documentos",
+    "https://www.diariousach.cl/por-que-se-celebra-el-dia-nacional-del-pisco-este-15-de-mayo",
+    "https://www.youtube.com/watch?v=4vNyBy_Bfm0"
+  ]
+}

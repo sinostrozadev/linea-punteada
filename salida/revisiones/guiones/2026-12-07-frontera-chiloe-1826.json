@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-07-frontera-chiloe-1826",
+  "canal": "linea-punteada",
+  "titulo": "Chiloé era de España cuando Bolivia ya era independiente 🇨🇱🇪🇸",
+  "ranura": "2026-12-10T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-cierre": true
+  },
+  "maquina": {
+    "validar_guion": "187 palabras, ~88,9 s, título 65 UTF-16, schema + fórmula + cámara OK",
+    "camara": "16 planos en 89,3 s, 5,58 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: se aplicaron los cambios de la ronda 1. Tabla contenido/verificaciones/chiloe-1826.md creada (30 líneas). Mocopulli ya no dice 'ganaron' (la expedición se retiró y la isla siguió con el rey). Real Felipe 'hasta el 23 de enero' (voz y descripción). Remate nuevo '¿liberación o anexión?' con etiquetas coherentes: divide, sin contradecir la voz ni tomar partido. Bandurria con pie 'BANDURRIA · CHILOÉ' y desdeSeg 2. Pin Mocopulli corregido a [-73,71,-42,33]. Máquinas limpias.",
+    "Giro 4: el Callao resistiendo después de Tantauco ahora sí es el giro y ya no lo anula el remate. Parecido a Ushuaia 4 (dilema que parte a la audiencia, aunque la rivalidad es historiográfica y no Chile-vecino).",
+    "Menor, no bloquea: la firma de Quintanilla sigue como imagen visualmente débil; y una de las fuentes de la tabla debería ser independiente de Wikipedia (Memoria Chilena/tratado, ya citadas)."
+  ],
+  "cambios": [],
+  "hechos_dudosos": [
+    "Mocopulli (1-4-1824): es.wikipedia = sin claro vencedor, realistas mantienen la isla; otras fuentes chilenas lo cuentan como triunfo realista. Decir 'la expedición fracasó'.",
+    "Quintanilla 'tuvo que capitular': Tantauco lo firmaron comisionados realistas (Saturnino García y Antonio Pérez); Quintanilla fue depuesto el 30-1-1826 (es.wikipedia). Memoria Chilena dice que Freire lo obliga a firmar el tratado: aceptable como resumen, con confianza media.",
+    "Real Felipe: rendición del 22 o 23 de enero según la fuente; la tabla ayacucho-1824.md ya anota la variación. 'Último bastión': es.wikipedia dice que con el Real Felipe y Tantauco España 'perdió sus últimas posesiones en América del Sur'; hay quien da por última la rendición del Callao, por eso la pregunta final no divide.",
+    "San Carlos/Ancud 'fundada en 1767': Memoria Chilena la ubica en 1767 como capital militar y política; algunas fuentes locales dan fechas posteriores de traslado. Confianza media-alta."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-07",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Tratado_de_Tantauco",
+    "https://es.wikipedia.org/wiki/Batalla_de_Mocopulli",
+    "https://www.memoriachilena.gob.cl/602/w3-article-3335.html",
+    "https://es.wikipedia.org/wiki/Ram%C3%B3n_Freire",
+    "commons.wikimedia.org (licencias de los 5 archivos vía API)"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-07-frontera-hora-chile-argentina",
+  "canal": "linea-punteada",
+  "titulo": "Santiago y Mendoza: a 180 km, y en invierno con otra hora 🇨🇱🇦🇷",
+  "ranura": "2026-12-13T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B4": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "195 palabras, ~80,4 s, título 62 chars, schema + fórmula directa + cámara OK",
+    "camara": "10 planos en 80,8 s, 8,08 s/plano, 3 cortes, 0 errores, 0 avisos (7,4 planos/min)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "B3 FALLA por forma, no por contenido: la tabla contenido/verificaciones/hora-chile-argentina.md NO existe (ni otra con 'hora'/'huso' en el nombre). B3 exige el informe de hechos; sin él el revisor no puede dar por auditada la cadena de afirmaciones. Los hechos que comprobé yo en web SÍ resisten (abajo).",
+    "Hechos comprobados: Decreto 98 (publicado 2-7-2026) fija adelanto desde el primer sábado de septiembre hasta el primer sábado de abril, con régimen 2026-2029 (T13, Pauta, 24horas); 2026: 5-9-2026 → 3-4-2027. Aysén y Magallanes en UTC-3 permanente (decreto 93/2025 publicado 20-3-2025 para Aysén, BCN/Diario Oficial/The Clinic; Magallanes desde 2016-17, decretos 1820, 1286/2018, 143/2022, Energía). Argentina UTC-3 todo el año, Ley 26.350 (2007), sin horario de verano desde 2009 (Unidiversidad, Wikipedia). 7 minutos: 1,81° de longitud x 4 min = 7,2 min, correcto. 180 km: cálculo geodésico ~179 km, correcto. Cuenta del viaje (8 + 6 h + 1 h = 15:00) correcta; las 6 h son estimación (con aduana suele ser 6-8 h).",
+    "OMISIÓN RELEVANTE (hecho vivo): Diputados dio media sanción en agosto de 2025 (151 a 66, proyecto de Julio Cobos, de Mendoza) a pasar Argentina a UTC-4 (con UTC-3 en verano en la versión posterior). Quedó pendiente en el Senado; no pude confirmar en web ninguna novedad en 2026. El guion dice 'Argentina vive todo el año a tres horas' (cierto hoy) pero el remate 'Argentina volver a la del sol' pisa justo ese debate sin nombrarlo: la audiencia argentina (y mendocina) lo va a comentar. Hay que nombrarlo en 1 línea o al menos no afirmar nada que lo contradiga.",
+    "Imprecisión: 'por su longitud le correspondería la de cuatro' es cierto para el país en general (Wikipedia, UADE, proyecto Cobos) pero para MENDOZA y Santiago (68,8°O y 70,7°O) el huso nominal más cercano es UTC-5. La voz lo aplica al país entero ('Argentina... le correspondería'), así que se sostiene; evitar decir que 'por el sol' la hora de Mendoza o Santiago es UTC-4.",
+    "'La ley chilena fija la hora a cuatro horas al oeste' y la fuente que cita 'Ley 8.777' no la pude verificar: el régimen actual es decreto (Interior; decretos 98/2026, 143/2022, 1286/2018), no una ley. En voz decir 'la hora oficial de Chile'. Además la fuente lista 'decretos 253/2016' como base de Magallanes: el 253 solo adelantó la hora de 2016 en general; la base es 1820 (publ. 17-1-2017) y 1286/2018. Corregir en fuentes/tabla.",
+    "Medios: las 5 imágenes existen en Commons con licencia permitida (3 CC BY-SA 4.0, 2 CC BY 3.0; todas piden crédito). Pie 'ACONCAGUA, JUNTO AL PASO' es falso: el video 'Mules on Aconcagua' (CC BY 3.0, 2011) muestra mulas hacia el campo base, no el paso (el base está a unos 40-50 km del Cristo Redentor). Además no ilustra el reloj. Pie 'SANTIAGO, AGOSTO DE 2021' correcto. Dos tarjetas (UTC-4 → UTC-3; DECRETO 98) sirven; la segunda 'DIARIO OFICIAL · 2 DE JULIO' correcta.",
+    "Referente: la URL youtube.com/shorts/izJ7BzH8uwc responde 200 pero no pude confirmar que sea un outlier sobre hora/husos; verificar título y vistas.",
+    "Cierre 3: la pregunta divide y no es de pura opinión, pero 'la del sol' ya toma partido (presenta UTC-4 como la natural) y el tema no queda cerrado con el proyecto del Senado. Parecido a Ushuaia 3: Ushuaia era un objeto físico (barco, cruce) con rivalidad; aquí es un concepto abstracto (reloj) y el 'gancho' práctico (el reloj se mueve una hora) tarda ~25 s en llegar. Ritmo 4: 0 errores, pero 7,4 planos/min (<8)."
+  ],
+  "cambios": [
+    "CREAR contenido/verificaciones/hora-chile-argentina.md (afirmación · fuente 1 · fuente 2 · confianza) con: Decreto 98/2026 y fechas 5-9-2026 / 3-4-2027 / hasta abril 2029; decreto 93/2025 (Aysén); decreto 1820/2017 + 1286/2018 + 143/2022 (Magallanes; confirmar con tzdata 'America/Punta_Arenas' que el cambio fue el 4-12-2016 si se mantiene 'desde 2016'); Ley 26.350; media sanción de Diputados (ago-2025, expediente 2774-D-2025). Marcar las 6 h de viaje como estimación.",
+    "Remate: sustituir por una versión sin 'la del sol', p. ej. '¿Chile debería quedarse todo el año con la hora de Argentina, o Argentina adoptar la de Chile en invierno?' (<=100 car.) y ajustar remateEtiquetas a '¿CHILE ADELANTA?' / '¿ARGENTINA ATRASA?' solo si se mantiene la simetría.",
+    "Añadir en 'hoy' o en el acto de Argentina 1 frase: 'En Argentina, Diputados aprobó en dos mil veinticinco pasar a UTC-4; falta el Senado.' (o '...el Senado aún no lo trata' solo si se verifica). Si se agrega, recortar palabras para seguir en <=230 y cada imagen >=4 s.",
+    "Acto 2: cambiar 'La ley chilena fija la hora' por 'La hora oficial de Chile continental es de cuatro horas al oeste de Greenwich'. En fuentes[0].texto quitar 'Ley 8.777' (sin verificar) y 'decretos 253/2016'; citar 1820/2017, 1286/2018 y 143/2022.",
+    "Medio 'Mules on Aconcagua': reemplazar por una imagen del paso o del túnel Cristo Redentor, o cambiar el pie a 'MULAS EN ACONCAGUA' (que sea verdad) y justificar el uso; mejor sustituir por una vista de la ruta 60 CH / RN7 que muestre el paso.",
+    "Gancho/giro: si hay margen, adelantar la parte práctica ('cruzas y el reloj salta una hora') a la primera mitad; hoy el número 180 está en 3 s, pero la consecuencia llega en el acto 4 (~35 s).",
+    "Confirmar que el referente izJ7BzH8uwc sea sobre husos/hora y anotar vistas."
+  ],
+  "hechos_dudosos": [
+    "Estado del proyecto Cobos en el Senado a dic-2026 (sin fuente 2026 hallada).",
+    "Fecha exacta de adopción de UTC-3 permanente en Magallanes (2016 vs 2017 según fuente).",
+    "Duración del viaje Santiago-Mendoza (estimación)."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-07",
+  "fuentes_revisor": [
+    "https://www.t13.cl/noticia/te-puede-servir/nacional/se-acerca-horario-verano-2026-revisa-cuando-sera-proximo-cambio-hora-9-8-2026",
+    "https://www.pauta.cl/dato-en-pauta/2026/08/17/cambio-de-hora-en-chile-2026-cuando-comienza-el-horario-de-verano-y-que-se-debe-hacer-con-los-relojes.html",
+    "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/20/44104/01/2624263.pdf",
+    "https://www.theclinic.cl/2025/03/20/no-mas-cambio-de-hora-en-aysen-a-partir-de-hoy-la-region-mantendra-todo-el-ano-el-horario-de-verano/",
+    "https://www.bcn.cl/leychile/navegar?idNorma=1211955",
+    "https://energia.gob.cl/noticias/magallanes-y-de-la-antartica-chilena/magallanes-mantendra-horario-de-verano-los-proximos-4-anos-con-posibilidad-de-revision",
+    "https://www.argentina.gob.ar/normativa/nacional/norma-60036/texto",
+    "https://chequeado.com/el-explicador/cambio-de-huso-horario-en-la-argentina-que-dice-el-proyecto-de-ley-que-aprobo-diputados-y-que-opinan-los-especialistas/",
+    "https://www.sitioandino.com.ar/politica/cambio-hora-argentina-que-dice-el-proyecto-ley-y-cuando-empezaria-n5706559",
+    "https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2025/PDF2025/TP2025/2774-D-2025.pdf"
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-chile-argentina-larga",
+  "titulo": "La frontera Chile–Argentina: ¿5.308 o 6.691 kilómetros? 🇨🇱🇦🇷",
+  "descripcion": "La frontera entre Chile y Argentina mide 5.308 km según el INDEC argentino y 6.691 según el World Factbook de la CIA: con cualquiera de las dos es la tercera más larga del mundo, después de Canadá–EE. UU. y Kazajistán–Rusia. Empieza en el cerro Zapaleri, donde se tocan con Bolivia, sigue la regla de 1881 de las altas cumbres que dividen las aguas, pasa por la cima del Ojos del Salado y la cruzan 27 pasos fronterizos según un informe de la Cámara de Diputados de Chile. Entre el Fitz Roy y el cerro Murallón, en Campo de Hielo Sur, sigue sin trazar. En Tierra del Fuego se vuelve una recta. ¿Esta frontera une o separa?\n\nFuentes:\nhttps://en.wikipedia.org/wiki/Argentina%E2%80%93Chile_border\nhttps://www.indexmundi.com/argentina/land_boundaries.html\nhttps://www.conicet.gov.ar/wp-content/uploads/Ley-N%C2%BA-1116-Tratado.pdf\nhttps://camara.cl/verDoc.aspx?prmTipo=DOCASEEXTERNA&prmId=16352\nhttps://www.argentina.gob.ar/normativa/nacional/ley-25110-58471/texto\nhttps://www.cancilleria.gob.ar/es/actualidad/noticias/reunion-de-la-comision-mixta-de-limites-argentina-chile\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#fronteras",
+    "#chile",
+    "#argentina"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-chile-argentina-larga",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/9Y5bltTFVZI",
+    "cabecera": "CHILE–ARGENTINA — LA LÍNEA MÁS LARGA",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "La frontera entre Chile y Argentina mide 5.308 kilómetros según el INDEC argentino, y 6.691 según la CIA. Con cualquiera de las dos cifras, es la tercera más larga del mundo.",
+      "rotulo": "¿5.308 O 6.691?",
+      "planos": [
+        {
+          "centro": [
+            -67.0,
+            -38.0
+          ],
+          "zoom": 3.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -79.5,
+          "lat": -33.0,
+          "mirar": [
+            -69.5,
+            -38.0
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.0,
+          "aparecerEn": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -61.0,
+          "lat": -33.0,
+          "mirar": [
+            -69.5,
+            -38.0
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.0,
+          "aparecerEn": "Argentina"
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "3.ª MÁS LARGA",
+          "sub": "TRAS CANADÁ–EE. UU. Y KAZAJISTÁN–RUSIA",
+          "tipo": "ranking",
+          "aparecerEn": "tercera",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "5.308",
+        "6.691",
+        "tercera"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Empieza en el cerro Zapaleri, el punto donde se tocan Chile, Argentina y Bolivia, en plena puna de Atacama.",
+        "rotulo": {
+          "texto": "ZAPALERI",
+          "dice": "Zapaleri"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.18,
+              -22.82
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -67.18,
+            "lat": -22.82,
+            "texto": "CERRO ZAPALERI",
+            "tipo": "pin",
+            "aparecerEn": "Zapaleri"
+          },
+          {
+            "lon": -66.4,
+            "lat": -21.9,
+            "texto": "BOLIVIA",
+            "tipo": "pais",
+            "aparecerEn": "Bolivia"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Volcan Zapaleri Chile Bolivia Argentina.jpg",
+            "buscar": "Volcan Zapaleri",
+            "pie": "CERRO ZAPALERI",
+            "aparecerEn": "Empieza",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Zapaleri",
+          "Bolivia"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Baja por la regla del tratado de 1881: las cumbres más altas que dividen las aguas. En el camino pasa justo por la cima del Ojos del Salado.",
+        "rotulo": {
+          "texto": "1881",
+          "dice": "1881"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.54,
+              -27.11
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.54,
+            "lat": -27.11,
+            "texto": "OJOS DEL SALADO",
+            "tipo": "pin",
+            "aparecerEn": "Ojos"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ojos del Salado 2004a.jpg",
+            "buscar": "Ojos del Salado",
+            "pie": "OJOS DEL SALADO · 2004",
+            "aparecerEn": "camino",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1881",
+          "cumbres",
+          "Ojos del Salado"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Según un informe de la Cámara de Diputados de Chile, la cruzan 27 pasos fronterizos. Varios cierran en invierno por la nieve, como el de Los Libertadores.",
+        "rotulo": {
+          "texto": "27 PASOS",
+          "dice": "27"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.07,
+              -32.82
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.07,
+            "lat": -32.82,
+            "texto": "LOS LIBERTADORES",
+            "tipo": "pin",
+            "aparecerEn": "Libertadores"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.07,
+            "lat": -32.82,
+            "icono": "❄️",
+            "escala": 0.9,
+            "aparecerEn": "nieve"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Paso Internacional Los Libertadores en invierno desde silla Juncalillo.jpg",
+            "buscar": "Paso Los Libertadores invierno",
+            "pie": "LOS LIBERTADORES, INVIERNO",
+            "aparecerEn": "Varios",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Cámara de Diputados de Chile · asesoría externa, 2025",
+          "dice": "Cámara"
+        },
+        "clave": [
+          "27",
+          "pasos",
+          "nieve"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Más al sur, entre el monte Fitz Roy y el cerro Murallón, en Campo de Hielo Sur, la línea todavía no está trazada.",
+        "rotulo": {
+          "texto": "SIN TRAZAR",
+          "dice": "trazada"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.25,
+              -49.5
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -73.04,
+            "lat": -49.27,
+            "texto": "FITZ ROY",
+            "tipo": "pin",
+            "aparecerEn": "Fitz"
+          },
+          {
+            "lon": -73.42,
+            "lat": -49.8,
+            "texto": "MURALLÓN",
+            "tipo": "pin",
+            "aparecerEn": "Murallón"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Campo de Hielo Patagónico Sur 1.jpg",
+            "buscar": "Campo de Hielo Patagónico Sur",
+            "pie": "CAMPO DE HIELO SUR",
+            "aparecerEn": "Campo",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Fitz Roy",
+          "Murallón",
+          "Campo de Hielo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Ya en Tierra del Fuego, la cordillera se acaba y la frontera se vuelve una recta: un meridiano que corta la isla, del Atlántico al canal Beagle.",
+        "rotulo": {
+          "texto": "UNA RECTA",
+          "dice": "recta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.6,
+              -53.8
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.0,
+            "lat": -53.9,
+            "texto": "TIERRA DEL FUEGO",
+            "tipo": "region",
+            "aparecerEn": "Fuego"
+          },
+          {
+            "lon": -68.4,
+            "lat": -55.05,
+            "texto": "CANAL BEAGLE",
+            "tipo": "mar",
+            "aparecerEn": "Beagle"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "68° 34′ O",
+            "sub": "EL MERIDIANO DEL TRATADO DE 1881",
+            "tipo": "cifra",
+            "icono": "📏",
+            "aparecerEn": "meridiano",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "Tierra del Fuego",
+          "recta",
+          "Beagle"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En 2024, la Comisión Mixta de Límites volvió al primer hito de esa recta, en Cabo Espíritu Santo, para revisarlo.",
+        "rotulo": {
+          "texto": "HITO I-I",
+          "dice": "hito"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.6,
+              -52.66
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.6,
+            "lat": -52.66,
+            "texto": "CABO ESPÍRITU SANTO",
+            "tipo": "pin",
+            "aparecerEn": "Cabo"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.6,
+            "lat": -52.66,
+            "icono": "📍",
+            "escala": 0.9,
+            "aparecerEn": "hito"
+          }
+        ],
+        "fuente": {
+          "texto": "Cancillería argentina · 24-07-2024",
+          "dice": "Comisión"
+        },
+        "clave": [
+          "2024",
+          "hito",
+          "Espíritu Santo"
+        ]
+      }
+    ],
+    "remate": "¿Esta frontera une a Chile y Argentina, o los separa?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -67.0,
+          -38.0
+        ],
+        "zoom": 3.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -60.0,
+        "lat": -30.0,
+        "texto": "¿UNE?"
+      },
+      {
+        "lon": -60.0,
+        "lat": -46.0,
+        "texto": "¿SEPARA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Wikipedia: Argentina–Chile border (5.308 km según el INDEC; tercera frontera más larga del mundo; tramo sin definir Fitz Roy–Murallón)",
+        "url": "https://en.wikipedia.org/wiki/Argentina%E2%80%93Chile_border"
+      },
+      {
+        "texto": "CIA World Factbook (vía IndexMundi, 2021): Argentina, frontera con Chile 6.691 km",
+        "url": "https://www.indexmundi.com/argentina/land_boundaries.html"
+      },
+      {
+        "texto": "Ley argentina 1116 (1881): texto del Tratado de límites (art. 1 cumbres que dividen las aguas; art. 3 meridiano 68°34′ en Tierra del Fuego)",
+        "url": "https://www.conicet.gov.ar/wp-content/uploads/Ley-N%C2%BA-1116-Tratado.pdf"
+      },
+      {
+        "texto": "Cámara de Diputados de Chile, informe de asesoría externa (junio 2025): 27 pasos fronterizos con Argentina",
+        "url": "https://camara.cl/verDoc.aspx?prmTipo=DOCASEEXTERNA&prmId=16352"
+      },
+      {
+        "texto": "Ley argentina 25.110 (1999): Acuerdo de Campo de Hielo Sur de 1998 (tramo Fitz Roy–Murallón pendiente)",
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-25110-58471/texto"
+      },
+      {
+        "texto": "Cancillería argentina, 24-07-2024: la Comisión Mixta de Límites revisa el Hito I-I en Cabo del Espíritu Santo",
+        "url": "https://www.cancilleria.gob.ar/es/actualidad/noticias/reunion-de-la-comision-mixta-de-limites-argentina-chile"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -67.0,
+        -38.0
+      ],
+      "zoomInicial": 3.6,
+      "zoomFinal": 3.6,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "frontera",
+          "fronteraEntre": [
+            "Chile",
+            "Argentina"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": -1,
+          "dice": "frontera",
+          "etiqueta": "CHILE–ARGENTINA"
+        },
+        {
+          "id": "meridiano",
+          "puntos": [
+            [
+              -68.6,
+              -52.66
+            ],
+            [
+              -68.6,
+              -54.88
+            ]
+          ],
+          "color": "coral",
+          "estilo": "solida",
+          "dibujarEn": 4,
+          "dice": "meridiano",
+          "etiqueta": "68° 34′ O"
+        }
+      ],
+      "ocultarBordesEn": [
+        [
+          [
+            -73.6,
+            -49.2
+          ],
+          [
+            -72.9,
+            -49.2
+          ],
+          [
+            -72.9,
+            -49.9
+          ],
+          [
+            -73.6,
+            -49.9
+          ]
+        ]
+      ]
+    }
+  }
+}

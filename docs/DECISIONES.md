@@ -115,3 +115,18 @@
   API conservando el resto, `--sufijo " (versión anterior)"` y `--sin-fecha` para retirar una versión sin borrarla (relee con reintentos: la
   API devuelve el estado viejo unos segundos). Orden para reemplazar un programado: 1) sufijo al viejo (el subidor deduplica por título),
   2) subir el nuevo con la misma fecha, 3) verificar `publishAt`, 4) `--sin-fecha` al viejo.
+- 2026-12-07 · **Lectura 2 (lun 07-12, API: vistas públicas + Analytics a la 00:40).** Control DIRECTO lun 30 → jue 03 (8 Shorts, 3–7 días):
+  mediana **1.243** (292–1.643). DINÁMICO vie 04 → dom 06 (5 Shorts, 0,5–2,5 días): mediana **1.062** (975–1.215) = **0,85×** el control; fines
+  de semana anteriores (sáb–dom 28–29-11) mediana 1.223. **Ushuaia `V9r7aHUI6Is` (dinámico, mié 02 20:00): 9.927 vistas a ~4 días, 88,6 %
+  visto, 6 subs, 9 comentarios** = 8× el control y por sobre el umbral de 4.800. Lectura honesta: el umbral literal se cumple (un Short ≥ 4.800),
+  pero los otros 5 dinámicos no se movieron, así que el paquete visual NO explica a Ushuaia; lo que lo separa es el TEMA (paradoja práctica
+  Chile–Argentina que se entiende en una frase) y el remate-dilema que divide (9 comentarios). Largo 1975 `y4wxbNrVtVo`: 3 vistas a 5 h (tráiler
+  `UJnyNDe-V-0` 51); Iquique 16 vistas en 8 días: los largos siguen sin tráfico. Lectura final de los dinámicos: jue 10-12.
+- 2026-12-07 · **Fórmula de la semana 07 → 13-12:** (1) los 14 Shorts son Chile + vecino con rivalidad o paradoja práctica (tipo Ushuaia), remate
+  = pregunta-dilema; (2) `medios[]` en todos (el umbral se cumplió y el costo es solo de la nube; cada imagen ≥ 4 s); (3) **A/B de duración**
+  dentro del mismo tipo de tema: 7 directos (70–90 s, `vozRitmo +18%`, slots 12:00) contra 6–7 largos (110–140 s, `vozRitmo +12%`, slots 18:00),
+  porque la clásica Chile + vecino tenía la mejor mediana del mes (2.555) y la directa la peor (1.200). Umbral (lectura jue 17-12, 72 h):
+  si la mediana de los de 110–140 s ≥ 1,3× la de los directos, los Shorts vuelven a 110–140 s; si no, se quedan en directa. Ojo: el slot
+  también cambia (12 vs 18): comparar además contra la mediana histórica de cada hora. (4) Largo dom 13-12 19:00 = "Chile tomó Lima en 3 días.
+  A este general no lo atrapó nunca" (Cáceres; serie Guerra del Pacífico, guion del 26-11 con pasada de hechos), tráiler 18:00.
+- 2026-12-07 · **Ritual del jueves 03 no corrió** (no hubo sesión entre el 01 y el 07): la semana se escribió, revisó y renderizó el mismo lunes.

@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-07-frontera-santiago-punta-arenas-por-argentina",
+  "canal": "linea-punteada",
+  "titulo": "Para ir en auto de Santiago a Punta Arenas hay que salir de Chile 🇨🇱",
+  "ranura": "2026-12-07T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-hechos": true,
+    "B-titulo-absoluto": false,
+    "B-plantilla-prohibida": false,
+    "B-tabla-de-hechos": false
+  },
+  "maquina": {
+    "validar": "308 palabras, ~125,9 s, titulo 68 chars, schema+formula+camara OK",
+    "camara": "18 planos en 125,4 s (6,96 s/plano), 1 corte, 0 errores, 1 aviso R3 (escenas[3].planos[0], diente de sierra -2,4 -> +1,0 -> -1,6)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Hechos comprobados con web: Carretera Austral desde 1976, ~1.240 km, barcazas, ultimo tramo a Villa O'Higgins en 2000; Integracion Austral une Rio Gallegos con Punta Arenas (argentina.gob.ar); ~3.000 km Santiago-Punta Arenas por Argentina (ruta0 3.082 km via Samore/Bariloche; interpatagonia 3.090 km); barcaza Puerto Yungay-Natales subsidiada desde mayo 2016 y ~41 h (Mundo Marítimo, Hosteltur); ferry Puerto Montt-Natales 63-70 h (~3 dias, Navimag; Wikipedia dice 4). Reunion de camioneros con la ministra MOP el 2-02-2026 (CPI 3-02-2026). No hay error de hecho duro.",
+    "FALTA la tabla de hechos: no existe ningun archivo de contenido/verificaciones/ para este guion (solo beagle, puerto-williams, etc.). El brief la exige y el revisor no tuvo contra que cotejar; debe crearse (afirmacion, fuente 1, fuente 2, confianza) antes de publicar.",
+    "Titulo y gancho dicen 'hay que salir de Chile', pero la escena 6 del propio guion ofrece ferry y barcaza que evitan Argentina. El gancho lo califica ('sin subirte a un barco'); el titulo no. Absoluto contradicho por el guion.",
+    "escenas[4] usa 'Y aqui esta el giro:', frase de plantilla expresamente prohibida en la formula C del BRIEF. Ademas 'espejo exacto' de Ushuaia es sobreafirmacion: los chilenos si tienen alternativa maritima (lo dice la escena siguiente), los argentinos a Ushuaia no. Baja giro y variedad.",
+    "Escena 7: la nota del CPI/MOP habla de abastecer las regiones australes 'por territorio nacional'; 'sin cruzar a Argentina' es inferencia, y no dice que los camioneros 'le pidieron al gobierno' en febrero (es una reunion de gremios con la ministra por una iniciativa ya planteada). Suavizar.",
+    "Medios: el clip 'Windmills in Chilean Patagonia.webm' dura 3,1 s en Commons (CC BY-SA 4.0) y se pide duracionSeg 4 (< 4 s reales, y es generico: molinos no ilustran camioneros). El pie 'BARCAZA · PUERTO NATALES, 2019' mide 30 caracteres (> 28 del brief). Las demas fotos existen, son CC BY-SA y sus pies describen lo que se ve (Yelcho 2013, Villa O'Higgins 2006, Samore 2011, Esperanza en Puerto Montt, Crux Australis 2019). La escena 5 (giro) no lleva medio.",
+    "Etiqueta/mapa: CALETA GONZALO esta en lat -42,56; la real es ~-42,37 lon -72,60 (unos 20 km mal, y el icono de ferry termina ahi).",
+    "Cierre: pregunta-dilema honesta y que divide, aunque 'pagar su propio camino' carga el costo solo en un lado; aceptable, mismo molde que Ushuaia. Gancho fuerte (paradoja + 3.000 km en la 1.a frase, area plena Chile/Argentina)."
+  ],
+  "cambios": [
+    "Crear contenido/verificaciones/santiago-punta-arenas-por-argentina.md con las afirmaciones y fuentes (argentina.gob.ar Integracion Austral; Wikipedia/chile.travel Carretera Austral; discurso Lagos 31-03-2000; Mundo Marítimo y Hosteltur barcaza 2016 ~41 h; Navimag ~63-70 h; CPI 03-02-2026; ruta0/interpatagonia 3.082-3.090 km). Marcar 3.000 km como 'unos'.",
+    "Titulo: agregar la salvedad 'sin barco' sin pasar de 70 caracteres (ej. 'Santiago–Punta Arenas en auto, sin barco: hay que salir de Chile 🇨🇱' y recontar con emoji = 4) o cambiar a 'Para ir en auto a Punta Arenas sin barco, hay que salir de Chile'. Ajustar descripcion si cambia.",
+    "escenas[4].texto: quitar 'Y aqui esta el giro:' y 'espejo exacto'. Ej.: 'Es el reves de Ushuaia. Alla, los argentinos cruzan Chile para llegar a su propia isla. Aca, los chilenos cruzan Argentina para llegar a Magallanes, que es Chile.' (rotulo EL ESPEJO puede quedar).",
+    "escenas[6].texto: 'En febrero de 2026, camioneros de Magallanes, Aysen y Los Lagos se reunieron con la ministra de Obras Publicas para impulsar una ruta \"Chile por Chile\": abastecer el sur por territorio nacional.' (ajustar claves).",
+    "escenas[6].medios: reemplazar el webm de 3,1 s por una foto/clip >= 4 s de camiones o de la Ruta 7 en Aysen (CC BY-SA/CC0), o dejar duracionSeg <= 3 con pie corto; no pedir 4 s a un clip de 3,1 s.",
+    "escenas[5].medios[1].pie: acortar a <= 28 caracteres, ej. 'BARCAZA · NATALES, 2019'.",
+    "Corregir CALETA GONZALO a lon -72,60 lat -42,37 y la ruta del icono del ferry (ultimo punto) y la linea ruta7 (punto -72.56,-42.56 -> -72.60,-42.37).",
+    "Opcional: arreglar el aviso R3 de escenas[3].planos[0] (mantener zoom cercano a 6,0 o quitar el plano), y sumar un medio a la escena del giro para variedad."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-07-frontera-patagonia-1881",
+  "canal": "linea-punteada",
+  "titulo": "¿Chile perdió la Patagonia en 1881 o nunca fue suya? 🇨🇱🇦🇷",
+  "ranura": "2026-12-11T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": [],
+  "maquina": {
+    "validar_guion": "OK (307 palabras, ~137 s, título 57 chars)",
+    "camara": "17 planos en 136,5 s, 8,03 s/plano, 2 cortes, 0 errores, 1 aviso R3 (escenas[5].planos[0], diente de sierra -1,0→+0,5→-0,6)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.43,
+  "motivos": [
+    "Hechos: sin bloqueantes. Comprobados en fuente: FRUS 1881 d4 (Thos. O. Osborn desde Buenos Aires cita a 'Mr. Thomas A. Osborn, our minister to Chili'; 'the two governments have no direct official communication'; 'carried on by wire'); Memoria Chilena 92197 (Rosas protestó en 1847; Barros Arana y Vicuña Mackenna 'ignoraron el verdadero valor'; Chile 'obligado a llegar a un acuerdo'; renunció a derechos históricos sobre la Patagonia oriental). Día de firma (23 vs 28-07) no se dice: bien. Petróleo 1907 sin mito de 'buscaban agua': bien. Las dos lecturas se presentan sin opinión ni burla.",
+    "Matiz de hechos (no bloqueante): el gancho dice 'En Chile se dice que la perdió' y la escena 1 'Chile cedió algo propio' como si fuera la posición de todo Chile; es la tradición historiográfica (Encina, Eyzaguirre, Villalobos). La escena 5 dice 'presionado' vs 'desde la fuerza' como dos lecturas, pero la fuente institucional (Memoria Chilena) da 'obligado' como versión de la propia historiografía chilena; está bien atribuido, solo conviene que la voz diga 'para unos / para otros' sin 'ni siquiera hay acuerdo'.",
+    "Claridad 3: la escena 4 (los dos Osborn y el telégrafo) es una anécdota curiosa pero no hace avanzar ni la disputa ni la pregunta final; rompe la línea 'lectura chilena → lectura argentina → qué pasó'. Además 'Osborn' no se explica (son ministros de EE. UU.) y el espectador pierde el hilo. Gasta ~20 s de 137 en algo que el cierre no usa.",
+    "Giro 3: el 'Y aquí está el giro' (permitido en C) promete una revelación y entrega 'no hay acuerdo sobre cómo firmó Chile', que es más matiz que giro y no cambia la lectura del espectador. El verdadero golpe (Barros Arana y Vicuña Mackenna descartaron esas tierras / petróleo en 1907) llega después, plano y sin enlazar: 'Y el tratado de 1881 sigue vigente' cierra sin tensión.",
+    "Variedad 3: tres veces la misma pregunta (título, rótulo del gancho, remate) y estructura de debate de dos lecturas, más historiográfica que práctica. Medios correctos (4 medios: foto, video, foto, foto; tarjetas, iconos, línea) y todos ≥ 4 s con pies cortos; el pie 'BERNARDO DE IRIGOYEN · FIRMÓ' nombra a alguien que la voz no menciona (la voz no dice quién firmó); la foto de Monte León es un paisaje genérico para 'costa'.",
+    "Parecido a Ushuaia 3: Ushuaia es una paradoja práctica que se entiende en una frase y que el espectador puede comprobar hoy (cruzar por Chile). Acá la paradoja es de interpretación histórica de 1881: más abstracta, con muchas fechas y nombres (Rosas, Conquista del Desierto, Lima, cédulas, Osborn, Irigoyen, Barros Arana, Vicuña Mackenna, Comodoro) en 137 s. El gancho es una sola frase de ~35 palabras con tres ideas; la paradoja llega completa pero tarda.",
+    "Cierre 4: pregunta binaria honesta que divide, sin tomar partido; solo repite el título. Ritmo/cámara 4: 0 errores, 8 s/plano en un C de 137 s es holgado; 1 aviso R3 menor."
+  ],
+  "cambios": [
+    "ESCENA 4 (Osborn/telégrafo): quitarla o fundirla en una sola frase dentro de la escena 5 ('Ni siquiera se hablaban directo: la mediación pasaba por telégrafo entre dos diplomáticos estadounidenses'). Con eso se liberan ~15 s y se baja el recuento de nombres. Si se conserva, explicar 'ministros de Estados Unidos' en la voz y no solo el rótulo.",
+    "GIRO (escena 5): cambiar 'Y aquí está el giro: ni siquiera hay acuerdo sobre cómo firmó Chile' por un giro con contenido: llevar al frente que quienes firmaron tenían a la vista el desierto y los dos historiadores que Chile consultó juzgaron esas tierras sin valor (Memoria Chilena: 'ignoraron el verdadero valor'), y que 26 años después apareció petróleo del lado argentino. Mantener la fórmula clásica del esquema, pero que la frase tras 'giro' sea esa revelación, no la discusión sobre la presión. Mover 'presionado / desde la fuerza' a una oración sin 'ni siquiera'.",
+    "ESCENA 6 (hoy): subir la tensión del cierre. 'En 1907, una perforación en Comodoro Rivadavia encontró petróleo' + atribución: 'Para unos, eso prueba que Chile cedió lo que valía; para otros, que el tratado fue un acuerdo de su tiempo'. Quitar 'Y el tratado de 1881 sigue vigente' como cierre suelto, o ponerlo antes del petróleo.",
+    "GANCHO: partir en dos frases cortas. Ej.: 'Julio de 1881: Chile ocupa Lima y firma con Argentina un tratado que le deja el Estrecho y le quita la Patagonia oriental. En Chile se dice que la perdió. En Argentina, que nunca fue chilena.' Mantener 'tradición historiográfica' en la escena 1 para no generalizar a todo Chile; en el gancho preferir 'Para muchos chilenos' o 'en Chile se discute si la perdió'.",
+    "PIE de la foto de Irigoyen: o decir en la voz quién firmó ('Bernardo de Irigoyen firmó por Argentina') o cambiar el pie a algo que la voz sí diga ('CANCILLER ARGENTINO · 1881'). Monte León: si hay foto de Patagonia costera más reconocible (Península Valdés, Puerto Madryn) usarla; verificar que archivo y licencia sigan vigentes.",
+    "R3 (aviso): escenas[5].planos[0] zoom 4.2 viene de escenas[4].planos[1] 4.0 y escenas[4].planos[2] 4.6; igualar zoom a ~4.6 o quitar el plano de paneo 'sur' para evitar el diente de sierra.",
+    "REMATE: dejar la pregunta, pero evitar repetirla idéntica al título; por ejemplo remate 'Entonces, ¿Chile perdió la Patagonia en 1881, o no se puede perder lo que nunca fue tuyo?' y título más corto/práctico con el lugar (ej. 'Chile firmó en 1881 y la Patagonia quedó del otro lado 🇨🇱🇦🇷'). Revisar ≤ 70 UTF-16."
+  ]
+}

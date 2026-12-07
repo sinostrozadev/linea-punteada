@@ -1,0 +1,497 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-lima-1881-trailer",
+  "titulo": "Chile tomó Lima en 3 días. A él no lo atrapó en 3 años 🇨🇱🇵🇪",
+  "descripcion": "En enero de 1881 Chile tomó Lima en tres días. Pero el coronel peruano Andrés Avelino Cáceres, herido y escondido por los jesuitas junto a la iglesia de San Pedro, escapó a la sierra y durante casi tres años se le escapó al ejército chileno por los Andes: Pucará, la Cordillera Blanca, Huamachuco. En 1886 asumió como presidente del Perú. El video completo, con el mapa de la persecución, sale hoy a las 19:00. ¿Quién ganó esa guerra en la sierra: Chile o Cáceres?\n\nFuentes:\n- https://www.memoriachilena.gob.cl/602/w3-article-92672.html\n- https://www.latercera.com/culto/2020/07/09/atrapados-muertos-y-mutilados-las-historias-del-mitico-combate-de-la-concepcion-y-el-brujo-de-los-andes\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#peru",
+    "#chile",
+    "#historia",
+    "#guerradelpacifico"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-lima-1881-trailer",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://youtube.com/watch?v=cBHvE-Cv3g0",
+    "cabecera": "LIMA 1881 — EL QUE NO ATRAPARON",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Chile tomó Lima en tres días. Al coronel herido que escondieron unos curas no lo atrapó en casi tres años.",
+      "rotulo": "3 DÍAS",
+      "planos": [
+        {
+          "centro": [
+            -76.2,
+            -10.6
+          ],
+          "zoom": 5.4,
+          "entrada": "corte",
+          "deriva": 0.3
+        },
+        {
+          "centro": [
+            -77.03,
+            -12.046
+          ],
+          "zoom": 7.4,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "coronel"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -79.3,
+          "lat": -13.6,
+          "mirar": [
+            -75.5,
+            -11
+          ],
+          "expresion": "normal",
+          "escala": 1.2,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "PE",
+          "lon": -75.2,
+          "lat": -9.6,
+          "mirar": [
+            -79.3,
+            -13.6
+          ],
+          "expresion": "normal",
+          "escala": 1.2,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "clave": [
+        "tres días",
+        "curas",
+        "tres años"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Enero de 1881. Andrés Avelino Cáceres tiene una pierna atravesada por una bala. Los jesuitas lo esconden en su hospital, junto a la iglesia de San Pedro, en plena Lima ocupada.",
+        "rotulo": {
+          "texto": "CÁCERES",
+          "dice": "Cáceres"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.03,
+              -12.046
+            ],
+            "zoom": 10.6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.046
+            ],
+            "zoom": 11.4,
+            "entrada": "zoom",
+            "deriva": 0.3,
+            "en": "iglesia"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.046,
+            "texto": "SAN PEDRO",
+            "tipo": "pin",
+            "aparecerEn": "Pedro"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Andrés Avelino Cáceres Dorregaray.jpg",
+            "buscar": "Andrés Avelino Cáceres",
+            "pie": "ANDRÉS AVELINO CÁCERES",
+            "aparecerEn": "Andrés",
+            "duracionSeg": 4,
+            "encuadre": "arriba"
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Iglesia de San Pedro, Lima, Perú, 2015-07-28, DD 84.JPG",
+            "buscar": "Iglesia de San Pedro Lima",
+            "pie": "SAN PEDRO, LIMA · HOY",
+            "aparecerEn": "jesuitas",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1881",
+          "pierna",
+          "San Pedro"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En abril sale de Lima, todavía cojo, rumbo a Jauja. Sube a más de tres mil metros, donde un soldado de la costa se marea con su propio fusil.",
+        "rotulo": {
+          "texto": "3.000 M",
+          "dice": "metros"
+        },
+        "planos": [
+          {
+            "centro": [
+              -76.6,
+              -11.9
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -75.9,
+              -11.8
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.3,
+            "en": "metros"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -75.5,
+            "lat": -11.78,
+            "texto": "JAUJA",
+            "tipo": "pin",
+            "aparecerEn": "Jauja"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -77.03,
+            "lat": -12.046,
+            "icono": "🐴",
+            "ruta": [
+              [
+                -77.03,
+                -12.046
+              ],
+              [
+                -76.3,
+                -11.95
+              ],
+              [
+                -75.5,
+                -11.78
+              ]
+            ],
+            "duracionSeg": 5,
+            "escala": 0.8,
+            "aparecerEn": "sale",
+            "quedarse": 0
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:THE ANDEAN REGION- A PLACE TO CONSERVE.webm",
+            "buscar": "Andean region puna",
+            "fuente": "commons",
+            "pie": "PUNA ANDINA · HOY",
+            "aparecerEn": "Sube",
+            "duracionSeg": 4.5,
+            "desdeSeg": 2
+          }
+        ],
+        "clave": [
+          "abril",
+          "Jauja",
+          "tres mil metros"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En febrero de 1882 lo alcanzan en Pucará, en el valle del Mantaro. Hay combate, lo tienen a tiro de fusil, y se les escurre hacia Ayacucho.",
+        "rotulo": {
+          "texto": "PUCARÁ",
+          "dice": "Pucará"
+        },
+        "planos": [
+          {
+            "centro": [
+              -75.15,
+              -12.17
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -74.6,
+              -12.7
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.3,
+            "en": "escurre"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -75.15,
+            "lat": -12.17,
+            "texto": "PUCARÁ",
+            "tipo": "pin",
+            "aparecerEn": "Pucará"
+          },
+          {
+            "lon": -74.22,
+            "lat": -13.16,
+            "texto": "AYACUCHO",
+            "tipo": "pin",
+            "aparecerEn": "Ayacucho"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Río Mantaro visto desde Llocllapampa.jpg",
+            "buscar": "Río Mantaro Llocllapampa",
+            "pie": "VALLE DEL MANTARO · HOY",
+            "aparecerEn": "febrero",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1882",
+          "Pucará",
+          "tiro de fusil"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1883 cruza la Cordillera Blanca, a más de cuatro mil metros, con mulas y muchos soldados sin zapatos. Una división chilena de casi tres mil hombres lo busca, le pierde el rastro y vuelve a Lima con 571 bajas. Sin disparar un tiro.",
+        "rotulo": {
+          "texto": "571 BAJAS",
+          "dice": "571"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.4,
+              -9.4
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -77,
+              -10.2
+            ],
+            "zoom": 7,
+            "entrada": "zoom",
+            "deriva": 0.3,
+            "en": "rastro"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.58,
+            "lat": -9.07,
+            "texto": "CORDILLERA BLANCA",
+            "tipo": "pin",
+            "aparecerEn": "Cordillera"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Huascarán orbit with path names, PeakNav 3D terrain render.webm",
+            "buscar": "Huascarán 3D",
+            "fuente": "commons",
+            "pie": "HUASCARÁN · RELIEVE EN 3D",
+            "aparecerEn": "Cordillera",
+            "duracionSeg": 4.5,
+            "desdeSeg": 4
+          }
+        ],
+        "clave": [
+          "1883",
+          "571",
+          "sin disparar"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "En Huamachuco, por fin, lo derrotan. Cáceres escapa. Y se les vuelve a ir.",
+        "rotulo": {
+          "texto": "HUAMACHUCO",
+          "dice": "Huamachuco"
+        },
+        "planos": [
+          {
+            "centro": [
+              -78.05,
+              -7.81
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -78.05,
+              -7.81
+            ],
+            "zoom": 9.2,
+            "entrada": "corte",
+            "deriva": 0.3,
+            "en": "vuelve"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -77.4,
+            "lat": -7.2,
+            "mirar": [
+              -78.05,
+              -7.81
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "derrotan",
+            "quedarse": 0
+          },
+          {
+            "pais": "CL",
+            "lon": -78.7,
+            "lat": -8.4,
+            "mirar": [
+              -78.05,
+              -7.81
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "derrotan",
+            "quedarse": 0
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Busto Andrés Avelino Cáceres.jpg",
+            "buscar": "Busto Andrés Avelino Cáceres",
+            "pie": "BUSTO DE CÁCERES · HOY",
+            "aparecerEn": "Cáceres",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Huamachuco",
+          "escapa",
+          "vuelve"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En 1886 asumió como presidente del Perú.",
+        "rotulo": {
+          "texto": "PRESIDENTE",
+          "dice": "presidente"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.03,
+              -12.046
+            ],
+            "zoom": 9.8,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1886",
+            "sub": "CÁCERES, PRESIDENTE DEL PERÚ",
+            "aparecerEn": "1886",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1886",
+          "presidente",
+          "Perú"
+        ]
+      }
+    ],
+    "remate": "El video completo, hoy a las siete. ¿Quién ganó esa guerra en la sierra: Chile o Cáceres?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -76.6,
+          -10.4
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.3
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -77.03,
+        "lat": -12.046,
+        "texto": "LIMA · 150 M"
+      },
+      {
+        "lon": -75.6,
+        "lat": -11.2,
+        "texto": "LA SIERRA · +4.000 M"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena: Campaña de la Sierra",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-92672.html"
+      },
+      {
+        "texto": "La Tercera, 09-07-2020: La Concepción y el Brujo de los Andes",
+        "url": "https://www.latercera.com/culto/2020/07/09/atrapados-muertos-y-mutilados-las-historias-del-mitico-combate-de-la-concepcion-y-el-brujo-de-los-andes"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -76.2,
+        -10.6
+      ],
+      "zoomInicial": 5.4,
+      "zoomFinal": 6.4,
+      "lineas": [],
+      "marcadores": []
+    }
+  }
+}

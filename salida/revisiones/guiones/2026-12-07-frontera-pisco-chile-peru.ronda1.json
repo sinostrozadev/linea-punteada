@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-07-frontera-pisco-chile-peru",
+  "canal": "linea-punteada",
+  "titulo": "Pisco es ciudad en Perú y pueblo en Chile: ¿de quién es? 🇵🇪🇨🇱",
+  "ranura": "2026-12-08T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-hechos": false,
+    "B-referente": true,
+    "B-legal": false,
+    "B-opinion": false
+  },
+  "maquina": {
+    "validar_guion": "205 palabras, ~88,3 s, titulo 65 unidades UTF-16 (<=70), schema + formula + camara OK, tarjetas.tipo validos (cifra/linea-tiempo)",
+    "camara": "12 planos en 88,7 s, 7,39 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 4
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Hechos: sin errores. Comprobados con web: 1733 'tres botijas de Pisco' en la hacienda La Torre (Elqui), publicado por Lacoste y discutido por Gutierrez/Peru (dicho como 'Chile dice' + 'en Peru lo discuten', correcto); DFL 181 de 1931 y Decreto 36 de 2009 (15 de mayo, Chile); fallo de la Alta Corte de Delhi de julio de 2025 (BioBio, T13, DF, Emol) que revoca la exclusividad y deja 'Peruvian Pisco' / 'Chilean Pisco' con pais en la etiqueta; Pisco Elqui desde 1936. Perspectiva balanceada, ambos lados atribuidos, sin burla.",
+    "BLOQUEANTE B-referente: props.referente (4vNyBy_Bfm0) es 'Conoce la Ciudad que Chile esta construyendo junto a la Antartica'; no es un outlier de rivalidad/paradoja Chile-vecino ni del pisco, y la propia tabla de hechos admite que no se verifico. El brief exige un outlier real sobre el mismo tipo de tema.",
+    "Cierre 3: la escena 5 (giro India) ya dice 'ahi conviven el pisco peruano y el chileno', lo que contesta de antemano la tercera opcion del remate ('de los dos'); luego la escena 'hoy' (dos dias del pisco) es un epilogo de dato curioso que baja la tension antes de la pregunta. El dilema de Ushuaia divide en dos; aqui la opcion 'de los dos' lo desinfla.",
+    "Giro 4: el vuelco de India (2018 exclusivo -> 2025 revocado) es real y verificable, pero se cuenta en una frase de 'afuera llego a tribunales' sin tension; funciona por el dato, no por la puesta.",
+    "Gancho 4: lugar nombrado, paradoja ciudad-pueblo en la 1.a frase y 1936 temprano; la voz de 3 frases (~24 palabras) es larga para el cuadro 0 y la pregunta cae recien al final. Cuadro 0 con Peru rojo y Chile azul plenos cumple.",
+    "Medios: 5 fotos CC (tabla las revisa), cada una duracionSeg 4, pies <=28 caracteres y descriptivos. Se ve 'Plaza de Armas' cuando la voz dice 'puerto de Pisco' (el pie 'PISCO, PERU' es honesto, pero visualmente no es un puerto); ningun clip de video: variedad aceptable por mapas, tarjetas, banderas e iconos. Sin marcas, sin personas identificables."
+  ],
+  "cambios": [
+    "props.referente: reemplazar 4vNyBy_Bfm0 por un outlier verificado (abrir la URL y confirmar titulo/vistas) de rivalidad o paradoja Chile-vecino y, idealmente, de disputa de origen (pisco/Peru-Chile, Pisco Sour, etc.). Si no se encuentra uno, dejar el de Ushuaia V9r7aHUI6Is (nuestro propio molde) y anotarlo en la tabla de hechos. Actualizar la ultima linea de contenido/verificaciones/pisco-chile-peru.md.",
+    "Escena 5 (giro): quitar o suavizar 'ahi conviven el pisco peruano y el chileno' para no contestar el remate; por ejemplo '...la Alta Corte de Delhi lo revoco: ahora cada pais puede vender su pisco, con su nombre de origen en la etiqueta.' Mantiene el hecho (ambos pueden usar el nombre con pais) sin el veredicto 'conviven'. Atribuir el fallo ('segun el fallo de julio de 2025') porque la cobertura en la tabla es en gran parte chilena.",
+    "Escena 6 ('hoy', dos dias del pisco): acortarla o fusionarla con el remate para que la pregunta caiga cerca del clima de la escena 5 (p. ej. dejar solo 'Chile lo celebra el 15 de mayo; Peru, el cuarto domingo de julio. Dos dias, un mismo nombre.' y pasar directo al remate). Verificar que la foto Pisco Sour siga >=4 s en la voz que quede.",
+    "Remate: ajustar a dilema de dos polos, por ejemplo '¿De quien es el pisco: de Peru o de Chile?' (la opcion 'de los dos' sale de la pregunta; los comentaristas la propondran igual). Actualizar remateEtiquetas si hace falta.",
+    "Opcional (cuadro 0): recortar gancho.texto a 2 frases ('Pisco es una ciudad del Peru. Pisco Elqui es un pueblo de Chile que hasta 1936 se llamaba La Union.') y dejar '¿De quien es el pisco?' para el remate; asi la paradoja entra en <6 s.",
+    "Opcional (medios): en 'puerto de Pisco' preferir una foto del puerto/costa de Pisco o Paracas de Commons con licencia permitida en lugar de la Plaza de Armas, o cambiar aparecerEn de esa foto a 'Pisco' sin decir 'puerto'. Tras cualquier cambio de texto, re-correr validar-guion y camara --solo-resumen."
+  ],
+  "hechos_dudosos": [
+    "'Y pisco, en quechua, sería un ave': hipotesis (Cieza de Leon 1550 citado en Dialnet); la voz usa 'seria', correcto, mantener el condicional.",
+    "Fallo de India 2025: la cobertura localizada es casi toda chilena (BioBio, T13, DF, Emol); no se hallo texto de la sentencia ni cobertura peruana principal. Atribuir en voz o mantener la redaccion minima 'revoco la exclusividad'.",
+    "Lacoste/1733: Perú (Gutierrez) discute si 'pisco' era contenido u origen de las botijas; la voz ya dice 'en Peru lo discuten', suficiente."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-07",
+  "fuentes_revisor": [
+    "https://www.biobiochile.cl/noticias/nacional/chile/2025/07/12/historico-fallo-de-la-justicia-en-india-otorgo-denominacion-de-origen-al-pisco-chileno.shtml",
+    "https://www.t13.cl/noticia/tendencias/historico-fallo-corte-india-permite-registro-chilean-pisco-revoca-exclusividad-14-7-2025",
+    "https://www.ex-ante.cl/politica/pablo-lacoste-historiador-la-industria-peruana-esta-usando-a-la-unesco-pero-el-pisco-nacio-en-chile/",
+    "https://www.diarioeldia.cl/noticias/2016/08/27/33319-pablo-lacoste-autor-del-libro-el-pisco-naci-en-chile-en-peru-no-tienen-ningun-derecho-a-poner-en-duda-la-existencia-de-los-documentos",
+    "https://www.diariousach.cl/por-que-se-celebra-el-dia-nacional-del-pisco-este-15-de-mayo",
+    "https://www.youtube.com/watch?v=4vNyBy_Bfm0"
+  ]
+}

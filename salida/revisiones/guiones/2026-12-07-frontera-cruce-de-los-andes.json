@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-07-frontera-cruce-de-los-andes",
+  "canal": "linea-punteada",
+  "titulo": "El ejército que liberó Chile se armó en Mendoza 🇦🇷🇨🇱",
+  "ranura": "2026-12-12T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "medios-licencias": true
+  },
+  "maquina": {
+    "validar_guion": "OK: 202 palabras, ~89,2 s, título 56 unidades UTF-16",
+    "camara": "13 planos en 89,6 s, 6,89 s/plano, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "B3 resuelto: 'a mediados de enero de 1817' y 'pocos días después asumió O'Higgins' ya no afirman un día único; tabla actualizada con confianza Media y discrepancias.",
+    "B6 resuelto: lado chileno agregado con hechos verificados: derrota de Rancagua (1-2 oct 1814) tras la cual patriotas/O'Higgins huyeron a Mendoza (confirmado en Icarito, La Tercera, en.wikipedia); Primera Junta de Gobierno 1810 (18-sep-1810, hecho estándar, Memoria Chilena según la tabla; la búsqueda web no la devolvió pero no es disputado). Es un aporte modesto pero suficiente para que el '¿NO?' tenga contenido, sin opinión.",
+    "Medios: tarjetas movidas, pie 'CAMINO A CHACABUCO · ÓLEO' correcto; referente corregido en la tabla. Matiz menor: la foto de O'Higgins sale en la línea de 1810 (él no integró esa Junta); el pie solo nombra al retratado, no afirma nada, aceptable."
+  ],
+  "cambios": [
+    "Opcional: en la línea de 1810 usar otra imagen o dejar el retrato de O'Higgins solo en la línea de 1818."
+  ]
+}

@@ -1,0 +1,895 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-charana-1975",
+  "titulo": "1975: Chile ofreció a Bolivia un corredor al mar. ¿Qué pasó? 🇨🇱🇧🇴",
+  "descripcion": "El 8 de febrero de 1975, Augusto Pinochet y Hugo Banzer se reunieron en Charaña, estación boliviana del tren Arica–La Paz, y acordaron reponer embajadores (no había desde 1962) y seguir conversando sobre la salida de Bolivia al mar. En diciembre de 1975 Chile propuso una franja al norte de Arica, pegada a la frontera con Perú, con mar territorial, a cambio de un canje de superficie al menos equivalente. Por el protocolo complementario del Tratado de Lima de 1929, Chile no puede ceder esos territorios a un tercero sin acuerdo de Perú, y consultó a Lima. En noviembre de 1976 Perú propuso que la franja costera quedara bajo soberanía compartida de los tres países; ni Chile ni Bolivia aceptaron. El 17 de marzo de 1978 Bolivia rompió relaciones; en 2018 la Corte Internacional de Justicia resolvió que Chile no está obligado a negociar, y en octubre de 2026 ambos gobiernos acordaron avanzar hacia normalizar sus relaciones. ¿Quién frenó el corredor de Charaña: Chile, Perú o Bolivia?\n\nFuentes:\nhttps://www.icj-cij.org/sites/default/files/case-related/153/153-20181001-JUD-01-00-EN.pdf\nhttps://www.icj-cij.org/case/153\nhttps://www.congreso.gob.pe/Docs/comisiones2008/sub-comision-seguimiento-demanda-an/files/tratadodelimayprotocolocomplementario1929.pdf\nhttps://es.wikipedia.org/wiki/Acuerdo_de_Chara%C3%B1a\nhttps://www.redalyc.org/pdf/650/65028590009.pdf\nhttps://eju.tv/2012/03/las-causas-del-fracaso-de-la-negociacin-con-chile-de-1975/\nhttps://www.biobiochile.cl/noticias/nacional/chile/2026/10/16/kast-y-paz-acuerdan-avanzar-en-reestablecer-relaciones-diplomaticas-entre-chile-y-bolivia.shtml\n\nFotos: «Charaña, Bolivia en 2009» (CC BY-SA 2.0); «Línea del Tren Visviri» y «Localidad de Visviri al atardecer» (CC BY-SA 4.0); Álbum de Arica, Ciudad y Campo n.º 41, 1928 (dominio público).\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#historia",
+    "#bolivia",
+    "#chile",
+    "#peru"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-charana-1975",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/52y6DiqeKp4",
+    "cabecera": "CHARAÑA — EL CORREDOR DE 1975",
+    "acento": "coral",
+    "gancho": {
+      "texto": "En 1975, Chile le ofreció a Bolivia una franja de tierra hasta el mar, al norte de Arica. Bolivia aceptó negociar. Pero el tratado de 1929 obligaba a consultar a Perú.",
+      "rotulo": "CORREDOR",
+      "planos": [
+        {
+          "centro": [
+            -69.0,
+            -18.2
+          ],
+          "zoom": 5.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.9,
+            -17.95
+          ],
+          "zoom": 7.8,
+          "entrada": "zoom",
+          "en": "Arica",
+          "deriva": 0.3
+        },
+        {
+          "centro": [
+            -70.2,
+            -17.4
+          ],
+          "zoom": 7.6,
+          "entrada": "paneo",
+          "en": "Perú",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Peru",
+          "color": "violeta",
+          "trama": "plena",
+          "aparecerEn": "Perú",
+          "quedarse": "siempre"
+        },
+        {
+          "poligono": [
+            [
+              -69.47,
+              -17.5
+            ],
+            [
+              -70.375,
+              -18.35
+            ],
+            [
+              -70.36,
+              -18.43
+            ],
+            [
+              -69.47,
+              -17.6
+            ]
+          ],
+          "color": "amarillo",
+          "trama": "plena",
+          "etiqueta": "CORREDOR (APROX.)",
+          "aparecerEn": "franja",
+          "quedarse": 1
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -66.0,
+          "lat": -17.5,
+          "mirar": [
+            -70.0,
+            -18.0
+          ],
+          "expresion": "normal",
+          "escala": 1.1,
+          "aparecerEn": 0,
+          "desaparecerEn": "Arica"
+        },
+        {
+          "pais": "CL",
+          "lon": -71.5,
+          "lat": -20.5,
+          "mirar": [
+            -66.0,
+            -17.5
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "desaparecerEn": "Arica"
+        },
+        {
+          "pais": "PE",
+          "lon": -71.6,
+          "lat": -15.6,
+          "mirar": [
+            -70.0,
+            -18.0
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": "Perú"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.31,
+          "lat": -18.48,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": "Arica"
+        }
+      ],
+      "clave": [
+        "1975",
+        "franja",
+        "Perú"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Chile y Bolivia no tenían embajadores desde 1962. El 8 de febrero de 1975, Augusto Pinochet y Hugo Banzer se reunieron en Charaña, una estación boliviana del tren de Arica a La Paz, a dos kilómetros de Chile.",
+        "rotulo": {
+          "texto": "CHARAÑA",
+          "dice": "Charaña"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.6,
+              -17.8
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.6,
+              -17.8
+            ],
+            "zoom": 8.4,
+            "entrada": "corte",
+            "en": "1975",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.46,
+              -17.6
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "en": "Charaña",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.45,
+            "lat": -17.59,
+            "texto": "CHARAÑA",
+            "tipo": "pin",
+            "aparecerEn": "Charaña"
+          },
+          {
+            "lon": -69.48,
+            "lat": -17.62,
+            "texto": "VISVIRI",
+            "tipo": "pin",
+            "aparecerEn": "kilómetros"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1962",
+            "sub": "SIN EMBAJADORES DESDE",
+            "tipo": "cifra",
+            "icono": "🏛️",
+            "aparecerEn": "1962",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Localidad de Visviri al atardecer.jpg",
+            "buscar": "Localidad de Visviri",
+            "pie": "VISVIRI, JUNTO A CHARAÑA",
+            "aparecerEn": "estación",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1962",
+          "Pinochet",
+          "Banzer",
+          "Charaña"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Se abrazaron, firmaron una declaración y acordaron reponer embajadores. Y seguir conversando sobre la salida de Bolivia al mar.",
+        "rotulo": {
+          "texto": "EL ABRAZO",
+          "dice": "abrazaron"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.46,
+              -17.6
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.9,
+              -18.0
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "en": "salida",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Charaña, Bolivia en 2009.jpg",
+            "buscar": "Charaña Bolivia 2009",
+            "pie": "CHARAÑA · 2009",
+            "aparecerEn": "Se",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "abrazaron",
+          "embajadores",
+          "mar"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En diciembre de 1975 llegó la propuesta chilena: una franja pegada a la frontera con Perú, desde Bolivia hasta el océano, con su propio mar territorial.",
+        "rotulo": {
+          "texto": "DICIEMBRE 1975",
+          "dice": "diciembre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.9,
+              -18.0
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.9,
+              -18.0
+            ],
+            "zoom": 8.8,
+            "entrada": "corte",
+            "en": "frontera",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.45,
+              -18.4
+            ],
+            "zoom": 9.0,
+            "entrada": "paneo",
+            "en": "océano",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -69.47,
+                -17.5
+              ],
+              [
+                -70.375,
+                -18.35
+              ],
+              [
+                -70.36,
+                -18.43
+              ],
+              [
+                -69.47,
+                -17.6
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "plena",
+            "etiqueta": "PROPUESTA CHILENA",
+            "aparecerEn": "franja"
+          },
+          {
+            "poligono": [
+              [
+                -70.375,
+                -18.35
+              ],
+              [
+                -70.9,
+                -18.55
+              ],
+              [
+                -70.9,
+                -18.65
+              ],
+              [
+                -70.36,
+                -18.43
+              ]
+            ],
+            "color": "azul",
+            "trama": "rayas",
+            "aparecerEn": "mar"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Línea del Tren Visviri.jpg",
+            "buscar": "Línea del Tren Visviri",
+            "pie": "VÍA DEL TREN · VISVIRI",
+            "aparecerEn": "llegó",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1975",
+          "franja",
+          "mar territorial"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La condición era un canje: Bolivia debía entregar a cambio una superficie por lo menos equivalente a la tierra y el mar cedidos. En Bolivia, esa condición fue criticada.",
+        "rotulo": {
+          "texto": "CANJE",
+          "dice": "canje"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.6,
+              -19.0
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.6,
+              -19.0
+            ],
+            "zoom": 7.2,
+            "entrada": "corte",
+            "en": "equivalente",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -67.6,
+            "lat": -18.4,
+            "mirar": [
+              -69.9,
+              -18.0
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "criticada"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1 = 1",
+            "sub": "TIERRA Y MAR A CAMBIO DE TIERRA",
+            "tipo": "cifra",
+            "icono": "⚖️",
+            "aparecerEn": "superficie",
+            "duracionSeg": 3.2
+          }
+        ],
+        "clave": [
+          "canje",
+          "equivalente",
+          "criticada"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: esa franja es parte de Arica, el territorio que Chile y Perú se repartieron en 1929. Según el protocolo de ese tratado, Chile no puede cederla a otro país sin el acuerdo de Perú. Así que Chile consultó a Lima.",
+        "rotulo": {
+          "texto": "PROTOCOLO 1929",
+          "dice": "protocolo"
+        },
+        "fuenteEnVoz": true,
+        "planos": [
+          {
+            "centro": [
+              -70.1,
+              -18.0
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.1,
+              -18.0
+            ],
+            "zoom": 8.2,
+            "entrada": "corte",
+            "en": "protocolo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.5,
+              -14.5
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "en": "Lima",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.25,
+            "lat": -18.01,
+            "texto": "TACNA",
+            "tipo": "pin",
+            "aparecerEn": "repartieron"
+          },
+          {
+            "lon": -77.04,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Lima"
+          }
+        ],
+        "fuente": {
+          "texto": "Protocolo complementario, Tratado de Lima, 1929, art. 1",
+          "dice": "Según"
+        },
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:(CCC No. 41, 1928) - Ciudad y Campo, Album de Arica (3).png",
+            "buscar": "Album de Arica 1928",
+            "pie": "ARICA · ÁLBUM DE 1928",
+            "aparecerEn": "giro",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Arica",
+          "1929",
+          "protocolo",
+          "Perú"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En noviembre de 1976, Perú respondió con otra idea: el corredor sí, pero con la franja costera bajo soberanía compartida de los tres países. Ni Chile ni Bolivia la aceptaron.",
+        "rotulo": {
+          "texto": "SOBERANÍA COMPARTIDA",
+          "dice": "compartida"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.3,
+              -18.3
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.36,
+              -18.4
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "en": "costera",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -70.375,
+                -18.35
+              ],
+              [
+                -70.2,
+                -18.3
+              ],
+              [
+                -70.2,
+                -18.45
+              ],
+              [
+                -70.36,
+                -18.43
+              ]
+            ],
+            "color": "violeta",
+            "trama": "plena",
+            "etiqueta": "LOS TRES",
+            "aparecerEn": "compartida"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -70.0,
+            "lat": -17.9,
+            "mirar": [
+              -70.3,
+              -18.4
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "Perú"
+          },
+          {
+            "pais": "CL",
+            "lon": -70.6,
+            "lat": -18.75,
+            "mirar": [
+              -70.3,
+              -18.4
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "aceptaron"
+          },
+          {
+            "pais": "BO",
+            "lon": -69.9,
+            "lat": -18.6,
+            "mirar": [
+              -70.3,
+              -18.4
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "aceptaron"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "3 PAÍSES",
+            "sub": "UNA COSTA COMPARTIDA · 1976",
+            "tipo": "cifra",
+            "icono": "🤝",
+            "aparecerEn": "tres",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1976",
+          "compartida",
+          "Ni Chile ni Bolivia"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Las versiones difieren. En Bolivia, unos culpan al canje y otros a la respuesta peruana. Chile no aceptó compartir soberanía en un territorio que considera propio. El 17 de marzo de 1978, Bolivia volvió a romper relaciones.",
+        "rotulo": {
+          "texto": "1978",
+          "dice": "1978"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.4,
+              -18.0
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.4,
+              -18.0
+            ],
+            "zoom": 7.4,
+            "entrada": "corte",
+            "en": "Chile",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.15,
+              -16.5
+            ],
+            "zoom": 7.6,
+            "entrada": "paneo",
+            "en": "1978",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.15,
+            "lat": -16.5,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": "1978"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.0,
+            "lat": -17.2,
+            "icono": "💔",
+            "escala": 1.1,
+            "aparecerEn": "romper"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "17-03-1978",
+            "sub": "BOLIVIA ROMPE RELACIONES",
+            "tipo": "cifra",
+            "icono": "✉️",
+            "aparecerEn": "marzo",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "canje",
+          "respuesta peruana",
+          "1978"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En 2018, la Corte de La Haya resolvió que Chile no está obligado a negociar una salida al mar. Y en octubre de 2026, los dos gobiernos acordaron avanzar hacia normalizar sus relaciones diplomáticas, rotas desde 1978.",
+        "rotulo": {
+          "texto": "LA HAYA",
+          "dice": "Haya"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.4,
+              -18.5
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.4,
+              -18.5
+            ],
+            "zoom": 6.6,
+            "entrada": "corte",
+            "en": "octubre",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -71.0,
+            "lat": -20.5,
+            "mirar": [
+              -67.0,
+              -17.5
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "gobiernos"
+          },
+          {
+            "pais": "BO",
+            "lon": -67.0,
+            "lat": -17.5,
+            "mirar": [
+              -71.0,
+              -20.5
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "gobiernos"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:International Court of Justice HQ 2006.jpg",
+            "buscar": "International Court of Justice HQ",
+            "pie": "CORTE INTERNACIONAL · LA HAYA",
+            "aparecerEn": "2018",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "2018",
+          "La Haya",
+          "2026",
+          "relaciones"
+        ]
+      }
+    ],
+    "remate": "¿Quién frenó el corredor de Charaña: Chile, Perú o Bolivia?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.4,
+          -18.3
+        ],
+        "zoom": 6.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72.6,
+        "lat": -16.2,
+        "texto": "¿CHILE? ¿PERÚ?"
+      },
+      {
+        "lon": -66.8,
+        "lat": -19.4,
+        "texto": "¿O BOLIVIA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Corte Internacional de Justicia, sentencia del 1-10-2018, Obligation to Negotiate Access to the Pacific Ocean (Bolivia c. Chile): hechos de Charaña, propuesta chilena de 1975, consulta a Perú y contrapropuesta de 1976",
+        "url": "https://www.icj-cij.org/sites/default/files/case-related/153/153-20181001-JUD-01-00-EN.pdf"
+      },
+      {
+        "texto": "Corte Internacional de Justicia, caso 153 (Bolivia c. Chile), fallo del 1-10-2018: Declaración de Charaña, propuesta chilena de 1975, consulta a Perú, contrapropuesta peruana de 1976, ruptura de 1978",
+        "url": "https://www.icj-cij.org/case/153"
+      },
+      {
+        "texto": "Tratado de Lima y Protocolo Complementario (1929), art. 1 del protocolo (Congreso del Perú)",
+        "url": "https://www.congreso.gob.pe/Docs/comisiones2008/sub-comision-seguimiento-demanda-an/files/tratadodelimayprotocolocomplementario1929.pdf"
+      },
+      {
+        "texto": "Wikipedia: Acuerdo de Charaña (estación boliviana, relaciones rotas en 1962, canje, consulta a Perú)",
+        "url": "https://es.wikipedia.org/wiki/Acuerdo_de_Chara%C3%B1a"
+      },
+      {
+        "texto": "Quitral Rojas, M. (2010), Universum: el abrazo de Charaña",
+        "url": "https://www.redalyc.org/pdf/650/65028590009.pdf"
+      },
+      {
+        "texto": "eju.tv, 2012: las causas del fracaso de la negociación de 1975 (versión boliviana)",
+        "url": "https://eju.tv/2012/03/las-causas-del-fracaso-de-la-negociacin-con-chile-de-1975/"
+      },
+      {
+        "texto": "BioBioChile, 16-10-2026: Chile y Bolivia acuerdan avanzar en restablecer relaciones diplomáticas",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/10/16/kast-y-paz-acuerdan-avanzar-en-reestablecer-relaciones-diplomaticas-entre-chile-y-bolivia.shtml"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 2,
+      "centro": [
+        -69.0,
+        -18.2
+      ],
+      "zoomInicial": 5.4,
+      "zoomFinal": 6.0,
+      "paises": [
+        "Bolivia",
+        "Chile",
+        "Peru"
+      ],
+      "lineas": [
+        {
+          "id": "concordia",
+          "fronteraEntre": [
+            "Chile",
+            "Peru"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 4,
+          "dice": "1929",
+          "etiqueta": "LÍNEA DE 1929"
+        },
+        {
+          "id": "tren",
+          "puntos": [
+            [
+              -70.31,
+              -18.48
+            ],
+            [
+              -69.95,
+              -18.3
+            ],
+            [
+              -69.65,
+              -17.95
+            ],
+            [
+              -69.45,
+              -17.6
+            ],
+            [
+              -68.95,
+              -17.05
+            ],
+            [
+              -68.45,
+              -16.75
+            ],
+            [
+              -68.15,
+              -16.5
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "tren",
+          "etiqueta": "TREN ARICA–LA PAZ"
+        }
+      ]
+    }
+  }
+}

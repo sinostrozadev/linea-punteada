@@ -1,0 +1,59 @@
+{
+  "id": "2026-12-07-frontera-rio-lauca",
+  "canal": "linea-punteada",
+  "titulo": "Bolivia rompió con Chile por el río Lauca, que nace en Chile 🇧🇴🇨🇱",
+  "ranura": "reserva (tipo D, directa)",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-tabla-hechos": false,
+    "B-hechos-desvio-fecha": false,
+    "B-opinion": false,
+    "B-mapa": false,
+    "B-legal": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 195 palabras, ~89 s, título 65 chars",
+    "camara": "14 planos en 89,5 s, 6,40 s/plano, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Aplicado de ronda 1: tabla contenido/verificaciones/rio-lauca.md creada con 2 fuentes por fila (salvo la cifra); cronología reescrita ('En 1962, con el canal ya en marcha... rompió relaciones. Después... OEA', sin día exacto: bien, las fuentes dan 14 o 17-04); tarjeta 'CÁLCULO BOLIVIANO, A 2014'; versión chilena ahora 'usa solo una parte del agua, dentro de su territorio' (JIAS + Wikipedia); foto del canal en escena 3; pie Azapa genérico 'VALLE EN ARICA'; remate vuelve al Lauca. Sin bloqueantes.",
+    "Pendiente menor de hechos: la cifra de 1.000 mill. m3 tiene una sola fuente (eju.tv); el brief pide >= 2 y la propia tabla lo admite. Está atribuida, fechada y dicha como cálculo, así que no bloquea, pero lo más limpio es buscar el comunicado de la Cancillería de Bolivia o quitar la cifra.",
+    "Giro 3: el 'giro' sigue siendo 'dos versiones' y un cierre sobre el Silala; no hay un dato que invierta lo que el espectador creía. Escenas 5 y 6 sin foto (solo 2 planos y tarjeta), aunque ya no pasan de ~8 s sin cambio.",
+    "Parecido viral 3: Chile–Bolivia es nicho caliente pero el eje es cronología diplomática, menos visual y menos 'práctico' que Ushuaia. Promedio 3,71 < 4: no cumple el umbral aunque no hay bloqueantes."
+  ],
+  "cambios": [
+    "Cifra 1.000 mill. m3: añadir 2.ª fuente (Cancillería de Bolivia/otra prensa) a la tabla; si no aparece, quitar la tarjeta y dejar 'Bolivia dice que perdió agua que le correspondía'.",
+    "Subir el giro: abrir el cierre con el dato más sorprendente verificado (p. ej. que el río cruza dos veces la frontera: nace en Chile, entra a Bolivia y termina en el salar de Coipasa, o el caudal concreto 600 L/s con fuente) en vez de depender del Silala.",
+    "Escenas 5 y 6: añadir un medio (foto de Charaña sin personas identificables o del Silala en Commons, >= 4 s) para variedad.",
+    "Re-correr validar-guion y camara tras los cambios; ronda 3."
+  ],
+  "hechos_dudosos": [
+    "Fecha del desvío: 1961 (obras, según Alurralde en eju.tv) vs abril de 1962 (entrada en operación, Revista de Marina; 14-04-1962 según Los Tiempos). El guion fija 'abril de 1962' sin 2.ª fuente independiente.",
+    "OEA: CIA (13-04-1962) = Bolivia amenaza con ir a la OEA; Cambridge JIAS confirma caso en la OEA ese año. Orden y fecha por confirmar.",
+    "Versión chilena: respaldo débil (Wikipedia en inglés); falta fuente primaria chilena.",
+    "Cifra 1.000 mill. m3: cálculo boliviano a 2014 con caudal medido en 2010."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-07",
+  "fuentes_revisor": [
+    "https://eju.tv/2014/04/desde-el-desvo-que-hizo-chile-en-1962-bolivia-dej-de-recibir-1-000-mm-de-metros-cbicos-de-agua-del-lauca/",
+    "https://en.wikipedia.org/wiki/Lauca_River",
+    "https://www.cia.gov/readingroom/print/796201",
+    "https://revistamarina.cl/revistas/2018/2/lmartinez.pdf",
+    "https://www.lostiempos.com/node/585445",
+    "https://cambridge.org/core/journals/journal-of-inter-american-studies/article/chileanbolivian-lauca-river-dispute-and-the-oas/7B30F386BF60753512151C6B7F1A9E10",
+    "Commons API: File:Llamas en el Bofedal de Parinacota.JPG, File:Azapa Valley (153180854).jpg, File:Valle del río Lauca, Región de Arica y Parinacota.JPG",
+    "contenido/verificaciones/rio-lauca.md"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-07-frontera-chile-malvinas-1982",
+  "canal": "linea-punteada",
+  "titulo": "1982: Chile ayudó a Gran Bretaña en la guerra de las Malvinas 🇨🇱🇬🇧",
+  "ranura": "2026-12-12T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B4": true,
+    "B5": true,
+    "B6": false,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "312 palabras, ~136,7 s estimados, título 66 chars, schema + fórmula (clasica) + cámara OK; cumple >= 110 s de voz",
+    "camara": "14 planos en 136,2 s, 9,73 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 3,
+    "giro": 3,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.43,
+  "motivos": [
+    "B3 FALLA por proceso y por atribuciones: no existe tabla de hechos de este guion en contenido/verificaciones/ (malvinas-500-km.md es de OTRO video). Sin tabla no se puede aprobar. Con web verifiqué lo central y casi todo se sostiene: Matthei en TV 31-08-2005 ('Hice todo lo posible para que Argentina perdiera la guerra'; 'fui yo, solo'; 'hice todo lo que tenía que hacer para defender a Chile', MercoPress/La Nueva); Edwards en La Tercera 2014 ('sin esa colaboración no habríamos ganado'; avisos de despegues = lo más valioso; radar británico propio en el sur de Chile); Lami Dozo a Perfil 2009 con la frase de Galtieri; Thatcher 26-03-1999 en Wentworth y su carta a The Times ('did so much to save British lives'); Sea King quemado cerca de Punta Arenas y tripulación devuelta al Reino Unido; Balza en Perfil (2024). Matthei murió en 2017 y la foto es CC0 (El Cronista): sin persona viva.",
+    "B3, atribución 1: la escena 2 dice como hecho que 'Matthei temía ser el siguiente'. Perfil lo toma del relato de Edwards ('Matthei me dijo: si Chile no ayudaba, después los argentinos caminarían derecho a las islas del Beagle'). No es declaración directa de Matthei. Hay que decir 'según Edwards'.",
+    "B3, atribución 2: la escena 3 afirma en voz propia que 'desde el radar de Punta Arenas se veían los despegues en Río Gallegos, Río Grande y Ushuaia'. Es el relato de Edwards (Perfil lo lista con Comodoro Rivadavia); el 'según Edwards' llega recién en la frase siguiente y solo cubre el radar británico. Lo mismo el gancho ('un radar chileno vigilaba los despegues… y los británicos se enteraban') y la descripción: se dicen como hecho. Matthei admitió 'cooperación', pero no el detalle del radar. Atribuir (Edwards / Thatcher) o suavizar el gancho.",
+    "B3, atribución 3: Balza. La escena 6 dice 'pacto secreto entre Pinochet y Thatcher'. MercoPress (13-05-2024) lo presenta como pacto entre Chile y el Reino Unido (Pinochet aceptando un pedido británico vía Matthei) y no menciona a Thatcher en ese pacto. No pude abrir la columna original de Perfil; si la frase textual es 'pacto secreto' entre Chile y Reino Unido, decirlo así. Dos fuentes independientes y la primaria, antes de dejar 'Pinochet y Thatcher' (también en la descripción).",
+    "B3, menor: la fecha del Sea King, 18 de mayo, es la más usada, pero hay fuentes que dan 20 de mayo (UPI) y la tripulación se entregó ~25 de mayo; el guion dice 'apareció quemado' el 18, razonable, pero conviene 'a mediados de mayo' o dejar la fecha solo si hay dos fuentes. 'Sin ruido' es juicio: mejor 'discretamente'/'sin anunciarlo' si hay fuente (UPI: vuelo comercial organizado por mandos de la FACh).",
+    "B6 FALLA, equilibrio: el guion es casi todo versión 'Chile ayudó' (Edwards, Thatcher, Matthei) con Argentina solo como acusación (Lami Dozo, Balza, ambos argentinos que confirman la tesis). Falta lo que dice Chile oficialmente (neutralidad declarada en 1982; Matthei: 'Chile no tuvo nada que ver, fui yo solo', Pinochet 'no sabía') y la reacción argentina (denuncia penal en 2005, rechazo). Hoy 'actuó solo' queda en una línea. Falta una frase tipo 'Chile se declaró neutral en 1982'.",
+    "B6 FALLA, tono: banderas con cara en un tema donde murieron 649 argentinos y 255 británicos. La bandera argentina va con 'enojo' en el gancho y en la escena 6 y con 'sorpresa' en el giro; la chilena queda 'normal'. Asimétrico y caricaturesco: se lee como burla del lado argentino. Poner 'normal' en todas, o quitar las banderas con cara en estas escenas.",
+    "Ritmo/cámara 3: 0 errores, pero 9,7 s por plano y 1 solo corte en 136 s. La escena 5 (giro, ~20 s) solo tiene una tarjeta de 3,5 s y la 6 (~18 s) no lleva ningún medio ni tarjeta; el resto del tiempo es el mapa casi quieto. El molde Ushuaia cambia de imagen mucho más seguido. El BRIEF pide ningún tramo > 8 s sin cambio visual: lo cumple solo gracias a banderas/etiquetas.",
+    "Giro 3: 'el secreto lo contó Londres' es una buena inversión de narrador, pero no tiene cifra ni dato duro y el gancho ya contó el secreto, así que la escena 5 confirma más que revierte. Sube a 4 si el giro es otro: p. ej. que el propio jefe aéreo chileno lo reconoció y dijo que Pinochet no sabía.",
+    "Variedad 3: 'Y aquí está el giro:' está permitido por el AVISO 2 del BRIEF y no se penaliza; baja por tres escenas seguidas de 'fecha + nombre propio' (Edwards, Matthei, Lami Dozo, Balza, Galtieri, Thatcher: seis personajes en 136 s) sin respiro visual. Claridad 4 pese a eso.",
+    "Cierre 4: pregunta-dilema real que divide a ambos países, sin tomar partido, y el mapa con '¿HIZO BIEN?' / '¿O NEUTRAL?'. Nota: 'hizo bien en ayudar' ya presupone que ayudó; tras añadir la versión oficial chilena de neutralidad queda más honesta.",
+    "Parecido al viral 3: rivalidad Chile/Argentina fuerte y tema que genera comentarios, pero es historia con muchos nombres, no una paradoja práctica de una frase como Ushuaia; sale con mucho menos material visual. El gancho es largo (~38 palabras).",
+    "Medios: licencias correctas (Matthei CC0 El Cronista; Skyhawk CC BY-SA 3.0, Tecnópolis; Sea King HC4 CC BY 2.0; Punta Arenas CC BY-SA 4.0; Stanley CC BY 3.0). Pies honestos ('MISMO MODELO'). Dos pies débiles: el video de Stanley (hoy) con 'STANLEY / PUERTO ARGENTINO' sobre un texto de 1982, y la foto de un mercado de Punta Arenas ilustrando la escena de 2014 de Edwards; mejor pie 'STANLEY HOY' / 'PUNTA ARENAS HOY'."
+  ],
+  "cambios": [
+    "Crear contenido/verificaciones/chile-malvinas-1982.md (afirmación · fuente 1 · fuente 2 · confianza) con las ~15 afirmaciones con cifra/fecha/nombre; sin esa tabla no aprueba. Incluir segunda fuente independiente para Edwards/radar (The Clinic 07-07-2014 ya está en fuentes) y para Balza.",
+    "Escena 2: 'En Santiago, el jefe de la Fuerza Aérea, Fernando Matthei, temía ser el siguiente' → 'Según Sidney Edwards, el jefe de la Fuerza Aérea chilena, Fernando Matthei, temía que Argentina viniera después por las islas del Beagle'; mantener Lami Dozo/Galtieri como atribución a Perfil 2009.",
+    "Escena 3 y gancho: atribuir el radar. 'Según Edwards, desde el radar de Punta Arenas se veían los despegues en Río Gallegos, Río Grande y Ushuaia; y los británicos instalaron otro radar en el sur de Chile.' Gancho: 'En 1982, según un oficial británico, un radar chileno en Punta Arenas vigilaba los despegues de los aviones argentinos.' (o 'según Thatcher').",
+    "Escena 6: 'un «pacto secreto» entre Pinochet y Thatcher' → 'un «pacto secreto» entre Chile y el Reino Unido' salvo que la columna de Balza diga literalmente lo otro; corregir también la descripción. Añadir una frase de la versión chilena oficial: 'Matthei dijo que actuó solo y que Pinochet no sabía; Chile se había declarado neutral' (cuidar no pasar de ~330 palabras ni bajar de 110 s).",
+    "Equilibrio argentino: una frase con la reacción en Argentina (p. ej. 'En Argentina, la confesión de 2005 causó indignación y una denuncia penal presentada por un particular') o el reconocimiento de Balza como veterano de Malvinas. Mismo peso para ambos lados, sin adjetivos.",
+    "Banderas: cambiar las expresiones 'enojo' (gancho y escena 6, bandera AR) y 'sorpresa' (escena 5, AR) por 'normal' en todas, o quitar las banderas con cara en este guion. Tema de guerra: cero caricatura.",
+    "Ritmo: darle a las escenas 5 y 6 al menos un medio cada una (p. ej. foto o documento de Thatcher/Pinochet 1999 con licencia permitida; fuente en pantalla del titular de MercoPress/La Nación como tarjeta de texto), y añadir un 2.º corte de plano en las escenas de ~18–20 s para bajar de 9,7 s/plano a ~7 s. Sin imágenes de noticieros.",
+    "Sea King: 'El 18 de mayo' → 'A mediados de mayo' o mantener 18 con dos fuentes; 'sin ruido' → 'discretamente'. Pies: 'STANLEY HOY', 'PUNTA ARENAS HOY'.",
+    "Opcional para el giro: cambiar el eje del giro a 'el secreto lo confirmó el propio jefe aéreo chileno, que dijo que Pinochet no sabía', con la cifra/fecha (2005), para que sea una inversión y no repetición del gancho."
+  ],
+  "hechos_dudosos": [
+    "Balza: 'pacto secreto' entre quiénes (columna de Perfil no abierta; MercoPress dice Chile–Reino Unido).",
+    "Radar de Punta Arenas con alcance a Ushuaia/Río Grande/Gallegos: solo relato de Edwards.",
+    "Matthei temía ser el siguiente: es atribución de Edwards, no de Matthei.",
+    "Fecha Sea King: 18 de mayo (La Nación/Wikipedia) vs 20 de mayo (UPI); entrega de la tripulación ~25 de mayo.",
+    "Thatcher: la frase 'salvar vidas británicas' está en su carta a The Times (marzo 1999) y en lo que dijo en Wentworth el 26-03-1999; el guion la sitúa en la visita, aceptable, pero 'pidió su libertad' conviene decirlo con la carta."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-07-frontera-charana-1975",
+  "canal": "linea-punteada",
+  "titulo": "1975: Chile ofreció a Bolivia un corredor al mar. ¿Qué pasó? 🇨🇱🇧🇴",
+  "ranura": "2026-12-10T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-hechos": true,
+    "B-referente": false,
+    "B-legal": false,
+    "B-opinion": true
+  },
+  "maquina": {
+    "validar_guion": "301 palabras, ~133,1 s estimados, titulo 69 unidades UTF-16 (<=70), schema + formula clasica + camara OK. OJO: AVISO 3 del BRIEF: 300 palabras a +12 % dan ~109 s de voz real y la nube rechaza los C bajo 110 s",
+    "camara": "24 planos en 132,6 s, 5,52 s/plano, 9 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "BLOQUEANTE B-hechos: la escena 'hoy' dice 'en octubre de 2026, los dos gobiernos acordaron avanzar para reponer embajadores'. BioBioChile (16-10-2026) dice que Kast y Paz acordaron avanzar hacia la normalizacion de relaciones diplomaticas 'al mas alto nivel' via el mecanismo de consultas politicas; no menciona embajadores ni plazos. Otras fuentes (El Deber, Vision360) recogen que el ministro boliviano Aramayo califico de 'muy temprano' hablar de embajadores y que no hay fecha. Es una afirmacion viva y disputada: la voz sobrepasa la fuente. La fila 15 de la tabla tambien lo repite.",
+    "BLOQUEANTE B-opinion (tema sensible, cero opinion): en el gancho la bandera de Peru entra con expresion 'enojo' (los otros dos con 'sorpresa'/'normal'), lo que pinta a Peru como el antagonista antes de contar nada; con la voz 'la ultima palabra la tenia Peru' el cuadro 0 ya sugiere culpable. Ademas la escena 1976 pone enojo a Chile y Bolivia y normal a Peru, y el gancho dice 'Bolivia acepto negociar' pero el remate pregunta quien freno: la simetria debe ser visual tambien.",
+    "Maquina/nube: 301 palabras con vozRitmo +12 % rinden ~109 s reales segun el AVISO 3; la nube rechaza clasicos bajo 110 s. Hay que pasar a +8 % o subir a >= 320 palabras. Las notas del autor estiman 119 s, pero el aviso del orquestador manda lo contrario.",
+    "Hechos restantes verificados con web: 8-2-1975 Charana (Pinochet-Banzer), sin embajadores desde 1962, propuesta chilena del 19-12-1975 (corredor al norte de Arica pegado a la frontera con Peru, canje de superficie al menos equivalente), art. 1 del Protocolo Complementario de 1929 (veto de Peru; consulta a Lima), contrapropuesta peruana de nov. 1976 (fuentes dan 18/19-nov; soberania compartida de los tres en la zona costera; Chile la declino el 26-nov y Bolivia la rechazo), ruptura boliviana del 17-3-1978, fallo CIJ 1-10-2018. Todo bien atribuido. Matiz: la pagina caso 153 de la CIJ que se cita como fuente primaria es solo el portal del caso; los hechos 1975-78 estan en el fallo/memorias, citar el fallo (PDF) en fuentes.",
+    "Neutralidad de la escena 1978: 'Cada pais lo cuenta a su manera' pero solo se dan versiones bolivianas (canje / respuesta peruana) y la posicion chilena; falta la versión peruana (la tabla dice que no se atribuye un motivo por una sola fuente: entonces no prometer 'cada pais').",
+    "Gancho 4: Arica y 1975 en la 1.a frase, paradoja clara (oferta chilena + veto peruano), Bolivia/Chile/Peru a color pleno. Giro 4: el protocolo de 1929 es un buen vuelco con fuente en voz; 'Y aquí está el giro' permitido por el brief C, pero baja variedad (3). Cierre 4: dilema de tres opciones honesto que divide; no se pierde. Parecido a Ushuaia 3: mas historico-diplomatico que paradoja practica cotidiana, 133 s de datos densos (fechas 1962/1975/1976/1978/2018/2026); el espectador comun puede perderse.",
+    "Medios: 6 medios, todos >= 4 s, pies <= 28 caracteres, licencias PD/CC. Riesgos: (a) 'Tacna y Arica (1925)' con desdeSeg 600 a ciegas, sin verificar (las notas lo admiten) y es propaganda chilena de 1925 sobre otro tema (plebiscito), el pie lo dice, ok; (b) el video del Altiplano ('Gravity waves... convection', satelite meteorologico) ilustra 'canje de superficie' sin relacion alguna: relleno decorativo, pie honesto pero no ayuda y puede parecer reutilizado; (c) solo se muestra a Banzer, no a Pinochet: asimetria visual en tema sensible (la tabla lo justifica, pero conviene mostrar a ambos o a ninguno); (d) verificar que la foto 'Charana 2009' muestre estacion/pueblo y no otra cosa cuando la voz dice 'estacion'. Referente 52y6DiqeKp4 (166 K) es de Bolivia sin mar: tema cercano, no lo abri (YouTube) — verificar titulo/vistas."
+  ],
+  "cambios": [
+    "Escena 'hoy': reemplazar 'acordaron avanzar para reponer embajadores' por 'acordaron avanzar hacia normalizar sus relaciones diplomaticas, rotas desde 1978' (o 'sin embajadores desde 1962, salvo 1975-1978'); no mencionar embajadores como acuerdo de 2026. Corregir la fila 15 de la tabla y la descripcion/'clave' ('embajadores' en clave de la escena hoy: cambiar a 'relaciones'). Rotulo y la cifra '1962' quedan.",
+    "Gancho: bandera PE de 'enojo' a 'normal' (o 'sorpresa' como BO). Escena 1976: CL y BO de 'enojo' a 'normal' (los tres iguales). Dejar el 'enojo' fuera de toda la pieza o aplicarlo a los tres por igual.",
+    "Gancho texto: considerar '...Bolivia aceptó negociar. Pero el tratado de 1929 obligaba a consultar a Perú.' en vez de 'la última palabra la tenía Perú' (mas factual, menos 'villano').",
+    "Duracion: subir a >= 320 palabras o bajar vozRitmo a '+8%' para que la voz real pase 110 s en la nube (correr validar-guion y camara tras el cambio). Si se agregan palabras, usarlas para la version peruana: 'Perú dijo que ... ' solo si hay segunda fuente; si no, cambiar 'Cada país lo cuenta a su manera' por 'Las versiones difieren: en Bolivia ...; Chile no aceptó ...'.",
+    "Medios: cambiar el video del Altiplano por algo relacionado (mapa del tren, foto de Visviri/Charana distinta, o la CIJ ya usada) o quitarlo; confirmar con scripts/videos.mts el tramo desdeSeg 600 de Tacna y Arica (1925) antes del render; mostrar a Pinochet y Banzer por igual (retratos oficiales PD) o a ninguno.",
+    "Fuentes: en descripcion y props.fuentes citar el fallo de la CIJ de 2018 (PDF de la sentencia, parrafos de hechos) en lugar de solo el portal del caso 153; mantener Wikipedia como secundaria. Verificar que props.referente (52y6DiqeKp4) exista y tenga ~166 K.",
+    "Remate y estructura: sin cambio; el dilema de tres opciones es honesto. Opcional: cortar una fecha en la escena 1978 (p. ej. no repetir 1962) para aliviar densidad."
+  ],
+  "hechos_dudosos": [
+    "Fecha de la contrapropuesta peruana: fuentes dan 18 o 19 de noviembre de 1976; 'noviembre de 1976' es seguro.",
+    "Alcance de la 'soberania compartida': algunas fuentes dicen solo sobre el ultimo tramo costero; la voz dice 'franja costera', consistente.",
+    "Fraccion de culpas: la tabla ya evita atribuir motivo a Peru; mantenerlo.",
+    "Oct 2026: si se quiere nombrar embajadores, solo como 'aspiracion' declarada por el presidente boliviano, con atribucion; no como acuerdo."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-07"
+}

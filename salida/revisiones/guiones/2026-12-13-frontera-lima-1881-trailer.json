@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-13-frontera-lima-1881-trailer",
+  "canal": "linea-punteada",
+  "titulo": "Chile tomó Lima en 3 días. A él no lo atrapó en 3 años 🇨🇱🇵🇪",
+  "ranura": "2026-12-13T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {"B1": false, "B2": false, "B3": false, "B6": false, "B7": false, "B-legal": false},
+  "maquina": {
+    "validar_guion": "OK: 186 palabras, ~79,3 s, título 59 caracteres, schema + fórmula + cámara OK",
+    "camara": "14 planos en 79,7 s, 5,69 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4},
+  "promedio": 4.0,
+  "motivos": [
+    "Se aplicaron los cambios de la ronda 1: sin Chicla ni 'tren' en la ruta de Cáceres (ruta Lima-Jauja, pin JAUJA); Cáceres cruza la Cordillera Blanca y la división solo 'lo busca' y vuelve; sin 'a caballo'/'herido otra vez'; 1886 = 'asumió como presidente'; Pucará (casi-captura) reemplaza a Concepción; pie del busto corregido; remate = dilema; gancho acortado; tabla de hechos y licencias creadas (CC BY / CC BY-SA cotejadas). Sin problemas nuevos de fondo.",
+    "Residuales no bloqueantes: (1) la tabla fila 7 dice 'con cañones quitado' pero la escena 4 aún dice 'con cañones y mulas' (el largo sí lo dice; la tabla debe cuadrar con el texto o quitar 'cañones'); (2) el texto dice 'los jesuitas lo esconden en su hospital' mientras el largo dice 'curas del convento de San Pedro': confianza media en la tabla; conviene alinear ambos (decir 'curas' en el tráiler o ajustar el largo) para que el tráiler no afirme algo que el largo no dice; (3) las dos clips (.webm Andina y Huascarán) no tienen autor/licencia cotejados en la tabla del tráiler (el dossier da CC BY 3.0 y CC BY 4.0; requieren atribución en la descripción); (4) 'ganó esa guerra en la sierra' es un dilema que divide pero Huamachuco fue derrota de Cáceres: aceptable como pregunta abierta, sin tomar partido; (5) Pucará 'a tiro de fusil' viene del largo, mismo nivel de confianza.",
+    "Aprobado con promedio exacto 4,0 y nada bajo 3: parecido_viral sigue siendo el punto más débil (resumen de 6 escenas vs paradoja de una frase de Ushuaia), pero el tráiler ahora gira en torno a la persecución."
+  ],
+  "cambios": [
+    "Alinear 'jesuitas/hospital' con el largo ('curas del convento de San Pedro') o actualizar ambos con la misma fuente PUCP.",
+    "Quitar 'con cañones' de la escena 4 o corregir la tabla fila 7 (hoy se contradicen).",
+    "Añadir autor/licencia de los dos .webm a la tabla y la atribución CC BY en la descripción."
+  ]
+}

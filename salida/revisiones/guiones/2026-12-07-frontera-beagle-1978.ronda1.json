@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-07-frontera-beagle-1978",
+  "canal": "linea-punteada",
+  "titulo": "1978: Chile y Argentina a horas de la guerra por el Beagle 🇨🇱🇦🇷",
+  "ranura": "2026-12-09T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": false,
+    "B7": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "OK: 214 palabras, ~95,1 s estimados (la fórmula D apunta a 70-90 s), título 63 caracteres, schema + fórmula + cámara OK",
+    "camara": "14 planos en 95,5 s, 6,82 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 3,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 3
+  },
+  "promedio": 3.43,
+  "motivos": [
+    "B3 FALLA (fecha y causa dichas como hecho, con fuentes que discrepan): (a) Escena 2 'El 19 de diciembre, un temporal ... impidió que las flotas se encontraran'. Solo es-Wikipedia fecha ese temporal el 19-12 y lo liga a la 'primera aproximación' de las flotas. Meganoticias (titular: 'la noche del 21 de diciembre ... cómo un temporal y una carta lo evitaron') y en-Wikipedia (Operation Soberanía) lo ponen en la noche del 21-22 (D-day), coincidiendo con el mensaje papal, y dicen que obligó a la flota argentina a 'ralentizar drásticamente' / postergó el desembarco, no que impidiera un encuentro de flotas. La tabla de hechos ya marcaba 'media-alta' y la voz eligió una sola fecha; el remate depende de ella. (b) Hora: 'de madrugada' del 22 sale de es-Wikipedia (04:00 del 22); en-Wikipedia pone el plan por fases desde las 20:00 del 22 con ataque aéreo el 23, tras postergar el 21 a 04:30 por mal tiempo. Dicho 'de madrugada' como hecho en el gancho, es una sola versión.",
+    "B6 FALLA (causa disputada dicha como hecho en el gancho): 'Lo frenó un mensaje del papa' afirma la causa; las fuentes la presentan como mediación + decisión política de la junta argentina, con otros factores (es-Wikipedia: la autoridad moral del papa fue 'una razón'; también el temor a la condena internacional como agresores y la duda de una victoria fácil; Bignone la llamó 'demostración de fuerza con fines disuasivos'). Además el remate pregunta '¿papa, o temporal?', lo que contradice al gancho que ya respondió: el espectador oye la respuesta en la 1.ª frase y la duda en la última. Tema Chile-Argentina: debe quedar abierto en los dos extremos.",
+    "B3 menor (el plan como hecho): Escena 3 'Tres frentes: tomar las islas por mar, atacar aeródromos chilenos del sur y entrar por tierra hacia Punta Arenas'. El plan argentino nunca se publicó oficialmente (en-Wikipedia: 'much of the plan comes from individual accounts', y si la infantería cruzó es discutido; el ataque aéreo era desde el 23). Meganoticias y La Gaceta lo cuentan, pero debe decirse como 'según las fuentes/el plan que se conoce', no como orden oficial. Tampoco 'tres frentes' con tarjeta '3 FRENTES' queda fiel si el tercero (tierra) está en disputa.",
+    "Comprobado con web y OK: tres islas Picton, Lennox y Nueva, de hecho bajo posesión chilena (es-Wikipedia 'posesión efectiva'); laudo de 1977 favorable a Chile y declaración de nulidad argentina (25-1-1978); movilización de ambos; Operativo Soberanía; mensaje de Juan Pablo II el 22-12 y envío de Samoré (Meganoticias, La Gaceta, en-Wikipedia); Samoré 73 años (nacido 4-12-1905); Acta de Montevideo 8-1-1979; Tratado de 1984 (29-11-1984, Vaticano; ONU y Ley 23.172); islas a Chile; Samoré murió el 3-2-1983 (~21 meses antes, 'casi dos años' correcto). 'Las dos juntas aceptaron': Meganoticias 'ambos regímenes aceptaron'; en-Wikipedia solo documenta la aceptación argentina (La Nación): suavizar a 'ambos gobiernos aceptaron la mediación' o dejar solo Argentina si no se halla fuente chilena.",
+    "Medios: licencias permitidas (CC BY, CC0, CC BY-SA) según la tabla; pies cortos (≤ 24 c), duraciones 4-4,5 s; el video del temporal es de 2019 y el pie lo dice (correcto) pero ilustra el temporal que el guion fecha el 19-12-1978: al cambiar la fecha, revisar que el pie no sugiera que es del evento. Línea 'LÍMITE 1984 (APROX.)' correctamente rotulada como aproximada; es aceptable pero lleva coordenadas a mano: mantener 'APROX.'.",
+    "Rúbrica: gancho 3 (lugar y año tempranos, pero 32 palabras y resuelve la paradoja en vez de plantearla: deja sin tensión al resto); claridad 4 (se sigue la cronología); ritmo_camara 4 (0 errores/0 avisos; ~95 s vs 70-90 s de la fórmula D); giro 3 (la suspensión papal ya se dijo en el gancho, el giro de la escena 4 no sorprende); variedad 4 (sin frases de plantilla); cierre 3 (dilema honesto en el fondo, pero contradice al gancho y coloca dos causas que no son excluyentes ni de la misma fecha); parecido_viral 3 (historia contrafactual potente con medios reales, pero menos práctica/concreta que Ushuaia 'cruzar por Chile' y 'Puerto Williams o Ushuaia'). Promedio 3,43: bajo 4. Todos son arreglos de texto, sin reescritura total; debería aprobar en ronda 2."
+  ],
+  "cambios": [
+    "GANCHO (texto): quitar la respuesta y plantear la paradoja. Ej.: \"El 22 de diciembre de 1978, de madrugada, Argentina tenía lista una invasión a tres islas del Beagle que Chile ocupaba. Y no ocurrió.\" (o \"A horas de desembarcar en tres islas del Beagle, Argentina frenó. ¿Por qué?\"). Mantener 'de madrugada' solo si se atribuye (\"según el plan\") o cambiar a \"en la noche del 21 al 22\" (fórmula que cubre las dos fuentes). Revalidar clave/rótulo.",
+    "ESCENA 2 (texto): \"El 19 de diciembre, un temporal en el Atlántico Sur impidió que las flotas se encontraran.\" → \"Las flotas salieron al mar. Y esos días un temporal golpeó el Atlántico Sur y el Cabo de Hornos.\" (sin fecha única; o \"Entre el 19 y el 22 de diciembre\" si se cita es-Wikipedia + Meganoticias). Ajustar `aparecerEn` del video del temporal (hoy \"19\") a otra palabra de la voz, p. ej. \"temporal\", y añadir esta discrepancia (19-12 es-Wikipedia vs 21/22-12 Meganoticias y en-Wikipedia) a la tabla de hechos, fila 6, y bajar la confianza a media.",
+    "ESCENA 3 (texto): atribuir el plan: \"El plan argentino se llamó Operativo Soberanía. Según lo que se conoce, preveía tomar las islas por mar, atacar aeródromos chilenos del sur y avanzar hacia Punta Arenas.\" Cambiar la tarjeta \"3 FRENTES\" por \"OPERATIVO SOBERANÍA\" / sub \"PLAN ARGENTINO\" (sin contar frentes) o mantener solo si la voz dice 'según'.",
+    "ESCENA 4 (texto): \"Las dos juntas aceptaron.\" → \"Ambos gobiernos aceptaron la mediación.\" (Meganoticias lo respalda); cambiar \"Horas antes, Juan Pablo II pidió...\" por una frase fiel a las fuentes: \"El 22 de diciembre, Juan Pablo II pidió a los dos gobiernos un último esfuerzo por la paz y anunció un enviado. La operación quedó suspendida.\" (quitar 'Horas antes' si el gancho cambia de hora; las fuentes discrepan en cuántas).",
+    "REMATE (texto): mantener el dilema pero sin duplicar la causa del gancho y con las dos versiones: \"¿A la guerra la frenó el papa, o el mal tiempo?\" → \"¿Lo frenó la mediación del papa, o la tormenta y las dudas de la junta?\" (≤ 100 caracteres; opción: \"¿Lo detuvo el papa, o el mal tiempo?\"). Ajustar `remateEtiquetas`: \"¿EL PAPA?\" / \"¿O EL TEMPORAL?\" siguen válidas.",
+    "TABLA DE HECHOS (contenido/verificaciones/beagle-1978.md): añadir fila para la discrepancia de fecha del temporal (19-12 vs 21/22-12), la hora de desembarco (04:00 del 22 vs 20:00 del 22 con plan desde el 21 postergado) y la atribución causal (mediación vs temporal vs decisión política), con fuentes en-Wikipedia + es-Wikipedia + Meganoticias + La Gaceta. Quitar de la fila 8 'las juntas aceptaron' si solo hay una fuente por lado.",
+    "OPCIONAL (no bloqueante): recortar 6-10 palabras para bajar de ~95 s a 85-90 s (p. ej. quitar 'en el Atlántico Sur' en escena 2 y 'casi todo' → 'el mar al este' en escena 6), y revalidar con validar-guion.mts y camara.mts."
+  ]
+}

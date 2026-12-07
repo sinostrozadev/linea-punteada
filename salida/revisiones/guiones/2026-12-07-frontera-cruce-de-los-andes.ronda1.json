@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-07-frontera-cruce-de-los-andes",
+  "canal": "linea-punteada",
+  "titulo": "El ejército que liberó Chile se armó en Mendoza 🇦🇷🇨🇱",
+  "ranura": "2026-12-12T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": false,
+    "B7": true,
+    "medios-licencias": true
+  },
+  "maquina": {
+    "validar_guion": "OK: 188 palabras, ~83,1 s estimados, título 52 chars (56 unidades UTF-16 <= 70), schema + fórmula + cámara OK",
+    "camara": "13 planos en 83,5 s, 6,42 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "B3 FALLA (fechas dichas como hecho donde las fuentes difieren). (a) Escena 3: 'Salió de Mendoza el 19 de enero de 1817, en seis columnas por seis pasos'. Memoria Chilena y en.wikipedia dan el 19-01, pero fuentes argentinas dan la columna principal el 17-01 y Las Heras el 18-01, Freire el 14-01 (desde Mendoza) y Cabot el 12-01 desde SAN JUAN (Guana/Come Caballos, no desde Mendoza). 'Seis columnas... de Mendoza el 19' es falso para al menos una columna y no hay una fecha única. La tabla de hechos dice 'Alta' sin registrar esta discrepancia. (b) Escena 5: 'el 16 asumió O'Higgins': Memoria Chilena dice 16-02-1817, en.wikipedia (Bernardo O'Higgins) da el 17-02, y otras fuentes sitúan el cabildo entre el 15 y el 18; no es 'Alta'. Lo demás verificado contra Memoria Chilena (9.821/1.600 salieron; 4.330/500 llegaron; seis pasos), GCBA (más de 5.400, 10.000 mulas), en.wikipedia (Los Patos con San Martín, Soler y O'Higgins; Las Heras por Uspallata; ~4.000 + ~1.200 auxiliares), Chacabuco 12-02-1817 y Acta 12-02-1818: correcto. San Martín rechazó el gobierno: coincide en varias fuentes.",
+    "B6 FALLA (tema Chile-Argentina con remate 'Chile le debe su independencia a Argentina?'): el guion solo trae la evidencia de un lado (organizó Argentina, soldados rioplatenses, mulas, victoria). El lado '¿NO?' no tiene ni una frase: nada de que el proceso chileno partió en 1810 (Primera Junta), que los chilenos exiliados y las tropas chilenas (los de O'Higgins, Rancagua 1814) combatieron en Chacabuco, ni que Chile pagó/armó la Expedición Libertadora del Perú. Sin eso el dilema suena retórico y el cuadro 0 ('¿Era un ejército argentino?') tiende a una sola respuesta. Falta 'Chile dice / Argentina dice' o al menos el aporte chileno con una cifra o hecho verificado. Hay ~25-40 palabras de margen (188; rango 180-230).",
+    "Gancho 4: la primera frase nombra Mendoza, 1817 y 5.000 pronto, y la rivalidad Chile/Argentina se entiende en una frase. Pero 'Argentina' no aparece nombrada hasta '¿argentino?' y la paradoja concreta (un ejército que 'liberó' Chile pero nació del otro lado) está más implícita que en Ushuaia, que tiene una paradoja práctica. Subirlo a 5 pide una cifra-paradoja (p. ej. cuántos de los 5.000 eran chilenos, si hay fuente).",
+    "Claridad/giro 4: la escena 2 (parlamento pehuenche y rumor) cuesta ~10 s y nunca dice si el engaño funcionó; queda como detalle suelto. El giro real (San Martín rechaza el gobierno y propone a un chileno) está bien puesto, sin cifra. Podría ganar una línea sobre por qué lo rechazó o que el engaño sí confundió a los realistas (verificar).",
+    "Ritmo 4: 13 planos, 6,4 s/plano, 0 errores, 0 avisos. Medios: 5 fotos de 4 s con licencias permitidas (verificadas en Commons: San Martín PD, Paso los Patos CC BY-SA 3.0, Uspallata CC BY-SA 3.0, Chacabuco PD óleo de Subercaseaux 1908, O'Higgins PD Desmadryl 1854); ninguna foto con persona viva. Tipos de imagen: retrato, paisaje x2, óleo, retrato, tarjeta de barras y cifra: diverso.",
+    "Cierre 4: pregunta que divide y honesta, ≤ 100 caracteres, con '¿SÍ?'/'¿NO?' en el mapa. Mejora con el lado chileno (B6).",
+    "Parecido al viral 4: comparable en formato a Ushuaia (pregunta-dilema, medios[], voz +18 %), menos 'práctico': es historia, no un absurdo de hoy. Referente declarado (2gtM4uVoSl8) existe y es de Batallas en el Mapa, pero es 'Batalla de Puebla (1862)', no 'Combate naval de Iquique' como dice la tabla de hechos: corregir la etiqueta en la tabla (el uso como referente de 'batalla con mapa' sigue valiendo)."
+  ],
+  "cambios": [
+    "Escena 3: reemplazar 'Salió de Mendoza el 19 de enero de 1817, en seis columnas por seis pasos' por algo que no afirme una sola fecha/punto de partida, p. ej. 'A mediados de enero de 1817 empezó a cruzar en seis columnas por seis pasos' (o 'Entre el 12 y el 19 de enero de 1817 salieron seis columnas'; Cabot salió de San Juan). Actualizar la tabla de hechos: confianza 'Media' y anotar 17/18/19-01 y San Juan.",
+    "Escena 5: cambiar 'el 16 asumió O'Higgins como Director Supremo' por 'pocos días después asumió O'Higgins como Director Supremo' (o 'en esos días'); anotar en la tabla la discrepancia 16 vs 17 de febrero.",
+    "B6: agregar 1-2 frases del lado chileno con hecho verificado (candidatos a verificar: el proceso de independencia chileno arranca en 1810; O'Higgins y chilenos lucharon en Rancagua 1814 y en Chacabuco; el Ejército de los Andes incluyó una proporción de chilenos con cifra si hay fuente; la Expedición Libertadora del Perú de 1820 partió de Valparaíso con tropas chilenas y argentinas). Atribuir a las dos versiones ('en Argentina se ve como... / en Chile se recuerda que...') sin opinión ni burla. Cabe en el margen de palabras (188 → ≤ 225); revisar que siga entre 70 y 90 s.",
+    "Opcional (gancho/claridad): nombrar 'Argentina' o 'Provincias Unidas' en la primera frase o dar la proporción de chilenos en el ejército; y cerrar la escena 2 con una línea de resultado ('el engaño funcionó' solo si hay fuente) o recortarla.",
+    "Medios: en la escena 6 la tarjeta '12 FEB 1818' aparece en 'proclamó' (~palabra 13 de 15) y dura 3 s: a esa velocidad la escena termina ~6,6 s, así que la tarjeta se monta unos 2 s sobre el remate. Moverla a 'Un'/'febrero' o acortar; y 'aparecerEn: \"Un\"' en la foto de O'Higgins es ambiguo (usar 'año' o 'exacto'). Escena 4: la tarjeta de barras ('mitad') termina ~0,5 s después de la escena; adelantarla a 'Al otro lado'. El óleo de Subercaseaux muestra tropas rumbo a Chacabuco: considerar el pie 'CAMINO A CHACABUCO · ÓLEO' o 'CHACABUCO · ÓLEO 1908' para que el pie nombre lo que se ve.",
+    "Corregir en la tabla de hechos la etiqueta del referente (2gtM4uVoSl8 = Batalla de Puebla 1862, no Iquique)."
+  ]
+}

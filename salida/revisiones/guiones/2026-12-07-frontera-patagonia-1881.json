@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-07-frontera-patagonia-1881",
+  "canal": "linea-punteada",
+  "titulo": "¿Chile perdió la Patagonia en 1881 o nunca fue suya? 🇨🇱🇦🇷",
+  "ranura": "2026-12-11T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": [],
+  "maquina": {
+    "validar_guion": "OK (309 palabras, ~139 s, título 64 chars / 68 UTF-16)",
+    "camara": "20 planos en 138,5 s, 6,93 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Petróleo 1907 verificado con web: Casa Rosada (Día Nacional del Petróleo, 13-12-1907, Comodoro Rivadavia), Infobae, UTN, ECyT-ar. 1881→1907 = 26 años correcto. No se dice 'buscaban agua' (mito discutido): bien. Osborn ya sin nombres (FRUS d4/d100); Irigoyen firmó por Argentina y la voz lo dice, el pie coincide. Barros Arana/Vicuña Mackenna atribuidos a Memoria Chilena/BioBioChile.",
+    "Giro ahora tiene contenido (desprecio de las tierras → petróleo) y el cierre atribuye las dos lecturas sin tomar partido. Gancho dividido en frases cortas; 'Para muchos en Chile' ya no generaliza.",
+    "parecido_viral 3: sigue siendo más historiográfico que la paradoja práctica de Ushuaia; aceptable para el brazo C."
+  ],
+  "cambios": [
+    "Opcional (no bloquea): el remate 'no se puede perder lo que nunca fue tuyo' se inclina levemente a la lectura argentina; equilibrar si se quiere ('o nunca fue suya')."
+  ]
+}

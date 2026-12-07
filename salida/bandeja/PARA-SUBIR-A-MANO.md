@@ -1,6 +1,6 @@
 # Videos listos para subir a mano (YouTube Studio)
 
-Generado: 2026-11-15 06:35 (America/Santiago) · 4 Short(s), en orden de calendario.
+Generado: 2026-12-06 04:45 (America/Santiago) · 4 Short(s), en orden de calendario.
 
 Cómo: YouTube Studio → **Crear → Subir videos** → elige el archivo indicado. Copia el título y la
 descripción **tal cual** (la descripción ya trae los hashtags al final). En "Público": **No, no es
@@ -14,7 +14,7 @@ cambia `"estado": "listo"` por `"estado": "subido"` y agrega `"publicarEn": "<fe
 ## 1. ¿Por qué Canadá y Dinamarca se pelearon 49 años con botellas?
 
 - **Archivo:** `/home/santiago/projects/yt/linea-punteada/salida/bandeja/2026-11-13-frontera-por-que-canada-y-dinamarca-se-pelearon.mp4`
-- **Programar para:** 2026-11-23 12:00 (America/Santiago)
+- **Programar para:** 2026-12-07 12:00 (America/Santiago)
 - **Id:** `2026-11-13-frontera-por-que-canada-y-dinamarca-se-pelearon` · **Plantilla:** frontera · **Duración:** 02:06 · **Categoría:** Entretenimiento
 
 **Título:**
@@ -48,7 +48,7 @@ shorts, geografia, mapas, fronteras, canada, groenlandia
 ## 2. ¿Por qué Canadá y Dinamarca se pelearon 49 años con botellas?
 
 - **Archivo:** `/home/santiago/projects/yt/linea-punteada/salida/bandeja/2026-11-15-frontera-por-que-canada-y-dinamarca-se-pelearon-2.mp4`
-- **Programar para:** 2026-11-23 18:00 (America/Santiago)
+- **Programar para:** 2026-12-07 18:00 (America/Santiago)
 - **Id:** `2026-11-15-frontera-por-que-canada-y-dinamarca-se-pelearon-2` · **Plantilla:** frontera · **Duración:** 02:07 · **Categoría:** Entretenimiento
 
 **Título:**
@@ -82,7 +82,7 @@ shorts, geografia, mapas, fronteras, canada, groenlandia
 ## 3. ¿Por qué el aeropuerto de Basilea, en Suiza, está en Francia?
 
 - **Archivo:** `/home/santiago/projects/yt/linea-punteada/salida/bandeja/2026-11-15-frontera-por-que-el-aeropuerto-de-basilea-2.mp4`
-- **Programar para:** 2026-11-24 12:00 (America/Santiago)
+- **Programar para:** 2026-12-08 12:00 (America/Santiago)
 - **Id:** `2026-11-15-frontera-por-que-el-aeropuerto-de-basilea-2` · **Plantilla:** frontera · **Duración:** 02:13 · **Categoría:** Entretenimiento
 
 **Título:**
@@ -117,7 +117,7 @@ shorts, geografia, mapas, fronteras, suiza, francia
 ## 4. ¿Por qué este pueblo es de España si está rodeado de Francia?
 
 - **Archivo:** `/home/santiago/projects/yt/linea-punteada/salida/bandeja/2026-11-15-frontera-por-que-este-pueblo-es-de-espana-si-esta.mp4`
-- **Programar para:** 2026-11-24 18:00 (America/Santiago)
+- **Programar para:** 2026-12-08 18:00 (America/Santiago)
 - **Id:** `2026-11-15-frontera-por-que-este-pueblo-es-de-espana-si-esta` · **Plantilla:** frontera · **Duración:** 02:00 · **Categoría:** Entretenimiento
 
 **Título:**

@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-07-frontera-beagle-1978",
+  "canal": "linea-punteada",
+  "titulo": "1978: Chile y Argentina a horas de la guerra por el Beagle 🇨🇱🇦🇷",
+  "ranura": "2026-12-09T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "OK: 221 palabras, ~96,9 s (sobre los 70-90 s de la D, no bloqueante), título 63 caracteres (67 UTF-16), schema + fórmula + cámara OK",
+    "camara": "14 planos en 97,3 s, 6,95 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: corregidos B3 y B6. Gancho ya no responde la causa ('Y no ocurrió'), 'noche del 21 al 22' cubre las dos fuentes de hora; temporal sin fecha única; plan atribuido ('Según lo que se conoce') con tarjeta SOBERANÍA; 'Ambos gobiernos aceptaron la mediación' (Meganoticias); remate con las versiones. La tabla de hechos documenta la atribución causal disputada y los cambios.",
+    "Residual no bloqueante: 'las dudas de la junta' (remate) tiene una sola fuente (es-Wikipedia), aceptable porque va dentro de una pregunta; duración ~97 s sobre el rango D; parecido_viral 4 por rivalidad Chile-Argentina + medios reales + dilema, aunque menos práctico que Ushuaia."
+  ],
+  "cambios": [
+    "OPCIONAL: recortar 6-10 palabras para acercarse a 90 s (revalidar). Sin cambios obligatorios."
+  ]
+}

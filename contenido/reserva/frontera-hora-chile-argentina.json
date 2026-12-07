@@ -1,0 +1,569 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-hora-chile-argentina",
+  "titulo": "Santiago y Mendoza: a 180 km, y en invierno con otra hora 🇨🇱🇦🇷",
+  "descripcion": "Santiago y Mendoza están a unos 180 km, cordillera de por medio, y por el sol deberían tener casi la misma hora: los separan menos de dos grados de longitud. Pero Chile continental usa en invierno la hora de cuatro horas al oeste de Greenwich y la adelanta en septiembre, mientras Argentina vive todo el año en UTC-3 aunque por su longitud le correspondería UTC-4. Resultado: de abril a septiembre, cruzar por el Cristo Redentor obliga a mover el reloj. Y Magallanes (desde 2016) y Aysén (desde 2025) ya tienen todo el año la hora de Mendoza. En agosto de 2025, Diputados de Argentina aprobó por 151 a 66 pasar a UTC-4 en invierno; falta el Senado. El decreto 98 de 2026 mantiene el cambio de hora en Chile hasta abril de 2029. ¿Quién debería mover el reloj?\n\nFuentes:\nhttps://www.diariooficial.interior.gob.cl/publicaciones/2026/07/02/44489-B/01/2833942.pdf\nhttps://www.t13.cl/noticia/te-puede-servir/nacional/se-acerca-horario-verano-2026-revisa-cuando-sera-proximo-cambio-hora-9-8-2026\nhttps://en.wikipedia.org/wiki/Time_in_Argentina\nhttps://chequeado.com/el-explicador/cambio-de-huso-horario-en-la-argentina-que-dice-el-proyecto-de-ley-que-aprobo-diputados-y-que-opinan-los-especialistas/\nhttps://www.uade.edu.ar/media/iweb3ty5/informe-cis-huso-horario-ok.pdf\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#husohorario"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-hora-chile-argentina",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "SANTIAGO–MENDOZA — UNA HORA DE CORDILLERA",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Santiago y Mendoza están a solo 180 kilómetros, cordillera de por medio, pero en invierno no tienen la misma hora. Quien cruza, cambia el reloj.",
+      "rotulo": "180 KM, OTRA HORA",
+      "planos": [
+        {
+          "centro": [
+            -69.75,
+            -33.2
+          ],
+          "zoom": 6.4,
+          "entrada": "corte",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -72.3,
+          "lat": -34.4,
+          "mirar": [
+            -68.84,
+            -32.89
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -67.2,
+          "lat": -32.0,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.0,
+          "aparecerEn": "invierno"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.65,
+          "lat": -33.45,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "lon": -68.84,
+          "lat": -32.89,
+          "texto": "MENDOZA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "cotas": [
+        {
+          "desde": [
+            -70.65,
+            -33.45
+          ],
+          "hasta": [
+            -68.84,
+            -32.89
+          ],
+          "texto": "180 KM",
+          "aparecerEn": "180"
+        }
+      ],
+      "clave": [
+        "Santiago",
+        "Mendoza",
+        "hora"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Por el sol, la diferencia entre las dos sería de unos siete minutos.",
+        "rotulo": {
+          "texto": "7 MINUTOS",
+          "dice": "siete"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.75,
+              -33.2
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.75,
+            "lat": -32.4,
+            "icono": "☀️",
+            "escala": 1.2,
+            "aparecerEn": "sol"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Vista Santiago, Parque Metropolitano, Santiago 20210808.jpg",
+            "buscar": "Vista Santiago Parque Metropolitano",
+            "pie": "SANTIAGO, AGOSTO DE 2021",
+            "aparecerEn": "Por",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "sol",
+          "siete",
+          "minutos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La hora oficial de Chile continental es, en invierno, la de cuatro horas al oeste de Greenwich. En septiembre se adelanta una hora.",
+        "rotulo": {
+          "texto": "UTC−4",
+          "dice": "cuatro"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "UTC−4 → UTC−3",
+            "sub": "CHILE CONTINENTAL · SEPTIEMBRE",
+            "tipo": "cifra",
+            "icono": "🕓",
+            "aparecerEn": "septiembre",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "invierno",
+          "cuatro",
+          "septiembre"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Argentina, en cambio, vive todo el año a tres horas de Greenwich, aunque por su longitud le correspondería la de cuatro. En agosto de 2025, Diputados aprobó pasarla a cuatro en invierno, 151 votos contra 66. Falta el Senado.",
+        "rotulo": {
+          "texto": "UTC−3 TODO EL AÑO",
+          "dice": "año"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.0,
+              -36.0
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:General San Martín Park, Mendoza 01.jpg",
+            "buscar": "General San Martín Park Mendoza",
+            "pie": "PARQUE SAN MARTÍN, MENDOZA",
+            "aparecerEn": "Argentina",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Argentina",
+          "2025",
+          "Senado"
+        ],
+        "tarjetas": [
+          {
+            "texto": "151 – 66",
+            "sub": "DIPUTADOS 2025 · FALTA EL SENADO",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "SÍ",
+                "valor": 151
+              },
+              {
+                "etiqueta": "NO",
+                "valor": 66
+              }
+            ],
+            "aparecerEn": "Diputados",
+            "duracionSeg": 4
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Entonces, de abril a septiembre, cruzar por el paso Cristo Redentor es mover el reloj una hora. Si sales de Santiago a las ocho en julio y el viaje toma unas seis horas, llegas a Mendoza a las tres de la tarde.",
+        "rotulo": {
+          "texto": "±1 HORA",
+          "dice": "reloj"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.07,
+              -32.82
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -69.75,
+              -33.1
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "en": "sales",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.07,
+            "lat": -32.82,
+            "texto": "CRISTO REDENTOR",
+            "tipo": "pin",
+            "aparecerEn": "Cristo"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Mules on Aconcagua-csY7s2QWnvY.webm",
+            "buscar": "Mules on Aconcagua",
+            "pie": "MULAS · ACONCAGUA",
+            "aparecerEn": "Entonces",
+            "duracionSeg": 4,
+            "desdeSeg": 5
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Paso Internacional Los Libertadores en invierno desde silla Juncalillo.jpg",
+            "buscar": "Paso Los Libertadores invierno",
+            "pie": "EL PASO EN INVIERNO",
+            "aparecerEn": "julio",
+            "duracionSeg": 4
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.07,
+            "lat": -32.6,
+            "icono": "🕐",
+            "escala": 1.0,
+            "aparecerEn": "reloj"
+          }
+        ],
+        "clave": [
+          "abril",
+          "Cristo Redentor",
+          "reloj"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y hay chilenos que ya viven con la hora de Mendoza: Magallanes desde 2016 y Aysén desde 2025 la tienen todo el año.",
+        "rotulo": {
+          "texto": "LA HORA DE MENDOZA",
+          "dice": "Magallanes"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.0,
+              -44.0
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.1
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -75.7,
+                -43.6
+              ],
+              [
+                -71.7,
+                -43.6
+              ],
+              [
+                -71.4,
+                -46.5
+              ],
+              [
+                -72.4,
+                -48.6
+              ],
+              [
+                -73.5,
+                -49.2
+              ],
+              [
+                -75.7,
+                -49.2
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "plena",
+            "etiqueta": "AYSÉN",
+            "aparecerEn": "Aysén"
+          },
+          {
+            "poligono": [
+              [
+                -75.7,
+                -49.2
+              ],
+              [
+                -73.5,
+                -49.2
+              ],
+              [
+                -72.3,
+                -51.0
+              ],
+              [
+                -71.0,
+                -52.0
+              ],
+              [
+                -68.4,
+                -52.3
+              ],
+              [
+                -68.6,
+                -55.0
+              ],
+              [
+                -67.0,
+                -56.0
+              ],
+              [
+                -75.7,
+                -56.0
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "plena",
+            "etiqueta": "MAGALLANES",
+            "aparecerEn": "Magallanes"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Plaza Muñoz Gamero,Punta Arenas, Chile - panoramio.jpg",
+            "buscar": "Plaza Muñoz Gamero Punta Arenas",
+            "pie": "PUNTA ARENAS, MAGALLANES",
+            "aparecerEn": "chilenos",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Magallanes",
+          "Aysén",
+          "todo el año"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "El resto de Chile seguirá cambiando la hora al menos hasta abril de 2029, según el decreto vigente.",
+        "rotulo": {
+          "texto": "HASTA 2029",
+          "dice": "2029"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.75,
+              -33.2
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "DECRETO 98",
+            "sub": "DIARIO OFICIAL · 2 DE JULIO DE 2026",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "decreto",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "decreto",
+          "2026",
+          "2029"
+        ]
+      }
+    ],
+    "remate": "¿Quién debería mover el reloj: Chile, Argentina, o nadie?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.75,
+          -33.2
+        ],
+        "zoom": 6.2,
+        "entrada": "corte",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72.8,
+        "lat": -33.0,
+        "texto": "¿CHILE?"
+      },
+      {
+        "lon": -66.6,
+        "lat": -33.0,
+        "texto": "¿ARGENTINA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Diario Oficial de Chile, 02-07-2026: Decreto 98 del Ministerio del Interior (hora oficial de Chile continental cuatro horas al oeste de Greenwich con adelanto entre septiembre de 2026 y abril de 2029; Aysén y Magallanes en UTC-3 permanente)",
+        "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/02/44489-B/01/2833942.pdf"
+      },
+      {
+        "texto": "T13, 2026: cambio de hora del 5 de septiembre de 2026 según el decreto 98; vuelve al horario de invierno el 3 de abril de 2027",
+        "url": "https://www.t13.cl/noticia/te-puede-servir/nacional/se-acerca-horario-verano-2026-revisa-cuando-sera-proximo-cambio-hora-9-8-2026"
+      },
+      {
+        "texto": "Wikipedia: Time in Argentina (UTC-3 todo el año, Ley 26.350; por longitud le correspondería UTC-4)",
+        "url": "https://en.wikipedia.org/wiki/Time_in_Argentina"
+      },
+      {
+        "texto": "Chequeado, 2025: el proyecto de cambio de huso horario que aprobó Diputados (151 a 66; UTC-4 en invierno; falta el Senado)",
+        "url": "https://chequeado.com/el-explicador/cambio-de-huso-horario-en-la-argentina-que-dice-el-proyecto-de-ley-que-aprobo-diputados-y-que-opinan-los-especialistas/"
+      },
+      {
+        "texto": "UADE, Centro de Investigación: informe sobre el huso horario argentino",
+        "url": "https://www.uade.edu.ar/media/iweb3ty5/informe-cis-huso-horario-ok.pdf"
+      },
+      {
+        "texto": "Ministerio de Energía de Chile: horario único para la Región de Magallanes (2016)",
+        "url": "https://energia.gob.cl/noticias/nacional/gobierno-anuncia-horario-unico-para-la-region-de-magallanes"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -69.75,
+        -33.2
+      ],
+      "zoomInicial": 6.4,
+      "zoomFinal": 6.2,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "frontera",
+          "fronteraEntre": [
+            "Chile",
+            "Argentina"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": -1,
+          "dice": "cordillera",
+          "etiqueta": "FRONTERA"
+        },
+        {
+          "id": "ruta",
+          "puntos": [
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -70.6,
+              -32.83
+            ],
+            [
+              -70.07,
+              -32.82
+            ],
+            [
+              -69.33,
+              -32.6
+            ],
+            [
+              -68.84,
+              -32.89
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 3,
+          "dice": "Cristo",
+          "etiqueta": "RUTA 60 / RN 7"
+        }
+      ]
+    }
+  }
+}

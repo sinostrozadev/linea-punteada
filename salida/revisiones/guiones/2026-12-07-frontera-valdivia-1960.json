@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-07-frontera-valdivia-1960",
+ "canal": "linea-punteada",
+ "titulo": "Valdivia 1960: el terremoto más fuerte jamás medido 🇨🇱🇦🇷",
+ "ranura": "2026-12-10 18:00 (C, clásica 110–140 s)",
+ "ronda": 3,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "validar": "316 palabras, ~129,8 s, schema + fórmula + cámara OK",
+  "camara": "25 planos en 129,3 s (5,17 s/plano), 0 errores, 0 avisos",
+  "verificacion": "Tabla valdivia-1960.md existe y es sólida. Verifiqué con web: CONICET dice que los sedimentos a >80 m se deslizaron por el sismo y la ola fue de dos metros (La Nación/Jornada dan más de 5-7: el guion dice 'de dos a más de cinco', correcto); 'primer tsunami lacustre documentado' correcto. Licencias Commons confirmadas: NOAA .ogv dominio público (74 s), Bariloche aérea CC BY 3.0."
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 4,
+  "cierre": 4,
+  "parecido_viral": 4
+ },
+ "promedio": 4.0,
+ "motivos": [
+  "Ronda 3: el remate ahora es un dilema Chile/Argentina y la escena final dice 'según el CONICET el riesgo sigue latente' (fiel a la fuente). Cierre sube de 3 a 4; promedio exacto 4,0, sin bloqueantes, ninguno bajo 3. Pasa justo el umbral.",
+  "Defecto: remateEtiquetas dicen '¿EL PACÍFICO?' / '¿O EL NAHUEL HUAPI?', que no corresponden a 'el Riñihuazo' vs 'que Bariloche sobreviviera'. Pantalla y voz se contradicen.",
+  "Matiz de tono: 'sobreviviera a su tsunami' ignora que murieron dos personas y se destruyó un muelle; el dilema es además asimétrico (obra humana vs resistencia pasiva). Divide poco pero es honesto y sin burla."
+ ],
+ "cambios": [
+  "Opcional: 'que Bariloche sobreviviera a su tsunami' -> 'la respuesta de Bariloche a su tsunami' por el tono con las dos víctimas."
+ ],
+ "revisor": "sonnet",
+ "fecha": "2026-12-07T00:00:00.000Z",
+ "condicion": "Aprobado. El cambio obligatorio (remateEtiquetas '¿EL RIÑIHUAZO?' / '¿O BARILOCHE?') ya fue aplicado y verificado; validar y camara limpios."
+}

@@ -1,0 +1,605 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-cruce-de-los-andes",
+  "titulo": "El ejército que liberó Chile se armó en Mendoza 🇦🇷🇨🇱",
+  "descripcion": "En enero de 1817, el Ejército de los Andes salió de Mendoza con más de 5.000 hombres, soldados de las Provincias Unidas y exiliados chilenos como Bernardo O'Higgins, para cruzar la cordillera por seis pasos; el grueso fue por Los Patos y Uspallata. Llevaban casi 10.000 mulas y 1.600 caballos; llegaron menos de la mitad de las mulas. El 12 de febrero vencieron en Chacabuco, San Martín rechazó el gobierno de Chile y O'Higgins asumió como Director Supremo. Un año exacto después, Chile firmó su independencia. ¿Chile le debe su independencia a Argentina?\n\nFuentes:\nhttps://www.memoriachilena.gob.cl/602/w3-article-96742.html\nhttps://buenosaires.gob.ar/gcaba_historico/noticias/la-hazana-del-cruce-de-los-andes\nhttps://www.mendoza.gov.ar/prensa/parlamento-sanmartiniano-edicion-2016/\nhttps://www.memoriachilena.gob.cl/602/w3-article-562.html\nhttps://en.wikipedia.org/wiki/Crossing_of_the_Andes\nhttps://en.wikipedia.org/wiki/Act_of_Independence_of_Chile\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#sanmartin"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-cruce-de-los-andes",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/watch?v=2gtM4uVoSl8",
+    "cabecera": "LOS ANDES — EL CRUCE DE 1817",
+    "acento": "coral",
+    "gancho": {
+      "texto": "El ejército que liberó Chile en 1817 se armó en Mendoza: más de 5.000 hombres que cruzaron los Andes. ¿Era un ejército argentino?",
+      "rotulo": "MENDOZA 1817",
+      "planos": [
+        {
+          "centro": [
+            -69.6,
+            -33
+          ],
+          "zoom": 6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.6,
+            -32.9
+          ],
+          "zoom": 6.8,
+          "entrada": "zoom",
+          "en": "Andes",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -67.3,
+          "lat": -33.6,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -71.9,
+          "lat": -34.2,
+          "mirar": [
+            -68.84,
+            -32.89
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": "argentino"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -68.84,
+          "lat": -32.89,
+          "texto": "MENDOZA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 2
+        },
+        {
+          "lon": -70.65,
+          "lat": -33.45,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": "Chile",
+          "quedarse": "siempre"
+        }
+      ],
+      "clave": [
+        "1817",
+        "Mendoza",
+        "5.000"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Lo organizó José de San Martín. Iban soldados de las Provincias Unidas del Río de la Plata y exiliados chilenos, como Bernardo O'Higgins, que habían huido tras la derrota de Rancagua, en 1814.",
+        "rotulo": {
+          "texto": "SAN MARTÍN",
+          "dice": "Martín"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:José de San Martín (retrato, c.1828).jpg",
+            "buscar": "José de San Martín retrato",
+            "pie": "JOSÉ DE SAN MARTÍN",
+            "aparecerEn": "organizó",
+            "duracionSeg": 4,
+            "encuadre": "arriba"
+          }
+        ],
+        "clave": [
+          "San Martín",
+          "exiliados",
+          "O'Higgins"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1816 reunió a caciques pehuenches en el fuerte San Carlos y les anunció que cruzaría por los pasos del sur. Quería que el rumor llegara a los realistas.",
+        "rotulo": {
+          "texto": "EL RUMOR",
+          "dice": "rumor"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.3,
+              -33.6
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70,
+              -34.6
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "en": "sur",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.05,
+            "lat": -33.77,
+            "texto": "FUERTE SAN CARLOS",
+            "tipo": "pin",
+            "aparecerEn": "fuerte"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.05,
+            "lat": -33.77,
+            "icono": "🗣️",
+            "escala": 0.9,
+            "aparecerEn": "anunció"
+          },
+          {
+            "lon": -70.3,
+            "lat": -35.2,
+            "icono": "📍",
+            "escala": 0.8,
+            "aparecerEn": "sur"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1816",
+            "sub": "PARLAMENTO CON LOS PEHUENCHES",
+            "tipo": "cifra",
+            "icono": "🪶",
+            "aparecerEn": "pehuenches",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "1816",
+          "pehuenches",
+          "rumor"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "A mediados de enero de 1817 empezó a cruzar en seis columnas, por seis pasos distintos. El grueso, con San Martín y O'Higgins, fue por Los Patos. Las Heras, por Uspallata.",
+        "rotulo": {
+          "texto": "SEIS PASOS",
+          "dice": "seis"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.6,
+              -32.6
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.9,
+              -32.2
+            ],
+            "zoom": 7.6,
+            "entrada": "paneo",
+            "en": "grueso",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.7,
+              -32.8
+            ],
+            "zoom": 7.6,
+            "entrada": "paneo",
+            "en": "Las",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.2,
+            "lat": -32.3,
+            "texto": "LOS PATOS",
+            "tipo": "pin",
+            "aparecerEn": "Patos"
+          },
+          {
+            "lon": -70.07,
+            "lat": -32.82,
+            "texto": "USPALLATA",
+            "tipo": "pin",
+            "aparecerEn": "Uspallata"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Paso los patos.JPG",
+            "buscar": "Paso los Patos",
+            "pie": "PASO DE LOS PATOS",
+            "aparecerEn": "grueso",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1817",
+          "Los Patos",
+          "Uspallata"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Llevaban casi diez mil mulas y mil seiscientos caballos. Al otro lado llegó menos de la mitad de las mulas.",
+        "rotulo": {
+          "texto": "10.000 MULAS",
+          "dice": "mulas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.1,
+              -32.6
+            ],
+            "zoom": 8,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Uspallata, Mendoza Province, Argentina - panoramio.jpg",
+            "buscar": "Uspallata Mendoza",
+            "pie": "CORDILLERA EN USPALLATA",
+            "aparecerEn": "Llevaban",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4.330 DE 9.821",
+            "sub": "MULAS QUE LLEGARON A CHILE",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "SALIERON",
+                "valor": 9821
+              },
+              {
+                "etiqueta": "LLEGARON",
+                "valor": 4330
+              }
+            ],
+            "aparecerEn": "otro",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "mulas",
+          "caballos",
+          "mitad"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "El 12 de febrero vencieron a los realistas en Chacabuco. En Santiago le ofrecieron el gobierno a San Martín. Lo rechazó, y pocos días después asumió O'Higgins como Director Supremo.",
+        "rotulo": {
+          "texto": "CHACABUCO",
+          "dice": "Chacabuco"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.69,
+              -32.99
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.3
+            ],
+            "zoom": 8.4,
+            "entrada": "paneo",
+            "en": "Santiago",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.69,
+            "lat": -32.99,
+            "texto": "CHACABUCO",
+            "tipo": "pin",
+            "aparecerEn": "Chacabuco"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Battle of Chacabuco.jpg",
+            "buscar": "Battle of Chacabuco",
+            "pie": "CAMINO A CHACABUCO · ÓLEO",
+            "aparecerEn": "vencieron",
+            "duracionSeg": 4
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -71.9,
+            "lat": -33.6,
+            "mirar": [
+              -70.65,
+              -33.45
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.8,
+            "aparecerEn": "rechazó"
+          }
+        ],
+        "clave": [
+          "Chacabuco",
+          "rechazó",
+          "O'Higgins"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile había empezado su camino en 1810, con su primera Junta de Gobierno. Y un año exacto después de Chacabuco, el 12 de febrero de 1818, proclamó su independencia.",
+        "rotulo": {
+          "texto": "1810 → 1818",
+          "dice": "1818"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70,
+              -33.2
+            ],
+            "zoom": 7,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Bernardo O´higgins Galería nacional.jpg",
+            "buscar": "Bernardo O'Higgins retrato",
+            "pie": "BERNARDO O'HIGGINS",
+            "aparecerEn": "1818",
+            "duracionSeg": 4,
+            "encuadre": "arriba"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "12 FEB 1818",
+            "sub": "PROCLAMACIÓN DE LA INDEPENDENCIA",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "exacto",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "1810",
+          "1818",
+          "independencia"
+        ]
+      }
+    ],
+    "remate": "¿Chile le debe su independencia a Argentina?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.6,
+          -33
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72.2,
+        "lat": -32.5,
+        "texto": "¿SÍ?"
+      },
+      {
+        "lon": -67.2,
+        "lat": -32.5,
+        "texto": "¿NO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena: El cruce de la cordillera por el Ejército Libertador (seis pasos; 9.821 mulas y 1.600 caballos salieron, 4.330 y 500 llegaron; folleto 19-01 a 12-02-1817)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-96742.html"
+      },
+      {
+        "texto": "Gobierno de la Ciudad de Buenos Aires: La hazaña del Cruce de los Andes (más de 5.400 hombres, 10.000 mulas, 1.600 caballos, seis pasos, Chacabuco 12-02-1817)",
+        "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/la-hazana-del-cruce-de-los-andes"
+      },
+      {
+        "texto": "Gobierno de Mendoza: Parlamento sanmartiniano en San Carlos (anunció cruzar por El Portillo y Planchón para distraer a los realistas)",
+        "url": "https://www.mendoza.gov.ar/prensa/parlamento-sanmartiniano-edicion-2016/"
+      },
+      {
+        "texto": "Memoria Chilena: Bernardo O'Higgins (Director Supremo desde el 16-02-1817)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-562.html"
+      },
+      {
+        "texto": "Wikipedia: Crossing of the Andes (salida 19-01-1817 desde El Plumerillo; ~4.000 soldados y ~1.200 auxiliares; columnas de Los Patos y Uspallata)",
+        "url": "https://en.wikipedia.org/wiki/Crossing_of_the_Andes"
+      },
+      {
+        "texto": "Wikipedia: Act of Independence of Chile (proclamada el 12-02-1818)",
+        "url": "https://en.wikipedia.org/wiki/Act_of_Independence_of_Chile"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -69.6,
+        -33
+      ],
+      "zoomInicial": 6,
+      "zoomFinal": 6.4,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "los-patos",
+          "puntos": [
+            [
+              -68.79,
+              -32.83
+            ],
+            [
+              -69.2,
+              -32.2
+            ],
+            [
+              -69.8,
+              -32
+            ],
+            [
+              -70.2,
+              -32.3
+            ],
+            [
+              -70.6,
+              -32.75
+            ],
+            [
+              -70.69,
+              -32.99
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 2,
+          "dice": "Patos",
+          "etiqueta": "LOS PATOS"
+        },
+        {
+          "id": "uspallata",
+          "puntos": [
+            [
+              -68.79,
+              -32.83
+            ],
+            [
+              -69.35,
+              -32.6
+            ],
+            [
+              -70.07,
+              -32.82
+            ],
+            [
+              -70.6,
+              -32.85
+            ],
+            [
+              -70.69,
+              -32.99
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 2,
+          "dice": "Uspallata",
+          "etiqueta": "USPALLATA"
+        },
+        {
+          "id": "rumor-sur",
+          "puntos": [
+            [
+              -69.05,
+              -33.77
+            ],
+            [
+              -69.9,
+              -34.3
+            ],
+            [
+              -70.3,
+              -35.2
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "sur",
+          "etiqueta": "EL ENGAÑO"
+        }
+      ]
+    }
+  }
+}

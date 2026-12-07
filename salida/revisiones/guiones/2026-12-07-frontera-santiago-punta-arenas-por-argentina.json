@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-07-frontera-santiago-punta-arenas-por-argentina",
+  "canal": "linea-punteada",
+  "titulo": "En auto a Punta Arenas sin barco hay que salir de Chile 🇨🇱🇦🇷",
+  "ranura": "2026-12-07T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B-hechos": true,
+    "B-titulo-absoluto": true,
+    "B-plantilla-prohibida": true,
+    "B-tabla-de-hechos": true
+  },
+  "maquina": {
+    "validar": "311 palabras, ~127 s, titulo 60 chars, schema+formula+camara OK",
+    "camara": "18 planos en 126,8 s (7,04 s/plano), 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Todos los cambios de ronda 1 aplicados: tabla de hechos creada, titulo con 'sin barco', 'espejo exacto' fuera (ahora 'es el reves de Ushuaia'), escena CPI acotada a la fuente ('por territorio nacional'), molinos reemplazados por foto Ruta 7 Leones (CC BY-SA 3.0, 4 s), pie de barcaza 23 car., Caleta Gonzalo en -42,37/-72,60, R3 resuelto.",
+    "'Y aquí está el giro:' es exigido por el zod de la formula clasica (decision del orquestador): no cuenta como falla.",
+    "Medios nuevos verificados en Commons: video de pinguinos en el Faro del Fin del Mundo, Ushuaia (11 s, CC BY-SA 4.0; pie 'CANAL BEAGLE · USHUAIA' aceptable) y foto Leones. Todas las imagenes >= 4 s y licencias permitidas.",
+    "Riesgo menor residual: el video de pinguinos es ilustrativo de Ushuaia, no del tramo; aceptable."
+  ],
+  "cambios": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-07-frontera-rio-lauca",
+  "canal": "linea-punteada",
+  "titulo": "Bolivia rompió con Chile por el río Lauca, que nace en Chile 🇧🇴🇨🇱",
+  "ranura": "reserva (tipo D, directa)",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-tabla-hechos": true,
+    "B-hechos-desvio-fecha": true,
+    "B-opinion": false,
+    "B-mapa": false,
+    "B-legal": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 194 palabras, ~87,3 s, título 65 chars, schema + fórmula + cámara OK",
+    "camara": "12 planos en 87,7 s, 7,31 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 3,
+    "giro": 3,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.43,
+  "motivos": [
+    "B-tabla-hechos: NO existe tabla en contenido/verificaciones/ (grep 'lauca' solo encuentra el propio guion). El brief exige afirmación · fuente 1 · fuente 2 · confianza por cada cifra/fecha/nombre; hoy solo hay la lista props.fuentes. Sin tabla no se puede aprobar.",
+    "B-hechos-desvio-fecha: el guion dice 'En abril de 1962, Chile desvió parte del caudal'. La fuente principal (eju.tv 2014) cita al vicecanciller Alurralde situando la INAUGURACIÓN de las obras en 1961 y la ruptura el 14-04-1962; Revista de Marina (2018) dice que el canal entró en operación en abril de 1962 por orden de Alessandri; el informe CIA (foia.cia.gov/readingroom/print/796201) dice que el 13-04-1962 Bolivia solo AMENAZABA con ir a la OEA. La cronología (obras 1961 / puesta en marcha abril 1962 / ruptura 14-04 / OEA) no está resuelta con 2 fuentes independientes, y la CIA contradice 'Bolivia llevó el caso a la OEA' en esa fecha (Cambridge JIAS sí confirma el caso en la OEA en 1962, pero hay que fijar el orden). Hasta tener tabla, redactar sin fecha de 'desvió' o con la fecha respaldada.",
+    "Cifra 1.000 millones m3: eju.tv dice que es un cálculo de la Cancillería boliviana = 600 l/s (medidos en 2010) x ~52 años (a 2014). El guion la atribuye bien ('según su Cancillería'), pero 'desde entonces perdió' omite que es una extrapolación a 2014; matizar o la tarjeta debe decir 'a 2014'. No es bloqueante por estar atribuida.",
+    "Versión chilena: 'se toma en su territorio y el río sigue llegando a Bolivia' no figura textual en las fuentes citadas. Wikipedia (Lauca River) dice que Chile sostuvo que el 'curso natural no se modificó' y que sus obras no reducían el caudal total hacia Bolivia; eso es más débil que 'se toma el agua en su territorio'. Además eju.tv da 600 l/s que ya no cruzan la frontera. Falta una fuente chilena primaria (Cancillería/Memoria Chilena/BCN) para la 'versión chilena'; equilibrio 'Chile dice / Bolivia dice' bien planteado en estructura, sin burla ni opinión.",
+    "Hechos que SÍ coinciden: nace en los bofedales de Parinacota; 75 km en Chile y 150 km en Bolivia hasta Coipasa (eju.tv; Wikipedia solo da 225 km totales, o sea consistente en suma); estudios de 1939 para Azapa (eju.tv: 2.000 ha); ruptura 14-04-1962 (eju.tv); Silala 2022 CIJ (fuente institucional). Charaña 1975 y ruptura 1978 son hechos estándar (Redalyc/Wikipedia Charaña Accord) pero van sin tabla. Coordenadas del mapa (Parinacota, Coipasa, Arica, Charaña, Silala) caen en lugar.",
+    "Medios: licencias OK (Commons: Llamas Parinacota CC BY-SA 3.0, Azapa Valley CC BY-SA 2.0, Valle del río Lauca CC BY-SA 3.0; los tres archivos existen, resolución suficiente). Riesgo: el 'pie' VALLE DE AZAPA · ARICA nombra con certeza lo que la propia descripción del archivo (Flickr) dice 'I think this is Azapa Valley or its parallel neighbour'. Cambiar a un archivo con identificación segura o a un pie neutro (VALLE DE ARICA) / foto del canal Lauca. Solo 3 fotos, ningún clip de video, ninguna foto del canal/desvío en la escena 3 que es el hecho central.",
+    "Ritmo: escena 5 (1975 → 1978, ~25 palabras ≈ 11 s) y escena 6 (Silala, ~27 palabras ≈ 12 s) tienen un solo plano y ninguna foto: tramos probablemente > 8 s sin cambio visual (brief). La escena 6 además salta a otro río (Silala) y deja la voz fuera del Lauca justo antes del remate: baja claridad del hilo y el giro (la parte nueva es 'el fallo del Silala', no un giro sobre Lauca).",
+    "Gancho fuerte (paradoja en la 1.ª frase, 'Lauca', 1962, rótulo LAUCA, cuadro 0 país a color pleno trama plena). Remate = pregunta-dilema honesta que divide ('¿de Chile, donde nace, o también de Bolivia, por donde corre?'), con etiquetas en mapa. Parecido viral: menos práctico y sin la rivalidad Chile/Argentina de Ushuaia; Chile-Bolivia sí es nicho caliente, pero el centro del guion es cronología diplomática, no una paradoja que el espectador pueda 'ver' en el mapa."
+  ],
+  "cambios": [
+    "Crear contenido/verificaciones/VERIFICACION-frontera-rio-lauca.md con tabla (afirmación · fuente 1 · fuente 2 · confianza) para: 75+150 km, 1939/Azapa, fecha obras (1961) vs entrada en operación (abril 1962), ruptura 14-04-1962 y quién la decretó (Paz Estenssoro), caso en la OEA, cifra 1.000 mill. m3 (cálculo), Charaña 1975, ruptura 1978, Silala 2022.",
+    "Escena 3: reescribir la cronología según las fuentes. Opción segura: 'En 1962, con el canal chileno ya en marcha, Bolivia rompió relaciones diplomáticas... Después llevó el caso a la OEA.' (sin 'desvió ... en abril de 1962' si no hay 2 fuentes). Alinear la descripción ('en 1962 desvió parte del caudal') y la tarjeta.",
+    "Tarjeta '1.000 MILL. M³': subtítulo 'CÁLCULO DE LA CANCILLERÍA BOLIVIANA, A 2014' (o en voz: 'calcula que hasta 2014 perdió...').",
+    "Escena 4 (versión chilena): sustituir 'el agua se toma en su territorio y el río sigue llegando a Bolivia' por lo que respaldan las fuentes: 'Chile dice que no modificó el curso natural y que usa el agua en su territorio', con fuente chilena en la tabla; mantener 'Bolivia dice' con su cálculo.",
+    "Escena 3: añadir un medio visual del hecho central (foto del canal Lauca o de la bocatoma; Wikipedia 'Canal Lauca' puede tener archivos Commons) de >= 4 s, y/o un clip con scripts/videos.mts buscar 'Lauca' / 'Parinacota'.",
+    "Medio Azapa: reemplazar 'File:Azapa Valley (153180854).jpg' (identificación dudosa según su propia descripción) por una foto de Azapa con título inequívoco, o dejar el pie genérico (VALLE DE ARICA). Verificar que cada pie coincida con lo visible.",
+    "Escenas 5 y 6: partir en 2 planos cada una (o añadir tarjeta/foto) para que ningún tramo supere 8 s sin cambio visual; para la 6, ver abajo.",
+    "Escena 6 (Silala): recortar a una frase breve o reemplazarla por un cierre sobre el Lauca hoy (estado actual del uso del río, con fuente) para no dejar la voz en otro río antes del remate; si se queda, que el remate vuelva explícitamente al Lauca en voz ('Con el Lauca, la pregunta sigue abierta:').",
+    "Revisar duración real tras los cambios (meta 70-90 s; hoy ~87 s) y volver a correr validar-guion.mts y camara.mts; ronda 2."
+  ],
+  "hechos_dudosos": [
+    "Fecha del desvío: 1961 (obras, según Alurralde en eju.tv) vs abril de 1962 (entrada en operación, Revista de Marina; 14-04-1962 según Los Tiempos). El guion fija 'abril de 1962' sin 2.ª fuente independiente.",
+    "OEA: CIA (13-04-1962) = Bolivia amenaza con ir a la OEA; Cambridge JIAS confirma caso en la OEA ese año. Orden y fecha por confirmar.",
+    "Versión chilena: respaldo débil (Wikipedia en inglés); falta fuente primaria chilena.",
+    "Cifra 1.000 mill. m3: cálculo boliviano a 2014 con caudal medido en 2010."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-07",
+  "fuentes_revisor": [
+    "https://eju.tv/2014/04/desde-el-desvo-que-hizo-chile-en-1962-bolivia-dej-de-recibir-1-000-mm-de-metros-cbicos-de-agua-del-lauca/",
+    "https://en.wikipedia.org/wiki/Lauca_River",
+    "https://www.cia.gov/readingroom/print/796201",
+    "https://revistamarina.cl/revistas/2018/2/lmartinez.pdf",
+    "https://www.lostiempos.com/node/585445",
+    "https://cambridge.org/core/journals/journal-of-inter-american-studies/article/chileanbolivian-lauca-river-dispute-and-the-oas/7B30F386BF60753512151C6B7F1A9E10",
+    "Commons API: File:Llamas en el Bofedal de Parinacota.JPG, File:Azapa Valley (153180854).jpg, File:Valle del río Lauca, Región de Arica y Parinacota.JPG"
+  ]
+}

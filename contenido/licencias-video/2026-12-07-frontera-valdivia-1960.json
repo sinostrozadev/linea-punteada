@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-07-frontera-valdivia-1960",
+  "generado": "2026-12-07T04:11:10.742Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "3-0": {
+      "clave": "[\"Atardecer en Dina Huapi\",\"File:Atardecer en Dina Huapi.webm\",\"\",2,4.9,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Atardecer en Dina Huapi",
+        "archivo": "File:Atardecer en Dina Huapi.webm",
+        "pie": "LAGO NAHUEL HUAPI · HOY",
+        "aparecerEn": "lago",
+        "duracionSeg": 4.5,
+        "desdeSeg": 2,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-valdivia-1960/3-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.9,
+        "titulo": "Atardecer en Dina Huapi",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Atardecer_en_Dina_Huapi.webm",
+        "autor": "Jmmuguerza",
+        "licencia": "CC BY-SA 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Atardecer en Dina Huapi.webm",
+        "titulo": "Atardecer en Dina Huapi",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Atardecer_en_Dina_Huapi.webm",
+        "autor": "Jmmuguerza",
+        "licencia": "CC BY-SA 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "clase": "atribucion",
+        "ancho": 1920,
+        "alto": 1080,
+        "duracion": 12.19,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/60/Atardecer_en_Dina_Huapi.webm/Atardecer_en_Dina_Huapi.webm.1080p.vp9.webm",
+        "anchoDescarga": 1920,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3AAtardecer+en+Dina+Huapi.webm",
+        "consultado": "2026-12-07T04:11:02.888Z",
+        "extmetadata": {
+          "DateTime": "2019-12-02 23:25:01",
+          "ObjectName": "Atardecer en Dina Huapi",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Limay River|Dina Huapi|Self-published work|Files with coordinates missing SDC location of creation|Videos of Nahuel Huapi Lake|Uploaded via Campaign:Municipios de Argentina",
+          "Assessments": "",
+          "GPSLatitude": "-41.055840",
+          "GPSLongitude": "-71.152730",
+          "GPSMapDatum": "WGS-84",
+          "ImageDescription": "Atardecer del Lago Nahuel Huapi, desde Dina Huapi, al final del video se ve el nacimiento del Rio Limay.",
+          "DateTimeOriginal": "2018-12-25",
+          "Credit": "Own work",
+          "Artist": "Jmmuguerza",
+          "LicenseShortName": "CC BY-SA 4.0",
+          "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+          "AttributionRequired": "true",
+          "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-sa-4.0"
+        },
+        "categorias": [
+          "Category:CC-BY-SA-4.0",
+          "Category:Dina Huapi",
+          "Category:Files with coordinates missing SDC location of creation",
+          "Category:Limay River",
+          "Category:Self-published work",
+          "Category:Uploaded via Campaign:Municipios de Argentina",
+          "Category:Videos of Nahuel Huapi Lake"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/60/Atardecer_en_Dina_Huapi.webm/Atardecer_en_Dina_Huapi.webm.1080p.vp9.webm",
+        "bytes": 2554174,
+        "sha256": "8bd49077bc862912bed277683218988be56ed45f8610da05769edd7f7c4877d7"
+      },
+      "extracto": {
+        "desdeSeg": 2,
+        "duracionSeg": 4.9,
+        "formato": "vertical"
+      }
+    },
+    "5-1": {
+      "clave": "[\"Chile tsunami 2010 wave propagation NOAA\",\"File:Chile-tsunami-20100227-NCTR-wave-propagation.ogv\",\"\",20,4.9,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Chile tsunami 2010 wave propagation NOAA",
+        "archivo": "File:Chile-tsunami-20100227-NCTR-wave-propagation.ogv",
+        "pie": "SIMULACIÓN NOAA · TSUNAMI 2010",
+        "aparecerEn": "Siguió",
+        "duracionSeg": 4.5,
+        "desdeSeg": 20,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-valdivia-1960/5-1.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.9,
+        "titulo": "Chile-tsunami-20100227-NCTR-wave-propagation",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Chile-tsunami-20100227-NCTR-wave-propagation.ogv",
+        "autor": "NOAA center for tsunami research",
+        "licencia": "Public domain",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Chile-tsunami-20100227-NCTR-wave-propagation.ogv",
+        "titulo": "Chile-tsunami-20100227-NCTR-wave-propagation",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Chile-tsunami-20100227-NCTR-wave-propagation.ogv",
+        "autor": "NOAA center for tsunami research",
+        "licencia": "Public domain",
+        "clase": "libre",
+        "ancho": 542,
+        "alto": 480,
+        "duracion": 75,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/Chile-tsunami-20100227-NCTR-wave-propagation.ogv/Chile-tsunami-20100227-NCTR-wave-propagation.ogv.480p.vp9.webm",
+        "anchoDescarga": 542,
+        "altoDescarga": 480
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3AChile-tsunami-20100227-NCTR-wave-propagation.ogv",
+        "consultado": "2026-12-07T04:11:07.642Z",
+        "extmetadata": {
+          "DateTime": "2010-03-17 03:58:34",
+          "ObjectName": "Chile-tsunami-20100227-NCTR-wave-propagation",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "PD US NOAA|2010 Chile earthquake maps|Tsunamis in the Pacific Ocean|Videos of tsunamis",
+          "Assessments": "",
+          "ImageDescription": "An animation showing the propagation of tsunami waves caused by the 2010 Chile earthquake.",
+          "DateTimeOriginal": "2010-02-27",
+          "Credit": "http://nctr.pmel.noaa.gov/chile20100227/ http://nctr.pmel.noaa.gov/chile20100227/20100227Chile.mov",
+          "Artist": "NOAA center for tsunami research",
+          "LicenseShortName": "Public domain",
+          "UsageTerms": "Public domain",
+          "AttributionRequired": "false",
+          "Copyrighted": "False",
+          "Restrictions": "",
+          "License": "pd"
+        },
+        "categorias": [
+          "Category:2010 Chile earthquake maps",
+          "Category:PD US NOAA",
+          "Category:Tsunamis in the Pacific Ocean",
+          "Category:Videos of tsunamis"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/Chile-tsunami-20100227-NCTR-wave-propagation.ogv/Chile-tsunami-20100227-NCTR-wave-propagation.ogv.480p.vp9.webm",
+        "bytes": 8963354,
+        "sha256": "a6b5a6c5b0aa4d624f9ff0d747868083b48e23143cfa365df96c11f207fe461e"
+      },
+      "extracto": {
+        "desdeSeg": 20,
+        "duracionSeg": 4.9,
+        "formato": "vertical"
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-07-frontera-chiloe-1826",
+  "canal": "linea-punteada",
+  "titulo": "Chiloé era de España cuando Bolivia ya era independiente 🇨🇱🇪🇸",
+  "ranura": "2026-12-10T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-cierre": false
+  },
+  "maquina": {
+    "validar_guion": "223 palabras, ~102,9 s estimados, título 61 chars (65 unidades UTF-16, OK), schema + fórmula + cámara OK",
+    "camara": "16 planos en 103,3 s, 6,46 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 2,
+    "parecido_viral": 3
+  },
+  "promedio": 3.43,
+  "motivos": [
+    "B3 FALLA (proceso): no existe contenido/verificaciones/<slug>.md de Chiloé; solo una línea suelta en ayacucho-1824.md ('Chiloé cayó ese mismo mes'). El BRIEF exige la tabla (afirmación, fuente 1, fuente 2, confianza) y 'sin fuente, fuera'. Verifiqué yo con web y casi todo se sostiene, pero la tabla debe existir.",
+    "Hechos comprobados: Chiloé pasa a depender directamente del Virreinato del Perú en 1767 y se funda San Carlos (Ancud) como capital (Memoria Chilena, cronología). Tantauco firmado 18-1-1826, ratificado el 19; art. 1 literal: Chiloé 'será incorporado a la república de Chile como parte integrante de ella, y sus habitantes gozarán de la igualdad de derechos como ciudadanos chilenos' (es.wikipedia citando el texto; coincide con la voz). Rechazos de 1820 y 1824 (es.wikipedia Tantauco). Real Felipe rendido el 23-1-1826 (es.wikipedia: 'perdió sus últimas posesiones en América del Sur'). Perú 1821, Ayacucho 1824, Bolivia ago-1825 y Chile 1818 correctos. Pudeto y Bellavista en enero de 1826 y la derrota de las fuerzas chilotas, correctos.",
+    "B6/B3 FALLA por una frase: escena 2, 'las milicias chilotas ganaron en Mocopulli'. es.wikipedia (Batalla de Mocopulli, 1-4-1824) dice que no hubo claro vencedor: los realistas se retiraron del campo, los chilenos se replegaron a Dalcahue, y el resultado fue que los realistas mantuvieron la isla. Además al mando chileno estaba Beauchef, no Freire (Freire dirigía la expedición y no atacó San Carlos). 'Ganaron' es versión de un lado dicha como hecho. Hay que decir lo que sí es cierto: la expedición fracasó y Chiloé siguió realista.",
+    "B-cierre FALLA: el remate '¿El último bastión de España en Sudamérica fue Chiloé, o el Callao?' no es un dilema honesto: la propia voz de la escena 6 ya dijo 'no era lo último de España' y las fuentes dan el Real Felipe (23-1) como el último. La pregunta tiene respuesta y la respuesta ya se dijo, así que no divide ni pide comentario. Es la brecha principal frente a Ushuaia (pregunta que parte a la audiencia).",
+    "Fecha laxa: 'resistió unos días más, hasta fines de ese mismo enero' (escena 6 y descripción). Fue el 22/23 de enero, 4-5 días después de Tantauco; 'fines de enero' es impreciso y debilita la paradoja. Decir 'hasta el 23 de enero' o 'cinco días más'.",
+    "Giro 3: el giro verdadero (el Callao aguanta después) llega en la escena 6 y se anula con el remate; el 'giro' de la escena 5 (art. 1 de Tantauco) es solo descriptivo. Parecido a Ushuaia 3: falta rivalidad/paradoja práctica Chile-vecino; es una efeméride histórica seca, sin dilema que enfrente a dos públicos.",
+    "Medios: 5 imágenes, 4 tipos, todas ≥ 4 s y licencias válidas (Bandurria CC BY 4.0, Freire PD, firma de Quintanilla PD, Real Felipe CC BY-SA 4.0, cañones CC BY 4.0; los créditos van automáticos a la descripción). Pero el video de la bandurria no ilustra nada de la historia y el pie 'CHILOÉ · HOY' no nombra lo que se ve (es un ave); no fija desdeSeg como pide el BRIEF. La 'firma de Quintanilla' (documento de 1825) es visualmente débil durante 4 s en la línea del tratado. Retrato de Freire (1820) correcto.",
+    "Máquinas limpias: 0 errores y 0 avisos de cámara, título 65 unidades UTF-16 (≤ 70), tarjeta tipo 'linea-tiempo' válida.",
+    "Puntajes: gancho 4 (paradoja y número 1826 en la 1.ª frase, lugar nombrado), claridad 4, ritmo 4, giro 3, variedad 4, cierre 2, parecido_viral 3. Promedio 3,43 y cierre < 3 → no aprobado; los cambios son acotados y deberían aprobar en ronda 2."
+  ],
+  "cambios": [
+    "ESCRIBIR contenido/verificaciones/chiloe-1826.md con tabla (afirmación · fuente 1 · fuente 2 · confianza) para: 1767 Perú/San Carlos; Agüi 1820; Mocopulli 1-4-1824 (resultado); Pudeto/Bellavista ene-1826; Tantauco 18/19-1 y art. 1; Real Felipe 22/23-1; Perú 1821, Ayacucho 1824, Bolivia 1825; fuerte San Antonio/cañones. Fuente 2 independiente de Wikipedia (Memoria Chilena, texto del tratado, Academia de Historia Militar ya citada).",
+    "Escena 2: \"En 1824 Ramón Freire lo intentó de nuevo, y las milicias chilotas ganaron en Mocopulli.\" → \"En 1824 Ramón Freire lo intentó de nuevo; tras el combate de Mocopulli, la expedición se retiró y la isla siguió con el rey.\" (el rótulo 'DOS DERROTAS' sirve; si se conserva la tarjeta/rotulo 'dice': 'rechazado', ok).",
+    "Remate: sustituir por un dilema que de verdad divida y no contradiga la voz. Opción A (recomendada, con la escena 6 acortada): \"Chiloé dependió de Lima durante casi sesenta años y aun así es chilena. ¿Pesó más la historia o la fuerza de Freire en 1826?\" Opción B: \"En 1826 los chilotes pasaron de súbditos del rey a ciudadanos de Chile sin que nadie les preguntara. ¿Fue una liberación o una anexión?\" (ambas versiones existen en la historiografía; mantener sin opinión). Ajustar remateEtiquetas (hoy '¿CHILOÉ?' / '¿O EL CALLAO?') y el cierre de la descripción.",
+    "Escena 6 (Real Felipe): \"resistió unos días más, hasta fines de ese mismo enero\" → \"resistió cinco días más, hasta el veintitrés de enero\" (o \"unos días más, hasta el veintitrés\"); igual en la descripción. Mantener 'no era lo último de España en Sudamérica' solo si el remate cambia como arriba.",
+    "Video de la bandurria (escena 1): reemplazar por un clip que muestre lo narrado (San Carlos/Ancud, fuerte, costa de Chiloé: `npx tsx scripts/videos.mts buscar \"Ancud\"` o \"fuerte San Antonio\") o, si se conserva, fijar desdeSeg y cambiar el pie a \"BANDURRIA · CHILOÉ\" (nombrar lo que se ve). Evaluar cambiar la 'FIRMA DE QUINTANILLA' (escena 4) por una imagen del tratado/obelisco de Tantauco en el fuerte San Antonio si hay foto libre en Commons; si no, dejarla.",
+    "Opcional: etiqueta MOCOPULLI está en lat -42,37 y el sitio real es ~[-73,708, -42,332]; corregir a [-73,71, -42,33]."
+  ],
+  "hechos_dudosos": [
+    "Mocopulli (1-4-1824): es.wikipedia = sin claro vencedor, realistas mantienen la isla; otras fuentes chilenas lo cuentan como triunfo realista. Decir 'la expedición fracasó'.",
+    "Quintanilla 'tuvo que capitular': Tantauco lo firmaron comisionados realistas (Saturnino García y Antonio Pérez); Quintanilla fue depuesto el 30-1-1826 (es.wikipedia). Memoria Chilena dice que Freire lo obliga a firmar el tratado: aceptable como resumen, con confianza media.",
+    "Real Felipe: rendición del 22 o 23 de enero según la fuente; la tabla ayacucho-1824.md ya anota la variación. 'Último bastión': es.wikipedia dice que con el Real Felipe y Tantauco España 'perdió sus últimas posesiones en América del Sur'; hay quien da por última la rendición del Callao, por eso la pregunta final no divide.",
+    "San Carlos/Ancud 'fundada en 1767': Memoria Chilena la ubica en 1767 como capital militar y política; algunas fuentes locales dan fechas posteriores de traslado. Confianza media-alta."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-07",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Tratado_de_Tantauco",
+    "https://es.wikipedia.org/wiki/Batalla_de_Mocopulli",
+    "https://www.memoriachilena.gob.cl/602/w3-article-3335.html",
+    "https://es.wikipedia.org/wiki/Ram%C3%B3n_Freire",
+    "commons.wikimedia.org (licencias de los 5 archivos vía API)"
+  ]
+}

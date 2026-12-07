@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-13-frontera-lima-1881-trailer",
+  "canal": "linea-punteada",
+  "titulo": "Chile tomó Lima en 3 días. A él no lo atrapó en 3 años 🇨🇱🇵🇪",
+  "ranura": "2026-12-13T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": false,
+    "B2": false,
+    "B3": true,
+    "B6": false,
+    "B7": false,
+    "B-legal": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 190 palabras, ~81,3 s estimados, título 59 caracteres, schema + fórmula + cámara OK",
+    "camara": "14 planos en 81,7 s, 5,83 s/plano, 3 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "B3 FALLA, hechos que el largo (o su dossier) no sostiene: (a) Escena 2 mete a Cáceres en la ruta Lima-Chicla ('En abril sale de la ciudad... y sube a la sierra. Ahí se acaba el tren'; ícono 🐴 con ruta que pasa por Chicla y pin CHICLA · 3.730 M). El dossier (2026-11-26-lima-1881-brena.md, líneas 62 y 218) dice que Cáceres salió el 15-04-1881 'hacia Jauja' y que NO está verificado que pasara por Chicla; el que operó entre Chicla y Tarma fue Letelier. El largo cuenta el tren/Chicla como contexto de la expedición chilena, no como ruta de Cáceres. (b) Escena 4: 'una división chilena... lo persigue por la Cordillera Blanca. Le pierde el rastro y vuelve a Lima'. Según el dossier (línea 103) Arriagada se devolvió por Huánuco y Cerro de Pasco; quien cruzó la Cordillera Blanca (Llanganuco) fue Cáceres. El trailer pone la persecución y el pin en un lugar que la fuente no respalda (el largo lo deja ambiguo, el trailer lo afirma). Además el mapa/pin CORDILLERA BLANCA y el clip del Huascarán refuerzan el error. (c) Escena 5: 'sale herido otra vez, a caballo': 'herido' viene solo de Exitosa y Wikipedia (confianza media) y 'a caballo' no aparece en ninguna fuente del dossier ni de la ronda 1 del largo. (d) Escena 6 y descripción: 'En 1886 volvió a entrar a Lima': el dossier (líneas 115) dice que Iglesias renunció a fines de 1885 tras la guerra civil y que Cáceres es presidente desde el 3-06-1886; 'volvió a entrar' en 1886 es impreciso, y el largo ni siquiera nombra 1886 (solo 'lo volvieron a ver en Lima. De presidente'). (e) Pie 'LA CONCEPCIÓN · ÓLEO DE ROJAS': el dossier (línea 278) lista File:Combate de la Concepción.jpg como 'grabado' de Luis Fernando Rojas, no óleo; el pie debe nombrar lo que se ve sin inventar la técnica. (f) Procedimiento: no existe tabla de hechos del tráiler ni contenido/verificaciones/VERIFICACION-largo-lima-1881.md (solo el dossier de investigación y el veredicto ronda 1 del largo en salida/revisiones/guiones/); el trailer va a salir antes de que el largo tenga una pasada contra Sater/Memoria Chilena (el propio texto del largo la pide antes de PUBLICAR). No pude abrir Commons desde aquí para confirmar licencias de los 5 medios; el dossier las da como PD/CC BY 3.0/CC BY 4.0 (aceptables), pero 'Iglesia de San Pedro DD 84' y 'Cáceres Dorregaray' no aparecen en la tabla del dossier y hay que cotejarlas.",
+    "Lo que SÍ está sostenido: tomó Lima 13-17 ene 1881 (el largo lo enmarca como 'tres días'); fémur derecho perforado y escondido por los curas de San Pedro; 15-04-1881 sale; 77 chilenos en Concepción, julio 1882, tifus, ninguno sobrevive (con la disputa de cómo murieron fuera del tráiler: aceptable por brevedad); 571 bajas de ~2.870 sin disparar (parte de Arriagada); Huamachuco derrota; presidente 1886-1890; altitud de Lima 150 m y 4.000 m en la sierra. 'Casi tres años' es coherente con el cierre del largo.",
+    "Gancho (4): paradoja completa en la 1.ª frase con Lima y '3 días' al inicio, cuadro 0 con Perú a color pleno y rótulo '3 DÍAS'. Resta que la frase es larga (23 palabras) y 'a pocas cuadras' queda sin referente claro; ~4 s más para llegar al nombre propio (Cáceres entra en la escena 1).",
+    "Cierre (3): '¿La guerra terminó en Lima, o empezó ahí?' es un acertijo retórico, no un dilema que divida a una audiencia Chile/Perú como el de Ushuaia; además 'empezó ahí' es históricamente raro (la guerra era de 1879). Y el remate gasta media frase en la promo del largo. Hay una versión honesta que sí divide: la pregunta de qué cuenta como ganar una guerra (tomar la capital o poder cerrarla), o quién la ganó en la sierra.",
+    "Parecido viral (3): Ushuaia funciona por una paradoja práctica de una frase (un barco, un cruce) que cualquiera entiende; aquí son 6 escenas con 8 nombres/fechas (San Pedro, Chicla, Concepción, Cordillera Blanca, Huamachuco, 1881/82/83/86) en 81 s: se lee como resumen del largo, no como una sola paradoja. Para un tráiler que debe llevar al largo, conviene concentrarse en la casi-captura y la inversión final, y dejar Concepción/Huascarán al largo. Es el Short con más riesgo de quedar bajo 1.500 vistas, aunque el tema Chile-Perú ayuda.",
+    "Medios: ≥ 4 s cada uno, pies cortos (≤ 28 car.), 4 tipos (foto, video, mapa, icono animado). 'EL BRUJO DE LOS ANDES' es el apodo, no lo que se ve (un busto): cambiar a 'BUSTO DE CÁCERES · HOY' o similar. 'SAN PEDRO, LIMA · HOY' está bien (nombra que es hoy)."
+  ],
+  "cambios": [
+    "Escena 2: quitar 'Ahí se acaba el tren' como parte de la ruta de Cáceres. Reescribir p. ej.: 'El 15 de abril sale de la ciudad, todavía cojo, rumbo a Jauja. Sube a más de tres mil metros, donde el tren chileno ya no llega, y un soldado de la costa se marea con su propio fusil.' (o sin el tren). Cambiar la ruta del ícono 🐴 para que vaya Lima -> Jauja (-75.5,-11.78) SIN pasar por Chicla, o dejar a Chicla solo como pin 'FIN DEL TREN' sin ruta de Cáceres; el rótulo '4.000 M' vale como altitud de la sierra, no como un punto de la marcha.",
+    "Escena 4: reescribir para que Cáceres sea quien cruza: 'En 1883 cruza la Cordillera Blanca, a más de cuatro mil metros, con cañones y mulas. Una división chilena de casi tres mil hombres lo busca, le pierde el rastro y vuelve a Lima con 571 bajas. Sin disparar un tiro.' Mantener 571 y 'sin disparar' (parte de Arriagada). Mover el pin CORDILLERA BLANCA al paso (-77.58,-9.07) y la cámara a ese punto; no mostrar a los chilenos en esa zona.",
+    "Escena 5: quitar 'a caballo'. Dejar 'En Huamachuco, por fin, lo derrotan. Cáceres escapa herido. Se les vuelve a ir.' (o 'escapa' solo). Si se mantiene 'herido', citar una segunda fuente de Cáceres herido en Huamachuco antes de publicar.",
+    "Escena 6 y descripción: cambiar 'En 1886 volvió a entrar a Lima. Esta vez, de presidente.' por 'En 1886 ya era presidente del Perú.' o 'Tres años después, el hombre al que buscaban gobernaba Lima: presidente desde 1886.' (hecho sostenido: asumió el 3-06-1886). Igual en descripcion ('En 1886 volvió a Lima, de presidente' -> 'En 1886 asumió como presidente del Perú'). La tarjeta '1886 · CÁCERES, PRESIDENTE DEL PERÚ' está bien.",
+    "Pie de la escena 3: cambiar 'LA CONCEPCIÓN · ÓLEO DE ROJAS' por 'LA CONCEPCIÓN · L. F. ROJAS' (o 'GRABADO DE ROJAS' tras ver el archivo en Commons). Pie de la escena 5: reemplazar '«EL BRUJO DE LOS ANDES»' por 'BUSTO DE CÁCERES · HOY'.",
+    "Cierre: sustituir la pregunta por un dilema honesto que divida, sin 'empezó ahí', p. ej. '¿Tomar la capital es ganar la guerra, o ganar es poder terminarla?' y dejar la promo en 6-8 palabras ('El video completo, hoy a las siete.'). Revisar que 'sale hoy' sigue válido (ranura dom 13-12 19:00).",
+    "Gancho: acortar a ≤ 20 palabras y dar el referente de 'a pocas cuadras', p. ej. 'Chile tomó Lima en tres días. Al coronel peruano herido que se escondía en un convento de la ciudad no lo atrapó en casi tres años.' (convento = San Pedro, sostenido).",
+    "Concentración (opcional pero recomendada para subir giro/viral): quitar una de las escenas 3 o 4 (Concepción o Cordillera Blanca) y usar esos ~12 s para 1 casi-captura concreta (Pucará, feb 1882: 'lo tienen a tiro de fusil y se les escurre', sostenido por el largo) para que el tráiler sea UNA paradoja y no un repaso cronológico.",
+    "Documentación: crear contenido/verificaciones/<slug>.md del tráiler (afirmación · fuente 1 · fuente 2 · confianza) enlazando Memoria Chilena (Campaña de la Sierra) y La Tercera 09-07-2020 con los puntos de arriba; y cotejar licencias/autoría de 'Iglesia de San Pedro DD 84' y 'Cáceres Dorregaray' (no están en la tabla del dossier). Cualquier cambio de hecho en el largo (p. ej. aclarar en cap. 5 que Arriagada no siguió a Cáceres por la Cordillera Blanca) debe replicarse acá."
+  ]
+}

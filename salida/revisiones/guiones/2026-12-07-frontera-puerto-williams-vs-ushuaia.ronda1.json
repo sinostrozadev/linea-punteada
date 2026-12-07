@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-07-frontera-puerto-williams-vs-ushuaia",
+  "canal": "linea-punteada",
+  "titulo": "Puerto Williams o Ushuaia: ¿cuál es la ciudad más austral? 🇨🇱🇦🇷",
+  "ranura": "2026-12-07T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": false,
+    "B7": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "OK: 218 palabras, ~94 s estimados (la fórmula D apunta a 70-90 s), título 63 caracteres, schema + fórmula + cámara OK",
+    "camara": "14 planos en 94,4 s, 6,74 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "B3 FALLA (menor, de atribución): (a) no existe tabla de hechos en contenido/verificaciones/ para este guion (el BRIEF la exige); verifiqué yo con web y casi todo cuadra, pero debe quedar escrita. (b) Escena 5: 'Desde Argentina respondieron que es un asentamiento de la Armada, no una ciudad'. Emol y El Dínamo (08/09-07-2025) NO citan una respuesta oficial ni a una persona: dicen que 'en Argentina sostienen' (voces sin nombre) que es un 'asentamiento administrativo' porque muchos residentes son personal de la Armada chilena. 'Respondieron' + 'asentamiento de la Armada' le da a una opinión difusa la forma de réplica institucional y cambia la palabra de la fuente.",
+    "B6 FALLA (menor): escena 6 'con la regla del censo argentino, un lugar de menos de dos mil habitantes ni siquiera es urbano: es rural'. La regla es real (INDEC: urbano = localidades de 2.000 o más; metadatos ONU del censo 2010), pero nadie argentino la ha aplicado a Puerto Williams en las fuentes; la frase la presenta como argumento argentino y el guion termina así, dejando la última palabra de los hechos a un lado (el gancho abría con el lado chileno). Debe decirse como regla, no como veredicto.",
+    "Hechos comprobados con web: coordenadas y posición (Williams ~54,93 S, Ushuaia ~54,81 S); INE marzo 2019: centros urbanos de más de 5.000 hab. salvo capital regional o provincial, Puerto Williams capital de la Provincia Antártica Chilena (CNN Chile, BioBioChile, Gobernación Provincial Antártica, oficio INE); antes era 'pueblo' (El Dínamo); La Nación 'desplaza a su vecina argentina Ushuaia como la más austral del mundo' y Clarín 'desplazando a la vecina argentina como el Fin del Mundo' (BioBio 30-05-2019); Boric en X, 08-07-2025: 'la ciudad más austral del planeta es Puerto Williams' (Emol); Puerto Williams 1.868 hab. censo 2017 (INE; ~1.600 en el censo 2024 según citypopulation), Ushuaia 82.615 (cifra oficial argentina citada por Emol) → 'menos de dos mil' y 'unos 80 mil' correctos; Puerto Williams 1953 como estación naval en Puerto Luisa (Armada, Patrimonio, Historia Naval); Ushuaia 1884, subprefectura de Lasserre (argentina.gob.ar). Nota: 'nació en 1884' es la versión oficial argentina (hubo misión anglicana en 1869); aceptable porque va 'como subprefectura argentina'.",
+    "Medios (Commons, licencias API): Ushuaia Panorama 2019 CC0; video pingüinos faro CC BY-SA 4.0 (vertical 2160x3840, ok); Puerto Williams .00 0499 CC BY-SA 4.0; -00 2289 CC BY-SA 4.0; Ushuaia - Imagen de la ciudad CC BY-SA 4.0. Todas permitidas, ninguna persona viva identificable. Problemas de pie: dos fotos son de 2005 (DateTimeOriginal 2005-12-10) y llevan pie 'PUERTO WILLIAMS · HOY' (escena 2): el pie no nombra lo que se ve, y además las dos fotos de Williams son casi la misma toma (barco en el puerto). La foto de escena 5 muestra un cartel político 'Las Malvinas son Argentinas y Fueguinas' en un guion que debe quedar neutral Chile-Argentina, y no ilustra a Boric ni la Armada.",
+    "Rúbrica: gancho 4 (paradoja completa en la 1.ª frase, lugar nombrado, cifras a los 5 s; son 31 palabras, un pelo sobre el ideal de 30); claridad 4; ritmo_camara 4 (0 errores, 0 avisos, pero ~94 s vs 70-90 s de la fórmula D); giro 4 (la regla del INE + capital provincial es una inversión real con fecha); variedad 4 (sin frases de plantilla); cierre 4 (dilema honesto que divide); parecido_viral 4 (misma paradoja práctica Chile-Argentina, medios reales y dilema final que Ushuaia V9r7aHUI6Is; menos concreta/práctica que 'cruzar por Chile', más abstracta). Promedio 4,0. Con los cambios (todos de texto/pie, sin reescritura) debería aprobar en ronda 2."
+  ],
+  "cambios": [
+    "ESCENA 5 (texto): \"Desde Argentina respondieron que es un asentamiento de la Armada, no una ciudad.\" → \"En Argentina, otros sostienen que es más un asentamiento administrativo, con mayoría de personal de la Armada.\" (verificar que 'Armada' siga siendo palabra de la voz para el icono ⚓ aparecerEn 'Armada'; y que la foto 'aparecerEn: Desde' pase a 'Argentina' o 'otros').",
+    "ESCENA 6 (texto): \"Y con la regla del censo argentino, un lugar de menos de dos mil habitantes ni siquiera es urbano: es rural.\" → \"Y según el censo argentino, una localidad de menos de dos mil habitantes cuenta como rural, no como urbana.\" (mantener 'censo' como palabra de aparecerEn de la tarjeta; 'rural' sigue en el rótulo).",
+    "CREAR contenido/verificaciones/2026-12-07-frontera-puerto-williams-vs-ushuaia.md con la tabla afirmación · fuente 1 · fuente 2 · confianza (usar las seis fuentes de props.fuentes + oficio INE vía Gobernación Provincial Antártica + Armada/Patrimonio para 1953 Puerto Luisa + INE censo 2017: 1.868 hab.). Anotar 'menos de dos mil' = censo 2017 (1.868) y 2024 (~1.600) y que prensa da ~2.300 como estimación.",
+    "ESCENA 2 (medio): pie \"PUERTO WILLIAMS · HOY\" → \"PUERTO WILLIAMS\" (la foto es de 2005). Escena 4: la 2.ª foto de Williams es casi la misma toma; si hay otra de Commons de Williams con CC BY/BY-SA y fecha reciente úsala, si no deja una sola y reasigna duracionSeg para no dejar tramo > 8 s sin cambio visual.",
+    "ESCENA 5 (medio): cambiar \"File:Ushuaia - Imagen de la ciudad.jpg\" (cartel político de Malvinas) por una foto neutral de Ushuaia/costanera/puerto (CC0, CC BY o CC BY-SA); o por una de la base naval/Armada en Puerto Williams que ilustre lo que se dice. Pie ≤ 28 caracteres, sin 'HOY' salvo foto reciente.",
+    "OPCIONAL (no bloqueante): recortar 5-8 palabras (p. ej. gancho a ≤ 30 palabras: 'Y las dos dicen ser la ciudad más austral del mundo' → 'Y ambas dicen ser la más austral del mundo'; escena 1 quitar 'en la orilla argentina de Tierra del Fuego') para acercar la duración a 85-90 s. Si se recorta, revalidar con validar-guion.mts y camara.mts."
+  ]
+}

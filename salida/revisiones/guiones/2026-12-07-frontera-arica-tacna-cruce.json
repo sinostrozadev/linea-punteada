@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-07-frontera-arica-tacna-cruce",
+  "canal": "linea-punteada",
+  "titulo": "52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪",
+  "ranura": "2026-12-12T18:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-tabla-de-hechos": false,
+    "B-descripcion-sobrecalifica": false,
+    "B-dato-vencido-dicho-como-hoy": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 322 palabras, ~140,7 s, título 64 chars",
+    "camara": "26 planos en 140,2 s, 5,39 s/plano, 9 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Los tres bloqueantes de ronda 1 están resueltos: tabla de hechos creada (19 filas, con fuente 1 y 2), descripción sin el 'buena parte van al médico' y atribuida ('dice haber atendido'), título alineado con la fuente, 'hoy' de Aduanas fechado como 2017. Sin errores de hecho en la voz; 24/7 desde 15-05-2024 ahora con fuente de Chile (chile.gob.cl/tacna) y Forbes.",
+    "Mejoras reales: giro limpio centrado en el tren administrado por el GORE Tacna en suelo chileno + servidumbre art. 7 (verificado en el texto del tratado); se agregó la Procesión de la Bandera (1901/28 de agosto) como tensión histórica contada sin adjetivos; 10 medios distintos (foto, grabado de 1901, clip, autovagón), todos ≥ 4 s con pies honestos; reemplazo del clip de Uganda y de la foto repetida de Chacalluta.",
+    "Por qué NO llega a 4,0: parecido_viral 3. Sigue siendo un tema de comodidad/cooperación, no de rivalidad Chile–vecino con pelea inmediata como Ushuaia; el gancho informa pero no divide hasta el remate (la procesión es la tensión, y está en la escena 2, lejos del gancho). El giro (4) es un dato curioso y sólido, no una vuelta que cambie la lectura del tema. Escena 5 y 4 son densas en cifras.",
+    "Reparos menores no bloqueantes: la fila 16 de la tabla admite confianza media-alta (el servicio del tren ha tenido suspensiones; 'lo administra' es titularidad, y hay disputa de competencias MTC–GORE 2013); la foto 'ESSALUD · TACNA' no es el Hospital de la Solidaridad pero el pie lo dice bien; el remate aún suena algo largo en voz."
+  ],
+  "cambios": [
+    "Sin bloqueantes. Para pasar de 3,86 a ≥ 4 habría que subir el gancho/parecido_viral (rivalidad desde la 1.ª frase), lo que implica reescribir: el autor decide si lo intenta o si el orquestador acepta publicar con 3,86 por ser ronda final (decisión del orquestador, no mía).",
+    "Opcional: en la tabla, marcar fila 16 como media-alta con la nota MTC–GORE; acortar el remate."
+  ]
+}

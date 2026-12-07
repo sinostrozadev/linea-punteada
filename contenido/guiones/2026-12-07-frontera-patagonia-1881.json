@@ -1,0 +1,795 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-patagonia-1881",
+  "titulo": "Chile firmó en 1881 y la Patagonia quedó del lado argentino 🇨🇱🇦🇷",
+  "descripcion": "En julio de 1881, mientras su ejército ocupaba Lima en plena Guerra del Pacífico, Chile firmó con Argentina el tratado de límites que dejó la Patagonia oriental del lado argentino y el Estrecho de Magallanes del chileno. La tradición historiográfica chilena sostiene que la Corona nunca separó la Patagonia del Reino de Chile; la argentina, que la costa atlántica dependía de Buenos Aires y del Virreinato del Río de la Plata. Sin relaciones directas, los ministros de EE. UU. en Santiago y Buenos Aires, ambos de apellido Osborn, pasaron las propuestas por telégrafo. ¿Chile perdió la Patagonia o nunca fue suya?\n\nFuentes:\nhttps://www.memoriachilena.gob.cl/602/w3-article-92197.html\nhttps://www.conicet.gov.ar/wp-content/uploads/Ley-N%C2%BA-1116-Tratado.pdf\nhttps://history.state.gov/historicaldocuments/frus1881/d4\nhttps://history.state.gov/historicaldocuments/frus1881/d100\nhttps://www.memoriachilena.gob.cl/602/w3-article-92672.html\nhttps://www.biobiochile.cl/noticias/2015/08/02/es-verdad-que-argentina-le-robo-la-patagonia-a-chile.shtml\nhttps://www.bcra.gob.ar/en/centennial-of-the-discovery-of-argentine-oil/\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#patagonia"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-patagonia-1881",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/XGmIcyDKEzY",
+    "cabecera": "PATAGONIA — EL TRATADO DE 1881",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Julio de 1881: el ejército chileno ocupa Lima. Ese mes, Chile firma con Argentina un tratado que deja la Patagonia oriental del lado argentino. Para muchos en Chile, la perdió. Para la historiografía argentina, nunca fue chilena.",
+      "rotulo": "PATAGONIA",
+      "planos": [
+        {
+          "centro": [
+            -67.5,
+            -45.5
+          ],
+          "zoom": 4.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -71,
+            -28
+          ],
+          "zoom": 3.4,
+          "entrada": "zoom",
+          "en": "Lima",
+          "deriva": 0.1
+        },
+        {
+          "centro": [
+            -67.5,
+            -45.5
+          ],
+          "zoom": 4.3,
+          "entrada": "zoom",
+          "en": "Patagonia",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "poligono": [
+            [
+              -71.2,
+              -39.5
+            ],
+            [
+              -62.3,
+              -38.8
+            ],
+            [
+              -62.2,
+              -41
+            ],
+            [
+              -65,
+              -42.2
+            ],
+            [
+              -65.3,
+              -45
+            ],
+            [
+              -67.5,
+              -46
+            ],
+            [
+              -65.8,
+              -47.8
+            ],
+            [
+              -68.3,
+              -50.2
+            ],
+            [
+              -68.4,
+              -52.3
+            ],
+            [
+              -71,
+              -52
+            ],
+            [
+              -72.3,
+              -51
+            ],
+            [
+              -72.6,
+              -48.5
+            ],
+            [
+              -71.7,
+              -46
+            ],
+            [
+              -71.8,
+              -42
+            ]
+          ],
+          "color": "amarillo",
+          "trama": "plena",
+          "etiqueta": "PATAGONIA ORIENTAL",
+          "aparecerEn": "Patagonia",
+          "quedarse": 1
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -77,
+          "lat": -41,
+          "mirar": [
+            -67,
+            -46
+          ],
+          "expresion": "triste",
+          "escala": 1,
+          "aparecerEn": "perdió"
+        },
+        {
+          "pais": "AR",
+          "lon": -61,
+          "lat": -36.5,
+          "mirar": [
+            -67,
+            -46
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": "nunca"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -77.03,
+          "lat": -12.05,
+          "texto": "LIMA",
+          "tipo": "pin",
+          "aparecerEn": "Lima"
+        }
+      ],
+      "clave": [
+        "1881",
+        "Lima",
+        "Patagonia"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "La lectura chilena parte de las cédulas reales del siglo dieciséis, que daban a la gobernación de Chile tierras hasta el Estrecho. Para esa tradición, la Corona nunca separó la Patagonia del Reino de Chile, y en 1881 Chile cedió algo propio.",
+        "rotulo": {
+          "texto": "LA LECTURA CHILENA",
+          "dice": "chilena"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.5,
+              -43
+            ],
+            "zoom": 4.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.5,
+              -52.6
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "en": "Estrecho",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68,
+              -45
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "en": "Corona",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.6,
+            "lat": -53.2,
+            "texto": "ESTRECHO DE MAGALLANES",
+            "tipo": "mar",
+            "aparecerEn": "Estrecho"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "SIGLO XVI",
+            "sub": "CÉDULAS REALES · GOBERNACIÓN DE CHILE",
+            "tipo": "cifra",
+            "icono": "👑",
+            "aparecerEn": "cédulas",
+            "duracionSeg": 4
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -77,
+            "lat": -41,
+            "mirar": [
+              -67,
+              -46
+            ],
+            "expresion": "normal",
+            "escala": 1,
+            "aparecerEn": "tradición"
+          }
+        ],
+        "clave": [
+          "cédulas",
+          "Estrecho",
+          "propio"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Para la lectura argentina, la costa atlántica patagónica dependía de Buenos Aires y, después, del Virreinato del Río de la Plata. Chile no entregó nada suyo.",
+        "rotulo": {
+          "texto": "LA LECTURA ARGENTINA",
+          "dice": "argentina"
+        },
+        "planos": [
+          {
+            "centro": [
+              -65,
+              -42
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          },
+          {
+            "lon": -60.5,
+            "lat": -46,
+            "texto": "OCÉANO ATLÁNTICO",
+            "tipo": "mar",
+            "aparecerEn": "atlántica"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Península Valdés, panorámicas (1994) 01.jpg",
+            "buscar": "Península Valdés",
+            "pie": "COSTA DE PENÍNSULA VALDÉS",
+            "aparecerEn": "costa",
+            "duracionSeg": 4
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -61,
+            "lat": -36.5,
+            "mirar": [
+              -67,
+              -46
+            ],
+            "expresion": "normal",
+            "escala": 1,
+            "aparecerEn": "Chile"
+          }
+        ],
+        "clave": [
+          "Buenos Aires",
+          "Virreinato",
+          "suyo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La pelea venía de 1847, cuando el gobierno de Rosas protestó porque Chile ocupaba el Estrecho. Después, Argentina empujó su frontera hacia el sur con la Conquista del Desierto. Y en 1879, Chile entró en guerra con Perú y Bolivia.",
+        "rotulo": {
+          "texto": "1847",
+          "dice": "1847"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.8,
+              -53
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66,
+              -39.5
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "en": "Conquista",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -70.5,
+              -21
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "en": "guerra",
+            "deriva": 0.1
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:PuntaArenas vom Cerro-de-la-Cruz.webm",
+            "buscar": "Punta Arenas Cerro de la Cruz",
+            "pie": "EL ESTRECHO DESDE PUNTA ARENAS",
+            "aparecerEn": "Rosas",
+            "duracionSeg": 4,
+            "desdeSeg": 70
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -66,
+            "lat": -38.5,
+            "icono": "⚔️",
+            "escala": 0.9,
+            "aparecerEn": "Conquista"
+          },
+          {
+            "lon": -70,
+            "lat": -21,
+            "icono": "⚔️",
+            "escala": 1,
+            "aparecerEn": "guerra"
+          }
+        ],
+        "clave": [
+          "1847",
+          "Rosas",
+          "guerra"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En enero de 1881 el ejército chileno entró a Lima. Según los documentos del Departamento de Estado, Santiago y Buenos Aires no tenían comunicación oficial directa: dos diplomáticos estadounidenses se pasaban las propuestas por telégrafo.",
+        "rotulo": {
+          "texto": "POR TELÉGRAFO",
+          "dice": "telégrafo"
+        },
+        "fuenteEnVoz": true,
+        "planos": [
+          {
+            "centro": [
+              -75,
+              -14
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -64.5,
+              -34.2
+            ],
+            "zoom": 5,
+            "entrada": "zoom",
+            "en": "Santiago",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Lima"
+          },
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          },
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "icono": "📨",
+            "ruta": [
+              [
+                -70.65,
+                -33.45
+              ],
+              [
+                -58.38,
+                -34.6
+              ]
+            ],
+            "duracionSeg": 3,
+            "escala": 0.8,
+            "aparecerEn": "telégrafo"
+          }
+        ],
+        "fuente": {
+          "texto": "Foreign Relations of the United States, 1881",
+          "dice": "Departamento"
+        },
+        "clave": [
+          "Lima",
+          "Departamento de Estado",
+          "telégrafo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En julio, Bernardo de Irigoyen firmó por Argentina. La frontera iría por las cumbres más altas que dividen las aguas; al sur, el Estrecho quedó para Chile y Tierra del Fuego se partió con una línea recta. Para unos, Chile firmó presionado por la guerra. Para otros, desde la fuerza, recién ganada Lima.",
+        "rotulo": {
+          "texto": "EL TRATADO",
+          "dice": "cumbres"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.5,
+              -40
+            ],
+            "zoom": 4.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.5,
+              -50
+            ],
+            "zoom": 4.4,
+            "entrada": "paneo",
+            "en": "sur",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -68.5,
+              -45
+            ],
+            "zoom": 4.4,
+            "entrada": "paneo",
+            "en": "unos",
+            "deriva": 0.1
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.5,
+            "lat": -54,
+            "texto": "TIERRA DEL FUEGO",
+            "tipo": "region",
+            "aparecerEn": "Fuego"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Bernardo de Irigoyen.JPG",
+            "buscar": "Bernardo de Irigoyen",
+            "pie": "BERNARDO DE IRIGOYEN",
+            "aparecerEn": "Irigoyen",
+            "duracionSeg": 4,
+            "encuadre": "arriba"
+          }
+        ],
+        "clave": [
+          "Irigoyen",
+          "cumbres",
+          "Estrecho"
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -77,
+            "lat": -41,
+            "mirar": [
+              -67,
+              -46
+            ],
+            "expresion": "sorpresa",
+            "escala": 1,
+            "aparecerEn": "presionado"
+          },
+          {
+            "pais": "AR",
+            "lon": -61,
+            "lat": -36.5,
+            "mirar": [
+              -77,
+              -41
+            ],
+            "expresion": "normal",
+            "escala": 1,
+            "aparecerEn": "fuerza"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: en Chile, historiadores como Diego Barros Arana y Benjamín Vicuña Mackenna veían esas tierras como de poco valor. Veintiséis años después, del lado argentino, apareció petróleo.",
+        "rotulo": {
+          "texto": "POCO VALOR",
+          "dice": "valor"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.5,
+              -45
+            ],
+            "zoom": 4.6,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.48,
+              -45.86
+            ],
+            "zoom": 6,
+            "entrada": "zoom",
+            "en": "Veintiséis",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "26 AÑOS",
+            "sub": "DEL TRATADO AL PETRÓLEO",
+            "tipo": "linea-tiempo",
+            "desde": "1881",
+            "hasta": "1907",
+            "aparecerEn": "Veintiséis",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Barros Arana",
+          "Vicuña Mackenna",
+          "petróleo"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Diego Barros Arana (1830 -1907).jpg",
+            "buscar": "Diego Barros Arana",
+            "pie": "DIEGO BARROS ARANA",
+            "aparecerEn": "historiadores",
+            "duracionSeg": 4,
+            "encuadre": "arriba"
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Fue en 1907, en Comodoro Rivadavia: una perforación encontró petróleo. Para unos, eso prueba que Chile cedió lo que valía. Para otros, el tratado fue un acuerdo de su tiempo.",
+        "rotulo": {
+          "texto": "PETRÓLEO",
+          "dice": "petróleo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.48,
+              -45.86
+            ],
+            "zoom": 6.4,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68,
+              -46
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "en": "unos",
+            "deriva": 0.1
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -67.48,
+            "lat": -45.86,
+            "texto": "COMODORO RIVADAVIA",
+            "tipo": "pin",
+            "aparecerEn": "Comodoro"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Comodoro Rivadavia - Primer pozo de petróleo.jpg",
+            "buscar": "Comodoro Rivadavia primer pozo",
+            "pie": "PRIMER POZO · COMODORO",
+            "aparecerEn": "1907",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1907",
+          "Comodoro Rivadavia",
+          "valía"
+        ]
+      }
+    ],
+    "remate": "Entonces, ¿Chile perdió la Patagonia, o no se puede perder lo que nunca fue tuyo?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -67.5,
+          -45.5
+        ],
+        "zoom": 4.3,
+        "entrada": "corte",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -76.5,
+        "lat": -46,
+        "texto": "¿LA PERDIÓ?"
+      },
+      {
+        "lon": -61,
+        "lat": -46,
+        "texto": "¿NUNCA FUE SUYA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena: Tratado de límites con Argentina de 1881 (firmado en plena Guerra del Pacífico; Chile renunció a sus derechos históricos sobre la Patagonia oriental y obtuvo el Estrecho; protesta de Rosas en 1847; Barros Arana y Vicuña Mackenna)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-92197.html"
+      },
+      {
+        "texto": "Ley argentina N.º 1116 (1881): texto del Tratado de límites con Chile (art. 1 cumbres que dividen las aguas; art. 3 Tierra del Fuego)",
+        "url": "https://www.conicet.gov.ar/wp-content/uploads/Ley-N%C2%BA-1116-Tratado.pdf"
+      },
+      {
+        "texto": "FRUS 1881, doc. 4: Thomas O. Osborn, Buenos Aires (sin comunicación oficial directa; telégrafo)",
+        "url": "https://history.state.gov/historicaldocuments/frus1881/d4"
+      },
+      {
+        "texto": "FRUS 1881, doc. 100: Thomas A. Osborn, Legación en Santiago",
+        "url": "https://history.state.gov/historicaldocuments/frus1881/d100"
+      },
+      {
+        "texto": "Memoria Chilena: captura de Lima (17-01-1881)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-92672.html"
+      },
+      {
+        "texto": "BioBioChile, 2015: ¿Es verdad que Argentina le robó la Patagonia a Chile? (las dos historiografías; Lacoste; cédulas de 1554-1558)",
+        "url": "https://www.biobiochile.cl/noticias/2015/08/02/es-verdad-que-argentina-le-robo-la-patagonia-a-chile.shtml"
+      },
+      {
+        "texto": "BCRA: Centenario del descubrimiento del petróleo argentino (Comodoro Rivadavia, 1907)",
+        "url": "https://www.bcra.gob.ar/en/centennial-of-the-discovery-of-argentine-oil/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -67.5,
+        -45.5
+      ],
+      "zoomInicial": 4.4,
+      "zoomFinal": 4.3,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "telegrafo",
+          "puntos": [
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -64.5,
+              -33
+            ],
+            [
+              -58.38,
+              -34.6
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 3,
+          "dice": "telégrafo",
+          "etiqueta": "TELÉGRAFO"
+        },
+        {
+          "id": "frontera",
+          "fronteraEntre": [
+            "Chile",
+            "Argentina"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 4,
+          "dice": "cumbres",
+          "etiqueta": "1881"
+        },
+        {
+          "id": "fuego",
+          "puntos": [
+            [
+              -68.6,
+              -52.65
+            ],
+            [
+              -68.6,
+              -54.9
+            ]
+          ],
+          "color": "coral",
+          "estilo": "solida",
+          "dibujarEn": 4,
+          "dice": "recta",
+          "etiqueta": "LÍNEA RECTA"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-pisco-chile-peru",
+  "titulo": "Pisco es ciudad en Perú y pueblo en Chile: ¿de quién es? 🇵🇪🇨🇱",
+  "descripcion": "Pisco es una ciudad del Perú; Pisco Elqui, un pueblo de Chile que hasta 1936 se llamaba La Unión. Los dos países reclaman el destilado.\nPerú dice que el nombre viene del puerto de Pisco, en Ica, por donde se embarcaba el aguardiente de uva en la colonia. Chile cita un inventario de 1733 en el valle de Elqui con \"tres botijas de pisco\" (Pablo Lacoste, 2016, discutido en Perú) y su denominación de origen de 1931. En 2018 India le dio a Perú la exclusividad del nombre; en 2025, según el fallo de la Alta Corte de Delhi, cada país puede vender el suyo con su origen en la etiqueta. ¿Tú qué dices?\n\nFuentes:\n- BCN: Decreto con Fuerza de Ley 181 (1931) y Decreto 36 (2009, Día Nacional del Pisco)\n- Wikipedia / EcuRed: Ley 5.798 de 1936, La Unión pasa a llamarse Pisco Elqui\n- Embajada del Perú en Suiza: \"Pisco Elqui, el nombre engañoso\" (G. Gutiérrez)\n- BioBioChile 2016 y Repositorio U. de Chile: el inventario de La Torre (1733)\n- Andina 2019 y Emol 2025: los fallos de India\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#peru",
+    "#chile",
+    "#pisco"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-pisco-chile-peru",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "PISCO — CHILE O PERÚ",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Pisco es una ciudad del Perú. Pisco Elqui es un pueblo de Chile que hasta 1936 se llamaba La Unión.",
+      "rotulo": "PISCO",
+      "planos": [
+        {
+          "centro": [
+            -73.5,
+            -21.5
+          ],
+          "zoom": 4.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -73,
+            -23
+          ],
+          "zoom": 4.8,
+          "entrada": "zoom",
+          "en": "Elqui",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -74.5,
+          "lat": -10.5,
+          "mirar": [
+            -70.49,
+            -30.12
+          ],
+          "expresion": "enojo",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -76.5,
+          "lat": -29,
+          "mirar": [
+            -76.2,
+            -13.71
+          ],
+          "expresion": "enojo",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -76.2,
+          "lat": -13.71,
+          "texto": "PISCO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.49,
+          "lat": -30.12,
+          "texto": "PISCO ELQUI",
+          "tipo": "pin",
+          "aparecerEn": "Elqui",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Pisco elqui pano3.jpg",
+          "buscar": "Pisco Elqui panorama",
+          "pie": "PISCO ELQUI · CHILE",
+          "aparecerEn": "Elqui",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "Pisco",
+        "Pisco Elqui",
+        "1936",
+        "La Unión"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Perú dice: el nombre viene del puerto de Pisco, en Ica, desde donde se embarcaba el aguardiente de uva en tiempos de la colonia. Y pisco, en quechua, sería un ave.",
+        "rotulo": {
+          "texto": "PERÚ DICE",
+          "dice": "Perú"
+        },
+        "planos": [
+          {
+            "centro": [
+              -75.9,
+              -13.9
+            ],
+            "zoom": 7,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -76.2,
+              -13.71
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "en": "aguardiente",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -75.73,
+            "lat": -14.07,
+            "texto": "ICA",
+            "tipo": "pin",
+            "aparecerEn": "Ica"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -76.35,
+            "lat": -13.75,
+            "icono": "⛵",
+            "escala": 0.9,
+            "aparecerEn": "embarcaba"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Puerto de Pisco... - LM - btv1b531222675.jpg",
+            "buscar": "Puerto de Pisco carta",
+            "pie": "CARTA DEL PUERTO DE PISCO",
+            "aparecerEn": "puerto",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Bodega El Catador (7521862384).jpg",
+            "buscar": "Bodega El Catador Ica",
+            "pie": "BOTIJAS · ICA, PERÚ",
+            "aparecerEn": "colonia",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "puerto de Pisco",
+          "Ica",
+          "aguardiente",
+          "quechua"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile dice: en 1733, en una hacienda del valle de Elqui, un inventario ya registraba tres botijas de pisco. Lo publicó el historiador Pablo Lacoste en 2016, y en Perú lo discuten.",
+        "rotulo": {
+          "texto": "CHILE DICE",
+          "dice": "Chile"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71,
+              -29.6
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.5,
+              -30.1
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "en": "Elqui",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.7,
+            "lat": -30,
+            "texto": "VALLE DE ELQUI",
+            "tipo": "region",
+            "aparecerEn": "valle"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1733",
+            "sub": "TRES BOTIJAS DE PISCO · ELQUI",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "1733",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Viñedos en Pisco Elqui, Chile.jpg",
+            "buscar": "Viñedos en Pisco Elqui",
+            "pie": "VIÑEDOS · VALLE DE ELQUI",
+            "aparecerEn": "inventario",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1733",
+          "Elqui",
+          "tres botijas",
+          "Lacoste"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1931, un decreto con fuerza de ley fijó la zona del pisco chileno, en el Norte Chico.",
+        "rotulo": {
+          "texto": "1931",
+          "dice": "1931"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.8,
+              -29.6
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -71.6,
+                -26
+              ],
+              [
+                -69.6,
+                -26
+              ],
+              [
+                -69.9,
+                -32.2
+              ],
+              [
+                -71.6,
+                -32.2
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "solida",
+            "etiqueta": "ZONA PISQUERA",
+            "aparecerEn": "zona"
+          }
+        ],
+        "fuente": {
+          "texto": "DFL 181 de 1931 · Biblioteca del Congreso Nacional",
+          "dice": "decreto"
+        },
+        "clave": [
+          "1931",
+          "decreto",
+          "Norte Chico"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Cinco años después, una ley le cambió el nombre a La Unión: desde 1936 es Pisco Elqui. En Perú, un texto publicado por su embajada en Suiza lo llama «el nombre engañoso».",
+        "rotulo": {
+          "texto": "LA UNIÓN → PISCO ELQUI",
+          "dice": "1936"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.5,
+              -30.1
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.49,
+              -30.12
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "en": "engañoso",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1936",
+            "sub": "LA UNIÓN PASA A LLAMARSE PISCO ELQUI",
+            "tipo": "cifra",
+            "icono": "🪧",
+            "aparecerEn": "1936",
+            "duracionSeg": 3
+          }
+        ],
+        "fuente": {
+          "texto": "G. Gutiérrez · Embajada del Perú en Suiza",
+          "dice": "embajada"
+        },
+        "clave": [
+          "La Unión",
+          "1936",
+          "nombre engañoso"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Afuera, la pelea llegó a tribunales. En 2018, India le dio a Perú el nombre en exclusiva. En 2025, según el fallo de la Alta Corte de Delhi, cada país puede venderlo con su origen en la etiqueta.",
+        "rotulo": {
+          "texto": "INDIA",
+          "dice": "India"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.5,
+              -21.5
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -74.5,
+            "lat": -10.5,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 1,
+            "aparecerEn": "2018"
+          },
+          {
+            "pais": "CL",
+            "lon": -76.5,
+            "lat": -29,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 1,
+            "aparecerEn": "2025"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2018 → 2025",
+            "sub": "INDIA: DOS FALLOS",
+            "tipo": "linea-tiempo",
+            "desde": "2018",
+            "hasta": "2025",
+            "icono": "⚖️",
+            "aparecerEn": "2018",
+            "duracionSeg": 5
+          }
+        ],
+        "clave": [
+          "2018",
+          "India",
+          "2025",
+          "Delhi"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hasta el día del pisco es distinto: Chile lo celebra el 15 de mayo; Perú, el cuarto domingo de julio.",
+        "rotulo": {
+          "texto": "DOS DÍAS",
+          "dice": "día"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.5,
+              -21.5
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Pisco Sour.JPG",
+            "buscar": "Pisco Sour",
+            "pie": "PISCO SOUR",
+            "aparecerEn": "día",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "15 de mayo",
+          "cuarto domingo de julio"
+        ]
+      }
+    ],
+    "remate": "¿De quién es el pisco: de Perú o de Chile?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -73.5,
+          -21.5
+        ],
+        "zoom": 4.6,
+        "entrada": "corte",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72,
+        "lat": -12.5,
+        "texto": "¿DE PERÚ?"
+      },
+      {
+        "lon": -76,
+        "lat": -31.5,
+        "texto": "¿O DE CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "BCN: Decreto con Fuerza de Ley 181 (15-05-1931), zona productora de pisco",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=1040923"
+      },
+      {
+        "texto": "BCN: Decreto 36 de 2009, Día Nacional del Pisco (15 de mayo)",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=1002182"
+      },
+      {
+        "texto": "Wikipedia: Pisco Elqui (Ley 5.798 de 1936; antes La Unión)",
+        "url": "https://en.wikipedia.org/wiki/Pisco_Elqui"
+      },
+      {
+        "texto": "EcuRed: Pisco Elqui (ley publicada en 1936)",
+        "url": "https://www.ecured.cu/Pisco_Elqui"
+      },
+      {
+        "texto": "Embajada del Perú en Suiza: Gonzalo Gutiérrez, \"Pisco Elqui, el nombre engañoso\"",
+        "url": "https://www.embaperu.ch/wp-content/uploads/2020/07/PISCO-ELQUI-EL-NOMBRE-ENGANOSO.pdf"
+      },
+      {
+        "texto": "BioBioChile, 11-02-2016: Pablo Lacoste y el inventario de La Torre (1733)",
+        "url": "https://www.biobiochile.cl/noticias/2016/02/11/argentinian-historian-proves-that-the-pisco-belongs-to-chile.shtml"
+      },
+      {
+        "texto": "Repositorio U. de Chile: \"El amanecer del pisco en Chile\" (Lacoste et al.)",
+        "url": "https://repositorio.uchile.cl/handle/2250/155307"
+      },
+      {
+        "texto": "Andina: India reconoce la denominación de origen Pisco a Perú (2018-2019)",
+        "url": "https://andina.pe/agencia/noticia-peru-logra-reconocimiento-de-india-a-denominacion-origen-pisco-738851.aspx"
+      },
+      {
+        "texto": "Emol, 11-07-2025: la Alta Corte de Delhi permite el pisco chileno",
+        "url": "https://www.emol.com/noticias/Economia/2025/07/11/1171894/pisco-chileno-denominacion-india.html"
+      },
+      {
+        "texto": "El Peruano: Día Nacional del Pisco, cuarto domingo de julio",
+        "url": "https://elperuano.pe/noticia/172333-dia-nacional-del-pisco-conozca-como-comprar-y-reconocer-un-autentico-pisco"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 3,
+      "centro": [
+        -73.5,
+        -21.5
+      ],
+      "zoomInicial": 4.6,
+      "zoomFinal": 4.8,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": []
+    }
+  }
+}

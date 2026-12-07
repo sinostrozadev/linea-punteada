@@ -1,0 +1,170 @@
+{
+  "id": "2026-12-07-frontera-beagle-1978",
+  "generado": "2026-12-07T04:10:26.044Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "2-0": {
+      "clave": "[\"bomb cyclone Tierra del Fuego\",\"File:A \\\"bomb cyclone\\\" impacts Tierra del Fuego (CIRA 2019-04-12).webm\",\"\",2,4.9,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "bomb cyclone Tierra del Fuego",
+        "archivo": "File:A \"bomb cyclone\" impacts Tierra del Fuego (CIRA 2019-04-12).webm",
+        "pie": "TEMPORAL AUSTRAL · 2019",
+        "aparecerEn": "flotas",
+        "duracionSeg": 4.5,
+        "desdeSeg": 2,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-beagle-1978/2-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.9,
+        "titulo": "A \"bomb cyclone\" impacts Tierra del Fuego (CIRA 2019-04-12)",
+        "pagina": "https://commons.wikimedia.org/wiki/File:A_%22bomb_cyclone%22_impacts_Tierra_del_Fuego_(CIRA_2019-04-12).webm",
+        "autor": "GOES imagery: CSU/CIRA & NOAA",
+        "licencia": "Public domain",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:A \"bomb cyclone\" impacts Tierra del Fuego (CIRA 2019-04-12).webm",
+        "titulo": "A \"bomb cyclone\" impacts Tierra del Fuego (CIRA 2019-04-12)",
+        "pagina": "https://commons.wikimedia.org/wiki/File:A_%22bomb_cyclone%22_impacts_Tierra_del_Fuego_(CIRA_2019-04-12).webm",
+        "autor": "GOES imagery: CSU/CIRA & NOAA",
+        "licencia": "Public domain",
+        "clase": "libre",
+        "ancho": 1440,
+        "alto": 1080,
+        "duracion": 12.04,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/A_%22bomb_cyclone%22_impacts_Tierra_del_Fuego_%28CIRA_2019-04-12%29.webm/A_%22bomb_cyclone%22_impacts_Tierra_del_Fuego_%28CIRA_2019-04-12%29.webm.1080p.vp9.webm",
+        "anchoDescarga": 1440,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3AA+%22bomb+cyclone%22+impacts+Tierra+del+Fuego+%28CIRA+2019-04-12%29.webm",
+        "consultado": "2026-12-07T04:10:19.253Z",
+        "extmetadata": {
+          "DateTime": "2025-05-05 20:00:20",
+          "ObjectName": "A \"bomb cyclone\" impacts Tierra del Fuego (CIRA 2019-04-12)",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Tierra del Fuego|PD US NOAA|Video display resolution 1440 x 1080|Uploaded with video2commons|Videos taken on 2019-04-12|Videos of satellite pictures of Earth|Bomb cyclones|GOES 16 pictures|CIRA files uploaded by OptimusPrimeBot|2019 satellite pictures from CIRA",
+          "Assessments": "",
+          "ImageDescription": "A \"bomb cyclone\" impacts Tierra del Fuego",
+          "DateTimeOriginal": "Taken on 12 April 2019",
+          "Credit": "A \"bomb cyclone\" impacts Tierra del Fuego",
+          "Artist": "GOES imagery: CSU/CIRA & NOAA",
+          "LicenseShortName": "Public domain",
+          "UsageTerms": "Public domain",
+          "AttributionRequired": "false",
+          "Copyrighted": "False",
+          "Restrictions": "",
+          "License": "pd"
+        },
+        "categorias": [
+          "Category:2019 satellite pictures from CIRA",
+          "Category:Bomb cyclones",
+          "Category:CIRA files uploaded by OptimusPrimeBot",
+          "Category:GOES 16 pictures",
+          "Category:PD US NOAA",
+          "Category:Tierra del Fuego",
+          "Category:Uploaded with video2commons",
+          "Category:Video display resolution 1440 x 1080",
+          "Category:Videos of satellite pictures of Earth",
+          "Category:Videos taken on 2019-04-12"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/df/A_%22bomb_cyclone%22_impacts_Tierra_del_Fuego_%28CIRA_2019-04-12%29.webm/A_%22bomb_cyclone%22_impacts_Tierra_del_Fuego_%28CIRA_2019-04-12%29.webm.1080p.vp9.webm",
+        "bytes": 5958944,
+        "sha256": "817a9327c4742227c07c977498e9e750c51169e27a0ca323451d26f2e3120532"
+      },
+      "extracto": {
+        "desdeSeg": 2,
+        "duracionSeg": 4.9,
+        "formato": "vertical"
+      }
+    },
+    "4-0": {
+      "clave": "[\"St. Peter square Vatican\",\"File:St. Peter square, Vatican 20250117 091435.webm\",\"\",10,4.9,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "St. Peter square Vatican",
+        "archivo": "File:St. Peter square, Vatican 20250117 091435.webm",
+        "pie": "PLAZA DE SAN PEDRO · HOY",
+        "aparecerEn": "Juan",
+        "duracionSeg": 4.5,
+        "desdeSeg": 10,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-beagle-1978/4-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.9,
+        "titulo": "St. Peter square, Vatican 20250117 091435",
+        "pagina": "https://commons.wikimedia.org/wiki/File:St._Peter_square,_Vatican_20250117_091435.webm",
+        "autor": "Quahadi",
+        "licencia": "CC BY 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:St. Peter square, Vatican 20250117 091435.webm",
+        "titulo": "St. Peter square, Vatican 20250117 091435",
+        "pagina": "https://commons.wikimedia.org/wiki/File:St._Peter_square,_Vatican_20250117_091435.webm",
+        "autor": "Quahadi",
+        "licencia": "CC BY 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+        "clase": "atribucion",
+        "ancho": 854,
+        "alto": 480,
+        "duracion": 58.43,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a0/St._Peter_square%2C_Vatican_20250117_091435.webm/St._Peter_square%2C_Vatican_20250117_091435.webm.480p.vp9.webm",
+        "anchoDescarga": 854,
+        "altoDescarga": 480
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3ASt.+Peter+square%2C+Vatican+20250117+091435.webm",
+        "consultado": "2026-12-07T04:10:22.114Z",
+        "extmetadata": {
+          "DateTime": "2025-02-11 20:24:31",
+          "ObjectName": "St. Peter square, Vatican 20250117 091435",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Videos from the Vatican City|Saint Peter's Square|Self-published work|Video display resolution 3840 x 2160|Videos taken on 2025-01-17",
+          "Assessments": "",
+          "ImageDescription": "St. Peter square, Vatican",
+          "DateTimeOriginal": "2025-01-17",
+          "Credit": "Own work",
+          "Artist": "Quahadi",
+          "LicenseShortName": "CC BY 4.0",
+          "UsageTerms": "Creative Commons Attribution 4.0",
+          "AttributionRequired": "true",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-4.0"
+        },
+        "categorias": [
+          "Category:CC-BY-4.0",
+          "Category:Saint Peter's Square",
+          "Category:Self-published work",
+          "Category:Video display resolution 3840 x 2160",
+          "Category:Videos from the Vatican City",
+          "Category:Videos taken on 2025-01-17"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a0/St._Peter_square%2C_Vatican_20250117_091435.webm/St._Peter_square%2C_Vatican_20250117_091435.webm.480p.vp9.webm",
+        "bytes": 7998975,
+        "sha256": "fdbdbe81b706442aff21a624303abd314115beb6d9c0a6275315aa0fc763a850"
+      },
+      "extracto": {
+        "desdeSeg": 10,
+        "duracionSeg": 4.9,
+        "formato": "vertical"
+      }
+    }
+  }
+}

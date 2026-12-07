@@ -1,0 +1,571 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-rio-lauca",
+  "titulo": "Bolivia rompió con Chile por el río Lauca, que nace en Chile 🇧🇴🇨🇱",
+  "descripcion": "En 1962 Bolivia rompió relaciones diplomáticas con Chile por el río Lauca, que nace en el altiplano chileno y termina en Bolivia.\nChile llevaba desde 1939 estudiando usar sus aguas para regar el valle de Azapa, en Arica; en 1962, con el canal en marcha, Bolivia rompió relaciones y llevó el caso a la OEA. Chile dice que usa solo una parte del agua, en su territorio; la Cancillería boliviana calculaba en 2014 una pérdida de unos mil millones de metros cúbicos. Las relaciones volvieron en 1975 y se cortaron de nuevo en 1978. ¿De quién es el agua del Lauca?\n\nFuentes:\n- eju.tv (2014): datos de la Cancillería boliviana sobre el desvío, la ruptura y la OEA\n- Journal of Inter-American Studies: The Chilean-Bolivian Lauca River Dispute and the OAS\n- Redalyc: ruptura de 1962 (Paz Estenssoro) y de 1978\n- Wikipedia: río Lauca (curso, Azapa, postura chilena)\n- CIJ, sentencia del 01-12-2022: caso Silala\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#bolivia",
+    "#chile",
+    "#fronteras"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-rio-lauca",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "RÍO LAUCA — EL AGUA DE LA DISCORDIA",
+    "acento": "coral",
+    "gancho": {
+      "texto": "Bolivia rompió relaciones con Chile en 1962 por un río que nace en Chile: el Lauca.",
+      "rotulo": "LAUCA",
+      "planos": [
+        {
+          "centro": [
+            -69.0,
+            -18.6
+          ],
+          "zoom": 6.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.1,
+            -18.6
+          ],
+          "zoom": 6.8,
+          "entrada": "zoom",
+          "en": "nace",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -67.9,
+          "lat": -18.1,
+          "mirar": [
+            -69.27,
+            -18.2
+          ],
+          "expresion": "enojo",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -70.0,
+          "lat": -19.3,
+          "mirar": [
+            -68.3,
+            -19.1
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "clave": [
+        "1962",
+        "Chile",
+        "Lauca"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "El Lauca nace en los bofedales de Parinacota, en el altiplano chileno. Corre unos 75 kilómetros por Chile y unos 150 por Bolivia, hasta el lago Coipasa.",
+        "rotulo": {
+          "texto": "75 + 150 KM",
+          "dice": "75"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.2,
+              -18.3
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.8,
+              -18.8
+            ],
+            "zoom": 7.0,
+            "entrada": "paneo",
+            "en": "Bolivia",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.27,
+            "lat": -18.2,
+            "texto": "PARINACOTA",
+            "tipo": "pin",
+            "aparecerEn": "Parinacota"
+          },
+          {
+            "lon": -68.3,
+            "lat": -19.1,
+            "texto": "LAGO COIPASA",
+            "tipo": "pin",
+            "aparecerEn": "Coipasa"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Llamas en el Bofedal de Parinacota.JPG",
+            "buscar": "Llamas en el Bofedal de Parinacota",
+            "pie": "BOFEDAL DE PARINACOTA",
+            "aparecerEn": "bofedales",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Parinacota",
+          "75",
+          "150",
+          "Coipasa"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Desde 1939, Chile estudiaba usar esa agua para regar el valle de Azapa, en Arica. Bolivia protestó: para La Paz, un río internacional no se toca sin acuerdo.",
+        "rotulo": {
+          "texto": "AZAPA",
+          "dice": "Azapa"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.6,
+              -18.4
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.2,
+              -18.5
+            ],
+            "zoom": 7.4,
+            "entrada": "paneo",
+            "en": "Arica",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.32,
+            "lat": -18.48,
+            "texto": "ARICA",
+            "tipo": "pin",
+            "aparecerEn": "Arica"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Azapa Valley (153180854).jpg",
+            "buscar": "Azapa Valley",
+            "pie": "VALLE EN ARICA",
+            "aparecerEn": "regar",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1939",
+          "Azapa",
+          "Arica",
+          "río internacional"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1962, con el canal chileno ya en marcha, el presidente boliviano Víctor Paz Estenssoro rompió relaciones diplomáticas. Después, Bolivia llevó el caso a la OEA.",
+        "rotulo": {
+          "texto": "1962",
+          "dice": "1962"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.2,
+              -18.35
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.0,
+              -18.6
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "en": "rompió",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1962",
+            "sub": "BOLIVIA ROMPE RELACIONES CON CHILE",
+            "tipo": "cifra",
+            "icono": "✂️",
+            "aparecerEn": "rompió",
+            "duracionSeg": 3
+          }
+        ],
+        "fuente": {
+          "texto": "Caso ante la OEA · Consejo, abril–mayo de 1962",
+          "dice": "OEA"
+        },
+        "clave": [
+          "1962",
+          "Paz Estenssoro",
+          "relaciones",
+          "OEA"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Canal Lauca near the A-201.jpg",
+            "buscar": "Canal Lauca",
+            "pie": "CANAL LAUCA",
+            "aparecerEn": "canal",
+            "duracionSeg": 4
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Chile dice: usa solo una parte del agua, dentro de su territorio, para regar Azapa. Bolivia dice: según un cálculo de su Cancillería, hasta 2014 perdió unos mil millones de metros cúbicos.",
+        "rotulo": {
+          "texto": "DOS VERSIONES",
+          "dice": "dice"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.0,
+              -18.7
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -70.0,
+            "lat": -19.3,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Chile"
+          },
+          {
+            "pais": "BO",
+            "lon": -67.9,
+            "lat": -18.1,
+            "mirar": "camara",
+            "expresion": "triste",
+            "escala": 0.9,
+            "aparecerEn": "Bolivia"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Valle del río Lauca, Región de Arica y Parinacota.JPG",
+            "buscar": "Valle del río Lauca",
+            "pie": "VALLE DEL RÍO LAUCA",
+            "aparecerEn": "usa",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1.000 MILL. M³",
+            "sub": "CÁLCULO BOLIVIANO, A 2014",
+            "tipo": "cifra",
+            "icono": "💧",
+            "aparecerEn": "Cancillería",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "Chile dice",
+          "Bolivia dice",
+          "mil millones"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Las relaciones volvieron en 1975, con el abrazo de Charaña entre Pinochet y Banzer, y se cortaron otra vez en 1978, por el mar.",
+        "rotulo": {
+          "texto": "1975 → 1978",
+          "dice": "1975"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.3,
+              -18.0
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.45,
+              -17.7
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "en": "1978",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.45,
+            "lat": -17.59,
+            "texto": "CHARAÑA",
+            "tipo": "pin",
+            "aparecerEn": "Charaña"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1975 → 1978",
+            "sub": "VUELVEN Y SE CORTAN",
+            "tipo": "linea-tiempo",
+            "desde": "1975",
+            "hasta": "1978",
+            "aparecerEn": "1975",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "1975",
+          "Charaña",
+          "1978"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En 2022, por otro río, el Silala, la Corte de La Haya dejó escrito que es internacional, algo que los dos ya aceptaban.",
+        "rotulo": {
+          "texto": "SILALA",
+          "dice": "Silala"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.6,
+              -20.2
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.0,
+              -21.9
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "en": "Corte",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.0,
+            "lat": -21.9,
+            "texto": "SILALA",
+            "tipo": "pin",
+            "aparecerEn": "Silala"
+          }
+        ],
+        "fuente": {
+          "texto": "CIJ · sentencia del 1 de diciembre de 2022",
+          "dice": "Corte"
+        },
+        "clave": [
+          "2022",
+          "Silala",
+          "La Haya"
+        ]
+      }
+    ],
+    "remate": "Con el Lauca sigue abierta: ¿el agua es de Chile, donde nace, o también de Bolivia, por donde corre?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.0,
+          -18.6
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.2,
+        "lat": -17.9,
+        "texto": "¿DE CHILE?"
+      },
+      {
+        "lon": -67.9,
+        "lat": -19.4,
+        "texto": "¿O TAMBIÉN DE BOLIVIA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "eju.tv, 04-2014: datos de la Cancillería boliviana (desvío de 1962, ruptura del 14-04-1962, OEA, 75 + 150 km, Azapa)",
+        "url": "https://eju.tv/2014/04/desde-el-desvo-que-hizo-chile-en-1962-bolivia-dej-de-recibir-1-000-mm-de-metros-cbicos-de-agua-del-lauca/"
+      },
+      {
+        "texto": "Journal of Inter-American Studies: The Chilean-Bolivian Lauca River Dispute and the OAS",
+        "url": "https://cambridge.org/core/journals/journal-of-inter-american-studies/article/chileanbolivian-lauca-river-dispute-and-the-oas/7B30F386BF60753512151C6B7F1A9E10"
+      },
+      {
+        "texto": "Journal of Inter-American Studies: en abril de 1962 Chile derivó parte de las aguas para regar los valles de Azapa y Sobraya; libro blanco chileno 'La cuestión del río Lauca' (1963)",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7B30F386BF60753512151C6B7F1A9E10/S0885311800001149a.pdf/the-chilean-bolivian-lauca-river-dispute-and-the-oas.pdf"
+      },
+      {
+        "texto": "Redalyc: relaciones Chile–Bolivia (ruptura de 1962 por Paz Estenssoro, Charaña 1975, ruptura de 1978)",
+        "url": "https://www.redalyc.org/pdf/650/65028590009.pdf"
+      },
+      {
+        "texto": "Wikipedia: río Lauca (bofedales de Parinacota, Azapa, lago Coipasa, postura chilena)",
+        "url": "https://en.wikipedia.org/wiki/Lauca_River"
+      },
+      {
+        "texto": "Wikipedia: Acuerdo de Charaña (1975) y ruptura de 1978",
+        "url": "https://en.wikipedia.org/wiki/Chara%C3%B1a_Accord"
+      },
+      {
+        "texto": "CIJ: resumen de la sentencia del 1 de diciembre de 2022, caso Silala",
+        "url": "https://www.icj-cij.org/index.php/node/106285"
+      },
+      {
+        "texto": "Emol, 01-12-2022: fallo del Silala",
+        "url": "https://www.emol.com/noticias/Nacional/2022/12/01/1079925/corte-internacional-fallo-caso-silala.html"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 2,
+      "centro": [
+        -69.0,
+        -18.6
+      ],
+      "zoomInicial": 6.4,
+      "zoomFinal": 6.6,
+      "paises": [
+        "Chile",
+        "Bolivia"
+      ],
+      "lineas": [
+        {
+          "id": "lauca",
+          "puntos": [
+            [
+              -69.27,
+              -18.2
+            ],
+            [
+              -69.2,
+              -18.45
+            ],
+            [
+              -69.05,
+              -18.75
+            ],
+            [
+              -68.9,
+              -18.95
+            ],
+            [
+              -68.6,
+              -19.05
+            ],
+            [
+              -68.3,
+              -19.1
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "nace",
+          "etiqueta": "RÍO LAUCA"
+        },
+        {
+          "id": "canal",
+          "puntos": [
+            [
+              -69.27,
+              -18.25
+            ],
+            [
+              -69.6,
+              -18.35
+            ],
+            [
+              -70.0,
+              -18.5
+            ],
+            [
+              -70.2,
+              -18.52
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "desvió",
+          "etiqueta": "HACIA AZAPA"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-07-frontera-hora-chile-argentina",
+  "canal": "linea-punteada",
+  "titulo": "Santiago y Mendoza: a 180 km, y en invierno con otra hora 🇨🇱🇦🇷",
+  "ranura": "2026-12-13T12:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "192 palabras, ~82,5 s, título 62 chars, OK",
+    "camara": "9 planos en 82,9 s, 9,21 s/plano, 2 cortes, 0 errores, 0 avisos (6,5 planos/min)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Sin bloqueantes: la tabla existe; el proyecto Cobos (151-66, falta el Senado) ya está en voz y en la tabla, con fuentes Chequeado/Diario de Cuyo/La Nación; remate neutro ('o nadie'); 'Ley 8.777' y 'decretos 253/2016' fuera; 'hora oficial' en vez de 'ley'; viaje marcado como 'unas seis horas'; referente cambiado a Ushuaia V9r7aHUI6Is (válido). Mulas: el pie ya es veraz.",
+    "No aprueba por umbral, no por error: promedio 3,86 (<4). Cierre sube a 4 (pregunta neutra que divide). Parecido a Ushuaia sigue en 3: tema abstracto (reloj) sin objeto físico; la consecuencia práctica llega ya en ~8 s pero la rivalidad Chile-Argentina es débil. Ritmo 4 pero 6,5 planos/min (inferior a la ronda 1).",
+    "Pendientes menores: el video de mulas no ilustra el reloj (relleno); 'falta el Senado' sin confirmación 2026 (la tabla lo admite); revisar que '2016' de Magallanes tenga fuente fuerte (tzdata 4-12-2016)."
+  ],
+  "cambios": [
+    "Ninguno bloqueante. Si se quiere llegar a 4,0: sustituir el video de mulas por una vista del paso/túnel y subir el parecido viral con un detalle físico (p. ej. el control fronterizo donde se cambia el reloj). Ronda 2 es la última: por umbral estricto va a reserva, o decide quien coordina publicarlo con 3,86 (sin bloqueantes, ninguno < 3)."
+  ],
+  "hechos_dudosos": [
+    "Estado del proyecto Cobos en el Senado a dic-2026 (sin fuente 2026 hallada).",
+    "Fecha exacta de adopción de UTC-3 permanente en Magallanes (2016 vs 2017 según fuente).",
+    "Duración del viaje Santiago-Mendoza (estimación)."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-07",
+  "fuentes_revisor": [
+    "https://www.t13.cl/noticia/te-puede-servir/nacional/se-acerca-horario-verano-2026-revisa-cuando-sera-proximo-cambio-hora-9-8-2026",
+    "https://www.pauta.cl/dato-en-pauta/2026/08/17/cambio-de-hora-en-chile-2026-cuando-comienza-el-horario-de-verano-y-que-se-debe-hacer-con-los-relojes.html",
+    "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/20/44104/01/2624263.pdf",
+    "https://www.theclinic.cl/2025/03/20/no-mas-cambio-de-hora-en-aysen-a-partir-de-hoy-la-region-mantendra-todo-el-ano-el-horario-de-verano/",
+    "https://www.bcn.cl/leychile/navegar?idNorma=1211955",
+    "https://energia.gob.cl/noticias/magallanes-y-de-la-antartica-chilena/magallanes-mantendra-horario-de-verano-los-proximos-4-anos-con-posibilidad-de-revision",
+    "https://www.argentina.gob.ar/normativa/nacional/norma-60036/texto",
+    "https://chequeado.com/el-explicador/cambio-de-huso-horario-en-la-argentina-que-dice-el-proyecto-de-ley-que-aprobo-diputados-y-que-opinan-los-especialistas/",
+    "https://www.sitioandino.com.ar/politica/cambio-hora-argentina-que-dice-el-proyecto-ley-y-cuando-empezaria-n5706559",
+    "https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2025/PDF2025/TP2025/2774-D-2025.pdf"
+  ]
+}

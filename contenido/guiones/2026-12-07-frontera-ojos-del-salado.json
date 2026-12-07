@@ -1,0 +1,480 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-ojos-del-salado",
+  "titulo": "El Ojos del Salado: ¿el volcán más alto del mundo? 🇨🇱🇦🇷",
+  "descripcion": "El Ojos del Salado, en la cordillera de Atacama, tiene la frontera entre Chile y Argentina sobre su cumbre, y ni su altura está clara: Chile le da 6.893 metros y el IGN argentino, 6.879. En 1956 una cordada chilena midió más de 7.000 con barómetro; en 1994 una expedición argentina midió el Pissis más alto, y una página oficial argentina dice que el IGN aún lo considera el volcán más alto del mundo. En 2007 una expedición chileno-argentino-europea midió, de forma provisional, casi 100 metros a favor del Ojos. En Chile se presenta como el volcán activo más alto del mundo. ¿Cuál es el más alto?\n\nFuentes:\nhttps://www.bcn.cl/leychile/navegar?idNorma=252086\nhttps://www.argentina.gob.ar/node/150612\nhttps://www.andeshandbook.org/montanismo/cerro/8/Ojos_del_Salado\nhttps://web.archive.org/web/20140107141426/http://desnivel.com/alpinismo/ojos-del-salado-el-volcan-mas-alto-del-mundo\nhttps://chile.travel/atractivos/volcan-ojos-del-salado/\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#volcanes"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-ojos-del-salado",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/9Y5bltTFVZI",
+    "cabecera": "OJOS DEL SALADO — LA CUMBRE PARTIDA",
+    "acento": "cian",
+    "gancho": {
+      "texto": "En la frontera Chile–Argentina hay un volcán de casi 6.900 metros, y cada país le da otra altura. Hasta discuten si es el más alto del mundo.",
+      "rotulo": "OJOS DEL SALADO",
+      "planos": [
+        {
+          "centro": [
+            -68.6,
+            -27.6
+          ],
+          "zoom": 5.8,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.54,
+            -27.11
+          ],
+          "zoom": 7.4,
+          "entrada": "zoom",
+          "en": "frontera",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": 1
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": 1
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.6,
+          "lat": -27,
+          "mirar": [
+            -68.54,
+            -27.11
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -65.6,
+          "lat": -27.4,
+          "mirar": [
+            -68.54,
+            -27.11
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -68.54,
+          "lat": -27.11,
+          "texto": "OJOS DEL SALADO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 1
+        }
+      ],
+      "clave": [
+        "volcán",
+        "Chile",
+        "Argentina"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Se llama Ojos del Salado y la frontera pasa por su cumbre: la ladera oeste es chilena; la este, argentina.",
+        "rotulo": {
+          "texto": "LA CUMBRE",
+          "dice": "cumbre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.54,
+              -27.11
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -68.54,
+              -27.11
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "en": "ladera",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.4,
+            "lat": -26.9,
+            "texto": "ATACAMA",
+            "tipo": "region",
+            "aparecerEn": "chilena"
+          },
+          {
+            "lon": -67.8,
+            "lat": -27.3,
+            "texto": "CATAMARCA",
+            "tipo": "region",
+            "aparecerEn": "argentina"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ojos del Salado 2004a.jpg",
+            "buscar": "Ojos del Salado",
+            "pie": "OJOS DEL SALADO · 2004",
+            "aparecerEn": "Se",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Ojos del Salado",
+          "frontera",
+          "cumbre"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile le da 6.893 metros. El Instituto Geográfico Nacional argentino, 6.879. Catorce metros de diferencia, en la misma piedra.",
+        "rotulo": {
+          "texto": "6.893 · 6.879",
+          "dice": "6.893"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.54,
+              -27.11
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "deriva": 0.3
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "14 METROS",
+            "sub": "CHILE 6.893 · ARGENTINA 6.879",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "CHILE",
+                "valor": 6893
+              },
+              {
+                "etiqueta": "ARGENTINA",
+                "valor": 6879
+              }
+            ],
+            "aparecerEn": "Catorce",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "6.893",
+          "6.879",
+          "Catorce"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1956 una cordada chilena midió con barómetro más de siete mil metros: más que el Aconcagua. Ese mismo año, una expedición estadounidense lo bajó.",
+        "rotulo": {
+          "texto": "MÁS DE 7.000",
+          "dice": "siete"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.9,
+              -29.6
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.54,
+              -27.11
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "en": "Ese",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.01,
+            "lat": -32.65,
+            "texto": "ACONCAGUA",
+            "tipo": "pin",
+            "aparecerEn": "Aconcagua"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "7.084 M",
+            "sub": "BARÓMETRO · 1956",
+            "tipo": "cifra",
+            "icono": "montana",
+            "aparecerEn": "barómetro",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1956",
+          "barómetro",
+          "Aconcagua"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Y en 1994, una expedición argentina con GPS midió el monte Pissis, entre Catamarca y La Rioja, más alto que el Ojos. Una página oficial argentina dice que el Instituto Geográfico Nacional todavía lo considera el volcán más alto del mundo.",
+        "rotulo": {
+          "texto": "PISSIS",
+          "dice": "Pissis"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.67,
+              -27.43
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.8,
+            "lat": -27.75,
+            "texto": "MONTE PISSIS",
+            "tipo": "pin",
+            "aparecerEn": "Pissis",
+            "quedarse": 1
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Monte Pissis, Argentina. The western walls are in view..jpg",
+            "buscar": "Monte Pissis",
+            "pie": "MONTE PISSIS · ARGENTINA",
+            "aparecerEn": "GPS",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "CONAE / IGN Argentina · Pissis 6.882 m",
+          "dice": "oficial"
+        },
+        "clave": [
+          "1994",
+          "Pissis",
+          "oficial"
+        ],
+        "tarjetas": [
+          {
+            "texto": "6.882 M",
+            "sub": "PISSIS SEGÚN EL IGN ARGENTINO",
+            "tipo": "cifra",
+            "icono": "montana",
+            "aparecerEn": "considera",
+            "duracionSeg": 3.5
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "En 2007, una expedición chileno-argentino-europea midió los dos, y de forma provisional le dio casi cien metros de ventaja al Ojos del Salado.",
+        "rotulo": {
+          "texto": "CIEN METROS",
+          "dice": "cien"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.67,
+              -27.43
+            ],
+            "zoom": 8.6,
+            "entrada": "corte",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "≈ 100 M",
+            "sub": "MEDICIÓN PROVISIONAL · 2007",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "OJOS",
+                "valor": 6891
+              },
+              {
+                "etiqueta": "PISSIS",
+                "valor": 6793
+              }
+            ],
+            "aparecerEn": "midió",
+            "duracionSeg": 4.5
+          }
+        ],
+        "clave": [
+          "2007",
+          "provisional",
+          "cien"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En Chile se presenta como el volcán activo más alto del mundo: en su cráter todavía salen gases de azufre.",
+        "rotulo": {
+          "texto": "AZUFRE",
+          "dice": "azufre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.54,
+              -27.11
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ojos del Salado summit - sulfur (4321049466).jpg",
+            "buscar": "Ojos del Salado summit sulfur",
+            "pie": "AZUFRE EN LA CUMBRE",
+            "aparecerEn": "Chile",
+            "duracionSeg": 4
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.54,
+            "lat": -27.11,
+            "icono": "🌋",
+            "escala": 0.9,
+            "aparecerEn": "cráter"
+          }
+        ],
+        "clave": [
+          "activo",
+          "cráter",
+          "azufre"
+        ]
+      }
+    ],
+    "remate": "¿Cuál es el volcán más alto del mundo: el Ojos del Salado o el Pissis?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.67,
+          -27.43
+        ],
+        "zoom": 7.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.2,
+        "lat": -26.8,
+        "texto": "¿OJOS DEL SALADO?"
+      },
+      {
+        "lon": -66.3,
+        "lat": -28,
+        "texto": "¿PISSIS?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "BCN Chile: resolución que declara Zona de Interés Turístico el área Salar de Maricunga–volcán Ojos del Salado ('volcán activo más alto del mundo con 6.893 m.s.n.m.')",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=252086"
+      },
+      {
+        "texto": "CONAE (Argentina): Monte Pissis, imagen Landsat-8 (según el IGN, Pissis 6.882 m, volcán más alto del mundo; Ojos del Salado segundo)",
+        "url": "https://www.argentina.gob.ar/node/150612"
+      },
+      {
+        "texto": "Andeshandbook: Ojos del Salado (IGM Chile 6.893, IGN Argentina 6.879; 1956: cordada de Gajardo 7.084 m y expedición del American Alpine Club 6.885 m; fumarolas)",
+        "url": "https://www.andeshandbook.org/montanismo/cerro/8/Ojos_del_Salado"
+      },
+      {
+        "texto": "Desnivel, 22-05-2007: Ojos del Salado, el volcán más alto del mundo (expedición 2007: unos 100 m más que el Pissis)",
+        "url": "https://web.archive.org/web/20140107141426/http://desnivel.com/alpinismo/ojos-del-salado-el-volcan-mas-alto-del-mundo"
+      },
+      {
+        "texto": "Chile Travel (Sernatur): Volcán Ojos del Salado, el volcán activo más alto del mundo",
+        "url": "https://chile.travel/atractivos/volcan-ojos-del-salado/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -68.6,
+        -27.6
+      ],
+      "zoomInicial": 5.8,
+      "zoomFinal": 6.4,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "frontera",
+          "fronteraEntre": [
+            "Chile",
+            "Argentina"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": -1,
+          "dice": "frontera",
+          "etiqueta": "FRONTERA"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-papa-peru-chile",
+  "titulo": "La papa nació en Perú. ¿Por qué Chile dice que es suya? 🇵🇪🇨🇱",
+  "descripcion": "La papa se domesticó junto al lago Titicaca hace unos 8.000 años; las que hoy se cultivan en el mundo son parientes cercanas de las de Chiloé. Perú y Chile se la disputan.\nPerú cita el estudio genético de Spooner (2005): una sola domesticación, en el Perú. Chile cita a Ames y Spooner (2008): la papa europea de hoy es chilena en su genética. En 2008 la ministra Marigen Hornkohl habló del 99 %, y Juan Risi (INIA Perú) respondió que la papa chilena es nieta de la peruana. En 2019, con muestras que Darwin recogió en Chile, se vio que a Europa llegó primero la andina y después se mezcló con la chilena. ¿Tú qué dices?\n\nFuentes:\n- FAO: El viaje de la papa a través de las eras y los continentes (Titicaca, unos 8.000 años; variedades emparentadas con las chilenas): https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es\n- Spooner et al. 2005, PNAS: A single domestication for potato: https://pmc.ncbi.nlm.nih.gov/articles/PMC1253605\n- USDA-ARS, 2008: ARS scientists settle spud debate (Ames y Spooner, American Journal of Botany): https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/\n- Science News, 2008: Traveling tubers: https://www.sciencenews.org/article/traveling-tubers\n- IPS, 04-08-2008: Hornkohl (99 %) y Juan Risi, INIA Perú: https://www.ipsnews.net/?p=30735\n- AFP en Sunday Times (Sri Lanka), 01-06-2008: Chile's potato claim is indigestible, says Peru: https://www.sundaytimes.lk/080601/International/international0005.html\n- Max Planck, 2019: Origins of the European potato (Gutaker et al., Nature Ecology & Evolution; muestras de Darwin, 1834): https://www.mpg.de/13618613/origins-of-the-european-potato\n- Natural History Museum, 2019: How did potatoes adapt to Europe?: https://www.nhm.ac.uk/discover/news/2019/august/how-did-potatoes-adapt-to-europe.html\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#historia",
+    "#peru",
+    "#chile",
+    "#papa"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-papa-peru-chile",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "LA PAPA — PERÚ O CHILE",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "La papa nació en el Perú, junto al lago Titicaca, hace unos 8.000 años. Pero las que hoy se cultivan en el mundo son parientes cercanas de las papas de Chiloé.",
+      "rotulo": "LA PAPA",
+      "planos": [
+        {
+          "centro": [
+            -71.5,
+            -27.0
+          ],
+          "zoom": 3.9,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.5,
+            -17.5
+          ],
+          "zoom": 5.2,
+          "entrada": "zoom",
+          "en": "Titicaca",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -73.5,
+            -40.5
+          ],
+          "zoom": 5.4,
+          "entrada": "zoom",
+          "en": "Pero",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -74.5,
+          "lat": -9.5,
+          "mirar": [
+            -73.9,
+            -42.6
+          ],
+          "expresion": "enojo",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -77.0,
+          "lat": -33.0,
+          "mirar": [
+            -69.4,
+            -15.8
+          ],
+          "expresion": "enojo",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -69.4,
+          "lat": -15.8,
+          "texto": "LAGO TITICACA",
+          "tipo": "pin",
+          "aparecerEn": "Titicaca",
+          "quedarse": 0
+        },
+        {
+          "lon": -73.9,
+          "lat": -42.6,
+          "texto": "CHILOÉ",
+          "tipo": "pin",
+          "aparecerEn": "Chiloé",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "video",
+          "archivo": "File:Lake Titicaca time-lapse.webm",
+          "buscar": "Lake Titicaca time-lapse",
+          "pie": "LAGO TITICACA · HOY",
+          "aparecerEn": "lago",
+          "duracionSeg": 4,
+          "desdeSeg": 2
+        }
+      ],
+      "clave": [
+        "Perú",
+        "Titicaca",
+        "8.000",
+        "Chiloé"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Perú dice que es suya: en 2005, un estudio genético concluyó que se domesticó una sola vez, en el Perú. Y desde los Andes, los españoles la llevaron a Europa en el siglo dieciséis.",
+        "rotulo": {
+          "texto": "PERÚ DICE",
+          "dice": "Perú"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.8,
+              -15.0
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.0,
+              -15.6
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "en": "Andes",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2005",
+            "sub": "UNA SOLA DOMESTICACIÓN · PERÚ",
+            "tipo": "cifra",
+            "icono": "🧬",
+            "aparecerEn": "2005",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Labeled native potato varieties in Santa Teresa, Cusco, Peru.jpg",
+            "buscar": "native potato varieties Cusco",
+            "pie": "PAPAS NATIVAS · CUSCO",
+            "aparecerEn": "Andes",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "2005",
+          "genético",
+          "una sola vez",
+          "españoles"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile dice: en Chiloé crecía una papa que forma tubérculos con días largos, como los del verano europeo. En 2008, otro estudio, con hojas de herbario antiguas, concluyó que la papa europea de hoy es chilena en su genética.",
+        "rotulo": {
+          "texto": "CHILE DICE",
+          "dice": "Chile"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.8,
+              -41.5
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.9,
+              -42.5
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "en": "herbario",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Papas de colores de Chiloe.jpg",
+            "buscar": "Papas de colores de Chiloe",
+            "pie": "PAPAS DE CHILOÉ · CASTRO",
+            "aparecerEn": "Chiloé",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Herbarbeleg Kartoffel.jpg",
+            "buscar": "Herbarbeleg Kartoffel Bauhin",
+            "pie": "HOJA DE HERBARIO ANTIGUA",
+            "aparecerEn": "herbario",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2008",
+            "sub": "LA PAPA EUROPEA, GENÉTICA CHILENA",
+            "tipo": "cifra",
+            "icono": "🔬",
+            "aparecerEn": "2008",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Chiloé",
+          "días largos",
+          "2008",
+          "herbario"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Ese mismo año, la ministra chilena de Agricultura dijo que el 99 % de las papas del mundo está emparentado con papas chilenas.",
+        "rotulo": {
+          "texto": "99 %",
+          "dice": "99"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.5,
+              -27.0
+            ],
+            "zoom": 4.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "99 %",
+            "sub": "MINISTRA CHILENA · JUNIO 2008",
+            "tipo": "cifra",
+            "icono": "🥔",
+            "aparecerEn": "99",
+            "duracionSeg": 3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -74.5,
+            "lat": -9.5,
+            "mirar": "camara",
+            "expresion": "enojo",
+            "escala": 1.0,
+            "aparecerEn": "ministra"
+          },
+          {
+            "pais": "CL",
+            "lon": -77.0,
+            "lat": -33.0,
+            "mirar": "camara",
+            "expresion": "enojo",
+            "escala": 1.0,
+            "aparecerEn": "ministra"
+          }
+        ],
+        "clave": [
+          "99 %",
+          "ministra"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En Lima, el jefe del instituto agrario del Perú, Juan Risi, le respondió que la papa chilena es nieta de la peruana.",
+        "rotulo": {
+          "texto": "NIETA",
+          "dice": "nieta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -75.5,
+              -13.5
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -76.6,
+              -12.3
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "en": "nieta",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Lima"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Exposición de papas nativas peruanas en la UNMSM.jpg",
+            "buscar": "papas nativas UNMSM",
+            "pie": "PAPAS NATIVAS · LIMA",
+            "aparecerEn": "Juan",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Lima",
+          "Juan Risi",
+          "nieta"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "En 2019, un estudio con papas que Darwin recogió en Chile en 1834 halló que a Europa llegó primero la andina, y después se mezcló con la chilena. Y las chilenas de hoy llevan genes europeos.",
+        "rotulo": {
+          "texto": "DARWIN",
+          "dice": "Darwin"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.5,
+              -27.0
+            ],
+            "zoom": 3.9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.0,
+              -29.0
+            ],
+            "zoom": 4.1,
+            "entrada": "zoom",
+            "en": "europeos",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1834 → 2019",
+            "sub": "LAS PAPAS DE DARWIN",
+            "tipo": "linea-tiempo",
+            "desde": "1834",
+            "hasta": "2019",
+            "icono": "🧭",
+            "aparecerEn": "2019",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Charles Darwin by G. Richmond.jpg",
+            "buscar": "Charles Darwin Richmond",
+            "pie": "CHARLES DARWIN",
+            "aparecerEn": "Darwin",
+            "duracionSeg": 4
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -74.5,
+            "lat": -9.5,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 1.0,
+            "aparecerEn": "europeos"
+          },
+          {
+            "pais": "CL",
+            "lon": -77.0,
+            "lat": -33.0,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 1.0,
+            "aparecerEn": "europeos"
+          }
+        ],
+        "clave": [
+          "2019",
+          "Darwin",
+          "1834",
+          "andina",
+          "chilena"
+        ]
+      }
+    ],
+    "remate": "¿De quién es la papa: de Perú o de Chile?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -71.5,
+          -27.0
+        ],
+        "zoom": 3.9,
+        "entrada": "corte",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.0,
+        "lat": -11.0,
+        "texto": "¿DE PERÚ?"
+      },
+      {
+        "lon": -76.0,
+        "lat": -36.0,
+        "texto": "¿O DE CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "FAO: El viaje de la papa a través de las eras y los continentes (Titicaca, unos 8.000 años; variedades emparentadas con las chilenas)",
+        "url": "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es"
+      },
+      {
+        "texto": "Spooner et al. 2005, PNAS: A single domestication for potato",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1253605"
+      },
+      {
+        "texto": "USDA-ARS, 2008: ARS scientists settle spud debate (Ames y Spooner, American Journal of Botany)",
+        "url": "https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/"
+      },
+      {
+        "texto": "Science News, 2008: Traveling tubers",
+        "url": "https://www.sciencenews.org/article/traveling-tubers"
+      },
+      {
+        "texto": "IPS, 04-08-2008: Hornkohl (99 %) y Juan Risi, INIA Perú",
+        "url": "https://www.ipsnews.net/?p=30735"
+      },
+      {
+        "texto": "AFP en Sunday Times (Sri Lanka), 01-06-2008: Chile's potato claim is indigestible, says Peru",
+        "url": "https://www.sundaytimes.lk/080601/International/international0005.html"
+      },
+      {
+        "texto": "Max Planck, 2019: Origins of the European potato (Gutaker et al., Nature Ecology & Evolution; muestras de Darwin, 1834)",
+        "url": "https://www.mpg.de/13618613/origins-of-the-european-potato"
+      },
+      {
+        "texto": "Natural History Museum, 2019: How did potatoes adapt to Europe?",
+        "url": "https://www.nhm.ac.uk/discover/news/2019/august/how-did-potatoes-adapt-to-europe.html"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 3,
+      "centro": [
+        -71.5,
+        -27.0
+      ],
+      "zoomInicial": 3.9,
+      "zoomFinal": 4.1,
+      "paises": [
+        "Peru",
+        "Chile",
+        "Bolivia"
+      ],
+      "lineas": []
+    }
+  }
+}

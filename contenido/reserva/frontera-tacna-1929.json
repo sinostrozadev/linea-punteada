@@ -1,0 +1,550 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-tacna-1929",
+  "titulo": "Tacna volvió a Perú y Arica quedó en Chile. ¿Dónde cortaron? 🇵🇪🇨🇱",
+  "descripcion": "El Tratado de Lima del 3 de junio de 1929 partió el antiguo territorio de Tacna y Arica: Tacna volvió a Perú el 28 de agosto de 1929 y Arica quedó en Chile. La frontera arranca en la costa, en el punto Concordia, diez kilómetros al norte del puente del río Lluta, y sube hacia la cordillera paralela a la sección chilena del ferrocarril Arica–La Paz, a diez kilómetros de la vía. Chile pagó seis millones de dólares y se comprometió a construir en Arica, para el servicio del Perú, un malecón de atraque, un edificio para la aduana peruana y una estación para el tren a Tacna; Perú las recibió formalmente con el Acta de Ejecución firmada en Lima en 1999; algunos juristas peruanos sostienen que el muelle no quedó a la distancia de la bahía que fijaba el artículo 5. El protocolo da a Perú libre tránsito por territorio chileno. Chile le construyó a Perú un muelle en su propia ciudad: ¿fue demasiado, o era lo justo por quedarse con Arica?\n\nFuentes:\nhttps://www.congreso.gob.pe/Docs/comisiones2008/sub-comision-seguimiento-demanda-an/files/tratadodelimayprotocolocomplementario1929.pdf\nhttps://es.wikisource.org/wiki/Tratado_de_Lima\nhttps://www.sunat.gob.pe/legislacion/oficiosAd/2025/2025-INF-061-340000.pdf\nhttps://revistas.pucp.edu.pe/index.php/agendainternacional/article/download/7117/7317\nhttps://elperuano.pe/noticia/303538-presidenta-fujimori-participa-en-ceremonia-por-el-97-aniversario-de-la-reincorporacion-de-tacna-al-peru\nhttps://andina.pe/agencia/noticia-tacna-vivio-fervor-patriotico-95°-aniversario-su-retorno-al-peru-998542.aspx\nhttps://revistas.pucp.edu.pe/index.php/iusetveritas/article/download/15863/16295\n\nFotos: «Puerto de Arica», Eduardo Woo (CC BY 2.0); «Ferrocarril Tacna-Arica», Janitoalevic (CC BY-SA 4.0); «Línea del Tren Visviri» (CC BY-SA 4.0); «Procesión de la bandera», Ministerio de Defensa del Perú (CC BY 2.0).\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#historia",
+    "#peru",
+    "#chile",
+    "#tacna"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-tacna-1929",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/mJdt2e-xX8k",
+    "cabecera": "TACNA Y ARICA — LA LÍNEA DE 1929",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Tacna volvió a Perú en 1929 y Arica se quedó en Chile. Pero en Arica hay un muelle, una aduana y una estación que Chile construyó para Perú.",
+      "rotulo": "1929",
+      "planos": [
+        {
+          "centro": [
+            -70.0,
+            -18.0
+          ],
+          "zoom": 7.0,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.0,
+            -18.0
+          ],
+          "zoom": 7.8,
+          "entrada": "corte",
+          "en": "Arica",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.322,
+            -18.475
+          ],
+          "zoom": 11.0,
+          "entrada": "zoom",
+          "en": "muelle",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "violeta",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -71.0,
+          "lat": -17.2,
+          "mirar": [
+            -70.3,
+            -18.4
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "desaparecerEn": "muelle"
+        },
+        {
+          "pais": "CL",
+          "lon": -69.4,
+          "lat": -18.9,
+          "mirar": [
+            -70.3,
+            -18.4
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "desaparecerEn": "muelle"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.25,
+          "lat": -18.01,
+          "texto": "TACNA",
+          "tipo": "pin",
+          "aparecerEn": "Tacna"
+        },
+        {
+          "lon": -70.31,
+          "lat": -18.48,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": "Arica"
+        }
+      ],
+      "clave": [
+        "Tacna",
+        "1929",
+        "Arica",
+        "Perú"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Lo decidió el Tratado de Lima. La frontera arranca en la costa, en un punto llamado Concordia, diez kilómetros al norte del puente sobre el río Lluta.",
+        "rotulo": {
+          "texto": "CONCORDIA",
+          "dice": "Concordia"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.33,
+              -18.4
+            ],
+            "zoom": 10.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.35,
+              -18.38
+            ],
+            "zoom": 10.6,
+            "entrada": "paneo",
+            "en": "Concordia",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.375,
+            "lat": -18.35,
+            "texto": "CONCORDIA",
+            "tipo": "pin",
+            "aparecerEn": "Concordia"
+          },
+          {
+            "lon": -70.32,
+            "lat": -18.42,
+            "texto": "PUENTE DEL LLUTA",
+            "tipo": "pin",
+            "aparecerEn": "puente"
+          }
+        ],
+        "cotas": [
+          {
+            "desde": [
+              -70.32,
+              -18.42
+            ],
+            "hasta": [
+              -70.375,
+              -18.35
+            ],
+            "texto": "10 KM",
+            "aparecerEn": "diez"
+          }
+        ],
+        "fuente": {
+          "texto": "Tratado de Lima, 1929, art. 2",
+          "dice": "Tratado"
+        },
+        "clave": [
+          "Tratado de Lima",
+          "Concordia",
+          "diez kilómetros"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Desde ahí, la línea sube hacia la cordillera paralela al tren de Arica a La Paz, siempre a diez kilómetros de la vía. Por eso la frontera se dibuja paralela al tren.",
+        "rotulo": {
+          "texto": "A 10 KM DEL TREN",
+          "dice": "tren"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.9,
+              -18.0
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.6,
+              -17.75
+            ],
+            "zoom": 8.4,
+            "entrada": "paneo",
+            "en": "Por",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Línea del Tren Visviri.jpg",
+            "buscar": "Línea del Tren Visviri",
+            "pie": "VÍA ARICA–LA PAZ · VISVIRI",
+            "aparecerEn": "línea",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "paralela",
+          "diez kilómetros",
+          "tren"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile le pagó a Perú seis millones de dólares. Y se comprometió a construirle en Arica, a su costo, un muelle, un edificio para la aduana peruana y una estación para el tren a Tacna.",
+        "rotulo": {
+          "texto": "6 MILLONES",
+          "dice": "millones"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.31,
+              -18.47
+            ],
+            "zoom": 10.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.31,
+              -18.47
+            ],
+            "zoom": 10.8,
+            "entrada": "corte",
+            "en": "muelle",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.322,
+            "lat": -18.475,
+            "icono": "⚓",
+            "escala": 0.9,
+            "aparecerEn": "muelle"
+          },
+          {
+            "lon": -70.315,
+            "lat": -18.47,
+            "icono": "🛃",
+            "escala": 0.9,
+            "aparecerEn": "aduana"
+          },
+          {
+            "lon": -70.305,
+            "lat": -18.476,
+            "icono": "🚂",
+            "escala": 0.9,
+            "aparecerEn": "estación"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "US$ 6 MILLONES",
+            "sub": "TRATADO DE LIMA · ART. 6",
+            "tipo": "cifra",
+            "icono": "💵",
+            "aparecerEn": "seis",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ferrocarril Tacna-Arica.jpg",
+            "buscar": "Ferrocarril Tacna-Arica",
+            "pie": "TREN TACNA–ARICA",
+            "aparecerEn": "comprometió",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "seis millones",
+          "muelle",
+          "aduana",
+          "estación"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Perú recibió esas obras formalmente en 1999, con un acta firmada en Lima: Chile ya las había construido. Algunos juristas peruanos sostienen que el muelle no quedó a la distancia de la bahía que fijaba el tratado.",
+        "rotulo": {
+          "texto": "ACTA DE 1999",
+          "dice": "acta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.322,
+              -18.475
+            ],
+            "zoom": 11.2,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.322,
+              -18.475
+            ],
+            "zoom": 12.0,
+            "entrada": "corte",
+            "en": "juristas",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1929 → 1999",
+            "sub": "DEL TRATADO AL ACTA",
+            "tipo": "linea-tiempo",
+            "desde": "1929",
+            "hasta": "1999",
+            "aparecerEn": "1999",
+            "duracionSeg": 3.2
+          }
+        ],
+        "clave": [
+          "1999",
+          "acta",
+          "juristas peruanos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El protocolo del tratado le da a Perú el más absoluto libre tránsito de personas y mercaderías por territorio chileno, entre Tacna y ese muelle.",
+        "rotulo": {
+          "texto": "LIBRE TRÁNSITO",
+          "dice": "tránsito"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.3,
+              -18.35
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.27,
+              -18.12
+            ],
+            "zoom": 9.2,
+            "entrada": "paneo",
+            "en": "Tacna",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Puerto de Arica (8209208561).jpg",
+            "buscar": "Puerto de Arica",
+            "pie": "PUERTO DE ARICA · HOY",
+            "aparecerEn": "protocolo",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "protocolo",
+          "libre tránsito",
+          "Tacna"
+        ],
+        "fuente": {
+          "texto": "Protocolo complementario, 1929, art. 2",
+          "dice": "protocolo"
+        }
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy Perú usa ese muelle. Y cada 28 de agosto, Tacna celebra su vuelta con la procesión de la bandera por sus calles.",
+        "rotulo": {
+          "texto": "28 DE AGOSTO",
+          "dice": "agosto"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.25,
+              -18.01
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Procesión de la bandera.jpg",
+            "buscar": "Procesión de la bandera Tacna",
+            "pie": "TACNA · PROCESIÓN, HOY",
+            "aparecerEn": "Hoy",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "28 de agosto",
+          "Tacna",
+          "bandera"
+        ]
+      }
+    ],
+    "remate": "Chile le construyó a Perú un muelle en su propia ciudad. ¿Fue demasiado, o era lo justo por quedarse con Arica?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70.1,
+          -18.2
+        ],
+        "zoom": 8.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.6,
+        "lat": -17.8,
+        "texto": "¿DEMASIADO?"
+      },
+      {
+        "lon": -69.8,
+        "lat": -18.65,
+        "texto": "¿O LO JUSTO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Tratado de Lima y Protocolo Complementario, 1929 (Congreso del Perú): arts. 2, 5, 6 y 11; protocolo art. 2",
+        "url": "https://www.congreso.gob.pe/Docs/comisiones2008/sub-comision-seguimiento-demanda-an/files/tratadodelimayprotocolocomplementario1929.pdf"
+      },
+      {
+        "texto": "Texto del Tratado de Lima (Wikisource)",
+        "url": "https://es.wikisource.org/wiki/Tratado_de_Lima"
+      },
+      {
+        "texto": "SUNAT, informe 061-2025: Acta de Ejecución de 1999 (obras del art. 5 al servicio del Perú en Arica)",
+        "url": "https://www.sunat.gob.pe/legislacion/oficiosAd/2025/2025-INF-061-340000.pdf"
+      },
+      {
+        "texto": "Agenda Internacional (PUCP): el artículo quinto del Tratado de 1929 y el Acta de Ejecución",
+        "url": "https://revistas.pucp.edu.pe/index.php/agendainternacional/article/download/7117/7317"
+      },
+      {
+        "texto": "El Peruano: 97.º aniversario de la reincorporación de Tacna (28 de agosto)",
+        "url": "https://elperuano.pe/noticia/303538-presidenta-fujimori-participa-en-ceremonia-por-el-97-aniversario-de-la-reincorporacion-de-tacna-al-peru"
+      },
+      {
+        "texto": "Andina: aniversario del retorno de Tacna y la procesión de la bandera",
+        "url": "https://andina.pe/agencia/noticia-tacna-vivio-fervor-patriotico-95°-aniversario-su-retorno-al-peru-998542.aspx"
+      },
+      {
+        "texto": "Ius et Veritas (PUCP): el Acta de Ejecución de 1999 (firmada en Lima) y la crítica de que el malecón no se construyó a la distancia del art. 5",
+        "url": "https://revistas.pucp.edu.pe/index.php/iusetveritas/article/download/15863/16295"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 8,
+      "centro": [
+        -70.0,
+        -18.0
+      ],
+      "zoomInicial": 7.0,
+      "zoomFinal": 7.6,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "concordia",
+          "fronteraEntre": [
+            "Chile",
+            "Peru"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "frontera",
+          "etiqueta": "LÍNEA DE 1929"
+        },
+        {
+          "id": "tren",
+          "puntos": [
+            [
+              -70.31,
+              -18.48
+            ],
+            [
+              -69.95,
+              -18.3
+            ],
+            [
+              -69.65,
+              -17.95
+            ],
+            [
+              -69.45,
+              -17.6
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 1,
+          "dice": "tren",
+          "etiqueta": "TREN ARICA–LA PAZ"
+        }
+      ]
+    }
+  }
+}

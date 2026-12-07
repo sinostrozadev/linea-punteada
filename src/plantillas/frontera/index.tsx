@@ -21,6 +21,8 @@ export const registrar = (): React.ReactNode => (
     height={FORMATO.alto}
     fps={FORMATO.fps}
     durationInFrames={140 * FORMATO.fps}
-    defaultProps={ejemplo.props as PropsFrontera}
+    // Sin tarjetaTitulo en los defaults: Remotion mezcla defaultProps con --props y un guion clásico sin tarjeta heredaba la del
+    // ejemplo ("¿DE QUIÉN ES ESTA PLAYA?", triángulo terrestre) en el frame 0. Hallado el 07-12-2026 en Punta Arenas.
+    defaultProps={{ ...(ejemplo.props as PropsFrontera), tarjetaTitulo: undefined }}
   />
 );

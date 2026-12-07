@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-07-frontera-zofri-autos-bolivia",
+  "canal": "linea-punteada",
+  "titulo": "Autos con el volante al revés: de Japón a Iquique y a Bolivia 🇨🇱🇧🇴",
+  "ranura": "2026-12-13T12:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {"B1": false, "B2": false, "B3": false, "B6": false, "B7": false, "B-legal": false},
+  "maquina": {
+    "validar_guion": "OK: 195 palabras, ~87,0 s, título 66 caracteres, schema + fórmula + cámara OK",
+    "camara": "21 planos en 87,4 s, 4,16 s/plano, 7 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 3},
+  "promedio": 3.86,
+  "motivos": [
+    "Cambios de ronda 1 aplicados: gancho reescrito (volante al otro lado, Pacífico, Iquique, Bolivia, 'según la Zona Franca... cien mil'); cien mil, cruce nocturno y 'siguen llegando' atribuidos o suavizados; 'tramitadora' en 2023 sin lugar inventado; pie 'ALTIPLANO BOLIVIANO' con aparición en 'noche' (ya no se lee como imagen de chutos); descripción atribuye la cita a Los Tiempos; remate ahora incluye a Chile ('¿Quién debe frenar este cruce: Bolivia, o también Chile?'). Máquinas limpias.",
+    "Hechos nuevos verificados con web: (a) 'Japón, donde se maneja por la izquierda': correcto. (b) 'casi 4.000 metros': altiplano ~3.750 m, El Alto ~4.050 m; es aproximación aceptable, pero dicho de 'Bolivia' en general es impreciso (La Paz y Santa Cruz difieren mucho); mejor 'en el altiplano'. (c) 'En Chile, según usuarios de la ZOFRI, los jueces devuelven lo incautado: allí no es delito': la fuente es Darío Blanco (gerente de la Asociación de Usuarios Zofri) en Los Tiempos/eju.tv 2023: 'cuando llegan a los tribunales les devuelven todo porque no hay delito'. Está atribuido a una parte interesada y con fuente única; Iquique Hoy 2026 muestra el contrapunto (16 querellas por contrabando de vehículos en Tarapacá en 2025) y NO respalda la frase. Como la voz cierra con 'allí no es delito' sin atribución explícita, se lee casi como hecho jurídico: no bloqueante, pero conviene corregirlo.",
+    "Medios: sin cambios de fondo; licencias OK; duraciones 4 s; pies cortos y fieles.",
+    "Rúbrica: gancho 4 (paradoja práctica con lugar y número tempranos; 32 palabras, un poco larga, y 'a casi 4.000 metros' diluye el golpe); claridad 4; ritmo_camara 4 (87 s, 0 avisos); giro 4 (volante cambiado + 'Todo es legal hasta la frontera' + jueces); variedad 4; cierre 4 (dilema honesto que ahora involucra a Chile y puede dividir comentarios de ambos lados); parecido_viral 3 (más cercano a Ushuaia que antes, pero sigue sin rivalidad directa Chile-vecino ni imagen 'cruzar por Chile' tan palpable). Promedio 3,86: no alcanza 4 por poco; sin bloqueantes."
+  ],
+  "cambios": [
+    "ESCENA 6 (texto): atribuir la frase final: 'En Chile, según Darío Blanco, de los usuarios de la ZOFRI, los tribunales devuelven lo incautado porque no hay delito en territorio chileno.' (o suavizar a 'dicen los usuarios de la ZOFRI que allí no es delito'). Añadir la tabla fila 17 con el contrapunto de Iquique Hoy (16 querellas por contrabando en Tarapacá, 2025).",
+    "GANCHO (texto): cambiar 'a casi 4.000 metros' por 'en el altiplano' (o quitarlo) para acortar y evitar la imprecisión; revalidar con validar-guion.mts y camara.mts.",
+    "OPCIONAL: para subir parecido_viral, que el gancho o el cierre toque una imagen cotidiana chileno-boliviana (el auto que se ve en Iquique y aparece en La Paz); no es condición de aprobación por sí sola."
+  ]
+}

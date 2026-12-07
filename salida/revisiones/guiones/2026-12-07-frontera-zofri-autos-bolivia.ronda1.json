@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-07-frontera-zofri-autos-bolivia",
+  "canal": "linea-punteada",
+  "titulo": "Bolivia no tiene mar, pero compró 100.000 autos en Iquique 🇧🇴🇨🇱",
+  "ranura": "2026-12-13T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": false,
+    "B2": false,
+    "B3": false,
+    "B6": false,
+    "B7": false,
+    "B-legal": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 195 palabras, ~85,5 s estimados, título 63 caracteres, schema + fórmula + cámara OK",
+    "camara": "21 planos en 85,9 s, 4,09 s/plano, 7 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 3,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Sin bloqueantes de hecho. Comprobado con web: EFE/eju.tv 16-12-2008 (140.000 usados vendidos por ZOFRI en 2008, 70 % a Bolivia; la restricción afecta al 97 % de lo vendido a Bolivia: Pérez Walker); Mundo Marítimo (ANB vía El Deber: 136.051 -> 51.889, -62 %; el artículo no aclara si incluye Arica, la voz dice 'desde Chile', correcto y atribuido a la aduana boliviana); D.S. 2232 art. 9-I-e (más de 1 año desde 1-1-2016) y art. 9-I-c (volante reacondicionado en el exterior); Los Tiempos/eju.tv 2023 (Japón, cruce del Pacífico, cambio de volante en Chile, la cita 'Todo es legal hasta la frontera'); Iquique Hoy 2026 (cruce nocturno con luces apagadas, pasos no habilitados cerca del Salar de Coipasa, promesa de Paz, postura de la CAB); eju.tv nov-2011 (71.995 nacionalizados en 2011).",
+    "Hechos menores a ajustar (no bloqueantes): (a) la cita 'Todo es legal hasta la frontera' viene del artículo de 2023 y su autora es una 'tramitadora' de vehículos sin nombre; el reportaje de Iquique Hoy 2026 NO contiene la frase. La voz dice 'En Iquique, una corredora lo resume' (lugar y oficio no están en la fuente) y la tabla ya la atribuye bien a Los Tiempos; la descripción debe decirlo. (b) 'Los autos siguieron subiendo, sin papeles' es ambiguo (¿subiendo en cifra o hacia el altiplano?) y no hay cifra oficial de tendencia: la tabla deja fuera la cifra de la CAB, así que como tendencia queda sin respaldo. (c) 'Cruzan de noche por pasos no habilitados' se dice como hecho general; la fuente son Carabineros de Colchane y Aduanas: atribuir. (d) El gancho da 'cien mil' sin atribuir; es estimación de ZOFRI (140.000 x 70 %): decir 'según la Zona Franca' como ya se hace con el 97 %. (e) 71.995 se logró en 2011 bajo la Ley 133; la voz 'En 2011 legalizó casi setenta y dos mil' es correcta. (f) El D.S. 2232 fue luego modificado (D.S. 4373/4403); la voz fecha la regla en 2014-2016 y no afirma vigencia: aceptable.",
+    "Gancho 3: lugar nombrado (Iquique) y número (cien mil) en la 1.ª frase, pero la 'paradoja' Bolivia sin mar -> compra autos en Chile no es una paradoja real (comprar autos en una zona franca no depende de tener mar), así que la tensión es floja y el espectador no sabe por qué debería importarle; Ushuaia planteaba una incongruencia práctica que se entiende al instante. Además la frase (21 palabras) cuenta un dato, no abre una pregunta. El giro verdadero (autos japoneses con volante al revés, cambiados en Chile para Bolivia, y el contrabando) está en la escena 1 y 5, no en el gancho.",
+    "Medios: licencias permitidas (CC BY-SA 3.0 Colt01, CC BY 2.0 Mall ZOFRI, panoramio CC BY-SA 3.0, Car carrier CC BY-SA 4.0, Nomadik CC BY 3.0). Colt01: Commons la describe como tablero con volante a la derecha (Mitsubishi Colt 2004), el pie 'VOLANTE A LA DERECHA' es fiel. Car carrier 01 es un buque en Veracruz de noche: el pie 'BARCO PORTAAUTOS' no miente, pero ilustra 'cruzan el Pacífico' sin serlo; riesgo bajo. El clip 'AUTOS EN EL ALTIPLANO' (dos 4x4 turísticos) se pone sobre 'siguieron subiendo, sin papeles... chutos': sugiere que esos son autos de contrabando; es lo más delicado del tema (contrabando) y conviene o cambiar la palabra de aparición o el pie a 'ALTIPLANO BOLIVIANO'. Duraciones 4 s y pies <= 28 c: cumplen. 'ZOFRI · IQUIQUE' ilustra con foto actual (pie no la fecha: bien).",
+    "Rúbrica: gancho 3 (ver arriba); claridad 4 (cronología 2008 -> 2014 -> chutos -> 2011 se sigue; el salto atrás a 2011 tras 2014 en la escena 6 despista un poco); ritmo_camara 4 (0 errores, 4,09 s/plano, 85,9 s dentro de 70-90); giro 4 (volante cambiado y 'Todo es legal hasta la frontera' son buenos remates); variedad 4 (sin frases de plantilla; 'En Bolivia les dicen chutos' es dato, no muleta); cierre 4 (dilema honesto con los dos polos ya en el video, sin partido; pero es un dilema interno de Bolivia y Chile queda de espectador: menos hilo de rivalidad/comentario chileno-boliviano que Ushuaia); parecido_viral 3 (tema práctico y poco conocido, pero sin rivalidad directa Chile-vecino ni un 'cruzar por Chile' tan palpable; más cercano al referente Más Allá del Mapa que a Ushuaia). Promedio 3,71 (<4): no aprobado, pero son arreglos de texto, sin reescritura total."
+  ],
+  "cambios": [
+    "GANCHO (texto): convertir el dato en incongruencia con interés para Chile y quitar la falsa paradoja del mar. Ej.: \"Cada año, miles de autos japoneses con el volante al revés llegan a Iquique, en Chile. Casi todos terminan en Bolivia, donde en teoría no pueden entrar.\" (verificar 'casi todos' con 70 % de ZOFRI: usar 'la mayoría' y 'según la Zona Franca'). Mantener 'cien mil / 2008' en tarjeta o en la escena 1 con atribución. Si se conserva 'Bolivia no tiene mar', que sea el segundo golpe, no la paradoja. Ajustar rótulo, clave y título (hoy 'Bolivia no tiene mar, pero compró 100.000 autos en Iquique': añadir 'según ZOFRI' no cabe; usar 'unos 100.000').",
+    "GANCHO (atribución): si se deja la cifra, decir 'según la Zona Franca, unos cien mil autos usados fueron a Bolivia en 2008'; la tarjeta '≈100.000' ya lo marca como estimación.",
+    "ESCENA 5 (texto): 'Los autos siguieron subiendo, sin papeles.' -> 'Muchos siguieron llegando, pero sin papeles.' (quita la tendencia no respaldada). 'Cruzan de noche por pasos no habilitados, cerca del salar de Coipasa' -> 'Según Carabineros, cruzan de noche por pasos no habilitados, cerca del salar de Coipasa'. 'una corredora' -> 'una tramitadora de autos' y quitar 'En Iquique' o decir 'Una tramitadora lo resumió a un diario boliviano en 2023'. Mantener la cita textual.",
+    "ESCENA 5 (medios): mover `aparecerEn` del video 'AUTOS EN EL ALTIPLANO' a una palabra del paisaje (p. ej. 'noche' o 'Coipasa') y cambiar el pie a 'ALTIPLANO BOLIVIANO' para que no se lea como imagen de los chutos; revalidar con validar-guion.mts y camara.mts.",
+    "ESCENA 6 (orden/claridad): dado que 2011 es anterior a 2014 y a los chutos recientes, abrir con marca temporal clara: 'Ya en 2011, Bolivia había legalizado casi setenta y dos mil. Ahora Rodrigo Paz prometió, en campaña, legalizar los demás; la Cámara Automotor Boliviana dice que eso alienta el contrabando.'",
+    "REMATE (opcional, para sumar hilo chileno): dejar el dilema sobre Bolivia pero añadir el ángulo de Chile en la voz previa (una frase atribuida: ZOFRI vende legalmente en Chile; el problema es el cruce), o remate tipo '¿Quién debería controlar este cruce: Bolivia, o también Chile?' (honesto, sin partido). Si no, dejar el actual.",
+    "DESCRIPCION/TABLA: en la descripción atribuir la cita a Los Tiempos 2023 (no a Iquique Hoy) y anotar en la tabla de hechos (fila 12) que la fuente da 'tramitadora', no 'corredora'; agregar a la fila 1 que la cifra de ANB (136.051) no aclara si incluye Arica."
+  ]
+}

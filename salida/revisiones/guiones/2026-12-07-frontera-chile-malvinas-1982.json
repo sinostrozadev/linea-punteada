@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-07-frontera-chile-malvinas-1982",
+  "canal": "linea-punteada",
+  "titulo": "1982: Chile ayudó a Gran Bretaña en la guerra de las Malvinas 🇨🇱🇬🇧",
+  "ranura": "2026-12-12T18:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {"B1": true, "B2": true, "B3": true, "B4": true, "B5": true, "B6": true, "B7": true},
+  "maquina": {
+    "validar_guion": "315 palabras, ~138,4 s estimados, título 66 chars, schema + fórmula clasica + cámara OK; cumple >= 110 s",
+    "camara": "17 planos en 137,9 s, 8,11 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 3, "giro": 4, "variedad": 3, "cierre": 4, "parecido_viral": 3},
+  "promedio": 3.57,
+  "motivos": [
+    "Ronda 1 aplicada: tabla chile-malvinas-1982.md creada; 'según Edwards' en Matthei-temor y radar; gancho atribuido ('así lo contó un oficial británico'); Balza 'pacto secreto' = 'entre Chile y el Reino Unido' (coincide con MercoPress 13-05-2024); Sea King 'a mediados de mayo' y 'discretamente'; todas las banderas 'normal'; pies 'HOY'; se añadió la reacción de Chile (gobierno 2005) y de Argentina (Balza). Se quitó el 'Pinochet no sabía' (bien: Matthei dijo que le informó 'de forma vaga').",
+    "Hechos nuevos verificados con web: Balza 03-09-2005 en MercoPress ('pragmáticas, sinceras y realistas, pero no sorprendentes'; se describe veterano, teniente coronel en Malvinas, prisionero de los británicos) = OK. Puccio (vocero): La Nueva 01-09-2005 y Ámbito dan 'las democracias no se hacen cargo de los errores ni de las atrocidades de los pasados dictatoriales' y que no habría roces con Argentina = OK en sustancia, pero la tabla lo cita a MercoPress 01-09-2005 y esa URL no la pude abrir (404): corregir la fuente a La Nueva/Ámbito. La voz parafrasea 'errores de la dictadura', correcto y sin sesgo. Matthei en TV, 'actuó solo' y 'de forma vaga' = MercoPress 31-08-2005, OK.",
+    "B3/B6 aprobados ahora. Equilibrio: Chile (Matthei defiende a Chile; gobierno se desliga), Argentina (Lami Dozo, Balza veterano); banderas neutras; cero burla. Mejora real frente a ronda 1.",
+    "Sin embargo el promedio sigue bajo 4: ritmo 3 (8,1 s/plano, 4 cortes; escenas de 20 s con un solo medio de 4 s y dos planos); los medios de las escenas 5 y 6 no ilustran lo que dice la voz (plaza de Punta Arenas para Puccio/Balza; Sea King otra vez, repetido de la escena 3, para Thatcher 1999 y el libro de Edwards 2014: pie honesto pero visualmente irrelevante).",
+    "Variedad 3: seis personajes con nombre en 138 s, el mismo Sea King dos veces; 'Y aquí está el giro' permitido por el BRIEF y no penaliza. Giro 4: 'lo confirmó el propio jefe aéreo chileno' con cita y año es una inversión real. Gancho 4 (paradoja en una frase atribuida, lugar y año). Cierre 4 (dilema honesto). Parecido al viral 3: rivalidad fuerte, pero es historia con muchos nombres, no la paradoja práctica de Ushuaia."
+  ],
+  "cambios": [
+    "Escena 6 (hoy): reemplazar el 2.º Sea King por un medio que ilustre 1999/2014: foto de Pinochet CC BY (Ministerio de RR. EE., la misma del largo Perú 1975) o tarjeta tipo 'cifra' con '1999' + 'THATCHER · CARTA A THE TIMES', o foto/ilustración de la portada del libro solo si la licencia lo permite (si no, tarjeta de texto con 'MY SECRET FALKLANDS WAR · 2014').",
+    "Escena 5 (reacciones): quitar la plaza de Punta Arenas como único medio; usar tarjeta 'barras/ranking' no, sino dos tarjetas de cita corta ('CHILE 2005: …' / 'ARGENTINA 2005: …') o mapa con las dos banderas neutras más tiempo; añadir un plano más en esa escena y en la 3 y la 4 (ninguna escena de ~20 s con 2 planos y 1 medio) para bajar a ~6–7 s/plano.",
+    "Tabla chile-malvinas-1982.md: la fuente de Puccio es La Nueva 01-09-2005 ('Chile descartó roces') y Ámbito, no MercoPress 01-09-2005 (URL 404); confianza media-alta con dos fuentes. Corregir también en `props.fuentes` si cita esa URL.",
+    "Opcional: acortar el gancho/escena 1 para ganar segundos de medio; mantener ≥ 110 s de voz (hoy ~138 s, hay margen)."
+  ],
+  "hechos_dudosos": [
+    "Puccio: dos fuentes secundarias argentinas; no abrí el original chileno ni la URL citada en la tabla.",
+    "Sea King: fecha omitida a propósito en la voz (18 vs 20 de mayo): correcto.",
+    "Balza 2024 'pacto secreto' entre Chile y el Reino Unido: coincide con MercoPress; columna de Perfil no abierta por mí."
+  ]
+}

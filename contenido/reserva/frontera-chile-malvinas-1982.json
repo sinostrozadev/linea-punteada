@@ -1,0 +1,743 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-chile-malvinas-1982",
+  "titulo": "1982: Chile ayudó a Gran Bretaña en la guerra de las Malvinas 🇨🇱🇬🇧",
+  "descripcion": "En 1982, mientras Argentina peleaba por las Malvinas, Chile vigilaba sus aviones desde Punta Arenas, según contó después el oficial británico Sidney Edwards.\nCuatro años antes, Chile y Argentina habían estado a punto de ir a la guerra por el canal Beagle. En 2005, el excomandante de la Fuerza Aérea chilena Fernando Matthei lo confirmó en televisión: dijo que actuó solo y que a Pinochet le informó de forma vaga. El gobierno chileno de 2005 se desligó; en Argentina, Martín Balza dijo que esas palabras no sorprendían, y en 2024 escribió sobre un \"pacto secreto\" entre Chile y el Reino Unido. ¿Chile debió quedarse neutral?\n\nFuentes:\n- MercoPress (2002 y 2005): Matthei reconoce la cooperación; reacciones en Chile y Argentina\n- La Tercera y The Clinic (2014): Sidney Edwards y \"My Secret Falklands War\"\n- Perfil: el radar de Punta Arenas y la frase de Galtieri según Lami Dozo\n- margaretthatcher.org y La Nación (1999): Thatcher visita a Pinochet\n- Perfil / MercoPress (2024): columna de Martín Balza\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#malvinas"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-chile-malvinas-1982",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "PUNTA ARENAS — EL RADAR DE 1982",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "En 1982, mientras Argentina peleaba por las Malvinas, Chile vigilaba sus aviones desde Punta Arenas. Así lo contó después un oficial británico.",
+      "rotulo": "1982",
+      "planos": [
+        {
+          "centro": [
+            -64.5,
+            -52.5
+          ],
+          "zoom": 5.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -66.0,
+            -52.8
+          ],
+          "zoom": 5.6,
+          "entrada": "zoom",
+          "en": "vigilaba",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -67.5,
+          "lat": -49.0,
+          "mirar": [
+            -57.85,
+            -51.69
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -73.5,
+          "lat": -52.0,
+          "mirar": [
+            -57.85,
+            -51.69
+          ],
+          "expresion": "normal",
+          "escala": 0.9,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "GB",
+          "lon": -58.5,
+          "lat": -49.5,
+          "mirar": [
+            -67.5,
+            -49.0
+          ],
+          "expresion": "normal",
+          "escala": 0.8,
+          "aparecerEn": "británico",
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -59.0,
+          "lat": -51.7,
+          "texto": "MALVINAS / FALKLAND",
+          "tipo": "region",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.92,
+          "lat": -53.16,
+          "texto": "PUNTA ARENAS",
+          "tipo": "pin",
+          "aparecerEn": "Punta",
+          "quedarse": 0
+        }
+      ],
+      "clave": [
+        "1982",
+        "Malvinas",
+        "Punta Arenas",
+        "oficial británico"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "El 2 de abril de 1982, Argentina desembarcó en las Malvinas. Cuatro años antes, en 1978, había estado a punto de ir a la guerra con Chile por las islas del canal Beagle.",
+        "rotulo": {
+          "texto": "2 DE ABRIL",
+          "dice": "abril"
+        },
+        "planos": [
+          {
+            "centro": [
+              -58.5,
+              -51.8
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.8,
+              -55.0
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "en": "1978",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -57.85,
+            "lat": -51.69,
+            "texto": "STANLEY / PTO. ARGENTINO",
+            "tipo": "pin",
+            "aparecerEn": "desembarcó"
+          },
+          {
+            "lon": -66.8,
+            "lat": -55.25,
+            "texto": "PICTON, NUEVA, LENNOX",
+            "tipo": "region",
+            "aparecerEn": "Beagle"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Scenes of Stanley, Falkland Islands.webm",
+            "buscar": "Scenes of Stanley Falkland Islands",
+            "pie": "STANLEY/PTO. ARGENTINO HOY",
+            "aparecerEn": "Malvinas",
+            "duracionSeg": 4,
+            "desdeSeg": 20
+          }
+        ],
+        "clave": [
+          "2 de abril",
+          "Malvinas",
+          "1978",
+          "Beagle"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Según Sidney Edwards, el jefe de la Fuerza Aérea chilena, Fernando Matthei, temía que Argentina viniera después por las islas del Beagle. Y el jefe aéreo argentino de entonces, Basilio Lami Dozo, contó que Galtieri había dicho: «Que saquen el ejemplo de lo que estamos haciendo ahora, porque después les toca a ellos».",
+        "rotulo": {
+          "texto": "«DESPUÉS LES TOCA»",
+          "dice": "toca"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.0,
+              -45.0
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.0,
+              -38.0
+            ],
+            "zoom": 4.6,
+            "entrada": "paneo",
+            "en": "Galtieri",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -66.8,
+            "lat": -55.25,
+            "texto": "ISLAS DEL BEAGLE",
+            "tipo": "region",
+            "aparecerEn": "Beagle"
+          },
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Galtieri"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Fernando Matthei-EC 1979 09 11.jpg",
+            "buscar": "Fernando Matthei 1979",
+            "pie": "FERNANDO MATTHEI · 1979",
+            "aparecerEn": "Matthei",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Lami Dozo, citado en Perfil",
+          "dice": "Dozo"
+        },
+        "clave": [
+          "Edwards",
+          "Matthei",
+          "Lami Dozo",
+          "Galtieri"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Edwards, oficial de la Real Fuerza Aérea británica, llegó a Chile en abril. Según él, desde el radar de Punta Arenas se veían los despegues en Río Gallegos, Río Grande y Ushuaia, y los británicos instalaron otro radar en el sur de Chile.",
+        "rotulo": {
+          "texto": "EL RADAR",
+          "dice": "radar"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.5,
+              -53.0
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.0,
+              -53.0
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "en": "despegues",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.22,
+            "lat": -51.62,
+            "texto": "RÍO GALLEGOS",
+            "tipo": "pin",
+            "aparecerEn": "Gallegos"
+          },
+          {
+            "lon": -67.71,
+            "lat": -53.79,
+            "texto": "RÍO GRANDE",
+            "tipo": "pin",
+            "aparecerEn": "Grande"
+          },
+          {
+            "lon": -68.3,
+            "lat": -54.8,
+            "texto": "USHUAIA",
+            "tipo": "pin",
+            "aparecerEn": "Ushuaia"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.92,
+            "lat": -53.16,
+            "icono": "📡",
+            "escala": 1.1,
+            "aparecerEn": "radar"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:C-240 Douglas A-4 Skyhawk Fuerza Aerea Argentina (8164188365).jpg",
+            "buscar": "Douglas A-4 Skyhawk Fuerza Aerea Argentina",
+            "pie": "A-4 SKYHAWK ARGENTINO",
+            "aparecerEn": "despegues",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Sidney Edwards",
+          "Punta Arenas",
+          "Río Gallegos",
+          "Ushuaia"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "A mediados de mayo, un helicóptero británico Sea King apareció quemado cerca de Punta Arenas, lejos de la zona de guerra. Chile devolvió a sus tripulantes a Gran Bretaña, discretamente.",
+        "rotulo": {
+          "texto": "SEA KING",
+          "dice": "Sea"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.9,
+              -53.1
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.2,
+              -53.05
+            ],
+            "zoom": 8.0,
+            "entrada": "corte",
+            "en": "devolvió",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -71.3,
+            "lat": -53.05,
+            "icono": "🚁",
+            "escala": 1.0,
+            "aparecerEn": "helicóptero"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Westland Sea King HC4 (466465773).jpg",
+            "buscar": "Westland Sea King HC4",
+            "pie": "SEA KING HC4 · MISMO MODELO",
+            "aparecerEn": "helicóptero",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "mayo",
+          "Sea King",
+          "Punta Arenas",
+          "discretamente"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: lo confirmó el propio jefe aéreo chileno. En 2005, Matthei dijo en televisión: «Hice todo lo posible para que Argentina perdiera la guerra». Aseguró que actuó solo y que a Pinochet le informó de forma vaga.",
+        "rotulo": {
+          "texto": "«TODO LO POSIBLE»",
+          "dice": "posible"
+        },
+        "planos": [
+          {
+            "centro": [
+              -64.5,
+              -52.5
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.0,
+              -52.8
+            ],
+            "zoom": 5.4,
+            "entrada": "corte",
+            "en": "Aseguró",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -73.5,
+            "lat": -52.0,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Matthei"
+          },
+          {
+            "pais": "AR",
+            "lon": -67.5,
+            "lat": -49.0,
+            "mirar": [
+              -70.92,
+              -53.16
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Argentina"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2005",
+            "sub": "MATTHEI LO CONFIRMA EN TELEVISIÓN",
+            "tipo": "cifra",
+            "icono": "📺",
+            "aparecerEn": "2005",
+            "duracionSeg": 3
+          }
+        ],
+        "fuente": {
+          "texto": "MercoPress, 31-08-2005",
+          "dice": "televisión"
+        },
+        "clave": [
+          "2005",
+          "Matthei",
+          "actuó solo",
+          "Pinochet"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Firma Fernando Matthei.png",
+            "buscar": "Firma Fernando Matthei",
+            "pie": "FIRMA DE FERNANDO MATTHEI",
+            "aparecerEn": "Aseguró",
+            "duracionSeg": 4
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En Chile, el gobierno de 2005 respondió que las democracias no cargan con los errores de la dictadura. En Argentina, Martín Balza, veterano de Malvinas, dijo que esas palabras eran sinceras, pero no sorprendentes. En 2024 escribió sobre un «pacto secreto» entre Chile y el Reino Unido.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "DOS RESPUESTAS",
+          "dice": "respondió"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.0,
+              -45.0
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -65.0,
+              -42.0
+            ],
+            "zoom": 4.8,
+            "entrada": "paneo",
+            "en": "Balza",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -73.5,
+            "lat": -44.0,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Chile"
+          },
+          {
+            "pais": "AR",
+            "lon": -64.0,
+            "lat": -40.0,
+            "mirar": [
+              -70.65,
+              -33.45
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Balza"
+          }
+        ],
+        "fuente": {
+          "texto": "MercoPress, 01 y 03-09-2005 · Perfil, 2024",
+          "dice": "Balza"
+        },
+        "clave": [
+          "2005",
+          "Balza",
+          "2024",
+          "pacto secreto"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:00ß 2930. Punta Arenas - Chile.jpg",
+            "buscar": "Punta Arenas Chile",
+            "pie": "PLAZA DE PUNTA ARENAS",
+            "aparecerEn": "gobierno",
+            "duracionSeg": 4
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En 1999, con Pinochet detenido en Londres, Margaret Thatcher pidió su libertad: dijo que la ayuda chilena salvó vidas británicas. Y en 2014, Edwards lo escribió en un libro: sin Chile, no habrían ganado.",
+        "rotulo": {
+          "texto": "LONDRES, 1999",
+          "dice": "1999"
+        },
+        "planos": [
+          {
+            "centro": [
+              -64.5,
+              -52.5
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -64.5,
+              -52.5
+            ],
+            "zoom": 5.4,
+            "entrada": "corte",
+            "en": "2014",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Westland Sea King HC4 (466465315).jpg",
+            "buscar": "Westland Sea King HC4",
+            "pie": "SEA KING HC4 · MISMO MODELO",
+            "aparecerEn": "2014",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1999",
+          "Thatcher",
+          "2014",
+          "Edwards"
+        ],
+        "tarjetas": [
+          {
+            "texto": "1999",
+            "sub": "THATCHER VISITA A PINOCHET EN LONDRES",
+            "tipo": "cifra",
+            "icono": "🇬🇧",
+            "aparecerEn": "1999",
+            "duracionSeg": 3.5
+          }
+        ],
+        "fuente": {
+          "texto": "margaretthatcher.org · La Tercera, 2014",
+          "dice": "Thatcher"
+        }
+      }
+    ],
+    "remate": "¿Chile hizo bien en ayudar a Gran Bretaña, o debió quedarse neutral?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -64.5,
+          -52.5
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -75.0,
+        "lat": -49.0,
+        "texto": "¿HIZO BIEN?"
+      },
+      {
+        "lon": -62.0,
+        "lat": -47.0,
+        "texto": "¿O NEUTRAL?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "MercoPress, 27-03-2002: Matthei confirma que Chile apoyó a Gran Bretaña",
+        "url": "https://en.mercopress.com/2002/03/27/chile-admits-supporting-britain"
+      },
+      {
+        "texto": "MercoPress, 25-06-2005: Matthei (La Tercera) y la 'cooperación estratégica'",
+        "url": "https://en.mercopress.com/2005/06/25/chilean-general-confirms-british-aid-during-1982-war"
+      },
+      {
+        "texto": "MercoPress, 31-08-2005: 'Hice todo lo posible para que Argentina perdiera la guerra'",
+        "url": "https://en.mercopress.com/2005/08/31/i-did-everything-possible-to-make-argentina-loose-malvinas-war"
+      },
+      {
+        "texto": "La Tercera, 12-07-2014: Sidney Edwards, 'sin colaboración de Chile no hubiéramos ganado la guerra'",
+        "url": "https://www.latercera.com/noticia/sidney-edwards-ex-oficial-de-la-fuerza-aerea-britanica-sin-colaboracion-de-chile-no-hubieramos-ganado-la-guerra/"
+      },
+      {
+        "texto": "Perfil: por qué Chile apoyó a Gran Bretaña (radar de Punta Arenas, 1978, frase de Galtieri según Lami Dozo)",
+        "url": "https://www.perfil.com/noticias/actualidad/guerra-de-malvinas-por-que-chile-apoyo-gran-bretana-y-no-a-argentina.phtml"
+      },
+      {
+        "texto": "The Clinic, 07-07-2014: el radar de Punta Arenas según Edwards",
+        "url": "https://www.theclinic.cl/2014/07/07/exagente-britanico-revela-detalles-de-ayuda-chilena-en-guerra-de-malvinas/"
+      },
+      {
+        "texto": "Margaret Thatcher Foundation: encuentro con Pinochet, 26-03-1999",
+        "url": "https://www.margaretthatcher.org/document/243640"
+      },
+      {
+        "texto": "La Nación (Argentina): 'Thatcher: Pinochet nos ayudó en las Malvinas' y el Sea King del 18-05-1982",
+        "url": "https://www.lanacion.com.ar/el-mundo/thatcher-pinochet-nos-ayudo-en-las-malvinas-nid115133"
+      },
+      {
+        "texto": "MercoPress, 13-05-2024: columna de Martín Balza sobre el 'pacto secreto'",
+        "url": "https://en.mercopress.com/2024/05/13/falklands-war-the-secret-pact-between-chile-and-the-united-kingdom-ex-head-of-argentine-army"
+      },
+      {
+        "texto": "MercoPress, 05-04-2012: el memorando de Matthei (helicóptero cerca de Punta Arenas, radar apagado el 8 de junio)",
+        "url": "https://en.mercopress.com/2012/04/05/memorandum-for-lady-thatcher-on-chile-s-support-during-falklands-conflict"
+      },
+      {
+        "texto": "MercoPress, 01-09-2005: el gobierno chileno (Puccio, Walker) responde a Matthei",
+        "url": "https://en.mercopress.com/2005/09/01/chilean-says-falklands-revelations-won-t-hurt-ties-with-argentina"
+      },
+      {
+        "texto": "MercoPress, 03-09-2005: Martín Balza, 'pragmáticas, sinceras y realistas, pero no sorprendentes'",
+        "url": "https://en.mercopress.com/2005/09/03/us-support-to-uk-in-falklands-war-was-decisive"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 5,
+      "centro": [
+        -64.5,
+        -52.5
+      ],
+      "zoomInicial": 5.2,
+      "zoomFinal": 5.4,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "alcance",
+          "puntos": [
+            [
+              -70.92,
+              -53.16
+            ],
+            [
+              -69.22,
+              -51.62
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "Gallegos"
+        },
+        {
+          "id": "alcance2",
+          "puntos": [
+            [
+              -70.92,
+              -53.16
+            ],
+            [
+              -67.71,
+              -53.79
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "Grande"
+        },
+        {
+          "id": "alcance3",
+          "puntos": [
+            [
+              -70.92,
+              -53.16
+            ],
+            [
+              -68.3,
+              -54.8
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "Ushuaia"
+        }
+      ]
+    }
+  }
+}

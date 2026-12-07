@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-07-frontera-chile-argentina-larga",
+  "canal": "linea-punteada",
+  "titulo": "La frontera Chile–Argentina: ¿5.308 o 6.691 kilómetros? 🇨🇱🇦🇷",
+  "ranura": "2026-12-13T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-titulo": false,
+    "B3": true,
+    "B-tabla": true
+  },
+  "maquina": {
+    "validar_guion": "OK: 185 palabras, ~78,9 s, titulo 60, schema+formula (directa)+camara OK",
+    "camara": "8 planos en 79,3 s, 9,91 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 3,
+    "claridad": 4,
+    "ritmo_camara": 3,
+    "giro": 3,
+    "variedad": 3,
+    "cierre": 3,
+    "parecido_viral": 2
+  },
+  "promedio": 3.0,
+  "motivos": [
+    "BLOQUEANTE B-tabla/B3: no existe tabla de hechos en contenido/verificaciones/ para este guion (ni 'larga' ni 'chile-argentina'). El brief la exige antes de entregar; sin ella nada esta auditado. Verificado por el revisor con web: (a) 5.308 km INDEC y 'tercera mas larga tras Canada-EE.UU. y Kazajistan-Rusia' aparecen solo en Wikipedia (una fuente secundaria; falta la primaria INDEC/IGN/DIFROL); (b) 6.691 km = CIA via IndexMundi, pagina 'actualizada 2021' (mejor citar el CIA World Factbook directo); (c) '27 pasos' esta en el informe de la Camara de Diputados (jun-2025) pero otras fuentes dan otras cifras (36 identificados por el Senado, 27 'priorizados' en otro documento): se atribuye bien a la Camara, pero la tabla debe registrar la discrepancia; (d) Hito I-I: Cancilleria argentina 24-07-2024 confirma que la Comision Mixta se constituyo en Cabo Espiritu Santo para revisarlo (reunion del 23-07), OK; (e) Fitz Roy-Murallon: Wikipedia dice indefinida y que solo la cartografia chilena lo muestra asi (Argentina dibuja su reclamo previo a 1998): el guion lo da como hecho neutro 'todavia no esta trazada', conviene la version de ambos lados; (f) meridiano 68 34' y regla de cumbres/divisoria de aguas: de la Ley 1116, plausibles, pero no hay fila que lo pruebe; Ojos del Salado 'justo por la cima' sin fuente en la tabla.",
+    "Medios: las 4 fotos existen en Commons con licencia permitida (CC BY-SA 3.0/4.0), todas >= 4 s y pies <= 28; sin riesgo de licencia. Pie 'OJOS DEL SALADO · 2004' esta bien (la foto es de 2004).",
+    "Gancho 3: abre con dos cifras en conflicto (buen numero temprano) pero es una discrepancia estadistica, no una paradoja practica; no hay lugar concreto en el cuadro 0 (solo ambos paises a color, zoom 3.6) y la frase de gancho tiene ~34 palabras. Parecido viral 2: es un tour enciclopedico (Zapaleri -> Ojos -> pasos -> hielo -> recta), sin la rivalidad ni la paradoja 'cruzar por Chile' que hizo funcionar a Ushuaia; no se compara con V9r7aHUI6Is.",
+    "Ritmo 3: 9,9 s/plano con solo 1 corte; las escenas 5 (Tierra del Fuego) y 6 (Hito I-I) no tienen foto ni clip, solo mapa/tarjeta/icono, y el gancho (~13 s) tampoco; los tramos de mapa quedan cerca del limite de 8 s sin cambio visual. Con la formula D se esperaban 4 tipos de imagen y aqui son foto + mapa + tarjeta + icono, sin clip.",
+    "Giro 3: lo mejor es 'Campo de Hielo sin trazar' y 'se vuelve una recta', pero no hay inversion con cifra; la escena 6 (revision de un hito en 2024) es un final anticlimatico: la fuente dice que es preparatoria y no informa resultado. Variedad 3: construccion de itinerario ('Empieza... Baja... Mas al sur... Ya en'). Cierre 3: '¿une o separa?' es retorica y no divide a la audiencia como el dilema de Ushuaia; no hay un lado que defender."
+  ],
+  "cambios": [
+    "TABLA (bloqueante): crear contenido/verificaciones/<slug>.md con afirmacion · fuente 1 · fuente 2 · confianza para: 5.308 km (INDEC primaria o IGN/DIFROL), 6.691 km (CIA World Factbook directo), 'tercera mas larga' (lista CIA/otra), regla de 1881 y meridiano 68 34' (Ley 1116/tratado arts. 1 y 3), Ojos del Salado sobre la frontera, 27 pasos (con la nota de que otras listas dan 36), Fitz Roy-Murallon con ambas versiones, Hito I-I 2024. Sin fuente → fuera del guion.",
+    "FITZ ROY-MURALLON: decir la version de ambos ('Chile lo muestra sin trazar; Argentina dibuja otra linea') en vez de dar la ausencia de trazado como hecho unico; la tabla debe respaldarlo con fuente primaria (Acuerdo 1998 / cartografia IGM-IGN).",
+    "ESCENA 6 (Hito I-I): hoy cierra en un dato sin desenlace (revision 'preparatoria'). Reemplazar por un dato con peso (p. ej. cuantos hitos/cuanta frontera esta sin demarcar o disputada, con fuente) o fusionar con la 5 para ganar una foto/clip de Tierra del Fuego; ademas dar medio visual a las escenas 5 y 6 (foto de hito/meridiano de Commons, pie <= 28, >= 4 s).",
+    "GANCHO/VIRAL: anclar en una paradoja practica Chile–Argentina que se entienda en una frase (la frontera que nadie sabe cuanto mide, pero que ya se cruza por X pasos) y poner un lugar concreto en el cuadro 0 (Zapaleri/Ojos/Paso Libertadores) con rotulo de 1-2 palabras; acortar la primera frase a <= 25 palabras.",
+    "CIERRE: cambiar '¿une o separa?' por un dilema que divida y sea honesto (ej. cual de las dos medidas deberian usar los dos paises, o si el tramo sin trazar debe resolverse ya), sin tomar partido.",
+    "RITMO: sumar al menos 2-3 cambios de plano/zoom reales y un clip de video (videos.mts) para llegar a >= 4 tipos de imagen; ningun tramo > 8 s solo con mapa."
+  ]
+}

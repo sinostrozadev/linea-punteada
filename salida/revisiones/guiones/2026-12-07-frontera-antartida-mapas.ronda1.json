@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-07-frontera-antartida-mapas",
+  "canal": "linea-punteada",
+  "titulo": "Tres países pintan el mismo pedazo de Antártida en su mapa 🇨🇱🇦🇷🇬🇧",
+  "ranura": "2026-12-12T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-titulo": true,
+    "B3": true,
+    "B-tabla": true
+  },
+  "maquina": {
+    "validar_guion": "ERROR: titulo 71 UTF-16 (max 70); 324 palabras, ~148 s estimados (C ok, >=110 s)",
+    "camara": "11 planos en 147,6 s, 13,42 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "ritmo_camara": 3,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.57,
+  "motivos": [
+    "B-titulo: 71 unidades UTF-16 (3 banderas = 12); la nube lo rechaza. Basta quitar 1 caracter.",
+    "B3 (Bahia Esperanza 1952): la fuente citada (Hansard 20-02-1952) dice que el John Biscoe desembarco un grupo civil, que una partida argentina 'los obligo a reembarcarse' y que la Cancilleria argentina dijo que su comandante habia actuado por error; la fragata Burghead Bay aparece solo despues, llevando al gobernador de las Malvinas, y el base se reabrio 'sin mas incidentes'. La ametralladora sobre las cabezas viene de fuentes secundarias (en-Wikipedia, History Today), no de la citada. 'Los britanicos volvieron escoltados por una fragata' no esta respaldado como se dice (la fragata llevo al gobernador y encallo el 7-02). Ademas se omite la version argentina (error del comandante): tema Chile/Argentina debe llevar ambas versiones.",
+    "B-tabla: contenido/verificaciones/antartida-tres-reclamos.md es de otro guion (Palma/Las Estrellas, 2026-11-18); no cubre Ley 26.651, DIFROL, declaraciones 1941/47/48, Bahia Esperanza 1952, CIJ 1955-56 ni las bases Frei/Rothera. Falta la tabla de este guion (afirmacion, fuente 1, fuente 2, confianza). Sin tabla no se puede aprobar.",
+    "Verificado con web y OK: Ley 26.651 sancionada 20-10-2010, mapa bicontinental obligatorio en todo el sistema educativo con el sector antartico 'en su real proporcion' (argentina.gob.ar); CIJ: demanda del Reino Unido 4-05-1955, Chile (15-07) y Argentina (1-08) no aceptaron jurisdiccion, casos retirados de la lista 16-03-1956 (icj-cij.org); DIFROL autoriza mapas/obras con limites y fronteras de Chile, incluidas importadas (WTO/ChileAtiende; DFL 83 de 1979; el texto literal del articulo no pude abrirlo, bcn.cl no cargo: confirmar con difrol.cl); Hope Bay 1-02-1952 fecha correcta. Sectores 1908/1940/1946 y solapamiento 53-74 O consistentes con la tabla previa (fuente secundaria Wikipedia; sumar BCN decreto 1747 y London Gazette/decreto 8944). Declaraciones conjuntas 1941/47/48: no verificadas por mi (la pagina de Cancilleria no se abrio); exigir cita textual.",
+    "Rubrica: gancho 4 (paradoja y 3 paises en la 1.a frase, pero 'pedazo' sin numero ni lugar concreto; 25 palabras); claridad 3 (tres sectores con meridianos y tres fechas seguidos en esc. 2-3 cuesta seguirlos por voz); ritmo_camara 3 (13,4 s/plano; esc. 2, 3 y 7 sin medio, solo areas; 148 s es largo para 11 planos, riesgo de tramos >8 s sin cambio visual); giro 4 (congelador, permitido 'Y aqui esta el giro'); variedad 4; cierre 4 (dilema de cuatro opciones que divide, honesto); parecido_viral 3 (Ushuaia es practico y cercano; aca el rival es el Reino Unido, tema abstracto de meridianos y sin 'cruzar por Chile' concreto). Promedio 3,57 < 4.",
+    "Medios: pies de 29 caracteres ('BAHIA ESPERANZA - BASE ACTUAL', 'CORTE INTERNACIONAL - LA HAYA') exceden el limite de 28; el pie de Esperanza dice 'BASE ACTUAL' para una foto de hoy en escena 1952 (correcto que lo diga, pero ilustra el pasado: ok si queda claro). Escena 'hoy': la foto de Frei aparece en 'argentina' (frase 'base argentina Esperanza'), pero muestra la base chilena: cambiar aparecerEn a 'Frei'. No abri los archivos de Commons: confirmar licencias y que existan los 4 nombres exactos."
+  ],
+  "cambios": [
+    "TITULO: quitar >=1 caracter, p. ej. 'Tres paises pintan el mismo pedazo de Antartida en su mapa' -> 'Tres paises dibujan el mismo pedazo de Antartida 🇨🇱🇦🇷🇬🇧' (<=70 UTF-16).",
+    "ESCENA 5 (Bahia Esperanza): reescribir segun Hansard: 'El 1 de febrero de 1952, un grupo britanico desembarco en Bahia Esperanza para reabrir su base. Una partida argentina los obligo a volver al barco; segun fuentes britanicas disparo una ametralladora sobre sus cabezas. Buenos Aires dijo que su comandante habia actuado por error.' Quitar la fragata y el icono de ancla (o aclarar que fue despues). Agregar fuente secundaria (en.wikipedia Hope Bay incident / History Today) a descripcion y props.fuentes.",
+    "TABLA DE HECHOS: crear contenido/verificaciones/antartida-mapas.md con una fila por afirmacion con cifra, fecha o nombre: Ley 26.651; DIFROL (articulo exacto del DFL 83/1979 y que alcanza a mapas importados); sectores 1908/1940/1946 con fuente primaria (Letters Patent, Decreto 1747 BCN, Decreto 8944); declaraciones 1941/1947/1948; Hope Bay; CIJ; Tratado art. IV (12 firmantes); bases Esperanza/Frei/Rothera y coordenadas. Dos fuentes cada una.",
+    "ESCENA 2 y 3 (claridad): dejar solo las fechas en voz y llevar los meridianos a las areas/cotas; p. ej. 'Londres trazo su sector en 1908, Chile el suyo en 1940, Argentina en 1946. Entre los tres hay una cuña donde se pisan.' Fusionar 2 y 3 si hace falta y usar el ahorro para aire visual.",
+    "MEDIOS: acortar pies a <=28 caracteres ('BAHIA ESPERANZA HOY', 'CORTE INTERNACIONAL'); mover la foto de Frei a aparecerEn 'Frei'; agregar un medio (foto o clip real) en las escenas 2/3 o 7 para que ningun tramo supere 8 s sin cambio visual. Revalidar con validar-guion.mts y camara.mts.",
+    "OPCIONAL (viral): abrir el gancho con un numero y un lugar concreto, p. ej. 'En el mapa de Argentina, de Chile y del Reino Unido, la misma cuña de 21 grados de Antartida es suya.' (verificar 21 grados = 74-53)."
+  ]
+}

@@ -1,0 +1,4 @@
+# Notas — patagonia-1881 (C)
+- Fórmula `clasica`: la `directa` rechaza > 230 palabras. El esquema de la clásica obliga a una escena `mito`, una `giro` que empiece por "Y aquí está el giro", una `hoy` final, `fuenteEnVoz` y ≥ 300 palabras. Se cumplió con el mínimo de andamiaje: la escena `mito` es la LECTURA CHILENA (sin "dicen que" ni "la verdad es más rara"), y la única frase de andamiaje es "Y aquí está el giro" (exigida por zod).
+- Ronda 2: 308 palabras, ~138 s estimados (validar-guion), vozRitmo +8 % por el AVISO 3 (la nube rechaza C con < 110 s reales).
+- Se evitó repetir el Short del Estrecho (2026-11-19): ese contaba la toma de 1843, el art. 5 y la declaración de 2026; este, las dos lecturas de la Patagonia, Lima y el valor de la tierra (petróleo 1907). Los Osborn se repiten en una escena.

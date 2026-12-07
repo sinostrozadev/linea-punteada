@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-07-frontera-charana-1975",
+  "canal": "linea-punteada",
+  "titulo": "1975: Chile ofreció a Bolivia un corredor al mar. ¿Qué pasó? 🇨🇱🇧🇴",
+  "ranura": "2026-12-10T18:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-hechos": false,
+    "B-referente": false,
+    "B-legal": false,
+    "B-opinion": false
+  },
+  "maquina": {
+    "validar_guion": "302 palabras, ~137,2 s estimados, titulo 69 UTF-16 (<=70), vozRitmo +8 %, schema + formula + camara OK. Voz real estimada ~113 s (109 s a +12 % x 1,12/1,08): pasa 110 s con margen de solo ~3 s",
+    "camara": "24 planos en 136,7 s, 5,70 s/plano, 9 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Ronda 1 aplicada: (1) 'hoy' ahora dice 'avanzar hacia normalizar sus relaciones diplomaticas, rotas desde 1978', fila 15 y descripcion coherentes con BioBio; (2) banderas: gancho BO/CL/PE todas 'normal', escena 1976 las tres 'normal', escena canje BO 'normal'; gancho ya no dice 'la ultima palabra la tenia Peru' sino 'el tratado de 1929 obligaba a consultar a Peru'; (3) vozRitmo +8 % con 302 palabras (~113 s); (4) medios: quitados video Altiplano, filme 1925 y retrato de Banzer (trato igual a los dos); escena 1978 dice 'Las versiones difieren' y 'Chile no aceptó compartir soberanía en un territorio que considera propio'; (5) fuentes: se agrego el PDF del fallo CIJ 2018. Referente 52y6DiqeKp4 sigue sin verificar por mi (YouTube).",
+    "Sin bloqueantes. Hechos y neutralidad OK. Medios: 5 fotos (Visviri atardecer CC BY-SA 4.0 y Album de Arica 1928 PD, existen en Commons con esas licencias; Charana 2009, via Visviri, CIJ), todas 4 s, pies <= 28 caracteres y honestos. Ningun tramo de ~8 s o mas sin cambio visual: las escenas sin medios (canje, 1976, 1978) tienen cada una 2-3 planos mas tarjeta/areas/banderas/icono repartidos (huecos estimados <= 6 s; la camara reporta 0 violaciones). Ojo en 'hoy': solo foto de 4 s + 2 planos, gap cierre-remate ~ 5 s: aceptable.",
+    "El promedio NO sube de 3,71 y no se infla: con los medios quitados la pieza queda solo con fotos (variedad 3: sin video, 3 de 8 escenas sin imagen real, frases de plantilla 'Y aqui esta el giro'); parecido_viral 3: tema historico-diplomatico denso en fechas (1962/1975/1976/1978/2018/2026), menos paradoja cotidiana que Ushuaia. Umbral de aprobacion (promedio >= 4) no se alcanza."
+  ],
+  "cambios": [
+    "Opcional para llegar a >=4: reemplazar una de las fotos por un clip PD verificado de Charana/Arica/tren (scripts/videos.mts buscar, fijar desdeSeg comprobado) y dar imagen real a la escena 1976 o 1978 (p. ej. foto del puerto de Arica) para subir variedad; recortar una fecha de la escena 1978 y de 'hoy' para aliviar densidad.",
+    "Verificar props.referente 52y6DiqeKp4 (titulo/vistas) antes del render.",
+    "vozRitmo +8 %: margen de ~3 s sobre 110 s; si se recorta texto, compensar o la nube lo rechaza."
+  ],
+  "hechos_dudosos": [
+    "Fecha de la contrapropuesta peruana: fuentes dan 18 o 19 de noviembre de 1976; 'noviembre de 1976' es seguro.",
+    "Alcance de la 'soberania compartida': algunas fuentes dicen solo sobre el ultimo tramo costero; la voz dice 'franja costera', consistente.",
+    "Fraccion de culpas: la tabla ya evita atribuir motivo a Peru; mantenerlo.",
+    "Oct 2026: si se quiere nombrar embajadores, solo como 'aspiracion' declarada por el presidente boliviano, con atribucion; no como acuerdo."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-07"
+}
