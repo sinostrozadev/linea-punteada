@@ -1,0 +1,242 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-beagle-1978",
+  "titulo": "Chile y Argentina, a horas de la guerra por 3 islas del Beagle 🇨🇱🇦🇷",
+  "descripcion": "El 22 de diciembre de 1978, en la madrugada, Argentina tenía en marcha el Operativo Soberanía: desembarcar en las islas Picton, Lennox y Nueva, que un arbitraje de 1977 había dado a Chile y que Argentina declaró nulo. El 19 de diciembre un temporal había separado a las flotas. Horas antes del desembarco, Juan Pablo II pidió un último esfuerzo por la paz y anunció un enviado: el cardenal Antonio Samoré. El 8 de enero de 1979, en Montevideo, los dos países se comprometieron a no usar la fuerza, y en 1984 firmaron en el Vaticano el Tratado de Paz y Amistad. ¿Lo frenó el papa, o nunca iba a empezar?\n\nFuentes:\nhttps://treaties.un.org/doc/Publication/UNTS/Volume%201399/volume-1399-I-23392-Other.pdf\nhttps://www.argentina.gob.ar/normativa/nacional/26322/texto\nhttps://es.wikipedia.org/wiki/Conflicto_del_Beagle\nhttps://www.meganoticias.cl/nacional/530272-chile-argentina-guerra-beagle-1978-operacion-soberania-juan-pablo-ii-mediacion-papal.html\nhttps://www.argentina.gob.ar/interior/centros-de-frontera/cardenal-samore\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": ["#shorts", "#geografia", "#historia", "#chile", "#argentina", "#beagle"],
+  "props": {
+    "id": "2026-12-07-frontera-beagle-1978",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/hYzFaRO0_C8",
+    "cabecera": "CANAL BEAGLE — 22 DE DICIEMBRE DE 1978",
+    "acento": "coral",
+    "gancho": {
+      "texto": "El 22 de diciembre de 1978, a las cuatro de la mañana, Argentina iba a desembarcar en tres islas del Beagle que Chile administraba. Lo frenó un mensaje del papa.",
+      "rotulo": "BEAGLE 1978",
+      "planos": [
+        { "centro": [-67.0, -45.5], "zoom": 4.4, "entrada": "corte", "deriva": 0.2 },
+        { "centro": [-66.8, -55.1], "zoom": 7.4, "entrada": "zoom", "en": "Beagle", "deriva": 0.3 }
+      ],
+      "areas": [
+        { "pais": "Argentina", "color": "azul", "trama": "plena", "aparecerEn": 0, "quedarse": "siempre" },
+        { "pais": "Chile", "color": "rojo", "trama": "plena", "aparecerEn": 0, "quedarse": "siempre" },
+        {
+          "poligono": [[-67.15, -54.95], [-66.6, -54.9], [-66.3, -55.15], [-66.5, -55.38], [-67.0, -55.38]],
+          "color": "amarillo",
+          "trama": "plena",
+          "etiqueta": "LAS 3 ISLAS",
+          "aparecerEn": "islas",
+          "quedarse": 1
+        }
+      ],
+      "banderas": [
+        { "pais": "AR", "lon": -64.5, "lat": -39.0, "mirar": [-66.8, -55.1], "expresion": "enojo", "escala": 1.2, "aparecerEn": 0, "desaparecerEn": "Beagle" },
+        { "pais": "CL", "lon": -76.0, "lat": -45.0, "mirar": [-66.8, -55.1], "expresion": "sorpresa", "escala": 1.0, "aparecerEn": 0, "desaparecerEn": "Beagle" }
+      ],
+      "etiquetas": [
+        { "lon": -68.3, "lat": -54.8, "texto": "USHUAIA", "tipo": "pin", "aparecerEn": "administraba" },
+        { "lon": -67.61, "lat": -54.93, "texto": "PUERTO WILLIAMS", "tipo": "pin", "aparecerEn": "administraba" }
+      ],
+      "clave": ["1978", "Argentina", "Chile", "papa"]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Las islas eran Picton, Lennox y Nueva. En 1977 un arbitraje pedido por los dos países se las dio a Chile. Argentina lo declaró nulo.",
+        "rotulo": { "texto": "NULO", "dice": "nulo" },
+        "planos": [
+          { "centro": [-66.8, -55.15], "zoom": 8.0, "entrada": "zoom", "deriva": 0.3 }
+        ],
+        "etiquetas": [
+          { "lon": -66.92, "lat": -55.05, "texto": "PICTON", "tipo": "pin", "aparecerEn": "Picton" },
+          { "lon": -66.85, "lat": -55.3, "texto": "LENNOX", "tipo": "pin", "aparecerEn": "Lennox" },
+          { "lon": -66.5, "lat": -55.23, "texto": "NUEVA", "tipo": "pin", "aparecerEn": "Nueva" }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Beagle Channel, Chile 2025.jpg",
+            "buscar": "Beagle Channel Chile 2025",
+            "pie": "CANAL BEAGLE · HOY",
+            "aparecerEn": "arbitraje",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": ["Picton", "Lennox", "Nueva", "1977"]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1978 los dos movilizaron tropas. El 19 de diciembre, un temporal en el Atlántico Sur impidió que las flotas se encontraran.",
+        "rotulo": { "texto": "TEMPORAL", "dice": "temporal" },
+        "planos": [
+          { "centro": [-66.0, -54.5], "zoom": 6.0, "entrada": "zoom", "deriva": 0.3 },
+          { "centro": [-65.0, -55.8], "zoom": 6.2, "entrada": "paneo", "en": "Atlántico", "deriva": 0.2 }
+        ],
+        "etiquetas": [
+          { "lon": -67.27, "lat": -55.98, "texto": "CABO DE HORNOS", "tipo": "pin", "aparecerEn": "tropas" },
+          { "lon": -62.5, "lat": -55.2, "texto": "ATLÁNTICO SUR", "tipo": "mar", "aparecerEn": "Atlántico" }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:A \"bomb cyclone\" impacts Tierra del Fuego (CIRA 2019-04-12).webm",
+            "buscar": "bomb cyclone Tierra del Fuego",
+            "pie": "TEMPORAL AUSTRAL · 2019",
+            "aparecerEn": "19",
+            "duracionSeg": 4.5,
+            "desdeSeg": 2
+          }
+        ],
+        "clave": ["1978", "19 de diciembre", "temporal"]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El plan argentino se llamó Operativo Soberanía. A un general se le atribuye la frase: en seis horas estamos en Santiago. Otro dijo después que era solo una demostración de fuerza.",
+        "rotulo": { "texto": "SOBERANÍA", "dice": "Soberanía" },
+        "planos": [
+          { "centro": [-66.5, -47.0], "zoom": 4.6, "entrada": "zoom", "deriva": 0.2 },
+          { "centro": [-69.5, -36.5], "zoom": 5.0, "entrada": "zoom", "en": "Santiago", "deriva": 0.2 }
+        ],
+        "banderas": [
+          { "pais": "AR", "lon": -63.5, "lat": -37.0, "mirar": [-70.65, -33.45], "expresion": "enojo", "escala": 1.0, "aparecerEn": "general" }
+        ],
+        "etiquetas": [
+          { "lon": -70.65, "lat": -33.45, "texto": "SANTIAGO", "tipo": "pin", "aparecerEn": "Santiago" }
+        ],
+        "tarjetas": [
+          { "texto": "6 HORAS", "sub": "FRASE ATRIBUIDA A UN GENERAL", "tipo": "cifra", "icono": "⏱️", "aparecerEn": "seis", "duracionSeg": 3 }
+        ],
+        "clave": ["Operativo Soberanía", "seis horas", "fuerza"]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Horas antes, Juan Pablo II pidió a los dos gobiernos un último esfuerzo por la paz y anunció que mandaría un enviado. Las dos juntas aceptaron. La orden se suspendió.",
+        "rotulo": { "texto": "SUSPENDIDA", "dice": "suspendió" },
+        "planos": [
+          { "centro": [-67.5, -50.0], "zoom": 4.9, "entrada": "zoom", "deriva": 0.3 }
+        ],
+        "banderas": [
+          { "pais": "AR", "lon": -64.5, "lat": -42.0, "mirar": [-71.0, -42.0], "expresion": "sorpresa", "escala": 1.0, "aparecerEn": "aceptaron" },
+          { "pais": "CL", "lon": -76.0, "lat": -46.0, "mirar": [-64.5, -42.0], "expresion": "normal", "escala": 1.0, "aparecerEn": "aceptaron" }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:St. Peter square, Vatican 20250117 091435.webm",
+            "buscar": "St. Peter square Vatican",
+            "pie": "PLAZA DE SAN PEDRO · HOY",
+            "aparecerEn": "Juan",
+            "duracionSeg": 4.5,
+            "desdeSeg": 10
+          }
+        ],
+        "clave": ["Juan Pablo II", "paz", "suspendió"]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El enviado fue el cardenal Antonio Samoré, de 73 años. El 8 de enero de 1979, en Montevideo, los dos países se comprometieron a no usar la fuerza.",
+        "rotulo": { "texto": "1979", "dice": "1979" },
+        "planos": [
+          { "centro": [-62.0, -40.0], "zoom": 4.6, "entrada": "zoom", "deriva": 0.2 },
+          { "centro": [-56.5, -35.2], "zoom": 6.2, "entrada": "zoom", "en": "Montevideo", "deriva": 0.3 }
+        ],
+        "etiquetas": [
+          { "lon": -56.16, "lat": -34.9, "texto": "MONTEVIDEO", "tipo": "pin", "aparecerEn": "Montevideo" }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Antonio Samoré-LN 1981 06 08.jpg",
+            "buscar": "Antonio Samoré 1981",
+            "pie": "CARDENAL ANTONIO SAMORÉ",
+            "aparecerEn": "cardenal",
+            "duracionSeg": 4,
+            "encuadre": "arriba"
+          }
+        ],
+        "clave": ["Samoré", "73", "Montevideo"]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1984, en el Vaticano, firmaron el Tratado de Paz y Amistad. Las islas quedaron chilenas; casi todo el mar al este, argentino.",
+        "rotulo": { "texto": "PAZ Y AMISTAD", "dice": "Paz" },
+        "planos": [
+          { "centro": [-66.6, -55.2], "zoom": 6.8, "entrada": "zoom", "deriva": 0.3 },
+          { "centro": [-66.2, -55.4], "zoom": 7.1, "entrada": "paneo", "en": "mar", "deriva": 0.2 }
+        ],
+        "areas": [
+          {
+            "poligono": [[-67.15, -54.95], [-66.6, -54.9], [-66.3, -55.15], [-66.5, -55.38], [-67.0, -55.38]],
+            "color": "rojo",
+            "trama": "plena",
+            "etiqueta": "CHILE",
+            "aparecerEn": "islas"
+          }
+        ],
+        "tarjetas": [
+          { "texto": "1984", "sub": "TRATADO DE PAZ Y AMISTAD", "tipo": "fecha", "icono": "🕊️", "aparecerEn": "1984", "duracionSeg": 3 }
+        ],
+        "clave": ["1984", "Vaticano", "islas", "mar"]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Samoré murió un año antes de la firma. Hoy un paso de la cordillera, entre Osorno y Villa La Angostura, lleva su nombre.",
+        "rotulo": { "texto": "PASO SAMORÉ", "dice": "paso" },
+        "planos": [
+          { "centro": [-70.0, -45.0], "zoom": 5.0, "entrada": "zoom", "deriva": 0.2 },
+          { "centro": [-72.1, -40.7], "zoom": 7.6, "entrada": "zoom", "en": "paso", "deriva": 0.3 }
+        ],
+        "etiquetas": [
+          { "lon": -73.13, "lat": -40.57, "texto": "OSORNO", "tipo": "pin", "aparecerEn": "Osorno" },
+          { "lon": -71.65, "lat": -40.76, "texto": "VILLA LA ANGOSTURA", "tipo": "pin", "aparecerEn": "Angostura" }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Carteles Paso Cardenal Samoré.jpg",
+            "buscar": "Carteles Paso Cardenal Samoré",
+            "pie": "PASO CARDENAL SAMORÉ",
+            "aparecerEn": "paso",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": ["Samoré", "Osorno", "su nombre"]
+      }
+    ],
+    "remate": "¿A la guerra la frenó el papa, o nunca iba a empezar?",
+    "rematePlanos": [
+      { "centro": [-67.0, -46.0], "zoom": 4.5, "entrada": "zoom", "deriva": 0.2 }
+    ],
+    "remateEtiquetas": [
+      { "lon": -60.5, "lat": -50.0, "texto": "¿EL PAPA?" },
+      { "lon": -76.0, "lat": -38.0, "texto": "¿O NUNCA IBA A EMPEZAR?" }
+    ],
+    "fuentes": [
+      { "texto": "Naciones Unidas, Treaty Series vol. 1399: Tratado de Paz y Amistad entre Chile y Argentina (Ciudad del Vaticano, 29-11-1984)", "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201399/volume-1399-I-23392-Other.pdf" },
+      { "texto": "Argentina, Ley 23.172 que aprueba el Tratado de Paz y Amistad (concluido en el Vaticano el 29-11-1984)", "url": "https://www.argentina.gob.ar/normativa/nacional/26322/texto" },
+      { "texto": "Wikipedia: Conflicto del Beagle (laudo de 1977, declaración de nulidad, Operativo Soberanía, temporal del 19-12-1978, Acta de Montevideo)", "url": "https://es.wikipedia.org/wiki/Conflicto_del_Beagle" },
+      { "texto": "Meganoticias: cronología de la crisis del 22-12-1978 y la mediación papal", "url": "https://www.meganoticias.cl/nacional/530272-chile-argentina-guerra-beagle-1978-operacion-soberania-juan-pablo-ii-mediacion-papal.html" },
+      { "texto": "Gobierno de Argentina: Centro de Frontera Cardenal Samoré", "url": "https://www.argentina.gob.ar/interior/centros-de-frontera/cardenal-samore" }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 12,
+      "centro": [-67.0, -45.5],
+      "zoomInicial": 4.4,
+      "zoomFinal": 5.0,
+      "paises": ["Argentina", "Chile"],
+      "lineas": [
+        {
+          "id": "limite-1984",
+          "puntos": [[-67.1, -54.88], [-66.42, -55.0], [-66.42, -55.12], [-66.08, -55.18], [-65.73, -55.38], [-65.73, -55.61], [-66.0, -56.3]],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 5,
+          "dice": "mar",
+          "etiqueta": "LÍMITE 1984 (APROX.)"
+        }
+      ]
+    }
+  }
+}
