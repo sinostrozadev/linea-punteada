@@ -146,3 +146,9 @@
   y los temas históricos o de tribunales no llegan. Para el ritual del jue 10: buscar ideas en los comentarios de Ushuaia y de Puerto Williams
   (preguntas de la gente) en vez de en la historia. Compras es el mejor candidato para una ronda 3 si se abre de forma más humana o visual
   (cambios en su veredicto).
+- 2026-12-09 · **Compras Mendoza↔Santiago: ronda 3 (excepción decidida por el coordinador, porque estaba a 0,14 del umbral y había arreglos
+  concretos).** Se aplicaron 3 cambios: gancho con los más de 1.000 argentinos varados por nieve en Los Libertadores (jun-2024, La Nación /
+  Coordinación de Frontera) contra los chilenos varados en Mendoza en 2023; dólar oficial +28 % (BCRA) frente a precios +118 % (INDEC), dicho en
+  voz; testimonio atribuido a Infobae. Revisor nuevo: **4,0 (todo en 4), sin bloqueantes → aprobado**, justo en el umbral. Se aplicaron los dos
+  arreglos de exactitud que pidió ("Muchos habían cruzado…", "jabón para la ropa"). Va el sáb 12-12 18:00 como brazo C del A/B (7 contra 7).
+  Lección: lo que movió parecido_viral de 3 a 4 fue abrir con una escena humana y concreta, no con el dato.

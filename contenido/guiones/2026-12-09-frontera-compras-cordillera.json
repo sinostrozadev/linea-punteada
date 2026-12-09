@@ -1,8 +1,8 @@
 {
   "plantilla": "frontera",
-  "id": "2026-12-07-frontera-compras-cordillera",
+  "id": "2026-12-09-frontera-compras-cordillera",
   "titulo": "Antes los chilenos compraban en Mendoza. Ahora, al revés 🇨🇱🇦🇷",
-  "descripcion": "En 2023 los chilenos cruzaban a Mendoza a hacer las compras del mes. En 2025 entraron a Chile casi tres millones de turistas argentinos, muchos a llenar maletas de ropa y tecnología en Santiago.\nEl porqué: tras la devaluación de diciembre de 2023 el dólar oficial argentino subió 2 % al mes, mientras los precios subieron 117,8 % en 2024 (INDEC); además, la ropa importada pagaba 35 % de arancel en Argentina contra el 6 % general de Chile. No es la primera vez: en 2017 vinieron 3,3 millones de argentinos y en 2019, 1,4 millones. Y en 2026 el flujo cae 41 %. ¿Hacia dónde va el péndulo?\n\nFuentes:\n- Subsecretaría de Turismo / Sernatur: Barómetro de Turismo (llegadas por país 2013–2025 y enero–agosto 2026)\n- INDEC: IPC diciembre de 2024\n- BCRA: nuevo marco cambiario, 12-12-2023\n- Servicio Nacional de Aduanas de Chile: arancel general 6 %\n- Gobierno de Argentina: Decretos 236/2025 (ropa) y 333/2025 (celulares)\n- Infobae y La Nación (mayo de 2023), BioBío (septiembre de 2024)\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "descripcion": "En junio de 2024, según la coordinación de frontera citada por La Nación, más de mil argentinos que habían cruzado a comprar quedaron varados en Chile por la nieve. En 2023, según Infobae, eran los chilenos los que cruzaban a Mendoza a hacer las compras del mes. En 2025 llegaron a Chile casi tres millones de turistas argentinos (Subsecretaría de Turismo).\nEl porqué: tras la devaluación de diciembre de 2023 el dólar oficial argentino subió 28 % en 2024 (BCRA), mientras los precios subieron 117,8 % (INDEC); además, la ropa importada pagaba 35 % de arancel en Argentina contra el 6 % general de Chile. No es la primera vez: en 2017 vinieron 3,3 millones de argentinos y en 2019, 1,4 millones. Y en 2026 el flujo cae 41 %. ¿Hacia dónde va el péndulo?\n\nFuentes:\n- Subsecretaría de Turismo / Sernatur: Barómetro de Turismo (llegadas por país 2013–2025 y enero–agosto 2026)\n- INDEC: IPC diciembre de 2024\n- BCRA: nuevo marco cambiario, 12-12-2023\n- Servicio Nacional de Aduanas de Chile: arancel general 6 %\n- Gobierno de Argentina: Decretos 236/2025 (ropa) y 333/2025 (celulares)\n- BCRA: tipo de cambio oficial 29-12-2023 y 31-12-2024\n- Infobae y La Nación (mayo de 2023), La Nación (junio de 2024), BioBío (septiembre de 2024)\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
   "hashtags": [
     "#shorts",
     "#geografia",
@@ -12,43 +12,43 @@
     "#mendoza"
   ],
   "props": {
-    "id": "2026-12-07-frontera-compras-cordillera",
+    "id": "2026-12-09-frontera-compras-cordillera",
     "formula": "clasica",
     "vozRitmo": "+8%",
     "referente": "https://www.youtube.com/watch?v=PDNiypHrvns",
     "cabecera": "LOS LIBERTADORES — COMPRAS AL REVÉS",
     "acento": "cian",
     "gancho": {
-      "texto": "En 2025 entraron a Chile casi tres millones de turistas argentinos, según la Subsecretaría de Turismo. Dos años antes, el viaje de compras iba al revés: eran los chilenos los que cruzaban a Mendoza.",
-      "rotulo": "AL REVÉS",
+      "texto": "Junio de 2024. La nieve cierra el paso Los Libertadores y más de mil argentinos quedan varados en Chile, según la coordinación de frontera. Muchos habían cruzado a comprar. Un año antes, los varados eran chilenos.",
+      "rotulo": "VARADOS",
       "planos": [
         {
           "centro": [
-            -69.8,
-            -33.1
+            -70.07,
+            -32.83
           ],
-          "zoom": 7.2,
+          "zoom": 8.4,
           "entrada": "corte",
           "deriva": 0.2
         },
         {
           "centro": [
-            -70.4,
-            -33.3
+            -70.25,
+            -32.89
           ],
-          "zoom": 7.8,
+          "zoom": 9.2,
           "entrada": "zoom",
-          "en": "Subsecretaría",
+          "en": "varados",
           "deriva": 0.2
         },
         {
           "centro": [
-            -69.3,
-            -33.0
+            -69.8,
+            -33.1
           ],
-          "zoom": 7.6,
-          "entrada": "paneo",
-          "en": "Mendoza",
+          "zoom": 7.4,
+          "entrada": "zoom",
+          "en": "chilenos",
           "deriva": 0.2
         }
       ],
@@ -98,43 +98,66 @@
       ],
       "etiquetas": [
         {
+          "lon": -70.07,
+          "lat": -32.83,
+          "texto": "LOS LIBERTADORES",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.25,
+          "lat": -32.89,
+          "texto": "GUARDIA VIEJA",
+          "tipo": "pin",
+          "aparecerEn": "varados"
+        },
+        {
           "lon": -70.65,
           "lat": -33.45,
           "texto": "SANTIAGO",
           "tipo": "pin",
-          "aparecerEn": 0,
-          "quedarse": 0
+          "aparecerEn": "chilenos"
         },
         {
           "lon": -68.83,
           "lat": -32.89,
           "texto": "MENDOZA",
           "tipo": "pin",
-          "aparecerEn": 0,
-          "quedarse": 0
+          "aparecerEn": "chilenos"
         }
       ],
       "tarjetas": [
         {
-          "texto": "2.856.441",
-          "sub": "TURISTAS ARGENTINOS EN CHILE · 2025",
+          "texto": "+1.000",
+          "sub": "ARGENTINOS VARADOS · JUNIO 2024",
           "tipo": "cifra",
-          "icono": "🧳",
-          "aparecerEn": "millones",
+          "icono": "❄️",
+          "aparecerEn": "mil",
           "duracionSeg": 3.5
         }
       ],
       "clave": [
-        "2025",
-        "tres millones",
-        "al revés",
-        "Mendoza"
+        "2024",
+        "nieve",
+        "varados",
+        "comprar"
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Paso Los Libertadores en 2026.jpg",
+          "buscar": "Paso Los Libertadores nieve",
+          "pie": "PASO CON NIEVE · 2026",
+          "aparecerEn": "nieve",
+          "duracionSeg": 4
+        }
       ]
     },
     "escenas": [
       {
         "tipo": "mito",
-        "texto": "Iban a hacer las compras del mes: desodorante, detergente, comida para perros. Según un economista de la Fundación Mediterránea, algunos productos costaban la cuarta parte que en Chile. En mayo de 2023, una tormenta de nieve cerró el paso y dejó a miles varados.",
+        "texto": "En 2023 eran los chilenos los que cruzaban a Mendoza. Según Infobae, iban a hacer las compras del mes: desodorante, jabón para la ropa, comida para perros. Un economista de la Fundación Mediterránea calculaba que algunos productos costaban la cuarta parte.",
         "rotulo": {
           "texto": "LA CUARTA PARTE",
           "dice": "cuarta"
@@ -145,7 +168,7 @@
               -68.83,
               -32.89
             ],
-            "zoom": 8.6,
+            "zoom": 7.6,
             "entrada": "zoom",
             "deriva": 0.2
           },
@@ -161,12 +184,12 @@
           },
           {
             "centro": [
-              -70.0,
+              -70,
               -32.83
             ],
             "zoom": 9,
             "entrada": "zoom",
-            "en": "tormenta",
+            "en": "cuarta",
             "deriva": 0.2
           }
         ],
@@ -178,21 +201,13 @@
             "pie": "MENDOZA · CENTRO",
             "aparecerEn": "compras",
             "duracionSeg": 4
-          },
-          {
-            "tipo": "foto",
-            "archivo": "File:Paso Los Libertadores en 2026.jpg",
-            "buscar": "Paso Los Libertadores nieve",
-            "pie": "PASO CON NIEVE · 2026",
-            "aparecerEn": "nieve",
-            "duracionSeg": 4
           }
         ],
         "clave": [
+          "2023",
           "compras del mes",
           "cuarta parte",
-          "2023",
-          "nieve"
+          "Infobae"
         ]
       },
       {
@@ -278,7 +293,7 @@
       },
       {
         "tipo": "acto",
-        "texto": "En diciembre de 2023, Argentina devaluó: el dólar oficial saltó a 800 pesos y después subió de a poco, al ritmo que fijó el Banco Central. Pero los precios, según el INDEC, subieron 118 % en 2024. Con esos números, medida en dólares, Argentina se encareció.",
+        "texto": "En diciembre de 2023, Argentina devaluó: el dólar oficial saltó a 800 pesos. En 2024, según el Banco Central, subió un 28 %. Pero los precios, según el INDEC, subieron 118 %. Con esos números, medida en dólares, Argentina se encareció.",
         "fuenteEnVoz": true,
         "rotulo": {
           "texto": "DEVALUACIÓN",
@@ -317,12 +332,21 @@
         ],
         "tarjetas": [
           {
-            "texto": "118 %",
-            "sub": "PRECIOS EN ARGENTINA · 2024 (INDEC)",
-            "tipo": "cifra",
-            "icono": "dinero",
+            "texto": "118 % VS 28 %",
+            "sub": "PRECIOS VS. DÓLAR OFICIAL · 2024",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "PRECIOS",
+                "valor": 118
+              },
+              {
+                "etiqueta": "DÓLAR",
+                "valor": 28
+              }
+            ],
             "aparecerEn": "118",
-            "duracionSeg": 3.5
+            "duracionSeg": 4
           }
         ],
         "medios": [
@@ -341,7 +365,7 @@
         },
         "clave": [
           "devaluó",
-          "800 pesos",
+          "28 %",
           "118 %",
           "se encareció"
         ]
@@ -378,7 +402,7 @@
               -68.83,
               -32.89
             ],
-            "zoom": 8.0,
+            "zoom": 8,
             "entrada": "paneo",
             "en": "Argentina",
             "deriva": 0.2
@@ -550,7 +574,7 @@
       },
       {
         "tipo": "giro",
-        "texto": "Y aquí está el giro: no es la primera vez. En 2017 llegaron más de tres millones de argentinos. En 2018 el dólar se duplicó en Argentina, y en 2019 vinieron menos de la mitad.",
+        "texto": "Y aquí está el giro: no es la primera vez. En 2017 llegaron más de tres millones de argentinos. En 2018 el dólar se duplicó en Argentina, y en 2019 vinieron menos de la mitad. En 2025, según la Subsecretaría de Turismo, volvieron a ser casi tres millones.",
         "rotulo": {
           "texto": "NO ES LA PRIMERA",
           "dice": "primera"
@@ -614,8 +638,8 @@
         ],
         "tarjetas": [
           {
-            "texto": "3,3 M → 1,4 M",
-            "sub": "TURISTAS ARGENTINOS · 2017 VS. 2019",
+            "texto": "3,3→1,4→2,9 M",
+            "sub": "TURISTAS ARGENTINOS · 2017, 2019, 2025",
             "tipo": "barras",
             "barras": [
               {
@@ -625,10 +649,14 @@
               {
                 "etiqueta": "2019",
                 "valor": 1.44
+              },
+              {
+                "etiqueta": "2025",
+                "valor": 2.86
               }
             ],
             "aparecerEn": "2019",
-            "duracionSeg": 4
+            "duracionSeg": 5
           }
         ],
         "medios": [

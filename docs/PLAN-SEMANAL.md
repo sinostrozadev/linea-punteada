@@ -44,7 +44,7 @@ Todo verificado por API (`publishAt`, hora de Chile):
 | mié 09 | `vZ8gHNSf5Vc` Beagle 1978 (D) | `xFLCviU79qA` puerto de Bolivia en Arica (C) | |
 | jue 10 | `vlmOYgApkUQ` Chiloé 1826 (D) | `8_ObWmfpg5Y` Valdivia 1960 (C) | |
 | vie 11 | `cvcQZrIsbaI` Ojos del Salado (D) | `2fnKRmQHQ6M` Patagonia 1881 (C) | |
-| sáb 12 | `0ACVBtp-Xrg` Cruce de los Andes (D) | **vacía**: no hay guion aprobado (cueca–marinera 3,71; Silala 3,71; compras 3,86 → reserva) | |
+| sáb 12 | `0ACVBtp-Xrg` Cruce de los Andes (D) | `lHn0tXKi7do` compras Mendoza↔Santiago (C; ronda 3, 4,0) | |
 | dom 13 | `PLlpNiP0TiE` manjar / dulce de leche (D) | `eFn2FvREkMg` tráiler Lima 1881 | `JKpJDX1lN6Q` largo Lima 1881 (10:15) |
 
 El largo `F61d8dk1jak` (subida rota, P0D) quedó privado, sin fecha, con el sufijo "(versión anterior)".
@@ -1589,16 +1589,16 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "18:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": null,
+   "tema": "Antes los chilenos compraban en Mendoza. Ahora, al revés 🇨🇱🇦🇷",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "idea",
-   "guion": null,
-   "videoId": null,
-   "referente": null,
-   "porQue": "ranura sin guion aprobado: Antártida, Malvinas, Tacna, Arica–Tacna, papa, cueca–marinera (3 rondas, 3,71), Silala (3,71) y compras Mendoza–Santiago (3,86) quedaron bajo el umbral y están en contenido/reserva/",
-   "bloqueo": "sin guion aprobado (revisor)"
+   "estado": "programado",
+   "guion": "contenido/guiones/2026-12-07-frontera-compras-cordillera.json",
+   "videoId": "lHn0tXKi7do",
+   "referente": "https://www.youtube.com/watch?v=PDNiypHrvns",
+   "porQue": "Chile + vecino · A/B duración 07-12: brazo C (clásica 110–140 s, +8%); medios[]; revisor aprobado",
+   "bloqueo": null
   },
   {
    "fecha": "2026-12-13",

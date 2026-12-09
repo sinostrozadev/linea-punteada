@@ -3,8 +3,8 @@
   "canal": "linea-punteada",
   "titulo": "Antes los chilenos compraban en Mendoza. Ahora, al revés",
   "ranura": "2026-12-12T18:00",
-  "ronda": 2,
-  "aprobado": false,
+  "ronda": 3,
+  "aprobado": true,
   "bloqueantes": {
     "B-tarjeta-sin-explicar": false,
     "B-prensa-como-hecho": false,
@@ -12,8 +12,8 @@
     "B-licencias": false
   },
   "maquina": {
-    "validar_guion": "308 palabras, ~136,8 s estimados, título 61 chars, schema + fórmula + cámara OK",
-    "camara": "25 planos en 136,3 s, 5,45 s/plano, 7 cortes, 0 errores, 0 avisos"
+    "validar_guion": "310 palabras, ~141,6 s estimados, título 61 chars, schema + fórmula + cámara OK",
+    "camara": "25 planos en 141,1 s, 5,64 s/plano, 7 cortes, 0 errores, 0 avisos"
   },
   "puntajes": {
     "gancho": 4,
@@ -22,22 +22,21 @@
     "giro": 4,
     "variedad": 4,
     "cierre": 4,
-    "parecido_viral": 3
+    "parecido_viral": 4
   },
-  "promedio": 3.86,
+  "promedio": 4.0,
   "motivos": [
-    "Bloqueantes de la ronda 1 resueltos: la tarjeta '118 % vs 27 %' pasó a cifra única '118 %'; la voz ya no afirma 'maleta llena' en el gancho (solo dice lo medido: 2.856.441 llegadas, atribuido a la Subsecretaría) y las compras de ropa/tecnología quedan atribuidas a la prensa ('Según la prensa…' en tours); 'así nacieron' y 'se puso cara' fueron suavizados ('Con esos números… se encareció'). Se agregaron medios en IMPUESTOS (Costanera Center) y tours (Estación Central, Meiggs). Cámara pasó de 7,53 a 5,45 s/plano.",
-    "Hechos: licencias de las fotos nuevas comprobadas contra la API de Commons: Costanera Center CC BY-SA 4.0 (Rodrigo Fernández), Estación Central CC BY-SA 3.0 (Frguerre), Paso Los Libertadores en 2026 CC BY 3.0 (MOP Chile), Caracoles CC BY 2.0, Meiggs CC BY-SA 4.0, Cristo Redentor CC BY-SA 4.0, billete CC BY 4.0: todas permitidas y los pies nombran lo que se ve ('PASO CON NIEVE · 2026' avisa que no es de 2023). Las atribuciones a la prensa (Infobae 2023 con Jorge Day/Mediterránea, BioBío 2024 tours) coinciden con la tabla y con la ronda 1.",
-    "El −41 % ene–ago 2026 (Barómetro, p. 10): NO pude releer la fila de Argentina; el PDF descargado es ilegible con las herramientas de esta sesión. Sí hallé corroboración indirecta coherente: Subsecretaría −38,4 % ene–abr (895 mil vs 1,45 M), terrestres −41,3 % ene–may, abril −43,3 % (búsqueda web). La tabla de hechos ya documenta p. 10 (1.226.678, −41,0 %), p. 8 y p. 15 con extracción con pdfjs y una segunda fuente (Sitio Andino/PDI). Como la voz lo atribuye a la Subsecretaría y es coherente con las series parciales, no es bloqueante; queda como dato confirmado por el autor, no por mí.",
-    "Claridad: el paso 'dólar saltó a 800 y subió de a poco… precios +118 % → se encareció' exige que el espectador haga la comparación de cabeza sin saber desde dónde saltó el dólar (~366) ni cuánto subió en el año; la conclusión es correcta pero se siente abstracta, es el tramo más débil. Además 'Iban a hacer las compras del mes: desodorante…' sale como hecho general desde un solo testimonio de Infobae, y la descripción del video dice 'muchos a llenar maletas de ropa y tecnología' sin atribuir (menor).",
-    "Gancho: paradoja completa en dos frases con lugar (Chile/Mendoza), año y número ('casi tres millones'); la primera frase es larga y la atribución 'según la Subsecretaría' retrasa un poco el golpe. Giro 2017 → 2019 con barras explicadas por la voz es el mejor momento. Cierre: dilema honesto con datos en ambos lados, sin partido.",
-    "Parecido viral: frente a Ushuaia (V9r7aHUI6Is) sigue teniendo más aritmética económica (IPC, aranceles, devaluación) y menos escena humana o sorpresa visual; tema sólido y con referente (DNews 133 K), pero no iguala su arranque. Ritmo/variedad mejoraron claramente (fotos 4 s, bus animado, banderas, tarjetas distintas)."
+    "Hechos nuevos verificados con web. (1) Gancho: La Nación 10-06-2024 dice 'más de 1000 personas que cruzaron el viernes... quedaron varadas en Chile' (Guardia Vieja), cifra de la 'Coordinación de Frontera' a la que accedió el diario, cierre preventivo por nevadas; la voz la atribuye a la coordinación, no la da como hecho propio. Matiz: la nota dice que 'muchos' cruzaron a comprar, no todos; la voz dice 'Habían cruzado a comprar' sin el 'muchos' (menor, ver cambios). (2) 'Un año antes, los varados eran chilenos': hay fuente. La Nación 25-05-2023: unos 4.000 turistas chilenos varados en Mendoza por el cierre del Cristo Redentor desde el 21-05; Infobae 21-05-2023 titula que el cierre dejó atrapados a miles de chilenos que habían ido de compras. Es ~13 meses antes, 'un año antes' es aceptable. (3) Dólar oficial: API del BCRA, 808,45 el 29-12-2023 y 1.032,00 el 31-12-2024 = +27,65 %, 'subió un 28 %' correcto y atribuido al Banco Central; el 118 % es INDEC (117,8 %). (4) Infobae: la nota cita a un comprador ('vinimos a hacer las compras del mes') y 'desodorantes, jabón para la ropa y alimento de perro', y a Jorge Day (Ieral, Fundación Mediterránea) con 'la cuarta parte de los valores vigentes en su país'. La atribución 'Según Infobae' está bien puesta; el único desajuste es 'detergente', que en la nota es 'jabón para la ropa' (menor, no bloqueante).",
+    "Bloqueantes: ninguno. Cifras de prensa (más de mil varados, compras del mes, cuarta parte) van atribuidas en voz; las cifras duras (28 %, 118 %, 6 %, 35 %, 2017/2019/2025, −41 %) tienen fuente primaria en la tabla y las del BCRA las reconfirmé en la API. Licencias de los medios ya comprobadas en la ronda 2; los pies nombran lo que se ve ('PASO CON NIEVE · 2026' avisa el año). Sin burla ni opinión; el remate no toma partido.",
+    "Máquinas: validar-guion OK (310 palabras, ~141,6 s, 0 errores); camara 25 planos, 5,64 s/plano, 7 cortes, 0 errores, 0 avisos (≈10,6 planos/min). 'Y aquí está el giro:' no se castiga (lo exige el esquema clásico del brazo C).",
+    "Gancho (4): ahora abre con escena humana y paradoja completa (nieve, varados, 'habían cruzado a comprar', 'un año antes eran chilenos'), lugar nombrado, número temprano (+1.000 con tarjeta). Sube de la ronda 2. No llega a 5 porque son cuatro frases (~38 palabras, sobre las 30 del ideal) y la inversión cae recién en la última.",
+    "Claridad (4): la escena de la devaluación ahora da los dos números comparables (dólar +28 %, precios +118 %) con tarjeta de barras, y la conclusión 'se encareció' se deduce de ellos. Sigue siendo la parte más aritmética, pero se entiende sin cálculo mental. Giro (4): 2017 → 2019 → 2025 con barras y la devaluación de 2018 es una inversión real con cifra. Cierre (4): dilema honesto con datos en ambos lados (−41 % y rebaja de aranceles vs 1,2 M de argentinos en ene–ago 2026). Variedad (4): sin 'dicen que' ni mito inventado; solo el andamiaje del esquema.",
+    "Parecido viral (4, el puntaje más débil y discutible): frente a Ushuaia (V9r7aHUI6Is) el arranque ya es equivalente (paradoja práctica Chile–Argentina, escena concreta, rivalidad, foto real) y el remate divide como el suyo; el tramo central sigue siendo más denso en economía (IPC, aranceles) que Ushuaia. Lo subo respecto de la ronda 2 (3) solo porque se cumplió el cambio pedido de abrir con elemento humano; no por llegar a 4."
   ],
   "cambios": [
-    "Claridad en DEVALUACIÓN: dar un número comparable en voz o tarjeta (p. ej. 'el dólar oficial subió 2 % al mes, unos 27 % en el año, y los precios 118 %'), con la fuente BCRA en pantalla; o decir de dónde saltó el dólar. Hoy la conclusión 'se encareció' depende de una resta mental.",
-    "Atribuir 'compras del mes: desodorante, detergente, comida para perros' ('según Infobae', 'contaron compradores en 2023') en vez de presentarlo como hecho general; y quitar 'muchos a llenar maletas de ropa y tecnología' de la descripción o atribuirlo a la prensa.",
-    "Gancho: acortar la primera frase y llevar la atribución al final (p. ej. 'En 2025 entraron a Chile casi tres millones de argentinos. Dos años antes, eran los chilenos los que cruzaban a Mendoza a comprar.') para que la paradoja caiga antes de los ~12 s.",
-    "Subir el parecido viral: abrir con un elemento humano o de sorpresa visual (la nieve que varó a miles en 2023, o el contraste Mendoza/Santiago en un solo cuadro) en vez de arrancar con la cifra institucional.",
-    "Revisión humana del autor del −41 %: reconfirmar en el PDF (p. 10 Argentina −41,0 %) antes de renderizar, ya que esta ronda no pudo leerlo; no se detectó discrepancia con las fuentes parciales."
+    "Opcional menor (hechos): gancho 'Habían cruzado a comprar' → 'Muchos habían cruzado a comprar' (La Nación dice 'muchos'). Si se cambia, revalidar la duración.",
+    "Opcional menor (hechos): en la escena de 2023 cambiar 'detergente' por 'jabón para la ropa' (lo que dice Infobae) y, si cabe, 'contaron compradores' para dejar claro que es testimonio.",
+    "Opcional (gancho): acortar la 2.ª frase para quedar cerca de 30 palabras sin perder 'más de mil' ni la atribución a la coordinación de frontera.",
+    "Ninguno es condición para renderizar: puede pasar a producción tal cual."
   ]
 }

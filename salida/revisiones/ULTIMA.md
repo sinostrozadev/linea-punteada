@@ -27,7 +27,7 @@ Decisiones con umbral: `docs/DECISIONES.md` (2026-12-07). Plan y ids: `docs/PLAN
   reservas aprobadas.
 
 - 09-12, segundo intento para sáb 12 18:00: Silala (3,29 → 3,71) y el tour de compras Mendoza↔Santiago (3,43 → 3,86, sin bloqueantes) quedaron
-  bajo el umbral en 2 rondas y están en reserva. La ranura sigue vacía. 14 de 16 rechazos de la semana tienen parecido_viral 3.
+  bajo el umbral en 2 rondas y están en reserva. Ronda 3 de compras (excepción del coordinador): **4,0, sin bloqueantes** → `lHn0tXKi7do`, sáb 12 18:00, publishAt 2026-12-12T21:00Z verificado. 14 de 16 rechazos de la semana tienen parecido_viral 3.
 
 ## Mejorado
 - Fórmula de la semana: 100 % Chile + vecino, `medios[]` en todos, remate-dilema; A/B de duración directa (12:00) vs clásica 110–140 s (18:00).
@@ -45,7 +45,7 @@ Decisiones con umbral: `docs/DECISIONES.md` (2026-12-07). Plan y ids: `docs/PLAN
 - 9 guiones a `contenido/reserva/` (Antártida, Charaña, frontera larga, Malvinas 1982, Lauca, Tacna 1929, hora Chile–Argentina, Arica–Tacna, ZOFRI).
 
 - Ids de la semana (verificados por API): lun `TJkoZ0Rw8y0` `uVQ0nHO26JI` · mar `XFC4A-FJeLs` `SWR-tOLjGls` · mié `vZ8gHNSf5Vc` `xFLCviU79qA` ·
-  jue `vlmOYgApkUQ` `8_ObWmfpg5Y` · vie `cvcQZrIsbaI` `2fnKRmQHQ6M` · sáb `0ACVBtp-Xrg` (18:00 vacía) · dom `PLlpNiP0TiE` `eFn2FvREkMg` largo `JKpJDX1lN6Q`.
+  jue `vlmOYgApkUQ` `8_ObWmfpg5Y` · vie `cvcQZrIsbaI` `2fnKRmQHQ6M` · sáb `0ACVBtp-Xrg` 18:00 `lHn0tXKi7do` · dom `PLlpNiP0TiE` `eFn2FvREkMg` largo `JKpJDX1lN6Q`.
 - `salida/tmp/subir-largo.sh`: igual que `subir.sh`, pero con un timeout de 3500 s para los largos de unos 500 MB.
 
 ## Pendiente
