@@ -44,7 +44,7 @@ Todo verificado por API (`publishAt`, hora de Chile):
 | mié 09 | `vZ8gHNSf5Vc` Beagle 1978 (D) | `xFLCviU79qA` puerto de Bolivia en Arica (C) | |
 | jue 10 | `vlmOYgApkUQ` Chiloé 1826 (D) | `8_ObWmfpg5Y` Valdivia 1960 (C) | |
 | vie 11 | `cvcQZrIsbaI` Ojos del Salado (D) | `2fnKRmQHQ6M` Patagonia 1881 (C) | |
-| sáb 12 | `0ACVBtp-Xrg` Cruce de los Andes (D) | **vacía**: no hay guion aprobado (cueca–marinera, 3 rondas, 3,71 → reserva) | |
+| sáb 12 | `0ACVBtp-Xrg` Cruce de los Andes (D) | **vacía**: no hay guion aprobado (cueca–marinera 3,71; Silala 3,71; compras 3,86 → reserva) | |
 | dom 13 | `PLlpNiP0TiE` manjar / dulce de leche (D) | `eFn2FvREkMg` tráiler Lima 1881 | `JKpJDX1lN6Q` largo Lima 1881 (10:15) |
 
 El largo `F61d8dk1jak` (subida rota, P0D) quedó privado, sin fecha, con el sufijo "(versión anterior)".
@@ -1597,7 +1597,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "guion": null,
    "videoId": null,
    "referente": null,
-   "porQue": "ranura sin guion aprobado: Antártida, Malvinas, Tacna, Arica–Tacna, papa y cueca–marinera (3 rondas, 3,71: variedad 3, parecido_viral 3) quedaron bajo el umbral y están en contenido/reserva/",
+   "porQue": "ranura sin guion aprobado: Antártida, Malvinas, Tacna, Arica–Tacna, papa, cueca–marinera (3 rondas, 3,71), Silala (3,71) y compras Mendoza–Santiago (3,86) quedaron bajo el umbral y están en contenido/reserva/",
    "bloqueo": "sin guion aprobado (revisor)"
   },
   {

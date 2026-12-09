@@ -26,6 +26,9 @@ Decisiones con umbral: `docs/DECISIONES.md` (2026-12-07). Plan y ids: `docs/PLAN
 - Ranura sáb 12 18:00 **vacía**: cueca–marinera no pasó en 3 rondas (3,57 → 3,71 → 3,71; variedad 3, parecido_viral 3). No quedaron
   reservas aprobadas.
 
+- 09-12, segundo intento para sáb 12 18:00: Silala (3,29 → 3,71) y el tour de compras Mendoza↔Santiago (3,43 → 3,86, sin bloqueantes) quedaron
+  bajo el umbral en 2 rondas y están en reserva. La ranura sigue vacía. 14 de 16 rechazos de la semana tienen parecido_viral 3.
+
 ## Mejorado
 - Fórmula de la semana: 100 % Chile + vecino, `medios[]` en todos, remate-dilema; A/B de duración directa (12:00) vs clásica 110–140 s (18:00).
 - Plantilla `frontera`: `defaultProps` sin `tarjetaTitulo` (rama `semana-1207` y main).

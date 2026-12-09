@@ -1,0 +1,85 @@
+{
+ "canal": "linea-punteada",
+ "id": "2026-12-07-frontera-silala",
+ "titulo": "El Silala nace en Bolivia y cruza a Chile: ¿río o manantial? 🇧🇴🇨🇱",
+ "ranura": "2026-12-12T18:00 (brazo C, clásica 110-140 s)",
+ "ronda": 2,
+ "aprobado": false,
+ "bloqueantes": [],
+ "maquina": {
+  "validar-guion": "OK: 328 palabras, ~141,6 s estimados, título 65 caracteres, schema + fórmula + cámara OK",
+  "camara": "23 planos en 141,1 s, 6,13 s/plano, 10 cortes, 0 errores, 0 avisos"
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 3,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 4,
+  "cierre": 4,
+  "parecido_viral": 3
+ },
+ "promedio": 3.71,
+ "motivos": {
+  "gancho": "Resuelto lo de la ronda 1: cuadro 0 con Bolivia y Chile a color pleno, rótulo SILALA, 4.300 m y la consecuencia práctica en la primera frase ('Bolivia sostuvo que esa agua era suya y que Chile debía pagarla; Chile, que era un río compartido'). Resta: son ~38 palabras en una sola frase larga, más pesada que la de Ushuaia; funciona, pero no es tan inmediata.",
+  "claridad": "Mejoró: la escena 1 explica por qué importa la palabra (río = se comparte; manantial = se puede cobrar) y se quitó 1997 de la voz. Aun así quedan 1999, 1908, 1928, 2000, 2016, 2018, abril 2022 y dic 2022 más tres actores (Estado, FCAB, empresa concesionaria) en ~140 s. Las escenas 2 y 3 (tren, concesión, negociaciones) son la parte que más se pierde para quien no sabe nada. Se sigue, pero con esfuerzo.",
+  "ritmo_camara": "0 errores, 0 avisos, 10 cortes, 6,1 s/plano. Ahora 4 fotos reales (bofedal, locomotora, Palacio de la Paz, río San Pedro), todas de 4 s. Siguen sin imagen real las escenas 3 y 5 (mapa satelital casi idéntico ~25 s seguidos en la 3, y 5 con centro fijo -68.5,-22.3 y solo cambio de zoom). Falta aún 1 clip de video: los tipos son mapa + fotos, no 4 tipos distintos.",
+  "giro": "Bueno y equilibrado: Bolivia aceptó en las audiencias de abril de 2022 que el Silala, canales incluidos, es curso de agua internacional; 6 de 8 pedidos sin objeto (tarjeta correcta) y Chile también perdió uno (su pedido sobre notificación y consulta). Cuenta que nadie ganó todo, que era la mejora que pedía la ronda 1. Resta: el giro es jurídico/abstracto, sin imagen que lo haga sentir (solo banderas con sorpresa).",
+  "variedad": "Sin andamiaje de plantilla salvo 'Y aquí está el giro:' (exigido por el esquema, no se castiga). Rótulos propios (1908, ¿COBRAR EL AGUA?, SIN OBJETO, HIPOTÉTICO), tarjetas con cifra y fecha, iconos. Cronología sigue siendo expositiva, pero con conectores propios y 'fuenteEnVoz' en la escena 4.",
+  "cierre": "'¿Chile debería pagar el agua extra que, según Bolivia, aportan los canales, o es de los dos?' (94 caracteres): atribuye la premisa a Bolivia, es honesta y no toma partido; corrige el defecto de la ronda 1. Resta: para un público chileno la mayoría seguirá diciendo 'no', así que divide menos que Ushuaia; y la escena 'hoy' termina en geografía (río San Pedro) y no deja sembrada la pregunta.",
+  "parecido_viral": "Tiene lugar nombrado, vecino, paradoja práctica (¿quién paga el agua?) y remate-dilema, como Ushuaia. Pero sigue siendo un explicador jurídico: más fechas, más actores y un conflicto que el público chileno percibe como ya resuelto en 2022; la rivalidad cotidiana es más débil que 'para llegar a Chile pasas por Argentina'. Sin foto real del Silala (el bofedal es genérico y está rotulado como tal).",
+  "hechos": "Verificado con la sentencia de la CIJ del 1-12-2022 (lagen.nu/icj/162-20221201-JUD-01-00): Chile (a)-(d) y Bolivia (a)-(b) sin objeto = 6 de 8; Chile (e), obligación de notificar y consultar, RECHAZADO (el guion dice 'Chile también perdió uno: acusaba a Bolivia de no avisarle ni consultarle sus obras': correcto); Bolivia (c), acuerdo para entregas futuras del flujo aumentado, RECHAZADO por hipotético (el guion lo dice exactamente así y ya no afirma que la Corte 'no se pronunció'); Bolivia aceptó en la fase oral (abril 2022) que todo el Silala, incluido el flujo aumentado, es curso de agua internacional; las partes coinciden en que Bolivia puede desmantelar los canales; Bolivia no pidió compensación por uso pasado (§ 71), por eso 'negociaciones previas al juicio' es correcto y ya no se confunde con el pleito. Sin errores de fecha ni cifra; las imprecisiones y premisas discutidas de la ronda 1 quedaron corregidas. Nota menor: la tabla de hechos cita la demanda del 6-6-2016 (el guion dice solo 'junio de 2016')."
+ },
+ "hechos": [
+  {
+   "afirmacion": "La Corte rechazó por hipotético el pedido de Bolivia de exigir un acuerdo para entregas futuras del agua extra",
+   "veredicto": "correcto",
+   "fuente": "CIJ caso 162, contrademanda (c) rechazada por referirse a una situación hipotética (lagen.nu)"
+  },
+  {
+   "afirmacion": "Chile perdió su pedido sobre notificación y consulta",
+   "veredicto": "correcto: pedido (e) rechazado (no se probó riesgo de daño significativo por medidas de Bolivia)",
+   "fuente": "CIJ caso 162, § 163 y resumen (lagen.nu)"
+  },
+  {
+   "afirmacion": "6 de 8 pedidos sin objeto",
+   "veredicto": "correcto: Chile (a)-(d) + Bolivia (a)-(b) sin objeto; Chile (e) y Bolivia (c) rechazados",
+   "fuente": "CIJ caso 162, § 163"
+  },
+  {
+   "afirmacion": "Bolivia propuso en negociaciones previas que Chile pagara por el uso histórico",
+   "veredicto": "media-alta: solo fuentes secundarias (Pauta/UNAV); el guion lo ancla correctamente fuera del juicio (la Corte, § 71, dice que Bolivia no pidió compensación por uso pasado)",
+   "fuente": "Pauta 30-03-2022; CIJ § 71"
+  },
+  {
+   "afirmacion": "Foto 'RÍO SAN PEDRO · CHILE'",
+   "veredicto": "correcto con matiz: Commons describe la imagen como 'río San Pedro de Inacaliri con el volcán Paniri' (Diego Delso, CC BY-SA 4.0, 9-2-2016; imagen destacada). Muestra el San Pedro de verdad, pero tomado lejos del Silala (coordenadas de cámara ≈ 21°58' S, 68°21' O); el pie no dice que sea el punto de unión, así que es honesto.",
+   "fuente": "Commons File:Volcán Paniri, Chile, 2016-02-09, DD 23.JPG"
+  }
+ ],
+ "medios": [
+  {
+   "archivo": "File:Vista de bofedal.jpg",
+   "veredicto": "CC BY 4.0 (Nurbanx); pie 'BOFEDAL ANDINO' honesto (genérico)."
+  },
+  {
+   "archivo": "File:FCAB locomotive 160 NBL 1911.jpg",
+   "veredicto": "CC0; pie '1911' honesto."
+  },
+  {
+   "archivo": "File:Peace Palace The Hague.jpg",
+   "veredicto": "CC BY-SA 3.0; pie correcto, edificio sin personas."
+  },
+  {
+   "archivo": "File:Volcán Paniri, Chile, 2016-02-09, DD 23.JPG",
+   "veredicto": "CC BY-SA 4.0 (Diego Delso), atribución en la descripción; muestra el río San Pedro de Inacaliri, pie honesto. Problema de tiempo: aparece en 'futura' (hablando de entregas futuras e 'hipotético') pero la voz nombra el San Pedro recién en la última frase."
+  }
+ ],
+ "cambios": [
+  "Claridad (lo que más pesa): recortar fechas/actores en las escenas 2 y 3. Por ejemplo dejar 1928 y quitar 1908 (o fundirlos en una oración), y reducir la escena 3 a 'En 2000, Bolivia dio el agua en concesión a una empresa que intentó cobrarles a dos compañías chilenas' sin la oración de las negociaciones, o moverla a la escena 1. Meta: ≤ 5 fechas en la voz.",
+  "Medios: en la escena 6, cambiar aparecerEn de la foto del San Pedro de 'futura' a 'San Pedro' para que se vea cuando la voz lo nombra (y alinear con la etiqueta 'RÍO SAN PEDRO'); verificar que cada imagen quede ≥ 4 s de pantalla tras el cambio.",
+  "Medios: dar imagen real a las escenas 3 y 5 (la 3 tiene ~25 s de mapa casi idéntico; la 5 solo zoom) y sumar un clip de video o un tipo de imagen distinto (ej. un grabado, o variar el centro del mapa en la 5). Cada una ≥ 4 s con pie ≤ 28 caracteres y licencia verificada en Commons.",
+  "Cierre: la escena 'hoy' termina en geografía; reordenar sus frases para cerrar con lo hipotético/futuro y que el remate '¿Chile debería pagar…?' entre como continuación (p. ej. nombrar el San Pedro antes del 'hipotético').",
+  "Gancho (opcional): partir la frase de ~38 palabras en dos para que la paradoja ('Bolivia dijo que esa agua era suya y que Chile debía pagarla') sea lo último que se oye antes del corte."
+ ]
+}

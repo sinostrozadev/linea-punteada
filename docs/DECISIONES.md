@@ -139,3 +139,10 @@
   P0D durante más de 48 h. Se volvió a subir completo por Studio (con título temporal; después se renombra, se le pone la carátula y se
   reprograma por API). El roto queda privado, sin fecha, como "(versión anterior)". Regla: después de subir un largo, comprobar
   `processingDetails.processingStatus = succeeded` y la duración ≠ P0D antes de darlo por programado.
+- 2026-12-09 · **sáb 12-12 18:00: se intentaron 2 temas nuevos con el patrón de Ushuaia (paradoja Chile–vecino + dilema, clásica 110–140 s);
+  ninguno pasó en 2 rondas.** Silala: 3,29 → 3,71. Tour de compras Mendoza↔Santiago: 3,43 → **3,86**, sin bloqueantes; todo en 4 salvo
+  parecido_viral 3. Los dos quedan en `contenido/reserva/` con su tabla de hechos y su veredicto. La ranura queda **vacía**. Patrón de la semana:
+  14 de 16 rechazos tienen **parecido_viral 3**. El revisor exige que la paradoja se entienda en una frase y además sea práctica/cotidiana (Ushuaia),
+  y los temas históricos o de tribunales no llegan. Para el ritual del jue 10: buscar ideas en los comentarios de Ushuaia y de Puerto Williams
+  (preguntas de la gente) en vez de en la historia. Compras es el mejor candidato para una ronda 3 si se abre de forma más humana o visual
+  (cambios en su veredicto).

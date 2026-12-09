@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-07-frontera-compras-cordillera",
+  "canal": "linea-punteada",
+  "titulo": "Antes los chilenos compraban en Mendoza. Ahora, al revés",
+  "ranura": "2026-12-12T18:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-tarjeta-sin-explicar": false,
+    "B-prensa-como-hecho": false,
+    "B-hechos": false,
+    "B-licencias": false
+  },
+  "maquina": {
+    "validar_guion": "308 palabras, ~136,8 s estimados, título 61 chars, schema + fórmula + cámara OK",
+    "camara": "25 planos en 136,3 s, 5,45 s/plano, 7 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Bloqueantes de la ronda 1 resueltos: la tarjeta '118 % vs 27 %' pasó a cifra única '118 %'; la voz ya no afirma 'maleta llena' en el gancho (solo dice lo medido: 2.856.441 llegadas, atribuido a la Subsecretaría) y las compras de ropa/tecnología quedan atribuidas a la prensa ('Según la prensa…' en tours); 'así nacieron' y 'se puso cara' fueron suavizados ('Con esos números… se encareció'). Se agregaron medios en IMPUESTOS (Costanera Center) y tours (Estación Central, Meiggs). Cámara pasó de 7,53 a 5,45 s/plano.",
+    "Hechos: licencias de las fotos nuevas comprobadas contra la API de Commons: Costanera Center CC BY-SA 4.0 (Rodrigo Fernández), Estación Central CC BY-SA 3.0 (Frguerre), Paso Los Libertadores en 2026 CC BY 3.0 (MOP Chile), Caracoles CC BY 2.0, Meiggs CC BY-SA 4.0, Cristo Redentor CC BY-SA 4.0, billete CC BY 4.0: todas permitidas y los pies nombran lo que se ve ('PASO CON NIEVE · 2026' avisa que no es de 2023). Las atribuciones a la prensa (Infobae 2023 con Jorge Day/Mediterránea, BioBío 2024 tours) coinciden con la tabla y con la ronda 1.",
+    "El −41 % ene–ago 2026 (Barómetro, p. 10): NO pude releer la fila de Argentina; el PDF descargado es ilegible con las herramientas de esta sesión. Sí hallé corroboración indirecta coherente: Subsecretaría −38,4 % ene–abr (895 mil vs 1,45 M), terrestres −41,3 % ene–may, abril −43,3 % (búsqueda web). La tabla de hechos ya documenta p. 10 (1.226.678, −41,0 %), p. 8 y p. 15 con extracción con pdfjs y una segunda fuente (Sitio Andino/PDI). Como la voz lo atribuye a la Subsecretaría y es coherente con las series parciales, no es bloqueante; queda como dato confirmado por el autor, no por mí.",
+    "Claridad: el paso 'dólar saltó a 800 y subió de a poco… precios +118 % → se encareció' exige que el espectador haga la comparación de cabeza sin saber desde dónde saltó el dólar (~366) ni cuánto subió en el año; la conclusión es correcta pero se siente abstracta, es el tramo más débil. Además 'Iban a hacer las compras del mes: desodorante…' sale como hecho general desde un solo testimonio de Infobae, y la descripción del video dice 'muchos a llenar maletas de ropa y tecnología' sin atribuir (menor).",
+    "Gancho: paradoja completa en dos frases con lugar (Chile/Mendoza), año y número ('casi tres millones'); la primera frase es larga y la atribución 'según la Subsecretaría' retrasa un poco el golpe. Giro 2017 → 2019 con barras explicadas por la voz es el mejor momento. Cierre: dilema honesto con datos en ambos lados, sin partido.",
+    "Parecido viral: frente a Ushuaia (V9r7aHUI6Is) sigue teniendo más aritmética económica (IPC, aranceles, devaluación) y menos escena humana o sorpresa visual; tema sólido y con referente (DNews 133 K), pero no iguala su arranque. Ritmo/variedad mejoraron claramente (fotos 4 s, bus animado, banderas, tarjetas distintas)."
+  ],
+  "cambios": [
+    "Claridad en DEVALUACIÓN: dar un número comparable en voz o tarjeta (p. ej. 'el dólar oficial subió 2 % al mes, unos 27 % en el año, y los precios 118 %'), con la fuente BCRA en pantalla; o decir de dónde saltó el dólar. Hoy la conclusión 'se encareció' depende de una resta mental.",
+    "Atribuir 'compras del mes: desodorante, detergente, comida para perros' ('según Infobae', 'contaron compradores en 2023') en vez de presentarlo como hecho general; y quitar 'muchos a llenar maletas de ropa y tecnología' de la descripción o atribuirlo a la prensa.",
+    "Gancho: acortar la primera frase y llevar la atribución al final (p. ej. 'En 2025 entraron a Chile casi tres millones de argentinos. Dos años antes, eran los chilenos los que cruzaban a Mendoza a comprar.') para que la paradoja caiga antes de los ~12 s.",
+    "Subir el parecido viral: abrir con un elemento humano o de sorpresa visual (la nieve que varó a miles en 2023, o el contraste Mendoza/Santiago en un solo cuadro) en vez de arrancar con la cifra institucional.",
+    "Revisión humana del autor del −41 %: reconfirmar en el PDF (p. 10 Argentina −41,0 %) antes de renderizar, ya que esta ronda no pudo leerlo; no se detectó discrepancia con las fuentes parciales."
+  ]
+}

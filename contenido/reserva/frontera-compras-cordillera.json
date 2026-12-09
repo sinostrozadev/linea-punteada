@@ -1,0 +1,845 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-compras-cordillera",
+  "titulo": "Antes los chilenos compraban en Mendoza. Ahora, al revés 🇨🇱🇦🇷",
+  "descripcion": "En 2023 los chilenos cruzaban a Mendoza a hacer las compras del mes. En 2025 entraron a Chile casi tres millones de turistas argentinos, muchos a llenar maletas de ropa y tecnología en Santiago.\nEl porqué: tras la devaluación de diciembre de 2023 el dólar oficial argentino subió 2 % al mes, mientras los precios subieron 117,8 % en 2024 (INDEC); además, la ropa importada pagaba 35 % de arancel en Argentina contra el 6 % general de Chile. No es la primera vez: en 2017 vinieron 3,3 millones de argentinos y en 2019, 1,4 millones. Y en 2026 el flujo cae 41 %. ¿Hacia dónde va el péndulo?\n\nFuentes:\n- Subsecretaría de Turismo / Sernatur: Barómetro de Turismo (llegadas por país 2013–2025 y enero–agosto 2026)\n- INDEC: IPC diciembre de 2024\n- BCRA: nuevo marco cambiario, 12-12-2023\n- Servicio Nacional de Aduanas de Chile: arancel general 6 %\n- Gobierno de Argentina: Decretos 236/2025 (ropa) y 333/2025 (celulares)\n- Infobae y La Nación (mayo de 2023), BioBío (septiembre de 2024)\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#mendoza"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-compras-cordillera",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/watch?v=PDNiypHrvns",
+    "cabecera": "LOS LIBERTADORES — COMPRAS AL REVÉS",
+    "acento": "cian",
+    "gancho": {
+      "texto": "En 2025 entraron a Chile casi tres millones de turistas argentinos, según la Subsecretaría de Turismo. Dos años antes, el viaje de compras iba al revés: eran los chilenos los que cruzaban a Mendoza.",
+      "rotulo": "AL REVÉS",
+      "planos": [
+        {
+          "centro": [
+            -69.8,
+            -33.1
+          ],
+          "zoom": 7.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.4,
+            -33.3
+          ],
+          "zoom": 7.8,
+          "entrada": "zoom",
+          "en": "Subsecretaría",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.3,
+            -33.0
+          ],
+          "zoom": 7.6,
+          "entrada": "paneo",
+          "en": "Mendoza",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.1,
+          "lat": -33.9,
+          "mirar": [
+            -68.83,
+            -32.89
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -68.5,
+          "lat": -33.5,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.65,
+          "lat": -33.45,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -68.83,
+          "lat": -32.89,
+          "texto": "MENDOZA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "2.856.441",
+          "sub": "TURISTAS ARGENTINOS EN CHILE · 2025",
+          "tipo": "cifra",
+          "icono": "🧳",
+          "aparecerEn": "millones",
+          "duracionSeg": 3.5
+        }
+      ],
+      "clave": [
+        "2025",
+        "tres millones",
+        "al revés",
+        "Mendoza"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Iban a hacer las compras del mes: desodorante, detergente, comida para perros. Según un economista de la Fundación Mediterránea, algunos productos costaban la cuarta parte que en Chile. En mayo de 2023, una tormenta de nieve cerró el paso y dejó a miles varados.",
+        "rotulo": {
+          "texto": "LA CUARTA PARTE",
+          "dice": "cuarta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.83,
+              -32.89
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.83,
+              -32.89
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "en": "economista",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.0,
+              -32.83
+            ],
+            "zoom": 9,
+            "entrada": "zoom",
+            "en": "tormenta",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Mendoza - Plaza Independencia (14062073286).jpg",
+            "buscar": "Mendoza Plaza Independencia",
+            "pie": "MENDOZA · CENTRO",
+            "aparecerEn": "compras",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Paso Los Libertadores en 2026.jpg",
+            "buscar": "Paso Los Libertadores nieve",
+            "pie": "PASO CON NIEVE · 2026",
+            "aparecerEn": "nieve",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "compras del mes",
+          "cuarta parte",
+          "2023",
+          "nieve"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La puerta principal es un túnel: el Cristo Redentor, que en Chile se llama paso Los Libertadores. Está a más de 3.000 metros de altura y a unas tres horas de Santiago.",
+        "rotulo": {
+          "texto": "LOS LIBERTADORES",
+          "dice": "Libertadores"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 10.4,
+            "entrada": "corte",
+            "en": "Libertadores",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.35,
+              -33.1
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "en": "Santiago",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.07,
+            "lat": -32.83,
+            "texto": "TÚNEL CRISTO REDENTOR",
+            "tipo": "pin",
+            "aparecerEn": "túnel"
+          },
+          {
+            "lon": -70.6,
+            "lat": -32.83,
+            "texto": "LOS ANDES",
+            "tipo": "pin",
+            "aparecerEn": "Libertadores"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "+3.000 M",
+            "sub": "ALTURA DEL PASO",
+            "tipo": "cifra",
+            "icono": "montana",
+            "aparecerEn": "metros",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Paso Integrado Los Libertadores, Los Andes, Chile - panoramio.jpg",
+            "buscar": "Paso Integrado Los Libertadores",
+            "pie": "COMPLEJO LOS LIBERTADORES",
+            "aparecerEn": "Libertadores",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "túnel",
+          "Cristo Redentor",
+          "Los Libertadores",
+          "3.000"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En diciembre de 2023, Argentina devaluó: el dólar oficial saltó a 800 pesos y después subió de a poco, al ritmo que fijó el Banco Central. Pero los precios, según el INDEC, subieron 118 % en 2024. Con esos números, medida en dólares, Argentina se encareció.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "DEVALUACIÓN",
+          "dice": "devaluó"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.83,
+              -32.89
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.5,
+              -34
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "en": "Banco",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.5,
+              -34
+            ],
+            "zoom": 6.6,
+            "entrada": "corte",
+            "en": "precios",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "118 %",
+            "sub": "PRECIOS EN ARGENTINA · 2024 (INDEC)",
+            "tipo": "cifra",
+            "icono": "dinero",
+            "aparecerEn": "118",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Billete 100000 - anverso.jpg",
+            "buscar": "Billete 10000 pesos argentinos",
+            "pie": "BILLETE DE 10.000 PESOS",
+            "aparecerEn": "pesos",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "INDEC · IPC diciembre de 2024",
+          "dice": "INDEC"
+        },
+        "clave": [
+          "devaluó",
+          "800 pesos",
+          "118 %",
+          "se encareció"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Los impuestos también pesaban. En Chile, lo importado paga en general un arancel de 6 %. En Argentina, hasta marzo de 2025, la ropa importada pagaba 35 %. La misma polera cruzaba la cordillera y cambiaba de precio.",
+        "rotulo": {
+          "texto": "ARANCEL",
+          "dice": "arancel"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.4,
+            "entrada": "corte",
+            "en": "arancel",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.83,
+              -32.89
+            ],
+            "zoom": 8.0,
+            "entrada": "paneo",
+            "en": "Argentina",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.8,
+              -33.1
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "en": "polera",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "35 %",
+            "sub": "ARANCEL A LA ROPA · ARGENTINA",
+            "tipo": "cifra",
+            "icono": "👕",
+            "aparecerEn": "35",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "impuestos",
+          "arancel",
+          "35 %",
+          "polera"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Costanera Center interior fRF1.jpg",
+            "buscar": "Costanera Center interior",
+            "pie": "MALL COSTANERA CENTER",
+            "aparecerEn": "polera",
+            "duracionSeg": 4
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "6 %",
+            "tipo": "pin",
+            "aparecerEn": "6"
+          },
+          {
+            "lon": -68.83,
+            "lat": -32.89,
+            "texto": "35 %",
+            "tipo": "pin",
+            "aparecerEn": "35"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Según la prensa, en 2024 se llenaron los tours de compras por el día. Buses que salían de Mendoza de noche, amanecían en Estación Central, recorrían Meiggs y los outlets, y volvían con zapatillas, ropa y tecnología.",
+        "rotulo": {
+          "texto": "POR EL DÍA",
+          "dice": "día"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.2,
+              -33.1
+            ],
+            "zoom": 8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.675,
+              -33.452
+            ],
+            "zoom": 10.8,
+            "entrada": "zoom",
+            "en": "Estación",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -70.675,
+              -33.452
+            ],
+            "zoom": 11.8,
+            "entrada": "corte",
+            "en": "outlets",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.4,
+            "lat": -32.7,
+            "icono": "🚌",
+            "ruta": [
+              [
+                -68.83,
+                -32.89
+              ],
+              [
+                -69.35,
+                -32.59
+              ],
+              [
+                -70.07,
+                -32.82
+              ],
+              [
+                -70.6,
+                -32.83
+              ],
+              [
+                -70.68,
+                -33.45
+              ]
+            ],
+            "duracionSeg": 4,
+            "escala": 0.9,
+            "aparecerEn": "Buses"
+          },
+          {
+            "lon": -70.672,
+            "lat": -33.449,
+            "icono": "🛍️",
+            "escala": 1,
+            "aparecerEn": "Meiggs"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.679,
+            "lat": -33.452,
+            "texto": "ESTACIÓN CENTRAL",
+            "tipo": "pin",
+            "aparecerEn": "Estación"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Estación Central, Alameda.jpg",
+            "buscar": "Estación Central Alameda",
+            "pie": "ESTACIÓN CENTRAL · SANTIAGO",
+            "aparecerEn": "Estación",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Calle Meiggs, Santiago 20220626.jpg",
+            "buscar": "Calle Meiggs Santiago",
+            "pie": "BARRIO MEIGGS · SANTIAGO",
+            "aparecerEn": "Meiggs",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "tours",
+          "Estación Central",
+          "Meiggs",
+          "outlets"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: no es la primera vez. En 2017 llegaron más de tres millones de argentinos. En 2018 el dólar se duplicó en Argentina, y en 2019 vinieron menos de la mitad.",
+        "rotulo": {
+          "texto": "NO ES LA PRIMERA",
+          "dice": "primera"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -33.3
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.8,
+              -33.1
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "en": "2018",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.8,
+              -33.1
+            ],
+            "zoom": 7.6,
+            "entrada": "corte",
+            "en": "mitad",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -68.5,
+            "lat": -33.5,
+            "mirar": [
+              -70.65,
+              -33.45
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "argentinos"
+          },
+          {
+            "pais": "CL",
+            "lon": -71.1,
+            "lat": -33.9,
+            "mirar": [
+              -68.83,
+              -32.89
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "mitad"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "3,3 M → 1,4 M",
+            "sub": "TURISTAS ARGENTINOS · 2017 VS. 2019",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "2017",
+                "valor": 3.32
+              },
+              {
+                "etiqueta": "2019",
+                "valor": 1.44
+              }
+            ],
+            "aparecerEn": "2019",
+            "duracionSeg": 4
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Caracoles cuesta Juncal.jpg",
+            "buscar": "Caracoles cuesta Juncal",
+            "pie": "LOS CARACOLES · RUTA 60",
+            "aparecerEn": "2017",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "primera vez",
+          "2017",
+          "duplicó",
+          "la mitad"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En 2026, el péndulo vuelve a moverse. Según la Subsecretaría de Turismo, entre enero y agosto llegaron 41 % menos argentinos que un año antes. Y Argentina ya dejó los celulares importados sin arancel.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "−41 %",
+          "dice": "41"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.8,
+              -33.1
+            ],
+            "zoom": 7.4,
+            "entrada": "paneo",
+            "en": "celulares",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "−41 %",
+            "sub": "ARGENTINOS · ENE–AGO 2026 VS. 2025",
+            "tipo": "cifra",
+            "icono": "📉",
+            "aparecerEn": "41",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Monumento Cristo Redentor y edificaciones.jpg",
+            "buscar": "Monumento Cristo Redentor Bermejo",
+            "pie": "CRISTO REDENTOR DE LOS ANDES",
+            "aparecerEn": "péndulo",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Subsecretaría de Turismo · Barómetro 2026",
+          "dice": "Subsecretaría"
+        },
+        "clave": [
+          "2026",
+          "péndulo",
+          "41 %",
+          "sin arancel"
+        ]
+      }
+    ],
+    "remate": "¿El péndulo vuelve hacia Mendoza, o los argentinos siguen cruzando a Santiago?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.8,
+          -33.1
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -68.3,
+        "lat": -32.4,
+        "texto": "¿VUELVE A MENDOZA?"
+      },
+      {
+        "lon": -71.3,
+        "lat": -33.9,
+        "texto": "¿SIGUE A SANTIAGO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Subsecretaría de Turismo / Sernatur: Barómetro de Turismo dic. 2025 (llegadas de argentinos 2013–2025: 3,32 M en 2017, 1,44 M en 2019, 2,09 M en 2024, 2,86 M en 2025)",
+        "url": "https://www.subturismo.gob.cl/wp-content/uploads/2026/03/barometro-de-turismo-febrero-2026.pdf"
+      },
+      {
+        "texto": "Subsecretaría de Turismo / Sernatur: Barómetro de Turismo ago. 2026 (argentinos enero–agosto 2026: 1.226.678, −41,0 %)",
+        "url": "https://www.subturismo.gob.cl/wp-content/uploads/2026/11/barometro-de-turismo-octubre-2026.pdf"
+      },
+      {
+        "texto": "INDEC: IPC diciembre de 2024 (117,8 % en el año)",
+        "url": "https://www.indec.gob.ar/uploads/informesdeprensa/ipc_01_2517A7124C09.pdf"
+      },
+      {
+        "texto": "BCRA, 12-12-2023: nueva relación de $800 por dólar y desplazamiento de 2 % mensual",
+        "url": "https://www.bcra.gob.ar/noticias/nuevo-marco-de-politica-monetaria-y-cambiaria/"
+      },
+      {
+        "texto": "Servicio Nacional de Aduanas de Chile: arancel general 6 % ad valorem e IVA 19 %",
+        "url": "https://www.aduana.cl/cuanto-impuesto-se-paga-al-importar/aduana/2022-06-29/121230.html"
+      },
+      {
+        "texto": "Gobierno de Argentina: Decreto 236/2025, arancel a la ropa de 35 % a 20 %",
+        "url": "https://www.argentina.gob.ar/node/461069"
+      },
+      {
+        "texto": "Gobierno de Argentina: Decreto 333/2025, celulares importados a arancel 0 % desde el 15-01-2026",
+        "url": "https://www.argentina.gob.ar/node/466098"
+      },
+      {
+        "texto": "Infobae, 21-05-2023: el cierre del Cristo Redentor dejó atrapados a miles de chilenos que habían ido de compras",
+        "url": "https://www.infobae.com/economia/2023/05/21/el-cierre-del-paso-cristo-redentor-dejo-atrapados-a-miles-de-chilenos-que-habian-ido-de-compras-mendoza-entre-la-reactivacion-y-el-desabastecimiento/"
+      },
+      {
+        "texto": "BioBío, 15-09-2024: tours de compra por el día de Mendoza a Santiago",
+        "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2024/09/15/locura-de-argentinos-por-tours-de-compra-en-chile-viajan-por-el-dia-a-arrasar-con-outlets-y-malls.shtml"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -69.8,
+        -33.1
+      ],
+      "zoomInicial": 7.2,
+      "zoomFinal": 7,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "ruta-cristo-redentor",
+          "puntos": [
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -70.68,
+              -33.2
+            ],
+            [
+              -70.6,
+              -32.83
+            ],
+            [
+              -70.3,
+              -32.91
+            ],
+            [
+              -70.13,
+              -32.84
+            ],
+            [
+              -70.07,
+              -32.82
+            ],
+            [
+              -69.99,
+              -32.81
+            ],
+            [
+              -69.91,
+              -32.82
+            ],
+            [
+              -69.35,
+              -32.59
+            ],
+            [
+              -69.2,
+              -32.95
+            ],
+            [
+              -68.83,
+              -32.89
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "túnel",
+          "etiqueta": "CRISTO REDENTOR"
+        }
+      ]
+    }
+  }
+}

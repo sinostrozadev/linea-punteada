@@ -1,0 +1,716 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-silala",
+  "titulo": "El Silala nace en Bolivia y cruza a Chile: ¿río o manantial? 🇧🇴🇨🇱",
+  "descripcion": "El Silala nace en Bolivia, a unos 4.300 metros, y cruza a Chile a pocos kilómetros de sus nacientes. Chile sostiene que es un río internacional; desde 1999 Bolivia sostuvo que eran manantiales cuyas aguas llegaban a Chile por canales construidos en 1928 por el Ferrocarril de Antofagasta a Bolivia, y en 2000 dio una concesión para vender el agua. Chile demandó ante la Corte Internacional de Justicia en 2016. En las audiencias de 2022 Bolivia aceptó que el Silala es un curso de agua internacional, y en el fallo del 1 de diciembre de 2022 la Corte declaró sin objeto la mayoría de los reclamos, tomó nota de que Bolivia puede desmantelar los canales rechazó por hipotética la petición boliviana de exigir un acuerdo para entregas futuras del agua extra y rechazó también el pedido chileno sobre notificación y consulta. ¿Chile debería pagar el agua extra que, según Bolivia, aportan los canales, o es de los dos?\n\nFuentes:\nhttps://www.icj-cij.org/case/162\nhttps://www.icj-cij.org/sites/default/files/case-related/162/162-20221201-jud-01-00-en.pdf\nhttps://www.pauta.cl/actualidad/2022/03/30/silala-chile-bolivia-rio-la-haya-corte-internacional-disputa-historia-caso.html\nhttps://www.unav.edu/web/global-affairs/la-cij-da-la-razon-a-chile-pero-tambien-atiende-a-bolivia-en-la-disputa-por-el-silala\n\nFotos: «Vista de bofedal», Nurbanx (CC BY 4.0); «FCAB locomotive 160 NBL 1911» (CC0); «Peace Palace The Hague» (CC BY-SA 3.0); «Volcán Paniri, Chile, 2016-02-09, DD 23», Diego Delso (CC BY-SA 4.0).\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#historia",
+    "#bolivia",
+    "#chile",
+    "#silala"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-silala",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/JdUCY8-PSU8",
+    "cabecera": "SILALA — ¿RÍO O MANANTIAL?",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "El Silala nace en Bolivia, a unos cuatro mil trescientos metros de altura, y a pocos kilómetros cruza a Chile. Bolivia sostuvo que esa agua era suya y que Chile debía pagarla; Chile, que era un río compartido.",
+      "rotulo": "SILALA",
+      "planos": [
+        {
+          "centro": [
+            -68.6,
+            -21.6
+          ],
+          "zoom": 5,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.04,
+            -22.02
+          ],
+          "zoom": 9,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "cruza"
+        },
+        {
+          "centro": [
+            -68.04,
+            -22.02
+          ],
+          "zoom": 10.6,
+          "entrada": "corte",
+          "deriva": 0.2,
+          "en": "pagarla"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -66.6,
+          "lat": -20.4,
+          "mirar": [
+            -68.04,
+            -22.02
+          ],
+          "expresion": "normal",
+          "escala": 1.2,
+          "aparecerEn": 0,
+          "desaparecerEn": "cruza"
+        },
+        {
+          "pais": "CL",
+          "lon": -69.8,
+          "lat": -23.2,
+          "mirar": [
+            -68.04,
+            -22.02
+          ],
+          "expresion": "normal",
+          "escala": 1.1,
+          "aparecerEn": 0,
+          "desaparecerEn": "cruza"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -68.003,
+          "lat": -22.009,
+          "texto": "NACIENTES",
+          "tipo": "pin",
+          "aparecerEn": "nace"
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Vista de bofedal.jpg",
+          "buscar": "bofedal altiplano",
+          "pie": "BOFEDAL ANDINO",
+          "aparecerEn": "metros",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "Silala",
+        "suya",
+        "pagarla"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Desde 1999, Bolivia lo llamó manantiales canalizados. Chile sostiene que el agua baja sola, por gravedad. La palabra importa: un río internacional lo usan los dos sin pagarse; un manantial canalizado sería agua boliviana que se puede cobrar.",
+        "rotulo": {
+          "texto": "¿RÍO O MANANTIAL?",
+          "dice": "manantial"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.04,
+              -22.02
+            ],
+            "zoom": 11.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.04,
+              -22.02
+            ],
+            "zoom": 11.8,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "gravedad"
+          },
+          {
+            "centro": [
+              -68.01,
+              -22.01
+            ],
+            "zoom": 12.2,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "palabra"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -68.07,
+            "lat": -22.035,
+            "mirar": [
+              -68.003,
+              -22.009
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "Chile"
+          },
+          {
+            "pais": "BO",
+            "lon": -67.99,
+            "lat": -21.995,
+            "mirar": [
+              -68.07,
+              -22.035
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "Bolivia"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.07,
+            "lat": -22.0,
+            "texto": "CHILE",
+            "tipo": "pais",
+            "aparecerEn": "Chile"
+          },
+          {
+            "lon": -67.99,
+            "lat": -21.99,
+            "texto": "BOLIVIA",
+            "tipo": "pais",
+            "aparecerEn": "Bolivia"
+          }
+        ],
+        "clave": [
+          "manantiales",
+          "río internacional",
+          "cobrar"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Los canales los hizo un tren. En 1908, Bolivia autorizó al Ferrocarril de Antofagasta a Bolivia a usar el agua para sus locomotoras a vapor. En 1928, la empresa construyó canales en los bofedales del lado boliviano. Chile dice que fue por higiene; Bolivia, que así aumentaba el agua que pasaba a Chile.",
+        "rotulo": {
+          "texto": "1908",
+          "dice": "1908"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.3,
+              -22.9
+            ],
+            "zoom": 7,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.03,
+              -22.015
+            ],
+            "zoom": 10.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "1928"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.4,
+            "lat": -23.65,
+            "texto": "ANTOFAGASTA",
+            "tipo": "pin",
+            "aparecerEn": "Antofagasta"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.02,
+            "lat": -22.008,
+            "icono": "⛏️",
+            "escala": 0.9,
+            "aparecerEn": "construyó"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:FCAB locomotive 160 NBL 1911.jpg",
+            "buscar": "FCAB locomotive 1911",
+            "pie": "LOCOMOTORA DEL FCAB · 1911",
+            "aparecerEn": "locomotoras",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1908",
+          "locomotoras",
+          "1928"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 2000, Bolivia entregó el agua a una empresa boliviana para venderla, y esa empresa intentó cobrarles a dos compañías chilenas. Chile protestó. Y en negociaciones previas al juicio, Bolivia también propuso que Chile pagara por el uso histórico.",
+        "rotulo": {
+          "texto": "¿COBRAR EL AGUA?",
+          "dice": "cobrarles"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.03,
+              -22.015
+            ],
+            "zoom": 11.0,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.03,
+              -22.015
+            ],
+            "zoom": 11.8,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "cobrarles"
+          },
+          {
+            "centro": [
+              -68.06,
+              -22.03
+            ],
+            "zoom": 12.0,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "protestó"
+          },
+          {
+            "centro": [
+              -68.06,
+              -22.03
+            ],
+            "zoom": 12.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "histórico"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.06,
+            "lat": -22.03,
+            "icono": "💰",
+            "escala": 1,
+            "aparecerEn": "cobrarles"
+          },
+          {
+            "lon": -68.0,
+            "lat": -22.005,
+            "icono": "📄",
+            "escala": 0.9,
+            "aparecerEn": "negociaciones"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2000",
+            "sub": "CONCESIÓN PARA VENDER EL AGUA",
+            "tipo": "cifra",
+            "icono": "💧",
+            "aparecerEn": "venderla",
+            "duracionSeg": 3.2
+          }
+        ],
+        "clave": [
+          "2000",
+          "cobrarles",
+          "uso histórico"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Según la Corte Internacional de Justicia, Chile demandó en junio de 2016 para que se declarara al Silala curso de agua internacional. Bolivia contrademandó en 2018: pidió soberanía sobre los canales y sobre el agua extra que producen.",
+        "rotulo": {
+          "texto": "LA HAYA",
+          "dice": "Corte"
+        },
+        "fuenteEnVoz": true,
+        "planos": [
+          {
+            "centro": [
+              -68.4,
+              -21.9
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.4,
+              -21.9
+            ],
+            "zoom": 7.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "2016"
+          },
+          {
+            "centro": [
+              -68.04,
+              -22.02
+            ],
+            "zoom": 10.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "canales"
+          }
+        ],
+        "fuente": {
+          "texto": "CIJ, Chile c. Bolivia (Silala), caso 162",
+          "dice": "Según"
+        },
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Peace Palace The Hague.jpg",
+            "buscar": "Peace Palace The Hague",
+            "pie": "PALACIO DE LA PAZ · LA HAYA",
+            "aparecerEn": "Justicia",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "2016",
+          "2018",
+          "agua extra"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: en las audiencias de abril de 2022, Bolivia aceptó que el Silala, con canales y todo, es un curso de agua internacional. La Corte dejó sin objeto seis de los ocho pedidos. Y Chile también perdió uno: acusaba a Bolivia de no avisarle ni consultarle sus obras.",
+        "rotulo": {
+          "texto": "SIN OBJETO",
+          "dice": "objeto"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.5,
+              -22.3
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.5,
+              -22.3
+            ],
+            "zoom": 8.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "seis"
+          },
+          {
+            "centro": [
+              -68.5,
+              -22.3
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "perdió"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -67.6,
+            "lat": -21.8,
+            "mirar": [
+              -68.04,
+              -22.02
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "aceptó"
+          },
+          {
+            "pais": "CL",
+            "lon": -69.0,
+            "lat": -22.7,
+            "mirar": [
+              -68.04,
+              -22.02
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "perdió"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "6 DE 8",
+            "sub": "PEDIDOS SIN OBJETO",
+            "tipo": "cifra",
+            "icono": "⚖️",
+            "aparecerEn": "seis",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "abril de 2022",
+          "seis de los ocho",
+          "perdió"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "El fallo llegó el 1 de diciembre de 2022. Bolivia puede desmantelar sus canales, y Chile lo acepta. Bolivia pidió que cualquier entrega futura de esa agua extra exigiera un acuerdo; la Corte rechazó ese pedido por hipotético. Y el Silala sigue bajando unos seis kilómetros por Chile, hasta el río San Pedro.",
+        "rotulo": {
+          "texto": "HIPOTÉTICO",
+          "dice": "hipotético"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.03,
+              -22.015
+            ],
+            "zoom": 10.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.03,
+              -22.015
+            ],
+            "zoom": 11.5,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "desmantelar"
+          },
+          {
+            "centro": [
+              -68.06,
+              -22.03
+            ],
+            "zoom": 11.7,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "hipotético"
+          },
+          {
+            "centro": [
+              -68.075,
+              -22.04
+            ],
+            "zoom": 12.3,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "kilómetros"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1-12-2022",
+            "sub": "FALLO DE LA CORTE",
+            "tipo": "cifra",
+            "icono": "⚖️",
+            "aparecerEn": "fallo",
+            "duracionSeg": 3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.079,
+            "lat": -22.042,
+            "texto": "RÍO SAN PEDRO",
+            "tipo": "pin",
+            "aparecerEn": "kilómetros"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.02,
+            "lat": -22.008,
+            "icono": "🚧",
+            "escala": 0.9,
+            "aparecerEn": "desmantelar"
+          }
+        ],
+        "clave": [
+          "1 de diciembre",
+          "desmantelar",
+          "hipotético"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Volcán Paniri, Chile, 2016-02-09, DD 23.JPG",
+            "buscar": "San Pedro de Inacaliri river",
+            "pie": "RÍO SAN PEDRO · CHILE",
+            "aparecerEn": "futura",
+            "duracionSeg": 4
+          }
+        ]
+      }
+    ],
+    "remate": "¿Chile debería pagar el agua extra que, según Bolivia, aportan los canales, o es de los dos?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.3,
+          -22.1
+        ],
+        "zoom": 8.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -67.5,
+        "lat": -21.7,
+        "texto": "¿PAGAR EL AGUA EXTRA?"
+      },
+      {
+        "lon": -69.0,
+        "lat": -22.6,
+        "texto": "¿O ES DE LOS DOS?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Corte Internacional de Justicia, caso 162 (Chile c. Bolivia, Silala): demanda del 6-6-2016 y fallo del 1-12-2022",
+        "url": "https://www.icj-cij.org/case/162"
+      },
+      {
+        "texto": "CIJ, sentencia del 1-12-2022 (antecedentes §§ 24–39 y parte dispositiva § 163)",
+        "url": "https://www.icj-cij.org/sites/default/files/case-related/162/162-20221201-jud-01-00-en.pdf"
+      },
+      {
+        "texto": "Pauta, 30-03-2022: historia del caso Silala",
+        "url": "https://www.pauta.cl/actualidad/2022/03/30/silala-chile-bolivia-rio-la-haya-corte-internacional-disputa-historia-caso.html"
+      },
+      {
+        "texto": "Universidad de Navarra, Global Affairs: la CIJ da la razón a Chile, pero también atiende a Bolivia",
+        "url": "https://www.unav.edu/web/global-affairs/la-cij-da-la-razon-a-chile-pero-tambien-atiende-a-bolivia-en-la-disputa-por-el-silala"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 10,
+      "centro": [
+        -68.6,
+        -21.6
+      ],
+      "zoomInicial": 5,
+      "zoomFinal": 5.6,
+      "paises": [
+        "Bolivia",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "silala",
+          "puntos": [
+            [
+              -68.003,
+              -22.009
+            ],
+            [
+              -68.02,
+              -22.008
+            ],
+            [
+              -68.035,
+              -22.012
+            ],
+            [
+              -68.05,
+              -22.02
+            ],
+            [
+              -68.065,
+              -22.032
+            ],
+            [
+              -68.079,
+              -22.042
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "río",
+          "etiqueta": "SILALA"
+        },
+        {
+          "id": "frontera",
+          "fronteraEntre": [
+            "Chile",
+            "Bolivia"
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "Chile",
+          "etiqueta": "FRONTERA"
+        },
+        {
+          "id": "canales",
+          "puntos": [
+            [
+              -67.995,
+              -22.0
+            ],
+            [
+              -68.003,
+              -22.009
+            ],
+            [
+              -68.012,
+              -22.004
+            ],
+            [
+              -68.023,
+              -22.005
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "canales",
+          "etiqueta": "CANALES"
+        }
+      ]
+    }
+  }
+}
