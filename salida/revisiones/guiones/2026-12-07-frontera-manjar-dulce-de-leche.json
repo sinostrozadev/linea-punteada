@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-07-frontera-manjar-dulce-de-leche",
+  "canal": "linea-punteada",
+  "titulo": "¿Manjar o dulce de leche? Chile y Argentina se lo pelean 🇨🇱🇦🇷",
+  "ranura": "2026-12-13T12:00",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "184 palabras, ~79,4 s estimados, titulo 61 chars en validador (65 UTF-16, < 70), schema + fórmula + cámara OK",
+    "camara": "12 planos en 79,8 s, 6,65 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos comprobados abriendo las fuentes: Economis dice textual que en 1998 el 'cronista argentino Víctor Ego Ducrot afirmó que el dulce de leche se originó en la Capitanía General de Chile, llegó a Cuyo y a Tucumán'; Boyle (2008) cita el libro 'Del Gasto y las Entregas' del Colegio de Mendoza, 1693-1712, con frascos de 'manjar'; Río Negro recoge de Balmaceda la leyenda (Lavalle y Rosas, Cañuelas, 24-06-1829, lechada que 'se empastó'), la carta de 1814 y la ruta Asia-Filipinas-Acapulco; Forbes Argentina: Chile 'principal comprador', 33,57 % del valor y más de 41 % del volumen. Todo sale atribuido en voz ('Argentina cuenta', 'Balmaceda cree', 'Ducrot sostuvo', 'investigadores citan'). Sin bloqueante de hecho.",
+    "Aviso de hecho NO bloqueante: la tabla marca 'Alta' la carta de 1814, pero las dos fuentes se contradicen en la dirección. Río Negro (entrevista a Balmaceda): Tomás Anchorena le pedía a un amigo cordobés que le ENVIARA dulce de leche (viene de Córdoba). Notife: cartas 'desde Buenos Aires a Córdoba' (va a Córdoba). La voz dice 'pedían dulce de leche a Córdoba', que coincide con Río Negro pero no con la 2.ª fuente; además Río Negro habla de UNA carta, no de varias. Conviene una frase neutra que valga con ambas.",
+    "Disputa (B6): se presentan Argentina (leyenda de 1829), el desmentido de un historiador argentino y la tesis de Ducrot, y se cierra sin tomar partido. Punto fino: 'Chile tiene su versión' se apoya solo en un argentino (Ducrot) y en una cita de ODEPA que lo repite; la escena 4 termina en 'Mendoza era parte de Chile', que empuja hacia un lado sin contrapeso. Es defendible porque la pregunta final reabre y la frase 'lo fue hasta 1776' es verdadera, pero no hay ni una voz chilena ni un argumento argentino contra el libro de gastos.",
+    "Gancho (4): paradoja completa en la 1.ª frase (Argentina dice 1829 / un cronista argentino dice Chile), lugar nombrado (Cañuelas, Chile) y año en los primeros 10 palabras, cuadro 0 con los dos países a color pleno y banderas enojadas. No llega a 5 porque no cierra con una pregunta dentro de las 30 palabras y 'un cronista argentino' queda sin nombre.",
+    "Ritmo (4): 0 errores y 0 avisos, 14 cambios de imagen/min contando planos, medios y tarjetas. El hueco es el tramo central: escenas 2 y 3 (~27 s) no llevan foto ni clip, solo tarjeta, pines y zoom, justo cuando entran los dos nombres propios y las fechas; las 5 imágenes reales se concentran en el gancho, la escena 1, la 4 y la 5. Cada imagen dura 4 s y los pies son cortos (el más largo, 'MULAS · ACONCAGUA, HOY', 22 caracteres); licencias PD/CC0/CC BY/CC BY-SA, sin personas vivas.",
+    "Giro (4): la inversión es real y con cifra: los frascos de manjar llegaban hace más de 300 años y Mendoza dependía de Chile hasta 1776. Sube la tensión bien, pero el remate de 'hoy' (Chile compra el dulce argentino) es una ironía comercial que no responde a la pregunta del origen y el dato de Forbes es de un período concreto de 2025, dicho como presente.",
+    "Variedad (4): 'ARGENTINA DICE / CHILE DICE' es un marco ya usado en la tanda; se salva por los conectores propios ('Pero', 'Y Mendoza era parte de Chile') y por el desvío a Asia, que no está en otros guiones. Sin 'dicen que' ni 'la verdad es más rara'.",
+    "Cierre (4): '¿Manjar o dulce de leche: es de Chile o de Argentina?' es un dilema honesto que divide y repite el espejo del título. Matiz: el propio guion deja entrever que quizá no es de ninguno (Asia), así que la pregunta binaria es algo más cómoda que lo que cuenta.",
+    "Parecido a Ushuaia (4): mismo molde (rivalidad Chile/Argentina, medios reales, voz +18 %, pregunta que divide). Es menos 'paradoja práctica' que Ushuaia (aquí es una disputa de origen cultural), pero un tema de comida con rivalidad suele comentarse más; la apertura es comparable, la retención de las escenas 2-3 es la incógnita."
+  ],
+  "cambios": [
+    "OPCIONAL pero recomendado (escena 2): hacer la frase de 1814 válida para ambas fuentes y en singular según Río Negro: 'Pero el historiador argentino Daniel Balmaceda halló una carta de 1814 que ya hablaba de dulce de leche, quince años antes. Y cree que la receta llegó de Asia, por Filipinas.' Ajustar clave/etiqueta CÓRDOBA si ya no se dice la ciudad (o dejar 'en Córdoba' solo si se quiere la dirección de Río Negro) y anotar la divergencia en la tabla de verificación (bajar esa fila a 'Media-alta').",
+    "OPCIONAL (escena 4, equilibrio B6): añadir media frase que dé el contrapeso argentino, p. ej. tras 'lo fue hasta 1776': 'Argentina responde que eso no prueba dónde se inventó.' Solo si hay fuente en la tabla; si no la hay, dejar el guion tal cual en vez de inventarla.",
+    "OPCIONAL (ritmo, escenas 2-3): meter 1 foto o clip de licencia clara en el tramo de ~27 s sin medios (p. ej. grabado o foto de Colegio de Mendoza / mapa de la Capitanía General en Commons) para que el medio caiga cada ~12 s; verificar de nuevo ≥ 4 s y pie corto.",
+    "OPCIONAL (escena 5): decir el período del dato ('en 2025' o 'en el primer trimestre de 2025') o 'Chile es hoy el mayor comprador' con la fuente en descripción; hoy la fecha solo está en la descripción (INDEC 2025).",
+    "Sin cambios obligatorios: el guion cumple el umbral y puede pasar a render tal cual."
+  ]
+}

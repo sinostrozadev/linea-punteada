@@ -1,0 +1,117 @@
+{
+  "id": "2026-12-07-frontera-cueca-marinera",
+  "canal": "linea-punteada",
+  "titulo": "Cueca y marinera: en Perú, el baile se llamaba «la chilena» 🇨🇱🇵🇪",
+  "ranura": "2026-12-12T18:00",
+  "ronda": 3,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-tabla-de-hechos": false,
+    "B-error-de-hecho": false,
+    "B-cifra-de-prensa-como-hecho": false,
+    "B6-opinion-en-disputa": false
+  },
+  "maquina": {
+    "validar_guion": "OK: schema + formula + camara; 183 palabras, ~80,3 s",
+    "camara": "12 planos en 80,7 s, 6,73 s/plano, 3 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Sin bloqueantes. Verificado con web en ronda 3: Gamarra (8-mar-1879) escribe 'los nuevos bailes se llamarán pues marineras en lugar de chilenas' y habla de 'lo que se llamaba chilena', ligado a la toma de Antofagasta (14-feb-1879): el gancho 'hasta 1879 se llamaba la chilena' es una simplificacion defendible (el articulo no dice 'hasta entonces' literalmente). 'Con la guerra a punto de estallar' en marzo: Bolivia declaro estado de guerra el 1-mar y Chile declaro la guerra el 5-abr-1879; correcto. Tabla de hechos ya incluye fila de Antofagasta.",
+    "Resueltos de ronda 2: decreto 1989 retirado; escena 4 comprimida a una frase; 'segun la version chilena, ahi se volvio cueca' atribuido; Zapiola sin mes; gancho sin 'borrar'.",
+    "Variedad (3): sigue el par 'PERU DICE / CHILE DICE' en escenas 1 y 2, el mismo andamiaje de otros guiones de la semana; lo pedido en ronda 2 (romper uno de los dos) no se hizo. El gancho sigue siendo largo (~27 palabras en dos frases) y adelanta la guerra y el 'cronista'.",
+    "Parecido viral (3): buena rivalidad y giro historico, pero el cierre de la historia (decreto 1979 y Dia de la Marinera 2012) es burocratico y baja la tension frente a Ushuaia; nada cotidiano que el espectador pueda comprobar.",
+    "Matiz menor: 'Desde entonces, cada lado la hizo oficial' une 1879 con 1979 (100 anos despues) y 'cada lado' se cumple recien con la escena 5 (2012); no es error de hecho pero suena a salto. Medios: todas las imagenes >= 4 s, licencias PD/CC, pies honestos."
+  ],
+  "hechos": [
+    {
+      "afirmacion": "Antofagasta ocupada por Chile el 14-feb-1879; guerra a punto de estallar en marzo (Bolivia estado de guerra 1-mar; Chile declara guerra 5-abr)",
+      "ok": true,
+      "urls": [
+        "https://es.wikipedia.org/wiki/Guerra_del_Pac%C3%ADfico",
+        "https://es.wikipedia.org/wiki/Ocupaci%C3%B3n_de_Antofagasta"
+      ],
+      "nota": "Antofagasta era puerto boliviano; el guion solo dice 'ocupada por Chile'"
+    },
+    {
+      "afirmacion": "Gamarra: 'los nuevos bailes se llamaran pues marineras en lugar de chilenas'; contexto toma de Antofagasta",
+      "ok": true,
+      "urls": [
+        "http://folcloremusicalperuano.blogspot.com/2013/03/la-marinera-nacio-el-8-de-marzo-de-1879.html"
+      ],
+      "nota": "transcripcion; no dice literalmente 'hasta 1879'"
+    },
+    {
+      "afirmacion": "Gamarra, 8-mar-1879, El Nacional, columna 'No más chilenas', propone 'marinera' en lugar de 'chilena' (homenaje a la Marina, Guerra del Pacífico)",
+      "ok": true,
+      "urls": [
+        "https://es.wikipedia.org/wiki/Marinera",
+        "https://journal.upao.edu.pe/index.php/PuebloContinente/article/download/643/604/2414",
+        "https://es.hispanopedia.com/wiki/Abelardo_Gamarra"
+      ],
+      "nota": "no pude ver el diario original; texto primario por transcripción"
+    },
+    {
+      "afirmacion": "Zapiola: baile no se conocía al salir en 1824; al volver en 1825 era 'novedad'",
+      "ok": "parcial",
+      "urls": [
+        "https://es.wikipedia.org/wiki/Cueca",
+        "https://www.memoriachilena.gob.cl/602/w3-article-96311.html"
+      ],
+      "nota": "mes de salida discrepa (marzo vs mayo); 'furor' sin respaldo; 'nadie' sobra"
+    },
+    {
+      "afirmacion": "zamacueca llegó a Chile entre 1824-25 desde Perú y volvió a Perú como 'chilena', la más popular en 1860-70",
+      "ok": true,
+      "urls": [
+        "https://es.wikipedia.org/wiki/Marinera",
+        "https://www.memoriachilena.gob.cl/temas/dest.asp?id=cuecaorigen",
+        "https://www.britannica.com/art/Latin-American-dance/Dances-of-national-identity-1800-1940"
+      ],
+      "nota": "Tompkins solo vía Wikipedia; Basadre lo respalda"
+    },
+    {
+      "afirmacion": "Decreto 23 de 1979 declara la cueca danza nacional",
+      "ok": true,
+      "urls": [
+        "https://www.bcn.cl/leychile/navegar?idNorma=224886",
+        "https://es.wikipedia.org/wiki/Cueca"
+      ],
+      "nota": "fecha 6-nov-1979 por Wikipedia; la página de la BCN no cargó"
+    },
+    {
+      "afirmacion": "2012: Congreso del Perú fija 7 de octubre Día de la Marinera; víspera de Angamos",
+      "ok": true,
+      "urls": [
+        "https://rpp.pe/peru/actualidad/trujillo-celebraran-dia-de-la-marinera-en-octubre-noticia-523381",
+        "https://eltiempo.pe/nacional/dia-de-la-marinera-la-mas-emblematica-danza-del-peru/",
+        "https://busquedas.elperuano.pe/dispositivo/NL/850683-1"
+      ],
+      "nota": "Ley 29921, El Peruano 6-oct-2012; fecha = natalicio de Áscuez"
+    },
+    {
+      "afirmacion": "zamacueca nació en la costa peruana poco después de 1800 con pañuelo, palmas y cajón",
+      "ok": false,
+      "urls": [
+        "https://www.britannica.com/art/Latin-American-dance/Dances-of-national-identity-1800-1940",
+        "https://www.expreso.com.pe/actualidad/con-63-anos-de-historia-su-majestad-la-marinera-patrimonio-cultural-de-la-nacion-noticia/1065819/"
+      ],
+      "nota": "sin fuente para fecha ni para pañuelo/cajón/palmas"
+    }
+  ],
+  "cambios": [
+    "Variedad: romper el par 'PERU DICE / CHILE DICE' (cambiar el rotulo de la escena 2 a '1825' o 'LLEGA A CHILE') o fusionar escenas 1 y 2.",
+    "Gancho: dejar una sola frase (~20 palabras): 'Hasta 1879, en Lima el baile del pañuelo se llamaba «la chilena»', y mover 'guerra a punto de estallar / cronista' al giro.",
+    "Escena 4: cambiar 'Desde entonces, cada lado la hizo oficial' por algo exacto ('Un siglo despues, Chile la hizo danza nacional') o fundir 4 y 5 en un contraste 1979 vs 2012 para sostener tension.",
+    "Cierre/parecido viral: anclar el remate en algo cotidiano (que baile se ve hoy en cada 18 de septiembre vs fiestas de Trujillo) en vez de decretos."
+  ]
+}

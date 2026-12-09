@@ -1,0 +1,482 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-manjar-dulce-de-leche",
+  "titulo": "¿Manjar o dulce de leche? Chile y Argentina se lo pelean 🇨🇱🇦🇷",
+  "descripcion": "Argentina cuenta que el dulce de leche nació en 1829 en Cañuelas, por un descuido en la reunión de Rosas y Lavalle; en Chile se llama manjar, y hasta un cronista argentino dice que nació en el Chile colonial.\nEl historiador Daniel Balmaceda halló cartas de 1814 que ya lo pedían y cree que la receta llegó de Asia. Víctor Ego Ducrot escribió en 1998 que pasó de la Capitanía General de Chile a Cuyo y Tucumán; investigadores citan frascos de manjar que cruzaban la cordillera hasta un colegio de Mendoza, cuando Cuyo aún dependía de Chile (hasta 1776). Hoy Chile es el principal comprador del dulce de leche argentino (INDEC, 2025). ¿Tú qué dices?\n\nFuentes:\n- Diario de Cuyo, 11-10-2023: la leyenda de Cañuelas (24-06-1829) según D. Balmaceda: https://www.diariodecuyo.com.ar/tendencia/Dia-Internacional-del-Dulce-de-Leche-mitos-y-verdades-sobre-su-origen-20231011-0019.html\n- La Nación, 20-01-2025: la versión de 1829 y Chile como principal destino de exportación: https://www.lanacion.com.ar/economia/comercio-exterior/dulce-de-leche-el-patrimonio-argentino-que-otros-copian-en-el-mundo-y-las-oportunidades-para-nid20012025/\n- Río Negro: Daniel Balmaceda, \"El dulce de leche no es un invento argentino\" (cartas de 1814, Asia): https://www.rionegro.com.ar/?p=763802\n- Notife: ¿En dónde nació realmente el dulce de leche? (cartas de 1814; manjar en Chile): https://www.notife.com/en-donde-nacio-realmente-el-dulce-de-leche\n- Diario Financiero, 26-09-2016: Balmaceda, origen asiático y dulce chileno en Mendoza: https://www.df.cl/tendencias/negocios-y-mundo/argentina-de-luto-dulce-de-leche-seria-originario-de-asia\n- Economis: V. E. Ducrot, Los sabores de la patria (1998), y el libro de gastos del Colegio de Mendoza (P. Boyle): https://economis.com.ar/?p=219065\n- ODEPA (Ministerio de Agricultura de Chile), 2015: Situación del mercado del manjar (Ducrot, Boyle): https://www.odepa.gob.cl/wp-content/uploads/2015/09/Manjar2015.pdf\n- Poder Judicial de Mendoza: Etapa colonial (Cuyo dependió de Chile hasta 1776): https://jusmendoza.gob.ar/wp-content/uploads/2022/12/Etapa-Colonial.pdf\n- Forbes Argentina, 2025: exportaciones de dulce de leche, Chile principal comprador (INDEC): https://www.forbesargentina.com/negocios/el-mapa-exportaciones-dulce-leche-chile-brasil-cabeza-ee-uu-como-mercado-gourmet-alto-valor-n79670/amp\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#dulcedeleche"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-manjar-dulce-de-leche",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "MANJAR — CHILE O ARGENTINA",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Argentina dice que el dulce de leche se inventó en 1829, en Cañuelas. Pero un cronista argentino escribió que nació en Chile, donde lo llaman manjar.",
+      "rotulo": "MANJAR",
+      "planos": [
+        {
+          "centro": [
+            -66.0,
+            -33.5
+          ],
+          "zoom": 4.3,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.5,
+            -33.5
+          ],
+          "zoom": 4.9,
+          "entrada": "zoom",
+          "en": "Chile",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -63.5,
+          "lat": -37.5,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "enojo",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -77.0,
+          "lat": -33.0,
+          "mirar": [
+            -58.76,
+            -35.05
+          ],
+          "expresion": "enojo",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -58.76,
+          "lat": -35.05,
+          "texto": "CAÑUELAS",
+          "tipo": "pin",
+          "aparecerEn": "Cañuelas",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:DulceDeLeche.jpg",
+          "buscar": "dulce de leche jar",
+          "pie": "DULCE DE LECHE",
+          "aparecerEn": "dulce",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "1829",
+        "Cañuelas",
+        "Chile",
+        "manjar"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Argentina cuenta esta leyenda: el 24 de junio de 1829, Rosas y Lavalle se reunieron en una estancia de Cañuelas. Una criada olvidó en el fuego la lechada, leche con azúcar, y se le espesó.",
+        "rotulo": {
+          "texto": "ARGENTINA DICE",
+          "dice": "Argentina"
+        },
+        "planos": [
+          {
+            "centro": [
+              -59.2,
+              -35.0
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -58.76,
+              -35.05
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "en": "criada",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Raymond Monvoisin - Retrato de Juan Manuel de Rosas, 1842.jpg",
+            "buscar": "Monvoisin Rosas 1842",
+            "pie": "JUAN MANUEL DE ROSAS",
+            "aparecerEn": "Rosas",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "video",
+            "archivo": "File:Milkwatcher Milchklopfer.webm",
+            "buscar": "Milkwatcher",
+            "pie": "LECHE AL FUEGO",
+            "aparecerEn": "fuego",
+            "duracionSeg": 4,
+            "desdeSeg": 0
+          }
+        ],
+        "clave": [
+          "leyenda",
+          "1829",
+          "Rosas",
+          "Lavalle",
+          "lechada"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Pero el historiador argentino Daniel Balmaceda encontró una carta de 1814 que ya mencionaba el dulce de leche, entre Buenos Aires y Córdoba, quince años antes. Y cree que la receta llegó de Asia, por Filipinas.",
+        "rotulo": {
+          "texto": "1814",
+          "dice": "1814"
+        },
+        "planos": [
+          {
+            "centro": [
+              -62.0,
+              -33.0
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.0,
+              -33.5
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "en": "Asia",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1814 → 1829",
+            "sub": "CARTAS ANTES DE LA LEYENDA",
+            "tipo": "linea-tiempo",
+            "desde": "1814",
+            "hasta": "1829",
+            "icono": "✉️",
+            "aparecerEn": "1814",
+            "duracionSeg": 3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -64.18,
+            "lat": -31.42,
+            "texto": "CÓRDOBA",
+            "tipo": "pin",
+            "aparecerEn": "Córdoba"
+          }
+        ],
+        "clave": [
+          "Balmaceda",
+          "1814",
+          "Córdoba",
+          "Asia"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile tiene su versión, y la escribió un argentino: el cronista Víctor Ego Ducrot sostuvo que el dulce nació en el Chile colonial, y de ahí pasó a Cuyo y a Tucumán.",
+        "rotulo": {
+          "texto": "CHILE DICE",
+          "dice": "Chile"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.5,
+              -32.0
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.0,
+              -29.5
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "en": "Cuyo",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "colonial"
+          },
+          {
+            "lon": -68.83,
+            "lat": -32.89,
+            "texto": "CUYO",
+            "tipo": "pin",
+            "aparecerEn": "Cuyo"
+          },
+          {
+            "lon": -65.2,
+            "lat": -26.8,
+            "texto": "TUCUMÁN",
+            "tipo": "pin",
+            "aparecerEn": "Tucumán"
+          }
+        ],
+        "clave": [
+          "Ducrot",
+          "Chile colonial",
+          "Cuyo",
+          "Tucumán"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Investigadores argentinos citan un libro de gastos con frascos de manjar que cruzaban la cordillera hasta un colegio de Mendoza, hace más de 300 años. Y Mendoza era parte de Chile: lo fue hasta 1776.",
+        "rotulo": {
+          "texto": "MENDOZA",
+          "dice": "Mendoza"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.6,
+              -33.1
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.83,
+              -32.89
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "en": "1776",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.83,
+            "lat": -32.89,
+            "texto": "MENDOZA",
+            "tipo": "pin",
+            "aparecerEn": "Mendoza"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Mules on Aconcagua-csY7s2QWnvY.webm",
+            "buscar": "Mules on Aconcagua",
+            "pie": "MULAS · ACONCAGUA, HOY",
+            "aparecerEn": "cordillera",
+            "duracionSeg": 4,
+            "desdeSeg": 5
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1776",
+            "sub": "CUYO DEJA DE SER CHILENO",
+            "tipo": "cifra",
+            "icono": "🗺️",
+            "aparecerEn": "1776",
+            "duracionSeg": 3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -63.5,
+            "lat": -37.5,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 1.0,
+            "aparecerEn": "1776"
+          },
+          {
+            "pais": "CL",
+            "lon": -77.0,
+            "lat": -33.0,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 1.0,
+            "aparecerEn": "1776"
+          }
+        ],
+        "clave": [
+          "libro de gastos",
+          "Mendoza",
+          "300 años",
+          "1776"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Y hoy Chile es el principal comprador del dulce de leche que exporta Argentina: así fue en el primer trimestre de 2025.",
+        "rotulo": {
+          "texto": "HOY",
+          "dice": "hoy"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.0,
+              -33.5
+            ],
+            "zoom": 4.3,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Alfajores con manjar.jpg",
+            "buscar": "Alfajores con manjar",
+            "pie": "ALFAJORES CON MANJAR",
+            "aparecerEn": "comprador",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "principal comprador"
+        ]
+      }
+    ],
+    "remate": "¿Manjar o dulce de leche: es de Chile o de Argentina?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -66.0,
+          -33.5
+        ],
+        "zoom": 4.3,
+        "entrada": "corte",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -76.0,
+        "lat": -29.0,
+        "texto": "¿DE CHILE?"
+      },
+      {
+        "lon": -62.0,
+        "lat": -30.0,
+        "texto": "¿O DE ARGENTINA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Diario de Cuyo, 11-10-2023: la leyenda de Cañuelas (24-06-1829) según D. Balmaceda",
+        "url": "https://www.diariodecuyo.com.ar/tendencia/Dia-Internacional-del-Dulce-de-Leche-mitos-y-verdades-sobre-su-origen-20231011-0019.html"
+      },
+      {
+        "texto": "La Nación, 20-01-2025: la versión de 1829 y Chile como principal destino de exportación",
+        "url": "https://www.lanacion.com.ar/economia/comercio-exterior/dulce-de-leche-el-patrimonio-argentino-que-otros-copian-en-el-mundo-y-las-oportunidades-para-nid20012025/"
+      },
+      {
+        "texto": "Río Negro: Daniel Balmaceda, \"El dulce de leche no es un invento argentino\" (cartas de 1814, Asia)",
+        "url": "https://www.rionegro.com.ar/?p=763802"
+      },
+      {
+        "texto": "Notife: ¿En dónde nació realmente el dulce de leche? (cartas de 1814; manjar en Chile)",
+        "url": "https://www.notife.com/en-donde-nacio-realmente-el-dulce-de-leche"
+      },
+      {
+        "texto": "Diario Financiero, 26-09-2016: Balmaceda, origen asiático y dulce chileno en Mendoza",
+        "url": "https://www.df.cl/tendencias/negocios-y-mundo/argentina-de-luto-dulce-de-leche-seria-originario-de-asia"
+      },
+      {
+        "texto": "Economis: V. E. Ducrot, Los sabores de la patria (1998), y el libro de gastos del Colegio de Mendoza (P. Boyle)",
+        "url": "https://economis.com.ar/?p=219065"
+      },
+      {
+        "texto": "ODEPA (Ministerio de Agricultura de Chile), 2015: Situación del mercado del manjar (Ducrot, Boyle)",
+        "url": "https://www.odepa.gob.cl/wp-content/uploads/2015/09/Manjar2015.pdf"
+      },
+      {
+        "texto": "Poder Judicial de Mendoza: Etapa colonial (Cuyo dependió de Chile hasta 1776)",
+        "url": "https://jusmendoza.gob.ar/wp-content/uploads/2022/12/Etapa-Colonial.pdf"
+      },
+      {
+        "texto": "Forbes Argentina, 2025: exportaciones de dulce de leche, Chile principal comprador (INDEC)",
+        "url": "https://www.forbesargentina.com/negocios/el-mapa-exportaciones-dulce-leche-chile-brasil-cabeza-ee-uu-como-mercado-gourmet-alto-valor-n79670/amp"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 3,
+      "centro": [
+        -66.0,
+        -33.5
+      ],
+      "zoomInicial": 4.3,
+      "zoomFinal": 4.3,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": []
+    }
+  }
+}

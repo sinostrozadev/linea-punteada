@@ -130,3 +130,12 @@
   también cambia (12 vs 18): comparar además contra la mediana histórica de cada hora. (4) Largo dom 13-12 19:00 = "Chile tomó Lima en 3 días.
   A este general no lo atrapó nunca" (Cáceres; serie Guerra del Pacífico, guion del 26-11 con pasada de hechos), tráiler 18:00.
 - 2026-12-07 · **Ritual del jueves 03 no corrió** (no hubo sesión entre el 01 y el 07): la semana se escribió, revisó y renderizó el mismo lunes.
+- 2026-12-09 · **Revisor: tope de rondas y excepciones.** Un guion tiene 2 rondas y, si no pasa, va a `contenido/reserva/`. Hubo dos excepciones
+  registradas: Valdivia (ronda 3 solo del remate; aprobada) y cueca–marinera (ronda 3 completa: 3,57 → 3,71 → 3,71, sin bloqueantes, pero con
+  variedad 3 y parecido_viral 3 → a reserva). Por eso **sáb 12-12 18:00 queda vacía**: preferimos una ranura vacía a un guion bajo el umbral.
+  No quedó **ningún guion de reserva aprobado** (el brief pedía 2): de 27 revisados, 11 están en reserva por parecido_viral 3. Dos revisores
+  (Ojos, Chiloé) subieron una nota para llegar a 4 y los dos guiones salieron igual. Desde ahí el encargo dice "honesto, sin subir notas".
+- 2026-12-09 · **Largo Lima `F61d8dk1jak` roto.** La subida por Studio se cortó en "Next" y el video quedó `uploaded` pero en `processing` /
+  P0D durante más de 48 h. Se volvió a subir completo por Studio (con título temporal; después se renombra, se le pone la carátula y se
+  reprograma por API). El roto queda privado, sin fecha, como "(versión anterior)". Regla: después de subir un largo, comprobar
+  `processingDetails.processingStatus = succeeded` y la duración ≠ P0D antes de darlo por programado.

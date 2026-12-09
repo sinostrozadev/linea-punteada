@@ -1,0 +1,463 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-07-frontera-cueca-marinera",
+  "titulo": "Cueca y marinera: en Perú, el baile se llamaba «la chilena» 🇨🇱🇵🇪",
+  "descripcion": "La cueca chilena y la marinera peruana vienen del mismo baile: la zamacueca. Perú la sitúa en su costa a comienzos del siglo XIX; el músico chileno José Zapiola escribió que llegó a Chile entre 1824 y 1825. La variante chilena volvió a Lima y en los años 1860 y 1870 era la más bailada en Perú, donde la llamaban «la chilena». El 8 de marzo de 1879, con Antofagasta ocupada por Chile, Abelardo Gamarra, «el Tunante», anunció en El Nacional de Lima que esos bailes se llamarían «marineras», por la Marina peruana. En 1979 el decreto 23 declaró a la cueca danza nacional de Chile; su día es el 17 de septiembre (decreto 54 de 1989). En 2012 el Congreso del Perú fijó el 7 de octubre como Día de la Marinera, víspera del Día de la Marina. ¿Tú qué dices?\n\nFuentes:\n- BCN: Decreto 23 de 1979, declara a la cueca danza nacional de Chile: https://www.bcn.cl/leychile/navegar?idNorma=224886\n- BCN: Decreto 54 de 1989, 17 de septiembre Día Nacional de la Cueca: https://www.bcn.cl/leychile/navegar?idNorma=94312\n- Ministerio de Cultura del Perú (2012): el Congreso declara el 7 de octubre Día de la Marinera: https://web.archive.org/web/20121007103639/http://www.mcultura.gob.pe/noticia/congreso-de-la-republica-declara-al-7-de-octubre-dia-de-la-marinera\n- RPP: Día de la Marinera el 7 de octubre, víspera de Angamos: https://rpp.pe/peru/actualidad/trujillo-celebraran-dia-de-la-marinera-en-octubre-noticia-523381\n- A. Gamarra, «No más chilenas», El Nacional (Lima), 8-03-1879, transcrito en Músicas del Perú: http://folcloremusicalperuano.blogspot.com/2013/03/la-marinera-nacio-el-8-de-marzo-de-1879.html\n- R. Holzmann, Panorama de la música tradicional del Perú (1966); W. D. Tompkins, Garland Encyclopedia of World Music (1998); J. F. León, Bloomsbury Encyclopedia of Popular Music of the World; citados en: https://es.wikipedia.org/wiki/Marinera\n- J. Zapiola, Recuerdos de treinta años (1872), citado por B. Vicuña Mackenna (1882) en: https://es.wikipedia.org/wiki/Cueca\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#peru",
+    "#cueca"
+  ],
+  "props": {
+    "id": "2026-12-07-frontera-cueca-marinera",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "CUECA — CHILE O PERÚ",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Hasta 1879, en Lima el baile del pañuelo se llamaba «la chilena». Ese año, con la guerra a punto de estallar, un cronista le buscó otro nombre.",
+      "rotulo": "CUECA",
+      "planos": [
+        {
+          "centro": [
+            -73.5,
+            -21.5
+          ],
+          "zoom": 4.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -74.0,
+            -19.5
+          ],
+          "zoom": 4.8,
+          "entrada": "zoom",
+          "en": "cronista",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -74.5,
+          "lat": -10.5,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "enojo",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -76.5,
+          "lat": -29.0,
+          "mirar": [
+            -77.03,
+            -12.05
+          ],
+          "expresion": "enojo",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "video",
+          "archivo": "File:Marinera y caballo de paso Perú.webm",
+          "buscar": "Marinera y caballo de paso Perú",
+          "pie": "CABALLO DE PASO · PERÚ",
+          "aparecerEn": "pañuelo",
+          "duracionSeg": 4,
+          "desdeSeg": 0
+        }
+      ],
+      "clave": [
+        "1879",
+        "Lima",
+        "«la chilena»",
+        "nombre"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "El baile venía de antes: la zamacueca, un cortejo en pareja que, según la tradición peruana, nació en la costa del Perú.",
+        "rotulo": {
+          "texto": "PERÚ DICE",
+          "dice": "Perú"
+        },
+        "planos": [
+          {
+            "centro": [
+              -76.6,
+              -12.6
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "en": "pareja",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "costa"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Samacueca - Pancho Fierro.jpg",
+            "buscar": "Samacueca Pancho Fierro",
+            "pie": "ZAMACUECA · PANCHO FIERRO",
+            "aparecerEn": "zamacueca",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "zamacueca",
+          "costa",
+          "cortejo",
+          "pareja"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Y saltó a Chile: el músico José Zapiola escribió que cuando salió de Chile en 1824 ese baile no se conocía, y que al volver en 1825 ya era la novedad. Según la versión chilena, ahí se volvió cueca.",
+        "rotulo": {
+          "texto": "CHILE DICE",
+          "dice": "Chile"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.2,
+              -32.9
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "en": "1825",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Zapiola"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Zamacueca-Chile.jpg",
+            "buscar": "Zamacueca Manuel Antonio Caro",
+            "pie": "LA ZAMACUECA · CARO, 1873",
+            "aparecerEn": "Zapiola",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1824 → 1825",
+            "sub": "LA ZAMACUECA LLEGA A CHILE",
+            "tipo": "linea-tiempo",
+            "desde": "1824",
+            "hasta": "1825",
+            "icono": "💃",
+            "aparecerEn": "1825",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Chile",
+          "Zapiola",
+          "1824",
+          "1825",
+          "cueca"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero esa versión chilena volvió a Lima, y en los años 1860 era la favorita del Perú. La llamaban «la chilena». En marzo de 1879, con Antofagasta ocupada por Chile, el cronista Abelardo Gamarra propuso otro nombre: marinera, por la Marina peruana.",
+        "rotulo": {
+          "texto": "«LA CHILENA»",
+          "dice": "chilena"
+        },
+        "planos": [
+          {
+            "centro": [
+              -75.5,
+              -15.5
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.5,
+              -19.0
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "en": "Antofagasta",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Lima"
+          },
+          {
+            "lon": -70.4,
+            "lat": -23.65,
+            "texto": "ANTOFAGASTA",
+            "tipo": "pin",
+            "aparecerEn": "Antofagasta"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Marinera-panchofierro.jpg",
+            "buscar": "Marinera Pancho Fierro",
+            "pie": "BAILE EN LIMA · S. XIX",
+            "aparecerEn": "favorita",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Abelardo Gamarra El tunante.jpg",
+            "buscar": "Abelardo Gamarra El tunante",
+            "pie": "ABELARDO GAMARRA",
+            "aparecerEn": "Gamarra",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1879",
+            "sub": "SE PROPONE EL NOMBRE «MARINERA»",
+            "tipo": "cifra",
+            "icono": "⚓",
+            "aparecerEn": "1879",
+            "duracionSeg": 3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -74.5,
+            "lat": -10.5,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 1.0,
+            "aparecerEn": "chilena"
+          },
+          {
+            "pais": "CL",
+            "lon": -76.5,
+            "lat": -29.0,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 1.0,
+            "aparecerEn": "chilena"
+          }
+        ],
+        "clave": [
+          "la chilena",
+          "1879",
+          "Antofagasta",
+          "Gamarra",
+          "Marina peruana"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Desde entonces, cada lado la hizo oficial: en 1979, un decreto declaró a la cueca danza nacional de Chile.",
+        "rotulo": {
+          "texto": "1979",
+          "dice": "1979"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.0,
+              -31.0
+            ],
+            "zoom": 5.4,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "en": "nacional",
+            "deriva": 0.2
+          }
+        ],
+        "fuente": {
+          "texto": "Decreto 23 de 1979 · Biblioteca del Congreso Nacional",
+          "dice": "decreto"
+        },
+        "clave": [
+          "1979",
+          "oficial",
+          "decreto",
+          "danza nacional"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Y en 2012, el Perú le dio su día a la marinera: el 7 de octubre, natalicio del cantor Augusto Áscuez.",
+        "rotulo": {
+          "texto": "7 DE OCTUBRE",
+          "dice": "octubre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.5,
+              -21.5
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "clave": [
+          "2012",
+          "7 de octubre",
+          "Áscuez"
+        ]
+      }
+    ],
+    "remate": "¿Es un mismo baile con dos nombres, o ya son dos bailes distintos?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -73.5,
+          -21.5
+        ],
+        "zoom": 4.6,
+        "entrada": "corte",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72.0,
+        "lat": -12.5,
+        "texto": "¿UN BAILE?"
+      },
+      {
+        "lon": -76.0,
+        "lat": -31.5,
+        "texto": "¿O DOS?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "BCN: Decreto 23 de 1979, declara a la cueca danza nacional de Chile",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=224886"
+      },
+      {
+        "texto": "BCN: Decreto 54 de 1989, 17 de septiembre Día Nacional de la Cueca",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=94312"
+      },
+      {
+        "texto": "Ministerio de Cultura del Perú (2012): el Congreso declara el 7 de octubre Día de la Marinera",
+        "url": "https://web.archive.org/web/20121007103639/http://www.mcultura.gob.pe/noticia/congreso-de-la-republica-declara-al-7-de-octubre-dia-de-la-marinera"
+      },
+      {
+        "texto": "RPP: Día de la Marinera el 7 de octubre, víspera del combate de Angamos",
+        "url": "https://rpp.pe/peru/actualidad/trujillo-celebraran-dia-de-la-marinera-en-octubre-noticia-523381"
+      },
+      {
+        "texto": "A. Gamarra, «No más chilenas», El Nacional (Lima), 8-03-1879 (transcripción)",
+        "url": "http://folcloremusicalperuano.blogspot.com/2013/03/la-marinera-nacio-el-8-de-marzo-de-1879.html"
+      },
+      {
+        "texto": "Holzmann (1966), Tompkins (Garland, 1998), León (Bloomsbury): la «chilena» rebautizada marinera en 1879",
+        "url": "https://es.wikipedia.org/wiki/Marinera"
+      },
+      {
+        "texto": "J. Zapiola, Recuerdos de treinta años (1872), citado por Vicuña Mackenna (1882)",
+        "url": "https://es.wikipedia.org/wiki/Cueca"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 3,
+      "centro": [
+        -73.5,
+        -21.5
+      ],
+      "zoomInicial": 4.6,
+      "zoomFinal": 4.6,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": []
+    }
+  }
+}

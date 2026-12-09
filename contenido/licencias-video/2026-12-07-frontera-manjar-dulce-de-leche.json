@@ -1,0 +1,167 @@
+{
+  "id": "2026-12-07-frontera-manjar-dulce-de-leche",
+  "generado": "2026-12-07T05:14:51.046Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "1-1": {
+      "clave": "[\"Milkwatcher\",\"File:Milkwatcher Milchklopfer.webm\",\"\",0,4.4,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Milkwatcher",
+        "archivo": "File:Milkwatcher Milchklopfer.webm",
+        "pie": "LECHE AL FUEGO",
+        "aparecerEn": "fuego",
+        "duracionSeg": 4,
+        "desdeSeg": 0,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-manjar-dulce-de-leche/1-1.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.4,
+        "titulo": "Milkwatcher Milchklopfer",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Milkwatcher_Milchklopfer.webm",
+        "autor": "Lulumara",
+        "licencia": "CC0",
+        "licenciaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Milkwatcher Milchklopfer.webm",
+        "titulo": "Milkwatcher Milchklopfer",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Milkwatcher_Milchklopfer.webm",
+        "autor": "Lulumara",
+        "licencia": "CC0",
+        "licenciaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "clase": "libre",
+        "ancho": 1920,
+        "alto": 1080,
+        "duracion": 6.48,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/Milkwatcher_Milchklopfer.webm/Milkwatcher_Milchklopfer.webm.1080p.vp9.webm",
+        "anchoDescarga": 1920,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3AMilkwatcher+Milchklopfer.webm",
+        "consultado": "2026-12-07T05:14:44.549Z",
+        "extmetadata": {
+          "DateTime": "2025-01-31 15:03:25",
+          "ObjectName": "Milkwatcher Milchklopfer",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "CC-Zero|Milk watcher|Self-published work",
+          "Assessments": "",
+          "ImageDescription": "Kochendes Wasser mit laut klopfendem Milchwächter.",
+          "DateTimeOriginal": "2025-01-31",
+          "Credit": "Own work",
+          "Artist": "Lulumara",
+          "LicenseShortName": "CC0",
+          "UsageTerms": "Creative Commons Zero, Public Domain Dedication",
+          "AttributionRequired": "false",
+          "LicenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc0"
+        },
+        "categorias": [
+          "Category:CC-Zero",
+          "Category:Milk watcher",
+          "Category:Self-published work"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/Milkwatcher_Milchklopfer.webm/Milkwatcher_Milchklopfer.webm.1080p.vp9.webm",
+        "bytes": 2223142,
+        "sha256": "a2845eabee3ae9ce971988bfd5ad6a9290cf5aa911b3b0e2676a76925b9cf523"
+      },
+      "extracto": {
+        "desdeSeg": 0,
+        "duracionSeg": 4.4,
+        "formato": "vertical"
+      }
+    },
+    "4-0": {
+      "clave": "[\"Mules on Aconcagua\",\"File:Mules on Aconcagua-csY7s2QWnvY.webm\",\"\",5,4.4,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Mules on Aconcagua",
+        "archivo": "File:Mules on Aconcagua-csY7s2QWnvY.webm",
+        "pie": "MULAS · ACONCAGUA, HOY",
+        "aparecerEn": "cordillera",
+        "duracionSeg": 4,
+        "desdeSeg": 5,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-07-frontera-manjar-dulce-de-leche/4-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.4,
+        "titulo": "Mules on Aconcagua-csY7s2QWnvY",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Mules_on_Aconcagua-csY7s2QWnvY.webm",
+        "autor": "Alan Arnette",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Mules on Aconcagua-csY7s2QWnvY.webm",
+        "titulo": "Mules on Aconcagua-csY7s2QWnvY",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Mules_on_Aconcagua-csY7s2QWnvY.webm",
+        "autor": "Alan Arnette",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "clase": "atribucion",
+        "ancho": 640,
+        "alto": 480,
+        "duracion": 37.69,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e9/Mules_on_Aconcagua-csY7s2QWnvY.webm/Mules_on_Aconcagua-csY7s2QWnvY.webm.480p.vp9.webm",
+        "anchoDescarga": 640,
+        "altoDescarga": 480
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3AMules+on+Aconcagua-csY7s2QWnvY.webm",
+        "consultado": "2026-12-07T05:14:48.391Z",
+        "extmetadata": {
+          "DateTime": "2026-09-23 03:44:19",
+          "ObjectName": "Mules on Aconcagua-csY7s2QWnvY",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Aconcagua|Videos from YouTube|License review needed (video)|Mules in Argentina|Videos downloaded with yt-dlp with command included|Alan Arnette",
+          "Assessments": "",
+          "ImageDescription": "Video of the mules being driven to Base Camp This climb was the second of The 7 Summits Climb for Alzheimer's: Memories are Everything where we are raising awareness and $1M for Alzheimer's research. The Alzheimer's Immunotherapy Program (AIP) of Janssen Alzheimer Immunotherapy and Pfizer Inc. is funding my climbs for the 7 Summits campaign. All money I raise will go directly to the Cure Alzheimer's Fund™",
+          "DateTimeOriginal": "7 February 2011 (upload date)",
+          "Credit": "YouTube – View/save archived versions on archive.org",
+          "Artist": "Alan Arnette",
+          "LicenseShortName": "CC BY 3.0",
+          "UsageTerms": "Creative Commons Attribution 3.0",
+          "AttributionRequired": "true",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-3.0"
+        },
+        "categorias": [
+          "Category:Aconcagua",
+          "Category:Alan Arnette",
+          "Category:CC-BY-3.0",
+          "Category:License review needed (video)",
+          "Category:Mules in Argentina",
+          "Category:Videos downloaded with yt-dlp with command included",
+          "Category:Videos from YouTube"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e9/Mules_on_Aconcagua-csY7s2QWnvY.webm/Mules_on_Aconcagua-csY7s2QWnvY.webm.480p.vp9.webm",
+        "bytes": 4114207,
+        "sha256": "0e7f1547032e7fe6b496ed729c50870f935399c033535c635e192de3fc61597b"
+      },
+      "extracto": {
+        "desdeSeg": 5,
+        "duracionSeg": 4.4,
+        "formato": "vertical"
+      }
+    }
+  }
+}

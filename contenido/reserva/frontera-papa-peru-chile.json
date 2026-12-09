@@ -2,7 +2,7 @@
   "plantilla": "frontera",
   "id": "2026-12-07-frontera-papa-peru-chile",
   "titulo": "La papa nació en Perú. ¿Por qué Chile dice que es suya? 🇵🇪🇨🇱",
-  "descripcion": "La papa se domesticó junto al lago Titicaca hace unos 8.000 años; las que hoy se cultivan en el mundo son parientes cercanas de las de Chiloé. Perú y Chile se la disputan.\nPerú cita el estudio genético de Spooner (2005): una sola domesticación, en el Perú. Chile cita a Ames y Spooner (2008): la papa europea de hoy es chilena en su genética. En 2008 la ministra Marigen Hornkohl habló del 99 %, y Juan Risi (INIA Perú) respondió que la papa chilena es nieta de la peruana. En 2019, con muestras que Darwin recogió en Chile, se vio que a Europa llegó primero la andina y después se mezcló con la chilena. ¿Tú qué dices?\n\nFuentes:\n- FAO: El viaje de la papa a través de las eras y los continentes (Titicaca, unos 8.000 años; variedades emparentadas con las chilenas): https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es\n- Spooner et al. 2005, PNAS: A single domestication for potato: https://pmc.ncbi.nlm.nih.gov/articles/PMC1253605\n- USDA-ARS, 2008: ARS scientists settle spud debate (Ames y Spooner, American Journal of Botany): https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/\n- Science News, 2008: Traveling tubers: https://www.sciencenews.org/article/traveling-tubers\n- IPS, 04-08-2008: Hornkohl (99 %) y Juan Risi, INIA Perú: https://www.ipsnews.net/?p=30735\n- AFP en Sunday Times (Sri Lanka), 01-06-2008: Chile's potato claim is indigestible, says Peru: https://www.sundaytimes.lk/080601/International/international0005.html\n- Max Planck, 2019: Origins of the European potato (Gutaker et al., Nature Ecology & Evolution; muestras de Darwin, 1834): https://www.mpg.de/13618613/origins-of-the-european-potato\n- Natural History Museum, 2019: How did potatoes adapt to Europe?: https://www.nhm.ac.uk/discover/news/2019/august/how-did-potatoes-adapt-to-europe.html\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "descripcion": "Perú dice que la papa nació en sus Andes; Chile, que la papa del mundo es chilota. Se domesticó junto al lago Titicaca hace unos 8.000 años.\nPerú cita el estudio genético de Spooner (2005): una sola domesticación, en el Perú. Chile cita a Ames y Spooner (2008): la papa europea de hoy es chilena en su genética. En 2008 la ministra Marigen Hornkohl habló del 99 % y Juan Risi (INIA Perú) llamó a la papa chilena nieta de la peruana. En 2019, las papas que Darwin recogió en Chile en 1834 fueron clave para confirmar el linaje chileno de la papa europea. ¿Tú qué dices?\n\nFuentes:\n- FAO: El viaje de la papa a través de las eras y los continentes (Titicaca, unos 8.000 años; variedades emparentadas con las chilenas): https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es\n- Spooner et al. 2005, PNAS: A single domestication for potato: https://pmc.ncbi.nlm.nih.gov/articles/PMC1253605\n- USDA-ARS, 2008: ARS scientists settle spud debate (Ames y Spooner, American Journal of Botany): https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/\n- Science News, 2008: Traveling tubers: https://www.sciencenews.org/article/traveling-tubers\n- IPS, 04-08-2008: Hornkohl (99 %) y Juan Risi, INIA Perú: https://www.ipsnews.net/?p=30735\n- AFP en Sunday Times (Sri Lanka), 01-06-2008: Chile's potato claim is indigestible, says Peru: https://www.sundaytimes.lk/080601/International/international0005.html\n- Max Planck, 2019: Origins of the European potato (Gutaker et al., Nature Ecology & Evolution; muestras de Darwin, 1834): https://www.mpg.de/13618613/origins-of-the-european-potato\n- Natural History Museum, 2019: How did potatoes adapt to Europe? (incluye el herbario de Darwin): https://www.nhm.ac.uk/discover/news/2019/august/how-did-potatoes-adapt-to-europe.html\n- FAO: la ONU declara el 30 de mayo Día Internacional de la Papa (propuesta del Perú, 2023): https://www.fao.org/newsroom/detail/fao-welcomes-decision-to-celebrate-international-day-of-potato-annually-on-may-30/es\n- Andina: hito del Perú, Día Internacional de la Papa: https://andina.pe/agencia/noticia-es-un-hito-historico-peru-haya-logrado-posicionar-dia-internacional-de-papa-987617.aspx\n- FAO GIAHS: Chiloé Agriculture, Chile: https://www.fao.org/giahs/giahs-around-the-world/chile-chiloe-agriculture/en\n- ODEPA: trabajo del SIPAM Chiloé (FAO): https://www.odepa.gob.cl/publicaciones/noticias/noticias-institucionales/directivas-de-odepa-y-fao-presentan-el-trabajo-de-sipam-chiloe-en-la-region-de-los-lagos\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
   "hashtags": [
     "#shorts",
     "#geografia",
@@ -19,7 +19,7 @@
     "cabecera": "LA PAPA — PERÚ O CHILE",
     "acento": "amarillo",
     "gancho": {
-      "texto": "La papa nació en el Perú, junto al lago Titicaca, hace unos 8.000 años. Pero las que hoy se cultivan en el mundo son parientes cercanas de las papas de Chiloé.",
+      "texto": "Perú dice que la papa nació en sus Andes; Chile, que la del mundo es chilota. Hace unos 8.000 años se domesticó junto al lago Titicaca.",
       "rotulo": "LA PAPA",
       "planos": [
         {
@@ -39,16 +39,6 @@
           "zoom": 5.2,
           "entrada": "zoom",
           "en": "Titicaca",
-          "deriva": 0.2
-        },
-        {
-          "centro": [
-            -73.5,
-            -40.5
-          ],
-          "zoom": 5.4,
-          "entrada": "zoom",
-          "en": "Pero",
           "deriva": 0.2
         }
       ],
@@ -105,19 +95,19 @@
       ],
       "etiquetas": [
         {
+          "lon": -73.9,
+          "lat": -42.6,
+          "texto": "CHILOÉ",
+          "tipo": "pin",
+          "aparecerEn": "chilota",
+          "quedarse": 0
+        },
+        {
           "lon": -69.4,
           "lat": -15.8,
           "texto": "LAGO TITICACA",
           "tipo": "pin",
           "aparecerEn": "Titicaca",
-          "quedarse": 0
-        },
-        {
-          "lon": -73.9,
-          "lat": -42.6,
-          "texto": "CHILOÉ",
-          "tipo": "pin",
-          "aparecerEn": "Chiloé",
           "quedarse": 0
         }
       ],
@@ -127,24 +117,25 @@
           "archivo": "File:Lake Titicaca time-lapse.webm",
           "buscar": "Lake Titicaca time-lapse",
           "pie": "LAGO TITICACA · HOY",
-          "aparecerEn": "lago",
+          "aparecerEn": "domesticó",
           "duracionSeg": 4,
           "desdeSeg": 2
         }
       ],
       "clave": [
         "Perú",
-        "Titicaca",
+        "Chile",
+        "chilota",
         "8.000",
-        "Chiloé"
+        "Titicaca"
       ]
     },
     "escenas": [
       {
         "tipo": "acto",
-        "texto": "Perú dice que es suya: en 2005, un estudio genético concluyó que se domesticó una sola vez, en el Perú. Y desde los Andes, los españoles la llevaron a Europa en el siglo dieciséis.",
+        "texto": "Perú cita un estudio genético de 2005: la papa se domesticó una sola vez, en el Perú. Y desde los Andes, los españoles la llevaron a Europa en el siglo dieciséis.",
         "rotulo": {
-          "texto": "PERÚ DICE",
+          "texto": "PERÚ CITA",
           "dice": "Perú"
         },
         "planos": [
@@ -154,7 +145,7 @@
               -15.0
             ],
             "zoom": 5.8,
-            "entrada": "zoom",
+            "entrada": "corte",
             "deriva": 0.2
           },
           {
@@ -197,9 +188,9 @@
       },
       {
         "tipo": "acto",
-        "texto": "Chile dice: en Chiloé crecía una papa que forma tubérculos con días largos, como los del verano europeo. En 2008, otro estudio, con hojas de herbario antiguas, concluyó que la papa europea de hoy es chilena en su genética.",
+        "texto": "Chile cita otro, de 2008, con hojas de herbario desde 1700: la papa europea de hoy es, en su genética, chilena. Como la de Chiloé, da tubérculos con los días largos del verano.",
         "rotulo": {
-          "texto": "CHILE DICE",
+          "texto": "CHILE CITA",
           "dice": "Chile"
         },
         "planos": [
@@ -219,25 +210,25 @@
             ],
             "zoom": 6.6,
             "entrada": "zoom",
-            "en": "herbario",
+            "en": "Chiloé",
             "deriva": 0.2
           }
         ],
         "medios": [
           {
             "tipo": "foto",
-            "archivo": "File:Papas de colores de Chiloe.jpg",
-            "buscar": "Papas de colores de Chiloe",
-            "pie": "PAPAS DE CHILOÉ · CASTRO",
-            "aparecerEn": "Chiloé",
+            "archivo": "File:Herbarbeleg Kartoffel.jpg",
+            "buscar": "Herbarbeleg Kartoffel Bauhin",
+            "pie": "PAPA EN UN HERBARIO ANTIGUO",
+            "aparecerEn": "herbario",
             "duracionSeg": 4
           },
           {
             "tipo": "foto",
-            "archivo": "File:Herbarbeleg Kartoffel.jpg",
-            "buscar": "Herbarbeleg Kartoffel Bauhin",
-            "pie": "HOJA DE HERBARIO ANTIGUA",
-            "aparecerEn": "herbario",
+            "archivo": "File:Papas de colores de Chiloe.jpg",
+            "buscar": "Papas de colores de Chiloe",
+            "pie": "PAPAS DE CHILOÉ",
+            "aparecerEn": "Chiloé",
             "duracionSeg": 4
           }
         ],
@@ -252,17 +243,17 @@
           }
         ],
         "clave": [
-          "Chiloé",
-          "días largos",
           "2008",
-          "herbario"
+          "herbario",
+          "1700",
+          "Chiloé"
         ]
       },
       {
         "tipo": "acto",
-        "texto": "Ese mismo año, la ministra chilena de Agricultura dijo que el 99 % de las papas del mundo está emparentado con papas chilenas.",
+        "texto": "Ese año la pelea llegó a los gobiernos. La ministra chilena de Agricultura habló de un 99 % de papas emparentadas con las chilenas, y desde Lima, Juan Risi, del instituto agrario peruano, la llamó nieta de la peruana.",
         "rotulo": {
-          "texto": "99 %",
+          "texto": "99 % · NIETA",
           "dice": "99"
         },
         "planos": [
@@ -271,8 +262,18 @@
               -71.5,
               -27.0
             ],
-            "zoom": 4.0,
+            "zoom": 3.6,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -75.5,
+              -13.5
+            ],
+            "zoom": 5.4,
             "entrada": "zoom",
+            "en": "Lima",
             "deriva": 0.2
           }
         ],
@@ -286,57 +287,22 @@
             "duracionSeg": 3
           }
         ],
-        "banderas": [
+        "medios": [
           {
-            "pais": "PE",
-            "lon": -74.5,
-            "lat": -9.5,
-            "mirar": "camara",
-            "expresion": "enojo",
-            "escala": 1.0,
-            "aparecerEn": "ministra"
+            "tipo": "foto",
+            "archivo": "File:Chiloe -papas chilotas.jpg",
+            "buscar": "Chiloe papas chilotas",
+            "pie": "COSECHA EN CHILOÉ",
+            "aparecerEn": "emparentadas",
+            "duracionSeg": 4
           },
           {
-            "pais": "CL",
-            "lon": -77.0,
-            "lat": -33.0,
-            "mirar": "camara",
-            "expresion": "enojo",
-            "escala": 1.0,
-            "aparecerEn": "ministra"
-          }
-        ],
-        "clave": [
-          "99 %",
-          "ministra"
-        ]
-      },
-      {
-        "tipo": "acto",
-        "texto": "En Lima, el jefe del instituto agrario del Perú, Juan Risi, le respondió que la papa chilena es nieta de la peruana.",
-        "rotulo": {
-          "texto": "NIETA",
-          "dice": "nieta"
-        },
-        "planos": [
-          {
-            "centro": [
-              -75.5,
-              -13.5
-            ],
-            "zoom": 5.4,
-            "entrada": "zoom",
-            "deriva": 0.2
-          },
-          {
-            "centro": [
-              -76.6,
-              -12.3
-            ],
-            "zoom": 6.0,
-            "entrada": "zoom",
-            "en": "nieta",
-            "deriva": 0.2
+            "tipo": "foto",
+            "archivo": "File:Exposición de papas nativas peruanas en la UNMSM.jpg",
+            "buscar": "papas nativas UNMSM",
+            "pie": "PAPAS NATIVAS · LIMA",
+            "aparecerEn": "nieta",
+            "duracionSeg": 4
           }
         ],
         "etiquetas": [
@@ -348,17 +314,28 @@
             "aparecerEn": "Lima"
           }
         ],
-        "medios": [
+        "banderas": [
           {
-            "tipo": "foto",
-            "archivo": "File:Exposición de papas nativas peruanas en la UNMSM.jpg",
-            "buscar": "papas nativas UNMSM",
-            "pie": "PAPAS NATIVAS · LIMA",
-            "aparecerEn": "Juan",
-            "duracionSeg": 4
+            "pais": "PE",
+            "lon": -74.5,
+            "lat": -9.5,
+            "mirar": "camara",
+            "expresion": "enojo",
+            "escala": 1.0,
+            "aparecerEn": "gobiernos"
+          },
+          {
+            "pais": "CL",
+            "lon": -77.0,
+            "lat": -33.0,
+            "mirar": "camara",
+            "expresion": "enojo",
+            "escala": 1.0,
+            "aparecerEn": "gobiernos"
           }
         ],
         "clave": [
+          "99 %",
           "Lima",
           "Juan Risi",
           "nieta"
@@ -366,7 +343,7 @@
       },
       {
         "tipo": "giro",
-        "texto": "En 2019, un estudio con papas que Darwin recogió en Chile en 1834 halló que a Europa llegó primero la andina, y después se mezcló con la chilena. Y las chilenas de hoy llevan genes europeos.",
+        "texto": "En 2019, un estudio usó papas que Darwin recogió en Chile en 1834: sin ellas, dicen sus autores, no habrían confirmado el linaje chileno de la papa europea.",
         "rotulo": {
           "texto": "DARWIN",
           "dice": "Darwin"
@@ -374,21 +351,21 @@
         "planos": [
           {
             "centro": [
-              -71.5,
-              -27.0
+              -73.0,
+              -36.0
             ],
-            "zoom": 3.9,
+            "zoom": 5.0,
             "entrada": "zoom",
             "deriva": 0.2
           },
           {
             "centro": [
-              -72.0,
-              -29.0
+              -73.5,
+              -41.0
             ],
-            "zoom": 4.1,
+            "zoom": 5.4,
             "entrada": "zoom",
-            "en": "europeos",
+            "en": "linaje",
             "deriva": 0.2
           }
         ],
@@ -422,7 +399,7 @@
             "mirar": "camara",
             "expresion": "sorpresa",
             "escala": 1.0,
-            "aparecerEn": "europeos"
+            "aparecerEn": "linaje"
           },
           {
             "pais": "CL",
@@ -431,19 +408,62 @@
             "mirar": "camara",
             "expresion": "sorpresa",
             "escala": 1.0,
-            "aparecerEn": "europeos"
+            "aparecerEn": "linaje"
           }
         ],
         "clave": [
           "2019",
           "Darwin",
           "1834",
-          "andina",
-          "chilena"
+          "linaje"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy, la ONU celebra la papa cada 30 de mayo, a pedido del Perú, y la FAO tiene a Chiloé como patrimonio agrícola mundial.",
+        "rotulo": {
+          "texto": "HOY",
+          "dice": "Hoy"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.5,
+              -27.0
+            ],
+            "zoom": 3.9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -73.9,
+            "lat": -42.6,
+            "texto": "CHILOÉ",
+            "tipo": "pin",
+            "aparecerEn": "Chiloé"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "30 DE MAYO",
+            "sub": "DÍA INTERNACIONAL DE LA PAPA",
+            "tipo": "cifra",
+            "icono": "📅",
+            "aparecerEn": "30",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "30 de mayo",
+          "ONU",
+          "FAO",
+          "Chiloé"
         ]
       }
     ],
-    "remate": "¿De quién es la papa: de Perú o de Chile?",
+    "remate": "¿Quién puede llamarla suya: Perú, donde nació, o Chile, por la papa de Chiloé?",
     "rematePlanos": [
       {
         "centro": [
@@ -459,12 +479,12 @@
       {
         "lon": -71.0,
         "lat": -11.0,
-        "texto": "¿DE PERÚ?"
+        "texto": "¿PERÚ?"
       },
       {
         "lon": -76.0,
         "lat": -36.0,
-        "texto": "¿O DE CHILE?"
+        "texto": "¿O CHILE?"
       }
     ],
     "fuentes": [
@@ -497,8 +517,24 @@
         "url": "https://www.mpg.de/13618613/origins-of-the-european-potato"
       },
       {
-        "texto": "Natural History Museum, 2019: How did potatoes adapt to Europe?",
+        "texto": "Natural History Museum, 2019: How did potatoes adapt to Europe? (incluye el herbario de Darwin)",
         "url": "https://www.nhm.ac.uk/discover/news/2019/august/how-did-potatoes-adapt-to-europe.html"
+      },
+      {
+        "texto": "FAO: la ONU declara el 30 de mayo Día Internacional de la Papa (propuesta del Perú, 2023)",
+        "url": "https://www.fao.org/newsroom/detail/fao-welcomes-decision-to-celebrate-international-day-of-potato-annually-on-may-30/es"
+      },
+      {
+        "texto": "Andina: hito del Perú, Día Internacional de la Papa",
+        "url": "https://andina.pe/agencia/noticia-es-un-hito-historico-peru-haya-logrado-posicionar-dia-internacional-de-papa-987617.aspx"
+      },
+      {
+        "texto": "FAO GIAHS: Chiloé Agriculture, Chile",
+        "url": "https://www.fao.org/giahs/giahs-around-the-world/chile-chiloe-agriculture/en"
+      },
+      {
+        "texto": "ODEPA: trabajo del SIPAM Chiloé (FAO)",
+        "url": "https://www.odepa.gob.cl/publicaciones/noticias/noticias-institucionales/directivas-de-odepa-y-fao-presentan-el-trabajo-de-sipam-chiloe-en-la-region-de-los-lagos"
       }
     ],
     "mapa": {

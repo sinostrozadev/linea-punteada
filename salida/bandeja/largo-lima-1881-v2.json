@@ -1,0 +1,62 @@
+{
+  "id": "largo-lima-1881-v2",
+  "plantilla": "largo",
+  "titulo": "Chile tomó Lima en 3 días. A este general no lo atrapó nunca",
+  "descripcion": "En enero de 1881 Chile tomó Lima en tres días de batalla y todos dieron la guerra por terminada. Pero un coronel peruano herido, Andrés Avelino Cáceres, escapó a la sierra y durante casi tres años llevó al ejército chileno por los Andes: donde se acababa el tren, la altura, el tifus y los campesinos peleaban por él.\n\nSeguimos en el mapa su recorrido de Lima a Huamachuco, contamos las dos versiones en cada punto disputado (Miraflores, Concepción, Huamachuco) y cómo terminó cada uno tras el Tratado de Ancón. Mapa propio; recorrido y posiciones aproximadas. Voz sintetizada.\n\nCapítulos:\n0:00 Introducción\n0:18 TRES DÍAS\n1:46 EL HERIDO DE SAN PEDRO\n2:49 DONDE SE ACABA EL TREN\n4:05 EL VALLE\n6:17 LA MARCHA AL NORTE\n8:33 LO QUE QUEDÓ\n\nFuentes:\n- Memoria Chilena, Campaña de la Sierra: https://www.memoriachilena.gob.cl/602/w3-article-92672.html\n- Revista Fénix (BNP), Cáceres y la Breña: https://revistafenix.bnp.gob.pe/index.php/fenix/article/download/82/1969/76\n- La Tercera 2024, la ocupación de Lima: https://www.latercera.com/culto/2024/01/17/la-polemica-ocupacion-chilena-de-lima-saqueos-fusilamientos-y-matrimonios-de-chilenos-y-peruanas/\n- La Tercera 2023, la expedición Letelier: https://www.latercera.com/culto/2023/11/23/penas-de-muerte-robos-y-abusos-contra-la-poblacion-asi-fue-la-expedicion-letelier-a-la-sierra-del-peru/\n- Rev. de Estudios Histórico-Jurídicos, proceso Letelier: https://www.rehj.cl/index.php/rehj/article/view/1361\n- La Tercera 2020, La Concepción: https://www.latercera.com/culto/2020/07/09/atrapados-muertos-y-mutilados-las-historias-del-mitico-combate-de-la-concepcion-y-el-brujo-de-los-andes\n- El Comercio (Perú), Champeaux: https://elcomercio.pe/luces/recordando-a-louis-marie-de-champeaux-noticia/\n- Wikisource, Grito de Montán (1882): https://es.wikisource.org/wiki/Grito_de_Mont%C3%A1n\n- Radio U. de Chile 2017, libros devueltos a la BNP: https://radio.uchile.cl/2017/07/31/chile-peru-los-libros-de-la-verguenza/\n- W. F. Sater, Andean Tragedy (2007), resumen: https://andeantragedy.blogspot.com/2009/03/brena-campaign-1881-1883.html\n\nMapa: NASA Blue Marble · GIBS; Sentinel-2 cloudless – s2maps.eu by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0; Natural Earth (dominio público). Ruta aproximada.\n\nImágenes y extractos de video (Wikimedia Commons, sin su audio):\n- Andrés Avelino Cáceres Dorregaray — Ministerio de Defensa del Perú (CC BY 2.0)\n- Busto Andrés Avelino Cáceres — Ministerio de Defensa del Perú (CC BY-SA 4.0)\n- BUSTO - LEONCIO PRADO — GAVOX GUERRA (CC BY-SA 4.0)\n- Iglesia de San Pedro, Lima, Perú, 2015-07-28, DD 84 — Diego Delso (CC BY-SA 4.0)\n- Vista del Mar desde el Morro Solar — Ovruni (CC BY-SA 4.0)\n- Iglesia de San Pedro, Lima, Perú, 2015-07-28, DD 85 — Diego Delso (CC BY-SA 4.0)\n- Iglesia de San Pedro, Lima, Perú, 2015-07-28, DD 88 — Diego Delso (CC BY-SA 4.0)\n- Presencia del tren — GeralMuZa (CC BY-SA 4.0)\n- THE ANDEAN REGION- A PLACE TO CONSERVE — Wetlands International (CC BY 3.0)\n- FCCA GE C30-7 Chinchan - Ticlio — Kabelleger / David Gubler (CC BY-SA 3.0)\n- Visiones de la provincia de Huancayo — Perú. Ministerio de Gobierno. Dirección de Prensa y Propaganda Perú Sono Film (CC0)\n- Río Mantaro visto desde Llocllapampa — Guillermo Carlos Gómez (CC BY-SA 4.0)\n- Huascarán orbit with path names, PeakNav 3D terrain render — Upabjojr (CC BY 4.0)\n- Callao-2020 01 08-02 — Nicolas Vigier (CC0)\n- y 23 imágenes de dominio público (Spencer, Lepiani, Rojas, Courret, Garreaud, De Lisle, The Graphic, NOAA).\nLas obras CC BY-SA conservan esa licencia. Voz sintetizada (contenido sintético). Música y efectos: composición propia.",
+  "hashtags": [
+    "#historia",
+    "#mapas",
+    "#guerradelpacifico",
+    "#peru",
+    "#chile"
+  ],
+  "duracionSeg": 614.37,
+  "estado": "subido",
+  "tipo": "largo",
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "desde": 0,
+      "marca": "0:00"
+    },
+    {
+      "titulo": "TRES DÍAS",
+      "desde": 18.74,
+      "marca": "0:18"
+    },
+    {
+      "titulo": "EL HERIDO DE SAN PEDRO",
+      "desde": 106.46,
+      "marca": "1:46"
+    },
+    {
+      "titulo": "DONDE SE ACABA EL TREN",
+      "desde": 169.19,
+      "marca": "2:49"
+    },
+    {
+      "titulo": "EL VALLE",
+      "desde": 245.55,
+      "marca": "4:05"
+    },
+    {
+      "titulo": "LA MARCHA AL NORTE",
+      "desde": 377.85,
+      "marca": "6:17"
+    },
+    {
+      "titulo": "LO QUE QUEDÓ",
+      "desde": 513.76,
+      "marca": "8:33"
+    }
+  ],
+  "miniatura": "salida/caratulas/lima-1881-c.png",
+  "artefacto": "largo-largo-lima-1881-47749560250 (run 47749560250)",
+  "publicarEn": "2026-12-13T22:00:00.000Z",
+  "videoId": "JKpJDX1lN6Q",
+  "url": "https://www.youtube.com/watch?v=JKpJDX1lN6Q",
+  "programado": "2026-12-13 19:00",
+  "subidoEn": "2026-12-09T02:41:47.984Z",
+  "reprogramadoEn": "2026-12-09T02:41:50.856Z",
+  "nota": "re-subida 09-12 (título temporal → renombrado por API; carátula GPT lima-1881-c por API; processed PT10M15S)"
+}
