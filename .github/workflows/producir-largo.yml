@@ -269,7 +269,7 @@ jobs:
         env:
           RAMA: ${{ github.ref_name }}
         run: |
-          .github/scripts/commit-bot.sh "bot: subida $(basename "$GUION" .json)" salida/subidas
+          .github/scripts/commit-bot.sh "bot: subida $(basename "$GUION" .json)" salida/subidas "salida/revisiones/hojas/$ID.jpg"
 
       - name: Commit del estado
         if: success() && inputs.commit
