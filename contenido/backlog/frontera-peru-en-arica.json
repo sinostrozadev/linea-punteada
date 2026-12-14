@@ -1,0 +1,739 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-peru-en-arica",
+  "titulo": "Perú opera un muelle con aduana propia en Arica, Chile 🇵🇪🇨🇱",
+  "descripcion": "En el sitio 7 del puerto de Arica, Chile, atracan barcos que atiende una empresa estatal peruana, Enapu, con tarifas y aduana del Perú. Lo dispuso el artículo 5 del Tratado de Lima de 1929: Chile construiría para Perú, dentro de los 1.575 metros de la bahía, un malecón de atraque, un edificio para la aduana peruana y una estación terminal del tren a Tacna; el artículo 7 deja el ferrocarril Tacna-Arica al Perú, con servidumbre perpetua en el tramo chileno. Perú recibió las obras con el Acta de Ejecución de 1999. Según Ositrán, en 2025 atracaron 46 barcos y se movieron 20.108 toneladas (18.982 en 2024). ¿Ampliar el muelle de Arica o llevar esa carga a Ilo?\n\nFuentes:\n- Tratado de Lima y Protocolo Complementario (1929), arts. 5 y 7 — BCN Ley Chile: https://www.bcn.cl/leychile/navegar?idNorma=220134\n- SUNAT, Informe N.º 000061-2025-SUNAT/340000 (cita el art. 5 del Tratado y los arts. 4 y 11 del Acta de Ejecución de 1999): https://www.sunat.gob.pe/legislacion/oficiosAd/2025/2025-INF-061-340000.pdf\n- Ositrán: Informe de desempeño de Enapu 2025 (MASP Arica: 46 naves, 20.108 t, +5,9 %): https://www.ositran.gob.pe/anterior/wp-content/uploads/2026/01/informe-desempeno-enapu-2025.pdf\n- El Peruano, 21-12-2022: historia del tren Tacna-Arica (62 km, Gobierno Regional de Tacna): https://www.elperuano.pe/noticia/199500-tren-tacna-arica-conoce-la-historia-de-nuestro-ferrocarril-turistico-que-hoy-reanudo-operaciones\n- Andina, 21-12-2022: el ferrocarril Tacna-Arica vuelve a operar (49 pasajeros, salida 06:00): https://andina.pe/agencia/noticia-atencion-tacnenos-ferrocarril-tacnaarica-vuelve-a-operar-a-partir-hoy-miercoles-21-922296.aspx\n- Energiminas, 12-03-2025: el tren opera con un autovagón antiguo, dos circulaciones diarias: https://energiminas.com/2025/03/12/promoveran-modernizacion-del-ferrocarril-tacna-arica\n- La República, 19-02-2024: reinicio del ferrocarril Tacna-Arica: https://larepublica.pe/sociedad/2024/02/19/ferrocarril-internacional-peruchile-reinicia-sus-operaciones-con-primeros-turistas-cuanto-cuesta-tacnaarica-lrsd-960203\n- Energiminas, 21-04-2026: ampliación del Muelle de Atraque al Servicio del Perú (Acta de Ejecución de 1999): https://energiminas.com/2026/04/21/impulsan-ampliacion-de-almacenaje-del-muelle-peruano-en-arica/\n- Correo (Tacna), 19-09-2025: congresista Mita llama abandonado al muelle 7: https://diariocorreo.pe/edicion/tacna/tacna-congresista-mita-pide-recuperar-terreno-peruano-usurpado-en-el-chinchorro-noticia/\n- MundoMarítimo, 13-05-2013: congresistas peruanos denuncian abandono del muelle y el tren en Arica: https://www.mundomaritimo.cl/noticias/congreso-peruano-busca-recuperar-ferrocarril-arica-tacna\n\nFotos: «Arica (city)», de S. Rae (CC BY 2.0); «A minutos de su salida...» y «Desde el Perú...», de EL GUILLE! (CC BY 2.0); «Ferrocarril Tacna-Arica», de Janitoalevic (CC BY-SA 4.0); «Arica vista del Morro», de Luciajimena1990 (CC BY-SA 4.0); «Puerto de Arica», de Eduardo Woo (CC BY 2.0); «Puerto de Arica 2008», de Cuidro (CC BY-SA 3.0); «La Firma del Tratado Peru-Chileno», revista Variedades, 1929 (dominio público). Vía Wikimedia Commons. Las fotos con licencia CC BY-SA conservan esa licencia.\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#peru",
+    "#arica"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-peru-en-arica",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "ARICA — EL MUELLE DE PERÚ",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Un barco atraca en Arica, Chile, en el muelle número 7. Lo atiende una empresa estatal peruana, que le cobra su tarifa, y la carga sigue hasta Tacna. ¿Por qué Perú opera un muelle dentro de Chile?",
+      "rotulo": "MUELLE 7",
+      "planos": [
+        {
+          "centro": [
+            -70.29,
+            -18.26
+          ],
+          "zoom": 8.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.3245,
+            -18.4735
+          ],
+          "zoom": 11.6,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "peruana"
+        },
+        {
+          "centro": [
+            -70.29,
+            -18.24
+          ],
+          "zoom": 9.2,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Tacna"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -70.05,
+          "lat": -18.0,
+          "mirar": [
+            -70.3245,
+            -18.4735
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -70.05,
+          "lat": -18.5,
+          "mirar": [
+            -70.3245,
+            -18.4735
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.3245,
+          "lat": -18.4735,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.2486,
+          "lat": -18.0066,
+          "texto": "TACNA",
+          "tipo": "pin",
+          "aparecerEn": "Tacna"
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Puerto de Arica (8209208561).jpg",
+          "buscar": "Puerto de Arica",
+          "pie": "PUERTO DE ARICA",
+          "aparecerEn": "atraca",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "muelle número 7",
+        "peruana",
+        "tarifa",
+        "Tacna"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Parece un arriendo, o un resto de la guerra que nadie limpió. No es ninguna de las dos cosas. Es una cláusula, escrita con medidas exactas.",
+        "rotulo": {
+          "texto": "UNA CLÁUSULA",
+          "dice": "cláusula"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.29,
+              -18.26
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.29,
+              -18.26
+            ],
+            "zoom": 9.0,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "cláusula"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -70.05,
+            "lat": -18.0,
+            "mirar": [
+              -70.3245,
+              -18.4735
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "cláusula"
+          },
+          {
+            "pais": "CL",
+            "lon": -70.05,
+            "lat": -18.5,
+            "mirar": [
+              -70.3245,
+              -18.4735
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "cláusula"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Arica (city) (48338326756).jpg",
+            "buscar": "Arica city bay",
+            "pie": "BAHÍA DE ARICA · 2019",
+            "aparecerEn": "arriendo",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "arriendo",
+          "guerra",
+          "cláusula"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El tratado. En 1929, Tacna vuelve al Perú. Arica permanece en Chile. Según el artículo quinto del Tratado de Lima, Chile debe construir para Perú, dentro de 1.575 metros de la bahía, un malecón de atraque, un edificio para su aduana y una estación para el tren a Tacna.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "ARTÍCULO 5",
+          "dice": "quinto"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.3,
+              -18.3
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.3245,
+              -18.4735
+            ],
+            "zoom": 12.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "bahía"
+          },
+          {
+            "centro": [
+              -70.3245,
+              -18.4735
+            ],
+            "zoom": 13.0,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "estación"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1.575 M",
+            "sub": "DENTRO DE LA BAHÍA · ART. 5",
+            "tipo": "cifra",
+            "icono": "📏",
+            "aparecerEn": "1.575",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:(Variedades No. 1109, 1929) - La Firma del Tratado Peru-Chileno (2).png",
+            "buscar": "Firma del Tratado Peru-Chileno 1929",
+            "pie": "FIRMA DEL TRATADO · LIMA",
+            "aparecerEn": "Tratado",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Tratado de Lima, art. 5 (BCN)",
+          "dice": "artículo"
+        },
+        "etiquetas": [
+          {
+            "lon": -70.32,
+            "lat": -18.465,
+            "texto": "BAHÍA DE ARICA",
+            "tipo": "pin",
+            "aparecerEn": "bahía"
+          }
+        ],
+        "clave": [
+          "1929",
+          "artículo quinto",
+          "1.575",
+          "malecón"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El tren. Corre hace más de siglo y medio. Une Tacna con Arica: 62 kilómetros. Según el artículo séptimo, al terminar la concesión pasa a ser del Perú, y Chile le constituye una servidumbre perpetua en el tramo que cruza su suelo. Hasta 2025 salía de Tacna a las seis de la mañana, con un autovagón para 49 pasajeros.",
+        "rotulo": {
+          "texto": "62 KM",
+          "dice": "62"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.29,
+              -18.26
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.29,
+              -18.26
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "kilómetros"
+          },
+          {
+            "centro": [
+              -70.31,
+              -18.33
+            ],
+            "zoom": 10.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "perpetua"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.27,
+            "lat": -18.1,
+            "icono": "🚂",
+            "ruta": [
+              [
+                -70.2486,
+                -18.0066
+              ],
+              [
+                -70.27,
+                -18.15
+              ],
+              [
+                -70.3,
+                -18.28
+              ],
+              [
+                -70.31,
+                -18.36
+              ],
+              [
+                -70.3,
+                -18.43
+              ],
+              [
+                -70.3215,
+                -18.4762
+              ]
+            ],
+            "duracionSeg": 4,
+            "escala": 0.9,
+            "aparecerEn": "une"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ferrocarril Tacna-Arica.jpg",
+            "buscar": "Ferrocarril Tacna-Arica",
+            "pie": "FERROCARRIL TACNA-ARICA",
+            "aparecerEn": "Une",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Desde el Perú... (36046915673).jpg",
+            "buscar": "Tren Tacna Arica Chinchorro",
+            "pie": "EL TREN EN SUELO CHILENO",
+            "aparecerEn": "tramo",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:A minutos de su salida... (29199365690).jpg",
+            "buscar": "Estación FCTA Arica Morro",
+            "pie": "ESTACIÓN DEL TREN · ARICA",
+            "aparecerEn": "autovagón",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "62 kilómetros",
+          "artículo séptimo",
+          "servidumbre perpetua",
+          "2025"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La espera. Las obras se levantaron por partes. Perú las recibió recién en 1999, setenta años después, con un acta de ejecución. Las aceptó a plena satisfacción, y le entregó el muelle a su empresa de puertos, Enapu.",
+        "rotulo": {
+          "texto": "70 AÑOS",
+          "dice": "setenta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.3245,
+              -18.4735
+            ],
+            "zoom": 12.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.3245,
+              -18.4735
+            ],
+            "zoom": 12.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "setenta"
+          },
+          {
+            "centro": [
+              -70.3245,
+              -18.4735
+            ],
+            "zoom": 13.3,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Enapu"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "70 AÑOS",
+            "sub": "DEL TRATADO AL ACTA",
+            "tipo": "cifra",
+            "icono": "⏳",
+            "aparecerEn": "setenta",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Arica vista del Morro.jpg",
+            "buscar": "Arica vista del Morro",
+            "pie": "ARICA DESDE EL MORRO",
+            "aparecerEn": "partes",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1999",
+          "setenta años",
+          "acta",
+          "Enapu"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: en ese muelle de suelo chileno, las reglas las pone Perú. Enapu fija y cobra las tarifas. La aduana peruana controla la carga, y si nadie la retira en 65 días, la presume abandonada. Según Ositrán, el regulador peruano, no es soberanía, pero sí plena autonomía.",
+        "rotulo": {
+          "texto": "REGLAS PERUANAS",
+          "dice": "reglas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.3245,
+              -18.4735
+            ],
+            "zoom": 13.5,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.3245,
+              -18.4735
+            ],
+            "zoom": 13.9,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Ositrán"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -70.3,
+            "lat": -18.5,
+            "mirar": [
+              -70.3245,
+              -18.4735
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.8,
+            "aparecerEn": "chileno"
+          },
+          {
+            "pais": "PE",
+            "lon": -70.3,
+            "lat": -18.45,
+            "mirar": [
+              -70.3245,
+              -18.4735
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.8,
+            "aparecerEn": "autonomía"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Puerto de Arica 2008 702.jpg",
+            "buscar": "Puerto de Arica 2008",
+            "pie": "PUERTO DE ARICA · 2008",
+            "aparecerEn": "reglas",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Ositrán · Informe de desempeño Enapu 2025",
+          "dice": "Ositrán"
+        },
+        "tarjetas": [
+          {
+            "texto": "65 DÍAS",
+            "sub": "Y LA CARGA SE PRESUME ABANDONADA",
+            "tipo": "cifra",
+            "icono": "⏳",
+            "aparecerEn": "65",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "suelo chileno",
+          "tarifas",
+          "65 días",
+          "plena autonomía"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy, según Ositrán, en 2025 atracaron ahí 46 barcos: menos de uno por semana. Movieron unas 20.000 toneladas, mil cien más que el año anterior. Congresistas tacneños lo describen como abandonado. Y Perú ya proyecta ampliar sus bodegas en Arica.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "46 BARCOS",
+          "dice": "barcos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.3245,
+              -18.4735
+            ],
+            "zoom": 14.1,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.3245,
+              -18.4735
+            ],
+            "zoom": 14.5,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "toneladas"
+          },
+          {
+            "centro": [
+              -70.29,
+              -18.26
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "tacneños"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.3245,
+            "lat": -18.4735,
+            "texto": "MUELLE 7",
+            "tipo": "pin",
+            "aparecerEn": "ahí"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "20.000 T",
+            "sub": "CARGA DEL MUELLE · 2025",
+            "tipo": "cifra",
+            "icono": "📦",
+            "aparecerEn": "toneladas",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "46 barcos",
+          "20.000 toneladas",
+          "abandonado",
+          "ampliar"
+        ]
+      }
+    ],
+    "remate": "¿Perú debería ampliar su muelle en Arica, o llevar esa carga a Ilo, en su propio suelo?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70.8,
+          -18.1
+        ],
+        "zoom": 7.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.0,
+        "lat": -18.6,
+        "texto": "¿AMPLIAR ARICA?"
+      },
+      {
+        "lon": -70.9,
+        "lat": -17.5,
+        "texto": "¿LLEVARLA A ILO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Tratado de Lima y Protocolo Complementario (1929), arts. 5 y 7 — BCN Ley Chile",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=220134"
+      },
+      {
+        "texto": "SUNAT, Informe N.º 000061-2025-SUNAT/340000 (cita el art. 5 del Tratado y los arts. 4 y 11 del Acta de Ejecución de 1999)",
+        "url": "https://www.sunat.gob.pe/legislacion/oficiosAd/2025/2025-INF-061-340000.pdf"
+      },
+      {
+        "texto": "Ositrán: Informe de desempeño de Enapu 2025 (MASP Arica: 46 naves, 20.108 t, +5,9 %)",
+        "url": "https://www.ositran.gob.pe/anterior/wp-content/uploads/2026/01/informe-desempeno-enapu-2025.pdf"
+      },
+      {
+        "texto": "El Peruano, 21-12-2022: historia del tren Tacna-Arica (62 km, Gobierno Regional de Tacna)",
+        "url": "https://www.elperuano.pe/noticia/199500-tren-tacna-arica-conoce-la-historia-de-nuestro-ferrocarril-turistico-que-hoy-reanudo-operaciones"
+      },
+      {
+        "texto": "Andina, 21-12-2022: el ferrocarril Tacna-Arica vuelve a operar (49 pasajeros, salida 06:00)",
+        "url": "https://andina.pe/agencia/noticia-atencion-tacnenos-ferrocarril-tacnaarica-vuelve-a-operar-a-partir-hoy-miercoles-21-922296.aspx"
+      },
+      {
+        "texto": "Energiminas, 12-03-2025: el tren opera con un autovagón antiguo, dos circulaciones diarias",
+        "url": "https://energiminas.com/2025/03/12/promoveran-modernizacion-del-ferrocarril-tacna-arica"
+      },
+      {
+        "texto": "La República, 19-02-2024: reinicio del ferrocarril Tacna-Arica",
+        "url": "https://larepublica.pe/sociedad/2024/02/19/ferrocarril-internacional-peruchile-reinicia-sus-operaciones-con-primeros-turistas-cuanto-cuesta-tacnaarica-lrsd-960203"
+      },
+      {
+        "texto": "Energiminas, 21-04-2026: ampliación del Muelle de Atraque al Servicio del Perú (Acta de Ejecución de 1999)",
+        "url": "https://energiminas.com/2026/04/21/impulsan-ampliacion-de-almacenaje-del-muelle-peruano-en-arica/"
+      },
+      {
+        "texto": "Correo (Tacna), 19-09-2025: congresista Mita llama abandonado al muelle 7",
+        "url": "https://diariocorreo.pe/edicion/tacna/tacna-congresista-mita-pide-recuperar-terreno-peruano-usurpado-en-el-chinchorro-noticia/"
+      },
+      {
+        "texto": "MundoMarítimo, 13-05-2013: congresistas peruanos denuncian abandono del muelle y el tren en Arica",
+        "url": "https://www.mundomaritimo.cl/noticias/congreso-peruano-busca-recuperar-ferrocarril-arica-tacna"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 12,
+      "centro": [
+        -70.29,
+        -18.26
+      ],
+      "zoomInicial": 8.6,
+      "zoomFinal": 8.6,
+      "paises": [
+        "Chile",
+        "Peru"
+      ],
+      "marcadores": [
+        {
+          "lon": -71.34,
+          "lat": -17.64,
+          "etiqueta": "ILO",
+          "aparecerEn": -1
+        }
+      ],
+      "lineas": [
+        {
+          "id": "ferrocarril-tacna-arica",
+          "puntos": [
+            [
+              -70.2486,
+              -18.0066
+            ],
+            [
+              -70.26,
+              -18.08
+            ],
+            [
+              -70.27,
+              -18.15
+            ],
+            [
+              -70.29,
+              -18.22
+            ],
+            [
+              -70.3,
+              -18.28
+            ],
+            [
+              -70.31,
+              -18.36
+            ],
+            [
+              -70.305,
+              -18.43
+            ],
+            [
+              -70.3215,
+              -18.4762
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "une",
+          "etiqueta": "TREN TACNA-ARICA"
+        }
+      ]
+    }
+  }
+}
