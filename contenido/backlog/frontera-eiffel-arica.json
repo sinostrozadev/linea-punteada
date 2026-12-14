@@ -261,7 +261,7 @@
       },
       {
         "tipo": "acto",
-        "texto": "Llegó en piezas, por barco, y la armaron sobre las ruinas de la anterior. Es toda de hierro, salvo las puertas, que son de madera. Un templo armado como un mecano.",
+        "texto": "Llegó en piezas, por barco, y la armaron sobre las ruinas de la anterior. Es toda de hierro, salvo las puertas, que son de madera. Un templo entero armado pieza por pieza, como un mecano.",
         "rotulo": {
           "texto": "EN PIEZAS",
           "dice": "piezas"
@@ -457,7 +457,7 @@
       },
       {
         "tipo": "acto",
-        "texto": "Tras la Guerra del Pacífico, Arica quedó en manos de Chile, y el Tratado de Lima de 1929 lo hizo definitivo. La iglesia que pagó el Perú pasó a ser chilena.",
+        "texto": "Tras la Guerra del Pacífico, Arica quedó en manos de Chile, y el Tratado de Lima de 1929 lo hizo definitivo. Así, la iglesia que pagó el Perú pasó a ser chilena, y lo sigue siendo hasta hoy.",
         "rotulo": {
           "texto": "TRATADO DE LIMA",
           "dice": "Tratado"
