@@ -1,0 +1,61 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-14-frontera-puna-de-atacama",
+  "titulo": "La Puna de Atacama la ocupaba Chile. Hoy es argentina",
+  "ranura": "2026-12-16 18:00 · brazo C (110-140 s)",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "REPETICION": "El Short del 2026-11-13 (frontera-por-que-bolivia-le-cedio-a-argentina) cuenta la misma historia con los mismos hitos: Bolivia cede la Puna a Argentina en 1889 a cambio de Tarija, Chile la ocupaba y no lo acepta, 75.000 km2 en disputa, votacion de 1899 en Buenos Aires tramo por tramo con Buchanan desempatando, cierre en el Paso de Jama. Lo nuevo es el detalle de los votos (4-2), la 'doble firma' de 1891, el ultimo tramo atado al gobierno britanico y el litio de hoy. Es el mismo relato con otro giro y otro remate, a un mes de distancia: riesgo real de 'contenido repetido' y de cansar a la audiencia. Recomendacion: cambiar de tema, o dejar el 24-03-1899 (los votos y el voto unanime del ultimo tramo) como UNICA historia, sin 1889/Tarija/1891 que ya se contaron, y esperar otra ventana (mas de 2-3 meses).",
+    "HECHO_1879": "'En 1879 Chile ocupo San Pedro de Atacama y la meseta' sobredimensiona: en 1879 se ocupo San Pedro (en.wiki / es.wiki); la ocupacion de la Puna alta es posterior (es.wiki: Antofagasta de la Sierra, Pastos Grandes y Carichipampa ocupados por destacamentos chilenos desde nov-1886, y de nuevo en 1895). Decir 'la meseta' en 1879 es impreciso.",
+    "HECHO_SUSQUES": "El gancho afirma que Susques y Antofagasta de la Sierra 'estaban en tierra que ocupaba Chile'. Para Antofagasta de la Sierra hay fuente (1886). Para Susques no encontre fuente que diga que Chile lo ocupara (solo 'la mayor parte del territorio', generico; la propia tabla de hechos lo marca como Media-alta). Un pueblo concreto nombrado sin fuente = afirmacion no sustentada."
+  },
+  "maquina": {
+    "validar-guion": "OK (320 palabras, ~135 s, schema + formula + camara)",
+    "camara": "17 planos en 134,9 s, 7,93 s/plano, 3 cortes, 0 errores, 0 avisos"
+  },
+  "hechos": [
+    {"afirmacion": "24-03-1899, 10:00, legacion de EE. UU., Uriburu, Mac Iver, Buchanan", "veredicto": "correcto", "fuente": "Laudo de Buchanan (es.wikisource) y RIAA XXVIII; es.wikipedia."},
+    {"afirmacion": "Buchanan vota 4 tramos con Argentina y 2 con Chile; ultimo unanime", "veredicto": "correcto", "fuente": "Acta en wikisource: con Chile (Rincon; Aguas Blancas-Cerros Colorados), con Argentina (Socompa; Colorados-Lagunas Bravas; Lagunas Bravas-Sierra Nevada; Socompa-Aguas Blancas), ultimo por unanimidad. Matiz: antes se rechazaron las lineas completas de Uriburu y de Mac Iver, y 'no propone una linea entera' es cierto solo sobre sus propuestas."},
+    {"afirmacion": "ultimo tramo atado al punto que fije el gobierno britanico en 26 52 45", "veredicto": "correcto", "fuente": "Acta, acto del 22-09-1898."},
+    {"afirmacion": "diez delegados, cinco por pais, nueve dias, sin acuerdo", "veredicto": "correcto", "fuente": "es.wikipedia (conferencia 1-9 marzo 1899, 5+5 nombrados). Una sola fuente, pero la lista de nombres es verificable."},
+    {"afirmacion": "Bolivia cede en secreto a Argentina (1889, Tarija) y dos anos despues reconoce la Puna a Chile (1891)", "veredicto": "correcto", "fuente": "en.wikipedia y es.wikipedia: tratado secreto 10-05-1889; protocolo Matta-Reyes Ortiz 19-05-1891 (a cambio de deudas). Matiz: el 31-10-1891 Bolivia reenmendo el tratado de 1889 en favor de Argentina; 'dos firmas, una misma tierra' simplifica pero no es falso."},
+    {"afirmacion": "reparto: mas de tres cuartas partes para Argentina", "veredicto": "correcto", "fuente": "64.000/75.000 (85 %) en.wiki; 60.000 (80 %) es.wiki; ambas > 75 %."},
+    {"afirmacion": "se decidio en una sola reunion, entre tres hombres", "veredicto": "con reservas", "fuente": "Las votaciones son del 24-03, pero la comision se reunio del 21 al 24 (es.wiki; el acta menciona 'tercera sesion'). Mejor 'en una sola votacion' o 'en una mesa de tres'."},
+    {"afirmacion": "Chile ocupo San Pedro y la meseta en 1879", "veredicto": "impreciso", "fuente": "Ver bloqueante HECHO_1879."},
+    {"afirmacion": "Susques y Antofagasta de la Sierra ocupados por Chile antes de 1899", "veredicto": "Antofagasta de la Sierra respaldado (1886); Susques sin fuente", "fuente": "es.wikipedia Litigio de la Puna de Atacama."},
+    {"afirmacion": "litio en Olaroz y Hombre Muerto; ruta al Paso de Jama cruza Susques", "veredicto": "correcto", "fuente": "Wikipedia Salar de Olaroz mine; El Cronista; La Gaceta."}
+  ],
+  "puntajes": {
+    "gancho": 3,
+    "claridad": 3,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.29,
+  "motivos": {
+    "gancho": "Paradoja correcta pero abstracta: dos pueblos que la audiencia chilena no conoce, sin escena humana ni numero temprano (los 75.000 km2 y las fechas llegan despues). No es una paradoja practica Chile-vecino que se entienda en una frase como Huascar/Ushuaia. Ademas la ultima frase del gancho ('una sola reunion, entre tres hombres') es lo mas atractivo y llega al final, y es imprecisa.",
+    "claridad": "Demasiados nombres (Uriburu, Mac Iver, Buchanan, San Roman), tres paises, tres fechas (1879, 1889/1891, 1899) y un desvio cartografico (San Roman) en 135 s. El oyente pierde quien es quien; el desvio de 1879 no sirve al giro.",
+    "ritmo_camara": "7,9 s/plano, 17 planos, 0 errores; imagenes >= 4 s, pies cortos y que nombran lo que se ve. Sin video real y con fotos de Commons: correcto. Bien.",
+    "giro": "El ultimo tramo atado al gobierno britanico es un dato real y poco conocido, pero no cambia la lectura de la historia ni toca la pregunta del remate; el giro 'unico tramo unanime' pesa menos que el reparto 4-2. Se anuncia con la frase de plantilla 'Y aqui esta el giro'.",
+    "variedad": "Repite andamiaje de plantilla ('Y aqui esta el giro', 'Hoy,...') y, sobre todo, repite estructura y casi los mismos hitos del Short del 13-11.",
+    "cierre": "Pregunta-dilema honesta y equilibrada (ocupacion chilena vs cesion boliviana a Argentina), con ambas versiones y sin burla. Funciona.",
+    "parecido_viral": "No abre con escena humana ni conflicto cotidiano Chile-vecino; abre con un listado de lugares. Lejos de Ushuaia/Huascar en la primera frase.",
+    "equilibrio": "Ambas posiciones presentadas ('Argentina dice... Chile dice...'); sin opinion. Bien.",
+    "licencias": "Socompa (CC BY-SA 3.0), Capilla de Susques (CC BY-SA 4.0) y Lithium Mining (CC BY-SA 2.0) exigen atribucion; la descripcion no lista autor/licencia de esas fotos (solo fuentes de hechos y 'Mapas propios con datos de Natural Earth y NASA'). Falta el credito."
+  },
+  "cambios": [
+    "BLOQUEANTE repeticion: no publicar como esta. Opcion A: reemplazar el tema por otro Chile+vecino (el tema pesa mas que la formula). Opcion B: si se mantiene, dejar solo la mesa del 24-03-1899 como historia unica (3 hombres, 7 propuestas, las dos lineas completas rechazadas, 4-2, el ultimo tramo unanime que dejo a un tercero la linea) y SACAR 1889/Tarija/1891/San Roman/Paso de Jama, que ya se contaron el 13-11; publicar al menos 2-3 meses despues.",
+    "Gancho: abrir con la escena y el numero: 'El 24 de marzo de 1899, tres hombres se sentaron en Buenos Aires y repartieron 75.000 km2 de lo que ocupaba Chile; hoy Susques es argentino.' Dejar Susques/Antofagasta de la Sierra en una sola linea.",
+    "Quitar 'y la meseta' de la escena 1879 o fecharla bien (Antofagasta de la Sierra y Pastos Grandes: destacamentos chilenos desde 1886). Si se quiere decir que Chile ocupaba la Puna, citarlo asi, con fuente (es.wikipedia Litigio / Memoria Chilena).",
+    "Susques: no afirmar que Chile ocupara Susques; usar solo Antofagasta de la Sierra (respaldado) o decir 'tierra que Chile y Argentina se disputaban'.",
+    "Cambiar 'en una sola reunion' por 'en una sola votacion' (la comision se reunio del 21 al 24; los votos son del 24).",
+    "Quitar la frase de plantilla 'Y aqui esta el giro:' y 'Hoy,' como apertura; dejar que el giro (el ultimo tramo lo fijo un tercer pais) hable solo, y conectarlo con el remate.",
+    "Matizar 'no propone una linea entera': antes de sus tramos se rechazaron las lineas completas de Uriburu y de Mac Iver (ambas votadas en contra por Buchanan); es un detalle fuerte para el giro y para la claridad.",
+    "Agregar a la descripcion la atribucion de las tres fotos CC BY-SA (autor y licencia segun Commons).",
+    "Recortar nombres: usar solo 'el argentino', 'el chileno' y Buchanan; Uriburu y Mac Iver quedan en la descripcion."
+  ]
+}

@@ -152,3 +152,7 @@
   voz; testimonio atribuido a Infobae. Revisor nuevo: **4,0 (todo en 4), sin bloqueantes → aprobado**, justo en el umbral. Se aplicaron los dos
   arreglos de exactitud que pidió ("Muchos habían cruzado…", "jabón para la ropa"). Va el sáb 12-12 18:00 como brazo C del A/B (7 contra 7).
   Lección: lo que movió parecido_viral de 3 a 4 fue abrir con una escena humana y concreta, no con el dato.
+- 2026-12-13 · **Regla de la semana 14→20 (decisión del coordinador):** un guion puede tener ronda 3 solo si quedó en ≥ 3,86, sin bloqueantes y con
+  cambios concretos pedidos por el revisor. Lo revisa el mismo tipo de revisor independiente; si no llega a 4,0, va a reserva. El umbral NO baja.
+  Dato que respalda el criterio: en 07→13, los únicos Shorts sobre 2× la mediana (1.456) fueron Huáscar 10.816, Bolivia/Arica 5.529 y
+  Puerto Williams 4.387, todos con "objeto o territorio de un país en manos del otro". Los temas nuevos tienen que traer ese ángulo de origen.

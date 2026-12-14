@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-14-frontera-neruda-cruce-andes",
+ "canal": "linea-punteada",
+ "titulo": "Neruda huyó de Chile a caballo y con el pasaporte de otro",
+ "ranura": "2026-12-19 12:00",
+ "ronda": 2,
+ "aprobado": true,
+ "bloqueantes": {"B1": true, "B2": true, "B3": true, "B4": true, "B5": true, "B6": true, "B7": true},
+ "maquina": {
+  "validar": "211 palabras, ~89,9 s estimados sin cierre, título 62 chars, schema + fórmula + cámara OK",
+  "camara": "12 planos en 90,3 s (7,53 s/plano), 1 corte, 0 errores, 0 avisos",
+  "tiempo": "Si 89,9 s es antes del +18 % de ritmo, la voz queda en ~76 s + remate (~4-5 s) = ~80 s: dentro de 70-90 s del brazo D. Si ya incluyera el +18 %, quedaría pasado del tope; el autor confirmó que es antes.",
+  "verificacion": "Verificado con web: (1) Yo acuso 6-1-1948 (Wikipedia); en el discurso Neruda dice que el Presidente inició una acción ante los tribunales pidiendo su desafuero (Wikisource), y La Nación del 3-1-1948 titula sobre un proceso y pedido de desafuero, así que 'causa abierta' antes del 6-1 se sostiene (la fuente es en parte su propio testimonio, pero la voz no dice de qué lo acusaban). Desafuero por la Corte Suprema 3-2-1948 y orden de detención 5-2 (Memoria Chilena cronología). (2) Futrono -> San Martín de los Andes por paso Lilpela, marzo de 1949 (Wikipedia, Varas); la voz dice 'verano', cubre la discrepancia feb/mar. (3) Tramo Futrono-Chabranco: Min. Culturas 2025 lista Plaza de Futrono, Llifén, Maihue, Hueinahue, Chihuío y Chabranco, todo en Los Ríos; la voz solo dice 'tramo chileno... ruta de homenaje', correcto. (4) Río: relato del Nobel, atribuido en el gancho ('Según contó en el Nobel') y en la escena ('Según su relato'). (5) Pasaporte de Asturias: Wikipedia ('used his resemblance to Asturias... Asturias' passport'), columna BioBioChile y título de capítulo del libro de U. de Los Lagos; es el eslabón más débil (sin fuente institucional ni primaria) pero consistente en varias fuentes; no bloqueante."
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 4,
+  "cierre": 4,
+  "parecido_viral": 4
+ },
+ "promedio": 4,
+ "motivos": [
+  "Todos los bloqueantes OK y ningún hecho erróneo. Las cifras y fechas (1948, desafuero feb., 1949, 1971) cuadran con fuentes; el relato del río va atribuido y no se presenta como hecho.",
+  "Gancho: paradoja completa en la 1.ª frase (futuro Nobel huyendo a caballo con pasaporte ajeno), año y personaje nombrados de inmediato. Pierde un punto por la 2.ª frase del gancho, larga (~36 palabras en total), que mete el río antes de dar contexto.",
+  "El pasaje de la causa judicial queda correcto: orden cronológico sin insinuar causalidad ni legitimidad, y sin decir de qué lo acusaban.",
+  "Ritmo: 0 avisos de cámara, 7,5 s/plano y fotos de 4 s con pies que nombran lo que se ve (Congreso 'HOY', Futrono 'HOY', Neruda 1956/1954).",
+  "Cierre: dilema honesto que divide (huir vs defenderse en tribunales); la formulación 'defenderse en los tribunales chilenos' es neutra pero no recoge del todo el argumento de que el proceso era político; aceptable.",
+  "parecido_viral: abre con escena humana y paradoja Chile-Argentina entendible en una frase (como Huáscar/Ushuaia), pero es historia más que paradoja práctica de hoy, por eso 4 y no 5."
+ ],
+ "cambios": [
+  "Opcional, recomendado: en escenas[3].texto suavizar a 'según varias biografías, el escritor guatemalteco Miguel Ángel Asturias, que se le parece, le presta su pasaporte' (el eslabón solo se apoya en fuentes secundarias).",
+  "Opcional: acortar el gancho.texto quitando 'del Nobel... al cruzar un río de la cordillera' a una sola cláusula más corta para que la paradoja entre en menos de 25 palabras.",
+  "Opcional: remate, añadir un matiz del otro lado, p. ej. '...o debió quedarse a defenderse, aunque el proceso fuera político?', solo si no sube el tiempo sobre 90 s."
+ ],
+ "revisor": "sonnet",
+ "fecha": "2026-12-13T00:00:00.000Z"
+}

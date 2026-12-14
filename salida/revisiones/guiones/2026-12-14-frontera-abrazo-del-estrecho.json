@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-14-frontera-abrazo-del-estrecho",
+  "canal": "linea-punteada",
+  "titulo": "Casi en guerra, se encontraron en el Estrecho de Magallanes 🇨🇱🇦🇷",
+  "ranura": "2026-12-20T12:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "OK: 187 palabras, ~79,4 s, titulo 64 chars, schema + formula directa + camara OK",
+    "camara": "13 planos en 79,8 s, 6,14 s/plano, 5 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 4, "giro": 3, "variedad": 4, "cierre": 4, "parecido_viral": 3},
+  "promedio": 3.71,
+  "motivos": [
+    "Hechos del gancho verificados: Kasuga y Nisshin fueron encargados por Argentina (Rivadavia y Moreno, 1901, segun la tabla de en.wikipedia Argentine-Chilean naval arms race; Scheina: 'it was actually Argentina'; Conway's dice Italia, hay disputa menor), vendidos a Japon antes de completarse (acuerdo ~dic 1903, Kasuga completado 7-1-1904) y ambos pelearon en Tsushima (mayo 1905) contra Rusia. Correcto.",
+    "'para una guerra con Chile' es una lectura, no un hecho: fueron encargados en plena carrera naval con Chile (los cruceros chilenos y los acorazados Constitucion/Libertad se pidieron 'para contrarrestarlos'), pero ninguna fuente dice que se encargaran 'para una guerra'. Es un leve exceso de lenguaje, no bloqueante; se corrige con 'en plena carrera naval con Chile'.",
+    "Fechas OK: llegada y cruce 15-02-1899; los discursos/brindis en el O'Higgins fueron el 16-02 (es.wikipedia y Canal26), asi que 'al dia siguiente' es correcto. Divina Providencia (Errazuriz) y 'supremo deber moral y practico' (Roca) comprobados. Himno argentino tocado por la banda chilena, Roca se adelanta en falua: correcto. Pactos de Mayo 28-05-1902 con arbitraje y tope naval: correcto; Constitucion y Libertad -> Royal Navy (Swiftsure/Triumph): correcto. Nota: Canal26 dice que Errazuriz subio luego al Belgrano; el guion no lo contradice.",
+    "Giro 3: el gancho ya entrega el giro (los cruceros terminan en Japon y Tsushima) y la escena final lo repite casi igual, de modo que el espectador no recibe nada nuevo al final; solo suma los acorazados chilenos. Hay que reservar algo para el cierre.",
+    "parecido_viral 3: contra Ushuaia/Huascar (escena humana + paradoja practica Chile-vecino en una frase) el gancho es un dato naval abstracto (cruceros, Japon, Rusia) sin persona ni lugar de la frontera en la 1.a frase; el lugar nombrado llega recien en la escena 1. La imagen de apertura es un mapa de Magallanes que no ilustra Japon.",
+    "Gancho 4: paradoja completa en una frase con numero temprano (dos, 1905) pero sin lugar. Ritmo 4: 6,1 s/plano, medios >= 4 s, pies cortos y que nombran lo que se ve. Variedad 4, cierre 4 (dilema honesto y no obvio, 'abrazo o cuenta')."
+  ],
+  "cambios": [
+    "Gancho: cambiar 'para una guerra con Chile' por 'en plena carrera naval con Chile' (o 'cuando casi van a la guerra con Chile'), p. ej.: 'Argentina encargo dos cruceros en plena carrera naval con Chile, y en 1905 pelearon por Japon contra Rusia.' Mantener 'POR JAPON'.",
+    "Giro: no gastar el giro en el gancho. Opcion A: abrir con la escena humana (Roca cruzando en bote al O'Higgins, Punta Arenas, 1899, Chile y Argentina casi en guerra) y dejar Japon/Tsushima para la escena final. Opcion B: si se mantiene el gancho de Japon, hacer que la escena final aporte otro giro (p. ej. el tope naval obligo a los dos paises a vender; Chile vendio a su enemigo historico, Gran Bretana, y ni siquiera usaron los barcos) en vez de repetir Japon.",
+    "Viral: poner la nacion/lugar chileno-argentino en la primera frase (Estrecho de Magallanes / Punta Arenas) y la persona (Roca) lo antes posible; hoy la primera frase es un dato de barcos.",
+    "Opcional: aclarar en la voz 'antes de terminarlos' o 'se los vendieron a Japon' para que el salto entre encargo y Tsushima se entienda sin leer el pie."
+  ],
+  "hechos_dudosos": [
+    "Origen del encargo de Kasuga/Nisshin: Conway's dice Armada italiana, Scheina y la tabla de la carrera naval dicen Argentina. El guion usa 'Argentina encargo', respaldado por la mayoria de las fuentes.",
+    "Fecha de venta: ~30-12-1903 (compra japonesa), posterior a los Pactos de Mayo; el guion no afirma una fecha exacta, solo el orden correcto.",
+    "'Apreton de manos vs abrazo' (solo Canal26): ya fuera de la voz; correcto."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-13",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Kasuga-class_cruiser",
+    "https://en.wikipedia.org/wiki/Argentine%E2%80%93Chilean_naval_arms_race",
+    "https://es.wikipedia.org/wiki/Abrazo_del_Estrecho",
+    "https://www.canal26.com/historia/el-ano-en-el-que-julio-argentino-roca-evito-una-guerra-contra-chile-con-un-abrazo--411843"
+  ]
+}

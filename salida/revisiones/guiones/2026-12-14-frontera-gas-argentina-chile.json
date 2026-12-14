@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-14-frontera-gas-argentina-chile",
+  "canal": "linea-punteada",
+  "titulo": "Argentina cortó el gas a Chile. Después Chile le exportó gas 🇨🇱🇦🇷",
+  "ranura": "2026-12-16 18:00 (brazo C, 110–140 s)",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": [
+    "Giro: 'en junio de 2016 eran unos cuatro millones y medio de metros cúbicos al día' presenta como flujo real lo que el Ministerio (03-06-2016) anunció al arrancar los envíos (3 M por GasAndes + 1,5 M por Norandino, 'ampliable a 5,5 M'). El dato medido es otro: el propio Ministerio informó después 360 M m³ en total entre mayo y agosto de 2016 (~3 M/día de promedio). La atribución 'según el Ministerio' no salva el verbo 'eran' ni la tarjeta '4,5 MILLONES M³ AL DÍA HACIA ARGENTINA'. Debe decir que se ANUNCIÓ / 'hasta'."
+  ],
+  "maquina": {
+    "validar-guion": "OK (323 palabras, ~135 s, schema + fórmula + cámara)",
+    "camara": "25 planos en 134,5 s, 5,38 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.57,
+  "motivos": {
+    "gancho": "Paradoja completa en la 1.ª frase con fecha y lugar (nieve en Buenos Aires + corte + 9 años después Chile exporta). Escena humana/visual (foto de la nevada). Pesa que 'por los mismos tubos' no se entiende a la primera: al oyente nunca se le dijo qué tubos.",
+    "claridad": "Se pierde el hilo en dos puntos: 'los mismos tubos' (Norandino jamás se presenta en la voz, solo en el mapa; GasAndes aparece en el mito pero sin decir que se construyó para traer gas ARGENTINO a Chile, que es lo que hace funcionar la inversión) y 'una década después del corte' (el corte fue 2007, el retorno 2018). Muchos nombres y cifras para 135 s (463 km, 2004, 64 %, 2009, 2010, 4,5 M, 60 %).",
+    "ritmo_camara": "Plano cada ~5,4 s, 0 errores de cámara, una imagen ≥ 4 s por escena, tarjetas de 3,5–4 s. Pies correctos, aunque 'UN GASODUCTO EN EL LOA' afirma una ubicación que la ficha de hechos deja como genérica (no verificada): conviene 'UN GASODUCTO EN CHILE'.",
+    "giro": "La inversión (Chile exporta por los mismos tubos) es genuina y está en el gancho y en la escena giro. Pierde fuerza por el problema de la cifra anunciada vs. real y porque se anuncia con 'Y aquí está el giro' (andamiaje).",
+    "variedad": "'Y aquí está el giro', 'En el peor momento', 'Después llegó…', 'Hoy, según…' son los conectores de plantilla; la última escena cierra con una cita genérica de ENAP que no aporta dato nuevo.",
+    "cierre": "La pregunta '¿Gas argentino por tubo, o gas en barco: en cuál debería confiar Chile?' es un dilema real y divide, con rótulos en el mapa. Solo interpela a Chile; podría sumar a Argentina.",
+    "parecido_viral": "Comparado con Huáscar y Ushuaia: no abre con una escena humana y práctica de una frase, sino con un hecho de política energética; el tema pega (el outlier del mismo tema tiene ~263 K), pero el guion es expositivo, denso en cifras de gremio/ministerio y sin una imagen de hogar sin gas. Probablemente rinda cerca del techo de 1.000–2.000 vistas, no 10 k."
+  },
+  "hechos": [
+    {"afirmacion": "Julio 2007: Argentina suspende el gas a Chile", "veredicto": "correcto: MercoPress 11-07-2007, 'suspended Wednesday natural gas shipments to Chile to ensure domestic supplies'; ya había recortes desde 2004 (descripción lo dice).", "fuente": "https://en.mercopress.com/2007/07/11/argentina-cuts-gas-supply-to-chile-as-energy-crisis-worsens"},
+    {"afirmacion": "'Nieva en Buenos Aires' (9-07-2007)", "veredicto": "correcto (La Nación, NASA Visible Earth). Nieve el 9, corte el 11: el gancho las junta en una frase sin decir que son dos días distintos; aceptable.", "fuente": "https://www.lanacion.com.ar/sociedad/se-cumplen-17-anos-como-fue-el-dia-que-nevo-en-buenos-aires-nid09072024/"},
+    {"afirmacion": "64 % de recorte 'en el peor momento, según la CNE'", "veredicto": "correcto con matiz: Wharton (cifras CNE) y Reporte Minero dan 64 % el 17-05-2007 (14,1 M de 22 M m³/día), un pico de un día. Diario Financiero (2008) dice 69 % 'en 2007' sin fuente: otra base. 'En el peor momento' se sostiene; mejor 'el 17 de mayo de 2007'. La atribución a la CNE está en la voz.", "fuente": "https://knowledge.wharton.upenn.edu/article/chiles-uncertain-energy-landscape-in-2008/ ; https://www.df.cl/empresas/argentina-corto-envios-de-gas-a-chile"},
+    {"afirmacion": "Centrales eléctricas chilenas a diésel", "veredicto": "correcto (Wharton: 'obliged to operate with diesel').", "fuente": "https://knowledge.wharton.upenn.edu/article/chiles-uncertain-energy-landscape-in-2008/"},
+    {"afirmacion": "GasAndes 463 km, La Mora (Mendoza) – San Bernardo", "veredicto": "correcto (Ministerio 30-10-2018: 463 km; el Ministerio de 2016 decía 450 km). Construido en 1997 para exportar gas de la cuenca neuquina a Santiago.", "fuente": "https://energia.gob.cl/node/17885"},
+    {"afirmacion": "GasAndes y Norandino se construyeron para llevar gas argentino a Chile", "veredicto": "correcto (GasAndes 1997, Norandino 1999, Salta–Mejillones, ambos de uso exportador hacia Chile; Engie, OLADE/CAF). Pero esta afirmación NO está dicha en la voz, solo implícita.", "fuente": "https://engie.cl/conmemoramos-25-anos-de-la-llegada-del-gas-natural-al-norte-del-pais ; https://www.gem.wiki/GasAndes_Pipeline"},
+    {"afirmacion": "2016: Chile 'exportó' gas a Argentina, hecho por empresas, 'por los mismos tubos'", "veredicto": "correcto en lo sustancial: el Ministerio (18-05 y 03-06-2016) registra los envíos con Engie (Mejillones, 85 M m³ previstos) y, por GasAndes, ENAP, Endesa Chile y Metrogas; GNL llegado en barco. La voz dice 'empresas en Chile', bien. 'Exportó' como verbo del país es admisible porque el Ministerio lo titula 'Chile comenzó a exportar gas'.", "fuente": "https://energia.gob.cl/node/19543 ; https://energia.gob.cl/node/19518"},
+    {"afirmacion": "4,5 millones de m³/día 'en junio de 2016', según el Ministerio", "veredicto": "BLOQUEANTE: es la cifra anunciada al inicio de los envíos (3 + 1,5; ampliable a 5,5), no un flujo medido. Datos posteriores del Ministerio: 360 M m³ entre mayo y agosto (86 M por Norandino hasta junio; 274 M por GasAndes junio–agosto), o sea ~3 M/día de promedio. Decir 'anunció que enviaría hasta unos cuatro millones y medio al día'.", "fuente": "https://energia.gob.cl/node/19518 ; nota Ministerio dic-2016 (360 M m³) vía búsqueda; https://diariodecuyo.com.ar/economia/Por-segundo-ano-consecutivo-Argentina-comenzo-a-importar-gas-20170602-0050.html"},
+    {"afirmacion": "Hoy ~60 % del gas importado llega por tubos argentinos, 'según el gremio'", "veredicto": "correcto y bien atribuido: DF 03-03-2026, la Asociación de Empresas de Gas Natural (AGN) en un comunicado ('cerca del 60 % del total importado'). Es paráfrasis del periodista, no cita de Cortés. Un dato independiente de 2025 da ≈54 % (8,5 vs 7,3 MMm³/d), así que 'cerca del 60' es el techo.", "fuente": "https://www.df.cl/empresas/energia/gremio-del-gas-natural-asegura-que-sistema-chileno-opera-con-estabilidad-en"},
+    {"afirmacion": "Jefe de ENAP: 'hemos aprendido de la historia'", "veredicto": "cita real (Julio Friedmann, CEO, LM Neuquén 08-12-2025, entrevista de La Tercera), pero en contexto es la justificación del plan de contingencia de ENAP (volver de inmediato a importar crudo/GNL por mar y dos estanques nuevos), no un resumen del 60 % por tubo. 'Lo resume así' la descontextualiza ligeramente.", "fuente": "https://mase.lmneuquen.com/vaca-muerta/enap-proyecta-nuevos-contratos-vaca-muerta-y-advierte-que-chile-no-olvida-el-corte-gas-2004-n1220787"},
+    {"afirmacion": "Gas argentino vuelve a Chile en 2018 ('una década después del corte')", "veredicto": "correcto con matiz: Ministerio 30-10-2018, 'por primera vez en una década de interrupción', contrato interrumpible CGC–Colbún por hasta 1,3 M m³/día. Desde 2007 son 11 años; desde 2004, 14. 'Una década' es redondeo aceptable pero es la cifra del Ministerio, no una medición.", "fuente": "https://energia.gob.cl/node/17885"},
+    {"afirmacion": "Chile todavía exporta gas por el norte cuando a Argentina le aprieta el frío o el calor", "veredicto": "correcto: ene–feb 2025 (ola de calor, Norandino/TGN, hasta 2,5 M m³/día y luego 1 M) y autorización de jun-2024.", "fuente": "https://www.rionegro.com.ar/energia/pese-vaca-muerta-y-la-reversion-del-gasoducto-norte-argentina-volvio-a-importar-gas-desde-chile-3969345/"},
+    {"afirmacion": "GNL Quintero 2009 y Mejillones 2010", "veredicto": "correcto.", "fuente": "https://www.enerdata.net/publications/daily-energy-news/quintero-lng-import-terminal-received-first-shipment-july-2009.html"}
+  ],
+  "cambios": [
+    {"prioridad": "OBLIGATORIO (bloqueante)", "antes": "Según el Ministerio de Energía, en junio de 2016 eran unos cuatro millones y medio de metros cúbicos al día.", "despues": "En junio de 2016, el Ministerio de Energía anunció envíos de hasta unos cuatro millones y medio de metros cúbicos al día.", "motivo": "Es una cifra anunciada, no medida; el total real de mayo a agosto fue de 360 millones de m³ (~3 M/día). Cambiar también la tarjeta: '4,5 MILLONES' / sub 'ENVÍO ANUNCIADO · JUNIO 2016 · M³ AL DÍA' (o '360 MILLONES M³ · MAYO–AGOSTO 2016' si se prefiere el dato medido, con fuente Ministerio, dic-2016). Actualizar `descripcion` ('unos 4,5 M m³/día en junio' → 'hasta 4,5 M m³/día, anunciados')."},
+    {"prioridad": "OBLIGATORIO (claridad)", "antes": "gancho: '…es Chile el que le exporta gas a Argentina, por los mismos tubos.' / escena giro: '…se lo exportaron a Argentina, por los mismos tubos.'", "despues": "Presentar el tubo antes de invertirlo: en la escena mito, tras 'GasAndes': 'Y en el norte, otro gasoducto, Norandino, de Salta a Mejillones. Los dos se construyeron para traer gas argentino a Chile.' (≈ 17 palabras; compensar quitando 'Casi todo el gas…' o la frase de la CNE).", "motivo": "Sin esa frase 'los mismos tubos' no se entiende y la inversión, que es el giro del video, queda como dato. Hoy lo único que dice que los tubos eran de Argentina→Chile es el mapa."},
+    {"prioridad": "Recomendado", "antes": "En el peor momento, según la Comisión Nacional de Energía, los recortes llegaron al 64 % de los envíos.", "despues": "El 17 de mayo de 2007, según la Comisión Nacional de Energía, los recortes llegaron al 64 % de los envíos.", "motivo": "Es un pico de un día y otra fuente (DF 2008) da 69 % para todo 2007; fechar el 64 % evita la contradicción. Tarjeta ya dice 'MAYO 2007'."},
+    {"prioridad": "Recomendado", "antes": "El jefe de ENAP lo resume así: hemos aprendido de la historia.", "despues": "El jefe de ENAP, Julio Friedmann, dijo en 2025, hablando del corte de 2004: «hemos aprendido de la historia». Por eso ENAP tiene un plan para volver a importar por mar si se corta.", "motivo": "Contextualiza la cita (no resume el 60 %) y la liga al dilema del remate. Compensar con ≈ 15 palabras menos en otra escena (el guion ya está en 135 s, tope 140)."},
+    {"prioridad": "Recomendado", "antes": "Una década después del corte, el gas argentino volvió a cruzar hacia Chile.", "despues": "En 2018 el gas argentino volvió a cruzar hacia Chile, según el Ministerio, por primera vez en una década.", "motivo": "Evita calcular años a ojo (2007→2018 son 11) y atribuye."},
+    {"prioridad": "Recomendado", "antes": "Y aquí está el giro: el gas empezó a cruzar al revés.", "despues": "Hasta que el gas empezó a cruzar al revés.", "motivo": "Quita el andamiaje de plantilla (variedad)."},
+    {"prioridad": "Menor", "antes": "pie: 'UN GASODUCTO EN EL LOA'", "despues": "pie: 'UN GASODUCTO EN CHILE'", "motivo": "La ficha de hechos admite que la ubicación exacta de la foto no está verificada."},
+    {"prioridad": "Opcional", "antes": "¿Gas argentino por tubo, o gas en barco: en cuál debería confiar Chile?", "despues": "Mantener; si se quiere dividir a los dos públicos: '…en cuál debería confiar Chile, y qué debería exigir Argentina?'", "motivo": "El dilema ya divide; sumar a Argentina equilibra el trato."}
+  ],
+  "riesgos": [
+    "Trato parejo: bien. Posturas de 2004 atribuidas a cada lado, sin burla; el guion no culpa a nadie del corte.",
+    "Abril 2026: Chile suspendió unos días la recepción por el Gasoducto del Pacífico por gas fuera de norma y la reanudó; puede salir en comentarios y no contradice el '60 % (marzo 2026)', que la voz atribuye.",
+    "Presupuesto de palabras: 323 palabras (~135 s) con tope 140 s; las dos reescrituras obligatorias suman ≈ 25 palabras, hay que recortar en otra escena (p. ej. la frase de la CNE sobre el diésel o 'Gas comprado en cualquier parte del mundo…').",
+    "Licencias de medios: ok según la ficha (CC BY-SA/CC BY/dominio público); no verifiqué los archivos de Commons uno por uno en esta ronda."
+  ]
+}

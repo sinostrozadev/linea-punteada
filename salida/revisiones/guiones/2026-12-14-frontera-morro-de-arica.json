@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-14-frontera-morro-de-arica",
+  "canal": "linea-punteada",
+  "titulo": "Chile y Perú celebran el mismo día por el Morro de Arica 🇨🇱🇵🇪",
+  "ranura": "vie 2026-12-18 18:00 (brazo C, clásica 110-140 s)",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": [],
+  "maquina": {
+    "validar-guion": "OK (schema + fórmula + cámara; 340 palabras, ~138,7 s estimados, título 61 chars)",
+    "camara": "14 planos en 138,2 s, 9,87 s/plano, 5 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": {
+    "gancho": "Ahora la paradoja está completa en la 1.ª frase (mismo día, mismo cerro, peruano en 1880 y hoy chileno) con lugar y año. Falta la escena humana de Huáscar/Ushuaia y las dos primeras frases son largas; aun así es un salto claro sobre la ronda 1.",
+    "claridad": "Una idea por escena, flujo visita → respuesta → asalto → giro → hoy. Baquedano, Elmore y Bolivia se entienden sin ensuciar. Hay mucha información en la escena 3 (Lagos, Bolivia, defensores, asalto, Ugarte en dos versiones) para ~25 s.",
+    "ritmo_camara": "0 errores, 9,9 s/plano, 7 imágenes de 4 s con pies que nombran lo que se ve (óleo Lepiani rotulado como tal, litografía, retratos) y licencias PD/CC BY-SA. El giro ya lleva retrato de Palma. Correcto.",
+    "giro": "El mensajero que duda de la frase es un buen giro y está mejor armado que en la ronda 1. Pero el remate 'si era falsa, el inventor habría sido el propio Salvo' omite la premisa de Palma (Vicuña Mackenna dice haberlo recogido del propio Salvo) y, sin ella, suena a pulla en vez de a argumento.",
+    "variedad": "Menos voz de manual que en la ronda 1; 'Y aquí está el giro' es exigido por la fórmula. La escena 'hoy' sigue siendo un dato de calendario, pero ya es una sola línea.",
+    "cierre": "'¿A quién le crees: a Salvo, que estaba ahí, o a Palma, que defendió la frase?' está cargado: a Salvo se le da el argumento de autoridad (estaba ahí) y a Palma solo 'defendió', sin decir que cita a Vicuña Mackenna y a oficiales peruanos. Inclina la balanza en una disputa donde se pide neutralidad. Además el dilema es sobre una polémica epistolar de 1885, no una paradoja práctica que cada lado responda distinto en el acto.",
+    "parecido_viral": "Mejora (doble celebración en la 1.ª frase), pero sigue siendo una batalla de 1880 contada con documentos, no un objeto o lugar 'de un país en manos del otro' con paradoja práctica de una frase como Ushuaia o Huáscar. Techo probable 1.000-2.000."
+  },
+  "hechos": [
+    {"afirmacion": "5-06-1880: Baquedano envía al mayor Salvo a pedir la rendición; Bolognesi consulta a sus jefes y dice no", "veredicto": "correcto (Wikipedia ES: 7:00 del 5-06, Baquedano envía a Salvo, Bolognesi consulta a sus oficiales en su presencia)", "fuente": "Wikipedia ES Batalla de Arica; El Mostrador 09-06-2026"},
+    {"afirmacion": "Al día siguiente, a otro enviado (Elmore), respondió 'resistiremos hasta el último cartucho'", "veredicto": "correcto; Wikipedia ES lo da el 6-06 por la tarde, Elmore (ingeniero peruano prisionero) enviado por Lagos, vuelve al campo chileno a las 23:00. Una sola fuente en la tabla, pero coincide con la cita de Basadre en la Wikipedia EN. Matiz: 'otro enviado' es vago pero no falso (Elmore era un cautivo peruano usado como mensajero, no un parlamentario chileno); aceptable.", "fuente": "Wikipedia ES Batalla de Arica"},
+    {"afirmacion": "Bolivia ya se había retirado de los combates después de Tacna", "veredicto": "correcto: Tacna fue el 26-05-1880 y el ejército boliviano de Campero se retiró a La Paz sin volver a combatir. Wikipedia ES Batalla de Arica no lo dice, pero sí Tacna/Alto de la Alianza y El Mostrador.", "fuente": "Wikipedia EN Battle of Tacna; El Mostrador"},
+    {"afirmacion": "Tradición peruana de la respuesta y lema del Ejército del Perú", "veredicto": "correcto, atribuido a la tradición; 'lema' con confianza media (Wikipedia EN, FOTW)", "fuente": "Wikipedia EN Bolognesi; Expreso"},
+    {"afirmacion": "Tropas de Lagos atacan de madrugada del 7-06; ~2.000 defensores; asalto final < 1 hora", "veredicto": "correcto (1.858 defensores; 55 min en Wikipedia ES, 44 en la BCN)", "fuente": "Wikipedia ES; BCN"},
+    {"afirmacion": "Ugarte: versión de El Peruano (se lanzó con la bandera) vs historiador del Ejército de Chile (cayó en combate)", "veredicto": "correcto y atribuido; la descripción también lo presenta como disputa", "fuente": "El Peruano; El Mostrador"},
+    {"afirmacion": "1885: Salvo escribe en El Mercurio que Bolognesi no dijo 'quemaré el último cartucho', al menos delante de él", "veredicto": "correcto en lo esencial. Matiz: Wikisource muestra que Salvo negó la frase 'quemaré hasta el último cartucho' y además la juzgó vulgar; 'al menos delante de él' viene de Panamericana.", "fuente": "Wikisource Palma 1885; Panamericana"},
+    {"afirmacion": "Palma contesta desde Lima que la respuesta sí fue esa, cita a Vicuña Mackenna, y remata que el inventor sería Salvo", "veredicto": "correcto pero incompleto. Palma (Lima, 18-09-1885) cita la Historia de la Guerra del Pacífico (t. III, p. 1125) y la p. 1127, donde Vicuña Mackenna dice que el propio Salvo le relató la intimación; añade que Salvo debió rectificar en 1880 y que oficiales peruanos sobrevivientes (Sanz Peña, Varela, de la Torre) podrían atestiguar. Su frase es condicional: apoyándose en Vicuña Mackenna, 'sería el mismo coronel Salvo, y no yo, el inventor'. El guion la dice sin la condición ni la fuente de Vicuña Mackenna, por lo que parece una pulla y no un resumen justo.", "fuente": "Wikisource: Francisco Bolognesi (respuesta de Palma)"},
+    {"afirmacion": "Hoy: feriado regional en Arica el 7 de junio; en el Perú se renueva el juramento a la bandera", "veredicto": "correcto", "fuente": "BCN Ley 20.663; Andina"}
+  ],
+  "cambios": [
+    "OBLIGATORIO (disputa, equilibrio): en el giro, completar el argumento de Palma para que sea resumen y no pulla. Ej.: 'Palma respondió desde Lima que la frase sí corría, que Vicuña Mackenna la registró según lo que el propio Salvo le contó, y que, si era falsa, el inventor sería Salvo.' Si no cabe, cortar 'Y remató...' y dejar solo 'citó a Vicuña Mackenna, que la había registrado'.",
+    "OBLIGATORIO (cierre neutral): igualar los dos lados del remate. Hoy a Salvo se le da 'estaba ahí' y a Palma solo 'defendió la frase'. Ej.: '¿A quién le crees: a Salvo, que dice que no la oyó, o a Palma, que cita a testigos y a Vicuña Mackenna?' (ajustar los textos de remateEtiquetas si hace falta).",
+    "Recomendado (cierre/viral): un dilema que cada lado responda distinto en el acto, con la paradoja del gancho: p. ej. '¿Quién se queda con el 7 de junio: el que tomó el Morro o el que no lo entregó?' (también equilibrado). La pregunta actual es sobre una polémica erudita de 1885 y rinde menos comentarios.",
+    "Recomendado (gancho): acortar la primera frase y mover el '63 años' o una escena humana (Salvo subiendo al Morro) a la apertura si cabe; la 2.ª frase del gancho ('Chile recuerda una victoria, el Perú su bandera') es buena, conservarla.",
+    "Recomendado (claridad): la escena 3 reúne Lagos, Bolivia, defensores, duración, dos muertos y la disputa de Ugarte; la línea de Bolivia es la más prescindible si hace falta aire.",
+    "Hechos nuevos (Baquedano, Elmore, Bolivia): verificados, no tocar. Elmore tiene una fuente fuerte (Wikipedia ES con hora y contexto) y es atribuible; no es bloqueante.",
+    "El resto (planos, pies, licencias, duraciones de 4 s, atribuciones de Ugarte) está bien; no tocarlo."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-13-frontera-grau-prat",
+  "generado": "2026-12-14T01:12:48.551Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "3-0": {
+      "clave": "[\"Valparaiso port time lapse\",\"File:Valparaiso Port Dusk Time Lapse (CC).webm\",\"\",6,4.4,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Valparaiso port time lapse",
+        "archivo": "File:Valparaiso Port Dusk Time Lapse (CC).webm",
+        "pie": "VALPARAÍSO · HOY",
+        "aparecerEn": "contesta",
+        "duracionSeg": 4,
+        "desdeSeg": 6,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-13-frontera-grau-prat/3-0.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.4,
+        "titulo": "Valparaiso Port Dusk Time Lapse (CC)",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Valparaiso_Port_Dusk_Time_Lapse_(CC).webm",
+        "autor": "Medulla Oblongata",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Valparaiso Port Dusk Time Lapse (CC).webm",
+        "titulo": "Valparaiso Port Dusk Time Lapse (CC)",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Valparaiso_Port_Dusk_Time_Lapse_(CC).webm",
+        "autor": "Medulla Oblongata",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "clase": "atribucion",
+        "ancho": 1920,
+        "alto": 1080,
+        "duracion": 25.03,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/Valparaiso_Port_Dusk_Time_Lapse_%28CC%29.webm/Valparaiso_Port_Dusk_Time_Lapse_%28CC%29.webm.1080p.vp9.webm",
+        "anchoDescarga": 1920,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3AValparaiso+Port+Dusk+Time+Lapse+%28CC%29.webm",
+        "consultado": "2026-12-14T01:12:44.679Z",
+        "extmetadata": {
+          "DateTime": "2018-05-10 06:07:19",
+          "ObjectName": "Valparaiso Port Dusk Time Lapse (CC)",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Files from external sources with reviewed licenses|Videos from YouTube|Port of Valparaíso|Videos of 2018|Uploaded with video2commons|Videos without audio|Time-lapse videos of transport|Videos of ports and harbours|Videos from Valparaíso",
+          "Assessments": "",
+          "ImageDescription": "Location: Port Valparaiso, Chile Settings: 1080p, Wide, 1pc/30sec, 8h, Saturation 1.2 Creative Commons Video by Medullaoblongata Video released under Creative Commons Attribution license (CC BY). You may share, copy, embed and modify as you wish, only mention me as source / author. Audio: Prelude No. 16 by Chris Zabriskie (copyrighted sound). Info: Arrival of the cargo ship Puffin Arrow I encourage you to release your own videos under creative commons https://creativecommons.org/videos/creative-commons-kiwi/ creativecommons #timelapse #chile #valparaiso",
+          "DateTimeOriginal": "2018-05-09",
+          "Credit": "YouTube : Valparaiso Port Dusk Time Lapse [CC] – View/save archived versions on archive.org",
+          "Artist": "Medulla Oblongata",
+          "LicenseShortName": "CC BY 3.0",
+          "UsageTerms": "Creative Commons Attribution 3.0",
+          "AttributionRequired": "true",
+          "Attribution": "Medulla Oblongata",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-3.0"
+        },
+        "categorias": [
+          "Category:CC-BY-3.0",
+          "Category:Files from external sources with reviewed licenses",
+          "Category:Port of Valparaíso",
+          "Category:Time-lapse videos of transport",
+          "Category:Uploaded with video2commons",
+          "Category:Videos from Valparaíso",
+          "Category:Videos from YouTube",
+          "Category:Videos of 2018",
+          "Category:Videos of ports and harbours",
+          "Category:Videos without audio"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/Valparaiso_Port_Dusk_Time_Lapse_%28CC%29.webm/Valparaiso_Port_Dusk_Time_Lapse_%28CC%29.webm.1080p.vp9.webm",
+        "bytes": 8215795,
+        "sha256": "7aa16bc351b0edca022ec376d7fff9c5ef6c61be424ca8213dcf30a3c4ca54a3"
+      },
+      "extracto": {
+        "desdeSeg": 6,
+        "duracionSeg": 4.4,
+        "formato": "vertical"
+      }
+    }
+  }
+}

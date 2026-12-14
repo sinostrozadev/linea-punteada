@@ -1,0 +1,817 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-gas-argentina-chile",
+  "titulo": "Argentina cortó el gas a Chile. Después Chile le exportó gas 🇨🇱🇦🇷",
+  "descripcion": "Julio de 2007: nieva en Buenos Aires y Argentina suspende el gas a Chile. Los recortes venían desde 2004; según la CNE, en mayo de 2007 llegaron al 64 %.\nChile respondió por mar: GNL Quintero (2009) y Mejillones (2010). En 2016, empresas en Chile exportaron a Argentina gas llegado en barco, por GasAndes y Norandino (unos 4,5 M m³/día en junio, según el Ministerio). Con Vaca Muerta el gas argentino volvió en 2018; hoy, según la Asociación de Gas Natural, es cerca del 60 % del gas que Chile importa.\n\nFuentes:\n- BCN: Protocolo de interconexión gasífera (1995)\n- Gamboa y Huneeus, Estudios Internacionales (2007)\n- Wharton, con datos de la CNE (2008)\n- Ministerio de Energía de Chile (2016 y 2018)\n- Enerdata y Codelco: GNL Quintero y Mejillones\n- Diario Financiero (2026), LM Neuquén (2025), MercoPress (2007)\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#vacamuerta"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-gas-argentina-chile",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/watch?v=vYCjvn91L1I",
+    "cabecera": "GASANDES — EL GAS QUE CRUZÓ AL REVÉS",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Julio de 2007. Nieva en Buenos Aires, Argentina le corta el gas a Chile, y nueve años después es Chile el que le exporta gas a Argentina, por los mismos tubos.",
+      "rotulo": "SIN GAS",
+      "planos": [
+        {
+          "centro": [
+            -64.5,
+            -34.4
+          ],
+          "zoom": 4.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.8,
+            -34.0
+          ],
+          "zoom": 5.4,
+          "entrada": "zoom",
+          "en": "corta",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.9,
+            -34.2
+          ],
+          "zoom": 6.6,
+          "entrada": "zoom",
+          "en": "exporta",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.4,
+          "lat": -31.0,
+          "mirar": [
+            -58.38,
+            -34.6
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -62.0,
+          "lat": -33.0,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -58.38,
+          "lat": -34.6,
+          "texto": "BUENOS AIRES",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.65,
+          "lat": -33.45,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": "Chile"
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Nieve en Buenos Aires 9 de julio de 2007.JPG",
+          "buscar": "Nieve en Buenos Aires 9 de julio de 2007",
+          "pie": "BUENOS AIRES · 9 JUL 2007",
+          "aparecerEn": "Nieva",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "2007",
+        "nieva",
+        "corta",
+        "exporta"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "En los noventa, Chile y Argentina firmaron un protocolo para que el gas cruzara la cordillera sin trabas. Así nació el gasoducto GasAndes: 463 kilómetros desde Mendoza hasta las afueras de Santiago. Casi todo el gas que usaba Chile venía de Argentina.",
+        "rotulo": {
+          "texto": "GASANDES",
+          "dice": "GasAndes"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.2,
+              -33.9
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.9,
+              -34.2
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "en": "463",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.5,
+              -34.8
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "en": "Casi",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.3,
+            "lat": -34.6,
+            "texto": "LA MORA · MENDOZA",
+            "tipo": "pin",
+            "aparecerEn": "Mendoza"
+          },
+          {
+            "lon": -70.72,
+            "lat": -33.6,
+            "texto": "SAN BERNARDO",
+            "tipo": "pin",
+            "aparecerEn": "afueras"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "463 KM",
+            "sub": "GASANDES · MENDOZA–SANTIAGO",
+            "tipo": "cifra",
+            "icono": "🔥",
+            "aparecerEn": "kilómetros",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ozzie's OPP-300 Pipeline Padder Gas Andes Pipeline.jpg",
+            "buscar": "Gas Andes Pipeline",
+            "pie": "OBRAS DEL GASANDES",
+            "aparecerEn": "protocolo",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "protocolo",
+          "GasAndes",
+          "463",
+          "Argentina"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 2004, Argentina tenía su propia crisis de energía y empezó a recortar los envíos. Chile dice que eso desconocía el protocolo firmado. Argentina dice que primero tenía que abastecer a su propia gente.",
+        "rotulo": {
+          "texto": "2004",
+          "dice": "2004"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.0,
+              -34.2
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "en": "desconocía",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -63.5,
+              -34.6
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "en": "abastecer",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "CHILE: «EL PROTOCOLO»",
+            "tipo": "pin",
+            "aparecerEn": "desconocía"
+          },
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "ARGENTINA: «LO PROPIO»",
+            "tipo": "pin",
+            "aparecerEn": "abastecer"
+          }
+        ],
+        "clave": [
+          "2004",
+          "recortar",
+          "protocolo",
+          "abastecer"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En el peor momento, según la Comisión Nacional de Energía, los recortes llegaron al 64 % de los envíos. Las centrales eléctricas chilenas tuvieron que quemar diésel para no apagarse.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "RECORTE",
+          "dice": "recortes"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.8,
+            "entrada": "corte",
+            "en": "64",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.3,
+              -32.9
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "en": "diésel",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "64 %",
+            "sub": "RECORTE DE ENVÍOS · MAYO 2007",
+            "tipo": "cifra",
+            "icono": "📉",
+            "aparecerEn": "64",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Comisión Nacional de Energía · 2007",
+          "dice": "Comisión"
+        },
+        "clave": [
+          "CNE",
+          "peor momento",
+          "64 %",
+          "diésel"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La respuesta chilena llegó por mar. En 2009, el primer barco con gas licuado descargó en Quintero. Al año siguiente llegó otro a Mejillones. Gas comprado en cualquier parte del mundo, que no necesita cruzar la cordillera.",
+        "rotulo": {
+          "texto": "POR MAR",
+          "dice": "mar"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.53,
+              -32.77
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.45,
+              -23.1
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "en": "Mejillones",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.0,
+              -28.0
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "en": "cualquier",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.53,
+            "lat": -32.77,
+            "texto": "GNL QUINTERO",
+            "tipo": "pin",
+            "aparecerEn": "Quintero"
+          },
+          {
+            "lon": -70.45,
+            "lat": -23.1,
+            "texto": "GNL MEJILLONES",
+            "tipo": "pin",
+            "aparecerEn": "Mejillones"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -72.2,
+            "lat": -32.9,
+            "icono": "🚢",
+            "escala": 1,
+            "aparecerEn": "barco"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Visita al Corazón- GNL Quintero.jpg",
+            "buscar": "GNL Quintero",
+            "pie": "BAHÍA DE QUINTERO · GNL",
+            "aparecerEn": "barco",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "mar",
+          "2009",
+          "Quintero",
+          "Mejillones"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: el gas empezó a cruzar al revés. Empresas en Chile tomaron gas que había llegado en barco y se lo exportaron a Argentina, por los mismos tubos. Según el Ministerio de Energía, en junio de 2016 eran unos cuatro millones y medio de metros cúbicos al día.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "AL REVÉS",
+          "dice": "revés"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.5,
+              -29.5
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.9,
+              -34.2
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "en": "tubos",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.3,
+              -23.4
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "en": "millones",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -71.4,
+            "lat": -31.0,
+            "mirar": [
+              -64.5,
+              -30.0
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "revés"
+          },
+          {
+            "pais": "AR",
+            "lon": -64.5,
+            "lat": -30.0,
+            "mirar": [
+              -71.4,
+              -31.0
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "revés"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4,5 MILLONES",
+            "sub": "M³ AL DÍA HACIA ARGENTINA · JUNIO 2016",
+            "tipo": "cifra",
+            "icono": "🔁",
+            "aparecerEn": "millones",
+            "duracionSeg": 4
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Gasoducto junto a la B-145, Chile, 2016-02-09, DD 32.JPG",
+            "buscar": "Gasoducto junto a la B-145",
+            "pie": "UN GASODUCTO EN EL LOA",
+            "aparecerEn": "tubos",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Ministerio de Energía de Chile · junio 2016",
+          "dice": "Ministerio"
+        },
+        "clave": [
+          "al revés",
+          "barco",
+          "exportaron",
+          "mismos tubos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Después llegó Vaca Muerta, en Neuquén, y Argentina volvió a tener gas para vender. Una década después del corte, el gas argentino volvió a cruzar hacia Chile. Y cuando en Argentina aprieta el frío o el calor, Chile todavía le exporta gas por el norte.",
+        "rotulo": {
+          "texto": "VACA MUERTA",
+          "dice": "Vaca"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.8,
+              -38.3
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.6,
+              -35.8
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "en": "década",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.5,
+              -24.0
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "en": "aprieta",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.78,
+            "lat": -38.35,
+            "texto": "VACA MUERTA · AÑELO",
+            "tipo": "pin",
+            "aparecerEn": "Vaca"
+          },
+          {
+            "lon": -65.41,
+            "lat": -24.79,
+            "texto": "SALTA",
+            "tipo": "pin",
+            "aparecerEn": "norte"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Neuquén Basin.jpg",
+            "buscar": "Neuquén Basin",
+            "pie": "CUENCA NEUQUINA · NASA",
+            "aparecerEn": "Neuquén",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Vaca Muerta",
+          "década",
+          "frío",
+          "norte"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy, según el gremio del gas natural, cerca del 60 % del gas que Chile importa vuelve a llegar por los tubos argentinos. El resto sigue llegando en barco. El jefe de ENAP lo resume así: hemos aprendido de la historia.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "60 %",
+          "dice": "60"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.4,
+              -33.6
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.53,
+              -32.77
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "en": "barco",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.0,
+              -33.2
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "en": "ENAP",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "60 %",
+            "sub": "GAS IMPORTADO QUE LLEGA POR TUBO",
+            "tipo": "cifra",
+            "icono": "🔥",
+            "aparecerEn": "60",
+            "duracionSeg": 4
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Shahamah LNG carrier.jpg",
+            "buscar": "LNG carrier",
+            "pie": "UN BARCO DE GAS LICUADO",
+            "aparecerEn": "resto",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Asociación de Gas Natural · DF, marzo 2026",
+          "dice": "gremio"
+        },
+        "clave": [
+          "60 %",
+          "tubos",
+          "barco",
+          "historia"
+        ]
+      }
+    ],
+    "remate": "¿Gas argentino por tubo, o gas en barco: en cuál debería confiar Chile?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.0,
+          -31.0
+        ],
+        "zoom": 5.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -66.0,
+        "lat": -33.5,
+        "texto": "¿POR TUBO?"
+      },
+      {
+        "lon": -73.8,
+        "lat": -29.0,
+        "texto": "¿EN BARCO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "BCN: Protocolo sustitutivo del Protocolo N° 2 del ACE 16 sobre interconexión gasífera Chile–Argentina (1995)",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=17134"
+      },
+      {
+        "texto": "Gamboa y Huneeus, Estudios Internacionales (2007): en abril de 2004 Argentina recortó los envíos desconociendo el protocolo",
+        "url": "https://revistaei.uchile.cl/index.php/REI/article/download/14169/14472"
+      },
+      {
+        "texto": "Knowledge at Wharton (2008), con datos de la CNE: recortes del 64 % el 17-05-2007; centrales a diésel",
+        "url": "https://knowledge.wharton.upenn.edu/article/chiles-uncertain-energy-landscape-in-2008/"
+      },
+      {
+        "texto": "MercoPress, 11-07-2007: Argentina suspende los envíos de gas a Chile",
+        "url": "https://en.mercopress.com/2007/07/11/argentina-cuts-gas-supply-to-chile-as-energy-crisis-worsens"
+      },
+      {
+        "texto": "La Nación, 09-07-2024: la nevada del 9 de julio de 2007 en Buenos Aires",
+        "url": "https://www.lanacion.com.ar/sociedad/se-cumplen-17-anos-como-fue-el-dia-que-nevo-en-buenos-aires-nid09072024/"
+      },
+      {
+        "texto": "Enerdata: primer cargamento de GNL en Quintero (julio de 2009)",
+        "url": "https://www.enerdata.net/publications/daily-energy-news/quintero-lng-import-terminal-received-first-shipment-july-2009.html"
+      },
+      {
+        "texto": "Codelco (2010): llega el primer barco metanero al terminal GNL Mejillones",
+        "url": "https://codelco.com/noticias/2010/presidenta-bachelet-recibio-en-mejillones-al-primer-barco-metanero-con"
+      },
+      {
+        "texto": "Ministerio de Energía de Chile, 03-06-2016: envío de gas a Argentina por GasAndes y Norandino, 4,5 millones de m³/día",
+        "url": "https://energia.gob.cl/node/19518"
+      },
+      {
+        "texto": "Ministerio de Energía de Chile, 18-05-2016: Chile comenzó a exportar gas a Argentina",
+        "url": "https://energia.gob.cl/node/19543"
+      },
+      {
+        "texto": "Ministerio de Energía de Chile, 30-10-2018: Argentina reinicia envío de gas a Chile por primera vez en una década",
+        "url": "https://energia.gob.cl/node/17885"
+      },
+      {
+        "texto": "BioBioChile, 07-06-2024: Chile autoriza exportar gas a Argentina desde Mejillones por Norandino",
+        "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2024/06/07/gobierno-de-chile-dio-luz-verde-para-exportar-gas-natural-a-argentina.shtml"
+      },
+      {
+        "texto": "Río Negro (2025): con la ola de calor, Argentina volvió a importar gas desde Chile (Enargas)",
+        "url": "https://www.rionegro.com.ar/energia/pese-vaca-muerta-y-la-reversion-del-gasoducto-norte-argentina-volvio-a-importar-gas-desde-chile-3969345/"
+      },
+      {
+        "texto": "Diario Financiero, 03-03-2026: AGN, los gasoductos desde Argentina son cerca del 60 % del gas importado",
+        "url": "https://www.df.cl/empresas/energia/gremio-del-gas-natural-asegura-que-sistema-chileno-opera-con-estabilidad-en"
+      },
+      {
+        "texto": "LM Neuquén, 08-12-2025: ENAP (Julio Friedmann), «Hemos aprendido de la historia»",
+        "url": "https://mase.lmneuquen.com/vaca-muerta/enap-proyecta-nuevos-contratos-vaca-muerta-y-advierte-que-chile-no-olvida-el-corte-gas-2004-n1220787"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -66.0,
+        -32.0
+      ],
+      "zoomInicial": 4.4,
+      "zoomFinal": 5.0,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "gasandes",
+          "puntos": [
+            [
+              -68.3,
+              -34.6
+            ],
+            [
+              -69.2,
+              -34.4
+            ],
+            [
+              -69.9,
+              -34.25
+            ],
+            [
+              -70.3,
+              -33.95
+            ],
+            [
+              -70.72,
+              -33.6
+            ]
+          ],
+          "color": "coral",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "GasAndes",
+          "etiqueta": "GASANDES"
+        },
+        {
+          "id": "norandino",
+          "puntos": [
+            [
+              -70.4,
+              -23.1
+            ],
+            [
+              -69.0,
+              -22.9
+            ],
+            [
+              -67.8,
+              -23.0
+            ],
+            [
+              -67.0,
+              -23.2
+            ],
+            [
+              -65.8,
+              -23.6
+            ],
+            [
+              -64.3,
+              -23.3
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "tubos",
+          "etiqueta": "NORANDINO"
+        }
+      ]
+    }
+  }
+}

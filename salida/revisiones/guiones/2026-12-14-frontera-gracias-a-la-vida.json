@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-14-frontera-gracias-a-la-vida",
+  "canal": "linea-punteada",
+  "titulo": "Gracias a la vida es chilena. La hizo famosa una argentina",
+  "ranura": "2026-12-17 12:00 (brazo D, directa 70-90 s)",
+  "ronda": 3,
+  "aprobado": true,
+  "bloqueantes": [],
+  "maquina": {
+    "validar-guion": "OK: 194 palabras, ~82,5 s, titulo 63 chars, schema + formula + camara sin errores",
+    "camara": "12 planos en 82,9 s, 6,91 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": {
+    "gancho": "La primera frase ya trae la paradoja completa (es chilena, pero un festival de Buenos Aires se la atribuyo a una argentina) con fecha (marzo 2025) y los dos paises; el nombre Mercedes Sosa llega en la segunda. Sigue siendo noticia de farandula, no escena humana, pero se entiende en una frase.",
+    "claridad": "Se sigue sin esfuerzo. El ancla 'cuatro años despues de su muerte' arregla la cuenta de 1967. Escena 1 aun lleva biografia (carpa, muerte) pero ahora corta.",
+    "ritmo_camara": "12 planos, 6,9 s/plano, 0 errores, 0 avisos. Tres fotos de 4 s con pies que nombran lo que se ve (TUCUMAN · HOY, MERCEDES SOSA · 1967). Un lugar por bloque.",
+    "giro": "Inversion real: la chilena no pego en Argentina (disco casi inadvertido) y su cancion dio la vuelta al mundo en voz argentina. Sin cifras, sostenido por La Tercera.",
+    "variedad": "Sin frases de plantilla; cita textual de Sosa y 'su repertorio' dan voz propia.",
+    "cierre": "Dilema de credito (la que la escribio vs la que la llevo por el mundo) que divide a ambas hinchadas sin tomar partido; etiquetas espejo en el mapa.",
+    "parecido_viral": "Ahora la paradoja Chile-vecino esta en la primera frase, como Ushuaia/Huascar, y el remate divide. Aun le falta una escena humana concreta de apertura y el peso Chile-Argentina se refuerza recien desde 1971; por eso 4 y no mas."
+  },
+  "hechos": [
+    {"afirmacion": "Marzo 2025: Mendes canta la cancion en Lollapalooza Argentina y la cuenta del festival la atribuye a Mercedes Sosa", "veredicto": "correcto (La Tercera, Radio Agricultura, The Clinic; X del festival: 'SHAWN MENDES CANTANDO MERCEDES SOSA'). Nota menor: el festival es en San Isidro (Gran Buenos Aires); 'un festival de Buenos Aires' es aceptable."},
+    {"afirmacion": "Disculpas al dia siguiente, ya en Chile; en Lollapalooza Chile dijo que no sabia que la version original era de Violeta Parra", "veredicto": "correcto: 13.cl confirma escenario de Cerrillos el dom 23-03-2025 y la frase; La Tercera recoge la disculpa a hinchas chilenos al aterrizar. Ambas versiones conciliadas sin burla."},
+    {"afirmacion": "Violeta vivio casi un año en Argentina y grabo alli un disco que paso casi inadvertido", "veredicto": "correcto: La Tercera (unos doce meses, 1961-62; El folklore de Chile segun Violeta Parra, EMI Odeon, poca atencion en su momento). Fuente unica sobre la recepcion, atribuida en la descripcion y con 'casi'."},
+    {"afirmacion": "Sosa 1971, Homenaje a Violeta Parra; nunca se conocieron ('Desgraciadamente no la conoci'); la canta en casi todos sus conciertos y nunca la saca del repertorio; su version es la mas conocida", "veredicto": "correcto segun La Tercera; 'casi todos' es mas prudente que la fuente."},
+    {"afirmacion": "Grabada en Santiago en 1966; muere en febrero de 1967 en su carpa de La Reina", "veredicto": "correcto (Memoria Chilena, Radio UChile, La Tercera 05-02-2025)."}
+  ],
+  "derechos": {
+    "letra": "OK: la voz solo nombra el titulo; ningun verso ni parafrasis.",
+    "audio": "OK: sin audio de la cancion.",
+    "imagenes": "OK: tres fotos Commons CC BY-SA con autor y licencia en la descripcion; credito sobrante de La Reina ya retirado; sin fotos de personas vivas."
+  },
+  "cambios": [
+    {"antes": "Escena 1 aun con biografia (carpa, muerte) antes de la rivalidad", "despues": "Opcional: acortar 'Murio en febrero de 1967, en su carpa de La Reina' si se quiere subir retencion; no bloquea.", "motivo": "Menor."},
+    {"antes": "'un festival de Buenos Aires'", "despues": "Opcional: 'un festival argentino' para ser exacto (San Isidro).", "motivo": "Menor."}
+  ],
+  "riesgos": [
+    "Trato parejo: Mendes con justicia ('no sabia'), sin burla a ningun pais. Mantener.",
+    "'Casi inadvertido' descansa en una sola fuente (La Tercera); ya va atribuido en la descripcion."
+  ],
+  "condicion": "Aprobado en ronda 3: sin bloqueantes, promedio 4,0, ningun puntaje < 3, hechos verificados contra la web."
+}

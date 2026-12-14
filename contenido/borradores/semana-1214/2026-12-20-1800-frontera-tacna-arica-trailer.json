@@ -1,0 +1,680 @@
+{
+ "plantilla": "frontera",
+ "id": "2026-12-14-frontera-tacna-arica-trailer",
+ "titulo": "Tacna iba a votar si era chilena o peruana. Nunca votó 🇨🇱🇵🇪",
+ "descripcion": "El Tratado de Ancón (1883) dejó Tacna y Arica bajo Chile por diez años y prometió un plebiscito. Nunca se hizo: no hubo acuerdo sobre quién votaba, vino la chilenización y en 1926 la comisión del general Pershing y su sucesor Lassiter lo declaró impracticable. En 1929, el Tratado de Lima dejó Tacna para el Perú y Arica para Chile. El video completo, con el mapa, sale hoy a las 19:00. ¿Ese plebiscito se podía hacer?\n\nFuentes:\n- https://es.wikisource.org/wiki/Tratado_de_Anc%C3%B3n\n- https://www.congreso.gob.pe/Docs/comisiones2008/sub-comision-seguimiento-demanda-an/files/tratadodelimayprotocolocomplementario1929.pdf\n- https://history.state.gov/historicaldocuments/frus1926v01/ch11\n- https://www.latercera.com/culto/2021/10/05/perseguidos-atacados-y-expulsados-cuando-la-xenofobia-azoto-a-iquique-hace-un-siglo/\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+ "hashtags": [
+  "#shorts",
+  "#peru",
+  "#chile",
+  "#historia",
+  "#guerradelpacifico"
+ ],
+ "props": {
+  "id": "2026-12-14-frontera-tacna-arica-trailer",
+  "formula": "directa",
+  "vozRitmo": "+18%",
+  "referente": "https://www.youtube.com/shorts/mJdt2e-xX8k",
+  "cabecera": "TACNA Y ARICA — EL VOTO QUE NUNCA FUE",
+  "acento": "cian",
+  "gancho": {
+   "texto": "Tacna iba a votar si quería ser chilena o peruana, y en cuarenta y seis años nunca votó. En 1929 un vecino sube a la torre de la catedral y cuelga la bandera peruana.",
+   "rotulo": "TACNA 1929",
+   "planos": [
+    {
+     "centro": [
+      -70.0,
+      -18.2
+     ],
+     "zoom": 7.0,
+     "entrada": "corte",
+     "deriva": 0.3
+    },
+    {
+     "centro": [
+      -70.246,
+      -18.006
+     ],
+     "zoom": 9.6,
+     "entrada": "zoom",
+     "deriva": 0.3,
+     "en": "torre"
+    }
+   ],
+   "areas": [
+    {
+     "poligono": [
+      [
+       -70.33,
+       -18.48
+      ],
+      [
+       -70.38,
+       -18.35
+      ],
+      [
+       -70.84,
+       -18.12
+      ],
+      [
+       -70.35,
+       -17.6
+      ],
+      [
+       -69.5,
+       -17.3
+      ],
+      [
+       -69.1,
+       -18
+      ],
+      [
+       -69.3,
+       -19
+      ],
+      [
+       -70.27,
+       -19.19
+      ]
+     ],
+     "color": "amarillo",
+     "trama": "plena",
+     "etiqueta": "TACNA Y ARICA",
+     "aparecerEn": 0,
+     "quedarse": 0
+    }
+   ],
+   "banderas": [
+    {
+     "pais": "PE",
+     "lon": -71.3,
+     "lat": -17.3,
+     "mirar": [
+      -70.1,
+      -18.2
+     ],
+     "expresion": "normal",
+     "escala": 1.1,
+     "aparecerEn": 0,
+     "quedarse": 0
+    },
+    {
+     "pais": "CL",
+     "lon": -70.9,
+     "lat": -19.0,
+     "mirar": [
+      -70.1,
+      -18.2
+     ],
+     "expresion": "normal",
+     "escala": 1.1,
+     "aparecerEn": 0,
+     "quedarse": 0
+    }
+   ],
+   "medios": [
+    {
+     "tipo": "foto",
+     "archivo": "File:Catedral de tacna.JPG",
+     "buscar": "Catedral de Tacna",
+     "pie": "CATEDRAL DE TACNA · HOY",
+     "aparecerEn": "torre",
+     "duracionSeg": 4
+    }
+   ],
+   "clave": [
+    "1929",
+    "bandera peruana",
+    "votación"
+   ]
+  },
+  "escenas": [
+   {
+    "tipo": "acto",
+    "texto": "En 1883, el Tratado de Ancón lo dejó escrito: Tacna y Arica quedan diez años bajo Chile, y después la gente vota. El que gane le paga al otro diez millones de pesos.",
+    "rotulo": {
+     "texto": "10 AÑOS",
+     "dice": "diez"
+    },
+    "planos": [
+     {
+      "centro": [
+       -74.0,
+       -15.2
+      ],
+      "zoom": 5.4,
+      "entrada": "zoom",
+      "deriva": 0.3
+     },
+     {
+      "centro": [
+       -70.0,
+       -18.2
+      ],
+      "zoom": 7.2,
+      "entrada": "zoom",
+      "deriva": 0.3,
+      "en": "Tacna"
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -77.177,
+      "lat": -11.774,
+      "texto": "ANCÓN",
+      "tipo": "pin",
+      "aparecerEn": "Ancón"
+     }
+    ],
+    "tarjetas": [
+     {
+      "texto": "10 MILLONES",
+      "sub": "DE PESOS PARA EL PERDEDOR",
+      "tipo": "cifra",
+      "aparecerEn": "millones",
+      "duracionSeg": 3
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Atardecer en la Bahía de Ancón, Lima 01.jpg",
+      "buscar": "Bahía de Ancón Lima",
+      "pie": "BAHÍA DE ANCÓN · HOY",
+      "aparecerEn": "Ancón",
+      "duracionSeg": 4
+     }
+    ],
+    "clave": [
+     "1883",
+     "diez años",
+     "vota"
+    ]
+   },
+   {
+    "tipo": "acto",
+    "texto": "Pasan los diez años y nadie acuerda quién vota. El Perú quiere solo a los nacidos ahí. Chile, también a los que llegaron después.",
+    "rotulo": {
+     "texto": "¿QUIÉN VOTA?",
+     "dice": "quién"
+    },
+    "planos": [
+     {
+      "centro": [
+       -70.246,
+       -18.006
+      ],
+      "zoom": 9.0,
+      "entrada": "zoom",
+      "deriva": 0.3
+     },
+     {
+      "centro": [
+       -70.246,
+       -18.006
+      ],
+      "zoom": 9.6,
+      "entrada": "corte",
+      "deriva": 0.3,
+      "en": "Chile"
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -70.246,
+      "lat": -18.006,
+      "texto": "TACNA",
+      "tipo": "pin",
+      "aparecerEn": "nacidos"
+     }
+    ],
+    "clave": [
+     "nacidos",
+     "llegaron después"
+    ]
+   },
+   {
+    "tipo": "acto",
+    "texto": "Mientras, en Tacna cierran las escuelas peruanas, expulsan a los curas peruanos y aparecen las Ligas Patrióticas, que pintan cruces negras en casas de peruanos.",
+    "rotulo": {
+     "texto": "CRUCES NEGRAS",
+     "dice": "cruces"
+    },
+    "planos": [
+     {
+      "centro": [
+       -70.246,
+       -18.006
+      ],
+      "zoom": 10.6,
+      "entrada": "zoom",
+      "deriva": 0.3
+     },
+     {
+      "centro": [
+       -70.246,
+       -18.006
+      ],
+      "zoom": 11.2,
+      "entrada": "corte",
+      "deriva": 0.3,
+      "en": "Ligas"
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:(CCC No. 44, 1929) - Ciudad y Campo, Album de Tacna (2).png",
+      "buscar": "Ciudad y Campo Album de Tacna",
+      "pie": "CALLE SAN MARTÍN, TACNA · 1929",
+      "aparecerEn": "escuelas",
+      "duracionSeg": 4
+     }
+    ],
+    "clave": [
+     "escuelas",
+     "curas",
+     "Ligas Patrióticas"
+    ]
+   },
+   {
+    "tipo": "acto",
+    "texto": "En 1925 llega a Arica el general John Pershing, héroe estadounidense de la Primera Guerra Mundial, a organizar la votación.",
+    "rotulo": {
+     "texto": "PERSHING",
+     "dice": "Pershing"
+    },
+    "planos": [
+     {
+      "centro": [
+       -70.313,
+       -18.478
+      ],
+      "zoom": 9.6,
+      "entrada": "zoom",
+      "deriva": 0.3
+     },
+     {
+      "centro": [
+       -70.313,
+       -18.478
+      ],
+      "zoom": 10.2,
+      "entrada": "corte",
+      "deriva": 0.3,
+      "en": "organizar"
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -70.313,
+      "lat": -18.478,
+      "texto": "ARICA",
+      "tipo": "pin",
+      "aparecerEn": "Arica"
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:John J. Pershing 1919.jpg",
+      "buscar": "John J. Pershing 1919",
+      "pie": "GENERAL JOHN J. PERSHING",
+      "aparecerEn": "general",
+      "duracionSeg": 4,
+      "encuadre": "arriba"
+     },
+     {
+      "tipo": "foto",
+      "archivo": "File:N° 376. Arica, Vista generál de la playa.png",
+      "buscar": "Arica vista general playa",
+      "pie": "ARICA · HACIA 1900",
+      "aparecerEn": "organizar",
+      "duracionSeg": 4
+     }
+    ],
+    "clave": [
+     "1925",
+     "Pershing",
+     "votación"
+    ]
+   },
+   {
+    "tipo": "giro",
+    "texto": "Pershing se va enfermo en 1926. Con el general William Lassiter al mando, la comisión declara el plebiscito impracticable. No se contó ni un voto.",
+    "rotulo": {
+     "texto": "IMPRACTICABLE",
+     "dice": "impracticable"
+    },
+    "planos": [
+     {
+      "centro": [
+       -70.0,
+       -18.2
+      ],
+      "zoom": 8.0,
+      "entrada": "zoom",
+      "deriva": 0.3
+     },
+     {
+      "centro": [
+       -70.0,
+       -18.2
+      ],
+      "zoom": 8.6,
+      "entrada": "corte",
+      "deriva": 0.3,
+      "en": "contó"
+     }
+    ],
+    "banderas": [
+     {
+      "pais": "PE",
+      "lon": -71.0,
+      "lat": -17.5,
+      "mirar": [
+       -70.1,
+       -18.2
+      ],
+      "expresion": "sorpresa",
+      "escala": 0.9,
+      "aparecerEn": "impracticable",
+      "quedarse": 0
+     },
+     {
+      "pais": "CL",
+      "lon": -70.8,
+      "lat": -18.9,
+      "mirar": [
+       -70.1,
+       -18.2
+      ],
+      "expresion": "sorpresa",
+      "escala": 0.9,
+      "aparecerEn": "impracticable",
+      "quedarse": 0
+     }
+    ],
+    "clave": [
+     "impracticable",
+     "ni un voto"
+    ]
+   },
+   {
+    "tipo": "hoy",
+    "texto": "En 1929 parten el mapa en una mesa: Tacna para el Perú y Arica para Chile. Hoy están a unos sesenta kilómetros, una en cada país.",
+    "rotulo": {
+     "texto": "1929",
+     "dice": "1929"
+    },
+    "planos": [
+     {
+      "centro": [
+       -70.0,
+       -18.2
+      ],
+      "zoom": 7.6,
+      "entrada": "zoom",
+      "deriva": 0.3
+     },
+     {
+      "centro": [
+       -70.0,
+       -18.2
+      ],
+      "zoom": 8.1,
+      "entrada": "corte",
+      "deriva": 0.3,
+      "en": "Arica"
+     }
+    ],
+    "areas": [
+     {
+      "poligono": [
+       [
+        -70.84,
+        -18.12
+       ],
+       [
+        -70.35,
+        -17.6
+       ],
+       [
+        -69.5,
+        -17.3
+       ],
+       [
+        -69.511,
+        -17.505
+       ],
+       [
+        -69.511,
+        -17.505
+       ],
+       [
+        -69.587,
+        -17.573
+       ],
+       [
+        -69.684,
+        -17.649
+       ],
+       [
+        -69.806,
+        -17.665
+       ],
+       [
+        -69.853,
+        -17.703
+       ],
+       [
+        -69.842,
+        -17.785
+       ],
+       [
+        -69.803,
+        -17.899
+       ],
+       [
+        -69.803,
+        -17.99
+       ],
+       [
+        -69.839,
+        -18.094
+       ],
+       [
+        -69.925,
+        -18.207
+       ],
+       [
+        -70.059,
+        -18.283
+       ],
+       [
+        -70.185,
+        -18.325
+       ],
+       [
+        -70.282,
+        -18.325
+       ],
+       [
+        -70.375,
+        -18.351
+       ]
+      ],
+      "color": "rojo",
+      "trama": "plena",
+      "etiqueta": "PERÚ",
+      "aparecerEn": "Tacna"
+     },
+     {
+      "poligono": [
+       [
+        -70.375,
+        -18.351
+       ],
+       [
+        -70.282,
+        -18.325
+       ],
+       [
+        -70.185,
+        -18.325
+       ],
+       [
+        -70.059,
+        -18.283
+       ],
+       [
+        -69.925,
+        -18.207
+       ],
+       [
+        -69.839,
+        -18.094
+       ],
+       [
+        -69.803,
+        -17.99
+       ],
+       [
+        -69.803,
+        -17.899
+       ],
+       [
+        -69.842,
+        -17.785
+       ],
+       [
+        -69.853,
+        -17.703
+       ],
+       [
+        -69.806,
+        -17.665
+       ],
+       [
+        -69.684,
+        -17.649
+       ],
+       [
+        -69.587,
+        -17.573
+       ],
+       [
+        -69.511,
+        -17.505
+       ],
+       [
+        -69.1,
+        -18
+       ],
+       [
+        -69.3,
+        -19
+       ],
+       [
+        -70.27,
+        -19.19
+       ],
+       [
+        -70.33,
+        -18.48
+       ]
+      ],
+      "color": "azul",
+      "trama": "plena",
+      "etiqueta": "CHILE",
+      "aparecerEn": "Arica"
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Diario sobre reincorporación de Tacna.jpg",
+      "buscar": "Diario reincorporación de Tacna",
+      "pie": "DIARIO DEL 28 DE AGOSTO DE 1929",
+      "aparecerEn": "1929",
+      "duracionSeg": 4
+     }
+    ],
+    "cotas": [
+     {
+      "desde": [
+       -70.246,
+       -18.006
+      ],
+      "hasta": [
+       -70.313,
+       -18.478
+      ],
+      "texto": "~60 KM",
+      "aparecerEn": "sesenta"
+     }
+    ],
+    "clave": [
+     "1929",
+     "Tacna",
+     "Arica",
+     "sesenta"
+    ]
+   }
+  ],
+  "remate": "El video completo, hoy a las siete. ¿Ese plebiscito se podía hacer, o estaba perdido desde el principio?",
+  "rematePlanos": [
+   {
+    "centro": [
+     -70.0,
+     -18.2
+    ],
+    "zoom": 7.2,
+    "entrada": "zoom",
+    "deriva": 0.3
+   }
+  ],
+  "remateEtiquetas": [
+   {
+    "lon": -70.246,
+    "lat": -18.006,
+    "texto": "TACNA · PERÚ"
+   },
+   {
+    "lon": -70.313,
+    "lat": -18.478,
+    "texto": "ARICA · CHILE"
+   }
+  ],
+  "fuentes": [
+   {
+    "texto": "Tratado de Ancón (1883), art. 3",
+    "url": "https://es.wikisource.org/wiki/Tratado_de_Anc%C3%B3n"
+   },
+   {
+    "texto": "Tratado de Lima (1929), Congreso del Perú",
+    "url": "https://www.congreso.gob.pe/Docs/comisiones2008/sub-comision-seguimiento-demanda-an/files/tratadodelimayprotocolocomplementario1929.pdf"
+   },
+   {
+    "texto": "FRUS 1926: término del plebiscito",
+    "url": "https://history.state.gov/historicaldocuments/frus1926v01/ch11"
+   },
+   {
+    "texto": "La Tercera, 05-10-2021: las Ligas Patrióticas",
+    "url": "https://www.latercera.com/culto/2021/10/05/perseguidos-atacados-y-expulsados-cuando-la-xenofobia-azoto-a-iquique-hace-un-siglo/"
+   }
+  ],
+  "mapa": {
+   "fondo": "satelite",
+   "mes": 8,
+   "centro": [
+    -70.0,
+    -18.2
+   ],
+   "zoomInicial": 7.0,
+   "zoomFinal": 8.0,
+   "lineas": [],
+   "marcadores": []
+  }
+ }
+}

@@ -1,0 +1,469 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-gracias-a-la-vida",
+  "titulo": "Gracias a la vida es chilena. La hizo famosa una argentina 🇨🇱🇦🇷",
+  "descripcion": "En marzo de 2025, Shawn Mendes cantó \"Gracias a la vida\" en Lollapalooza Argentina y la cuenta del festival se la atribuyó a Mercedes Sosa. La escribió la chilena Violeta Parra: la grabó en Santiago en 1966 para el disco Las últimas composiciones (RCA Victor) y murió en febrero de 1967 en su carpa de La Reina. Había vivido casi un año en Argentina (1961-1962) y grabó allí un disco que, según La Tercera, pasó casi inadvertido. En 1971, la tucumana Mercedes Sosa grabó Homenaje a Violeta Parra y llevó la canción por el mundo; nunca se conocieron. Al día siguiente del error, ya en Chile, Mendes pidió disculpas y en el escenario de Lollapalooza Chile reconoció que no sabía que la versión original era de Violeta Parra. ¿Tú qué dices?\n\nFuentes:\n- Memoria Chilena: Violeta Parra y la industria musical\n- Radio Universidad de Chile (2017): Luis Torrejón, el técnico que grabó el disco\n- La Tercera: la carpa de La Reina y el vínculo de Violeta con Argentina y Mercedes Sosa\n- Revista Musical Chilena: el disco de Violeta en Argentina (1962)\n- Gobierno de Argentina: biografía de Mercedes Sosa\n- La Tercera, 13.cl y CNN Chile (2025): el error del festival y la disculpa de Mendes\n\nFotos: Wikimedia Commons. Mosaico de Violeta Parra (Dardignac 28): Rodrigo Fernández, CC BY-SA 4.0. Plaza Independencia, San Miguel de Tucumán: Horacio Cambeiro, CC BY-SA 4.0. Mercedes Sosa, 1967: Ron Kroon / Anefo (Nationaal Archief), CC BY-SA 3.0 NL.\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#chile",
+    "#argentina",
+    "#violetaparra",
+    "#mapas"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-gracias-a-la-vida",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "SANTIAGO — GRACIAS A LA VIDA",
+    "acento": "coral",
+    "gancho": {
+      "texto": "Gracias a la vida es chilena, pero en marzo de 2025 un festival de Buenos Aires se la atribuyó a una argentina. Shawn Mendes la acababa de cantar, y la cuenta del festival puso otro nombre: Mercedes Sosa.",
+      "rotulo": "¿DE QUIÉN ES?",
+      "planos": [
+        {
+          "centro": [
+            -64.5,
+            -32
+          ],
+          "zoom": 4.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -58.45,
+            -34.55
+          ],
+          "zoom": 6.4,
+          "entrada": "zoom",
+          "en": "Buenos",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.2,
+          "lat": -30.5,
+          "mirar": [
+            -58.45,
+            -34.55
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -64.5,
+          "lat": -29.5,
+          "mirar": [
+            -70.65,
+            -33.44
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -58.45,
+          "lat": -34.55,
+          "texto": "BUENOS AIRES",
+          "tipo": "pin",
+          "aparecerEn": "Buenos",
+          "quedarse": 0
+        }
+      ],
+      "clave": [
+        "chilena",
+        "2025",
+        "argentina",
+        "Mercedes Sosa"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "La escribió Violeta Parra, y la grabó en Santiago en 1966. Murió en febrero de 1967, en su carpa de La Reina.",
+        "rotulo": {
+          "texto": "1966",
+          "dice": "1966"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.55,
+              -33.45
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "Reina",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Dardignac 28 -mural de Violeta Parra -fRF1.jpg",
+            "buscar": "mural Violeta Parra Santiago",
+            "pie": "MOSAICO DE VIOLETA PARRA",
+            "aparecerEn": "Violeta",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Violeta Parra",
+          "1966",
+          "La Reina"
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.44,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          },
+          {
+            "lon": -70.55,
+            "lat": -33.45,
+            "texto": "LA REINA",
+            "tipo": "pin",
+            "aparecerEn": "Reina"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1971, cuatro años después de su muerte, una cantora de Tucumán graba un disco entero de homenaje a Violeta: Mercedes Sosa. Nunca se conocieron. «Desgraciadamente no la conocí», dijo.",
+        "rotulo": {
+          "texto": "1971",
+          "dice": "1971"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.9,
+              -30.1
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -65.22,
+              -26.82
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "en": "Tucumán",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -65.22,
+            "lat": -26.82,
+            "texto": "TUCUMÁN",
+            "tipo": "pin",
+            "aparecerEn": "Tucumán"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -64.6,
+            "lat": -27.2,
+            "icono": "💿",
+            "escala": 1,
+            "aparecerEn": "disco"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Plaza Independencia en San Miguel de Tucumán.jpg",
+            "buscar": "Plaza Independencia San Miguel de Tucuman",
+            "pie": "TUCUMÁN · HOY",
+            "aparecerEn": "homenaje",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1971",
+          "Tucumán",
+          "Mercedes Sosa"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Sosa la canta en casi todos sus conciertos, por medio mundo, y dice que jamás la saca de su repertorio. Muchos todavía creen que la escribió ella.",
+        "rotulo": {
+          "texto": "SU REPERTORIO",
+          "dice": "repertorio"
+        },
+        "planos": [
+          {
+            "centro": [
+              -65.22,
+              -26.82
+            ],
+            "zoom": 7.6,
+            "entrada": "corte",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Mercedes Sosa, 1967.jpg",
+            "buscar": "Mercedes Sosa 1967",
+            "pie": "MERCEDES SOSA · 1967",
+            "aparecerEn": "Sosa",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "conciertos",
+          "repertorio",
+          "la escribió ella"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y Violeta conocía Argentina: había vivido allá casi un año. En Buenos Aires grabó un disco que pasó casi inadvertido. Su canción dio la vuelta al mundo recién en voz argentina.",
+        "rotulo": {
+          "texto": "CASI UN AÑO",
+          "dice": "año"
+        },
+        "planos": [
+          {
+            "centro": [
+              -62,
+              -31
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -58.45,
+              -34.6
+            ],
+            "zoom": 7,
+            "entrada": "zoom",
+            "en": "Buenos",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -71.2,
+            "lat": -30.5,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "vuelta"
+          },
+          {
+            "pais": "AR",
+            "lon": -64.5,
+            "lat": -29.5,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "vuelta"
+          }
+        ],
+        "clave": [
+          "casi un año",
+          "inadvertido",
+          "voz argentina"
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.45,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Al día siguiente del error, ya en Chile, Mendes pidió disculpas. En el Lollapalooza de Santiago dijo que no sabía que la versión original era de Violeta Parra.",
+        "rotulo": {
+          "texto": "DISCULPAS",
+          "dice": "disculpas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 8,
+            "entrada": "zoom",
+            "en": "Lollapalooza",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.2,
+            "lat": -32.6,
+            "icono": "🎤",
+            "escala": 1,
+            "aparecerEn": "Santiago"
+          }
+        ],
+        "clave": [
+          "disculpas",
+          "Violeta Parra"
+        ]
+      }
+    ],
+    "remate": "¿Quién la merece más: la chilena que la escribió o la argentina que la llevó por el mundo?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -64.5,
+          -32
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.4,
+        "lat": -36,
+        "texto": "¿LA QUE LA ESCRIBIÓ?"
+      },
+      {
+        "lon": -62.5,
+        "lat": -28,
+        "texto": "¿O LA QUE LA LLEVÓ?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena (Biblioteca Nacional de Chile): Violeta Parra y la industria musical; Gracias a la vida en Últimas composiciones, RCA Victor",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-98201.html"
+      },
+      {
+        "texto": "Radio Universidad de Chile, 03-10-2017: Luis Torrejón, el técnico que grabó Las últimas composiciones (estudio RCA en el centro de Santiago, 1966; dos o tres tomas por canción)",
+        "url": "https://radio.uchile.cl/2017/10/03/luis-torrejon-el-hombre-que-grabo-las-ultimas-composiciones-de-violeta-parra/"
+      },
+      {
+        "texto": "La Tercera, 05-02-2025: los últimos días de Violeta Parra en la carpa de La Reina (inaugurada el 17-12-1965; murió el 05-02-1967)",
+        "url": "https://www.latercera.com/culto/2025/02/05/esa-carpa-se-la-estaba-devorando-los-ultimos-dias-de-violeta-parra-en-la-reina/"
+      },
+      {
+        "texto": "La Tercera: el vínculo de Violeta Parra con Argentina y Mercedes Sosa (Homenaje a Violeta Parra, 1971; nunca se conocieron)",
+        "url": "https://www.latercera.com/culto/noticia/gracias-a-la-vida-la-historia-del-olvidado-vinculo-de-violeta-parra-con-argentina-y-mercedes-sosa/"
+      },
+      {
+        "texto": "Gobierno de Argentina: Mercedes Sosa, nacida en San Miguel de Tucumán (1935)",
+        "url": "https://www.argentina.gob.ar/node/325785"
+      },
+      {
+        "texto": "La Tercera, 03-2025: Shawn Mendes se disculpa tras cantar Gracias a la vida en Lollapalooza Argentina",
+        "url": "https://www.latercera.com/culto/noticia/shawn-mendes-se-disculpa-tras-polemico-cover-de-gracias-a-la-vida-en-argentina-no-sabia-que-es-una-cancion-chilena/"
+      },
+      {
+        "texto": "CNN Chile, 03-2025: Mendes en Lollapalooza Chile corrige el error y homenajea a Violeta Parra",
+        "url": "https://www.cnnchile.com/cultura/shawn-mendes-desata-la-locura-juvenil-en-lollapalooza-y-se-gana-al-publico-chileno-con-rap-mapuche-y-homenaje-a-violeta-parra/"
+      },
+      {
+        "texto": "Revista Musical Chilena (Universidad de Chile): el disco que Violeta Parra grabó en Buenos Aires en 1962",
+        "url": "https://rchdt.uchile.cl/index.php/RMCH/article/download/15605/16075/43243"
+      },
+      {
+        "texto": "13.cl, 03-2025: Mendes pide disculpas en Lollapalooza Chile ('yo no sabía que la versión original es de Violeta Parra de Chile')",
+        "url": "https://www.13.cl/ar13/noticias/yo-no-sabia-shawn-mendes-pidio-disculpas-en-lollapalooza-tras-error-relacionado-con"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 3,
+      "centro": [
+        -64.5,
+        -32
+      ],
+      "zoomInicial": 4.6,
+      "zoomFinal": 4.8,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "viaje",
+          "puntos": [
+            [
+              -70.65,
+              -33.44
+            ],
+            [
+              -67.5,
+              -30.5
+            ],
+            [
+              -65.22,
+              -26.82
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "Tucumán"
+        }
+      ]
+    }
+  }
+}

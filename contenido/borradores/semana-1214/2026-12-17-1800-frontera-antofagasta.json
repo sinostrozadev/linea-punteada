@@ -1,0 +1,540 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-antofagasta",
+  "titulo": "Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱",
+  "descripcion": "El 14 de febrero de 1879, tropas chilenas desembarcaron sin resistencia en Antofagasta, entonces un puerto de Bolivia donde, según un censo boliviano de 1878, unos 3 de cada 4 habitantes eran chilenos.\nLa ciudad creció con el salitre. En 1878, la Asamblea boliviana fijó un impuesto de 10 centavos por quintal exportado a la Compañía de Salitres y Ferrocarril de Antofagasta. Bolivia sostenía que era la condición para aprobar el contrato de la empresa y que el reclamo iba a sus tribunales; Chile, que un tratado prohibía nuevos impuestos a capitales chilenos por 25 años. El remate de la compañía estaba fijado para ese 14 de febrero. Semanas después empezó la Guerra del Pacífico. Hoy, según el Servicio Nacional de Migraciones (con datos del Censo 2024), Bolivia es el primer país de origen de los inmigrantes de la región de Antofagasta: cerca del 40 %. ¿Qué debería pesar más en una frontera: el mapa o la gente?\n\nFuentes:\n- La Tercera, 12-02-2022: la migración chilena que formó Antofagasta (censo boliviano de 1878, desembarco)\n- Memoria Chilena (Biblioteca Nacional de Chile): Antofagasta (1845-2006) y «Mayor importancia que Cobija»\n- Wikipedia: Guerra del Pacífico y Ocupación de Antofagasta\n- BCN, reporte comunal de Antofagasta (Censo 2024, INE)\n- Servicio Nacional de Migraciones: minuta regional de Antofagasta\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#bolivia",
+    "#chile",
+    "#antofagasta"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-antofagasta",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "ANTOFAGASTA — 1879",
+    "acento": "cian",
+    "gancho": {
+      "texto": "El 14 de febrero de 1879, Antofagasta era un puerto de Bolivia donde, según un censo boliviano del año anterior, 3 de cada 4 vecinos eran chilenos. Esa mañana, dos barcos de guerra chilenos se suman a otro que ya esperaba en la bahía. Las tropas bajan sin resistencia.",
+      "rotulo": "ANTOFAGASTA",
+      "planos": [
+        {
+          "centro": [
+            -68.5,
+            -21
+          ],
+          "zoom": 4.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.2,
+            -23.4
+          ],
+          "zoom": 5.6,
+          "entrada": "zoom",
+          "en": "Antofagasta",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -64.5,
+          "lat": -17,
+          "mirar": [
+            -70.4,
+            -23.65
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -74.5,
+          "lat": -27,
+          "mirar": [
+            -70.4,
+            -23.65
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.4,
+          "lat": -23.65,
+          "texto": "ANTOFAGASTA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Comercio 28-feb-1879.jpg",
+          "buscar": "El Comercio La Paz 28 febrero 1879",
+          "pie": "EL COMERCIO · LA PAZ, 1879",
+          "aparecerEn": "bahía",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "1879",
+        "Bolivia",
+        "3 de cada 4",
+        "chilenos"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Esa costa era boliviana. Al chileno Juan López, que se instaló en la caleta, se le reconoce como fundador. Luego, Bolivia trazó la ciudad oficial. Y la llenó el salitre: llegaron miles de trabajadores, la mayoría desde Chile.",
+        "rotulo": {
+          "texto": "JUAN LÓPEZ",
+          "dice": "Juan López"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -23.65
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Muelle Salitrero de la ex Compañía Melbourne Clark.JPG",
+            "buscar": "Muelle Salitrero Compañía Melbourne Clark",
+            "pie": "MUELLE SALITRERO · HOY",
+            "aparecerEn": "salitre",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "boliviana",
+          "Juan López",
+          "salitre",
+          "Chile"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La gran empresa era la Compañía de Salitres y Ferrocarril de Antofagasta, de capitales chilenos y británicos. En 1878, la Asamblea boliviana le fijó un impuesto: 10 centavos por quintal de salitre exportado. Bolivia decía que era la condición para aprobar el contrato de la empresa, y que el reclamo iba a sus tribunales. Chile respondía que un tratado prohibía nuevos impuestos a capitales chilenos por 25 años. La compañía no pagó.",
+        "rotulo": {
+          "texto": "10 CENTAVOS",
+          "dice": "centavos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.35,
+              -23.65
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.5,
+              -20
+            ],
+            "zoom": 5,
+            "entrada": "zoom",
+            "en": "decía",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.6,
+              -27
+            ],
+            "zoom": 5,
+            "entrada": "corte",
+            "en": "respondía",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Bruno Rodríguez Carapelle - Ficha de la CSFA.jpg",
+            "buscar": "Ficha de la CSFA",
+            "pie": "FICHA SALITRERA DE LA CSFA",
+            "aparecerEn": "Compañía",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "10 CENTAVOS",
+            "sub": "POR QUINTAL DE SALITRE · 1878",
+            "tipo": "cifra",
+            "icono": "💰",
+            "aparecerEn": "impuesto",
+            "duracionSeg": 3.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -64.5,
+            "lat": -17,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "decía"
+          },
+          {
+            "pais": "CL",
+            "lon": -74.5,
+            "lat": -30,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "respondía"
+          }
+        ],
+        "clave": [
+          "británicos",
+          "1878",
+          "10 centavos",
+          "25 años"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: Bolivia ordenó rematar la compañía, y el remate estaba fijado justo para el 14 de febrero. Ese fue el día que Chile eligió para desembarcar.",
+        "rotulo": {
+          "texto": "14 DE FEBRERO",
+          "dice": "remate"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -23.65
+            ],
+            "zoom": 7,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -64.5,
+            "lat": -17,
+            "mirar": [
+              -70.4,
+              -23.65
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "remate"
+          },
+          {
+            "pais": "CL",
+            "lon": -74.5,
+            "lat": -27,
+            "mirar": [
+              -70.4,
+              -23.65
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "remate"
+          }
+        ],
+        "clave": [
+          "remate",
+          "14 de febrero",
+          "desembarcar"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Al mando venía el coronel Emilio Sotomayor, con unos doscientos soldados. El prefecto boliviano, Severino Zapata, tenía unos cuarenta. Escribió que no había fuerzas para enfrentar tres buques blindados, protestó en nombre de Bolivia y se retiró a Cobija.",
+        "rotulo": {
+          "texto": "SIN RESISTENCIA",
+          "dice": "Sotomayor"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -23.65
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.3,
+              -23.1
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "en": "Cobija",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.25,
+            "lat": -22.55,
+            "texto": "COBIJA",
+            "tipo": "pin",
+            "aparecerEn": "Cobija"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Blindado Almirante Cochrane.JPG",
+            "buscar": "Blindado Almirante Cochrane",
+            "pie": "BLINDADO COCHRANE",
+            "aparecerEn": "buques",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Sotomayor",
+          "doscientos",
+          "Zapata",
+          "Cobija"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Semanas después, Bolivia declaró la guerra a Chile, y Perú, su aliado, entró. Así empezó la Guerra del Pacífico, con Antofagasta como base chilena. Al terminar, Bolivia había perdido toda su costa.",
+        "rotulo": {
+          "texto": "GUERRA DEL PACÍFICO",
+          "dice": "Pacífico"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70,
+              -19
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "pais": "Peru",
+            "color": "rojo",
+            "trama": "plena",
+            "aparecerEn": "Perú",
+            "quedarse": "siempre"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ejercito chileno en Antofagasta (1879).jpg",
+            "buscar": "Ejercito chileno en Antofagasta 1879",
+            "pie": "TROPAS EN ANTOFAGASTA · 1879",
+            "aparecerEn": "base",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "guerra",
+          "Perú",
+          "Guerra del Pacífico",
+          "costa"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy Antofagasta es la capital económica del norte de Chile. Y la historia se dio vuelta: según el Servicio Nacional de Migraciones, en la región de Antofagasta el primer país de origen de los inmigrantes es Bolivia: cerca de 4 de cada 10.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "AL REVÉS",
+          "dice": "vuelta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -23.65
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.5,
+              -21
+            ],
+            "zoom": 5,
+            "entrada": "zoom",
+            "en": "inmigrantes",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Antofagasta desde Avenida Grecia (9492184712).jpg",
+            "buscar": "Antofagasta desde Avenida Grecia",
+            "pie": "ANTOFAGASTA HOY",
+            "aparecerEn": "capital",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4 DE CADA 10",
+            "sub": "INMIGRANTES DE LA REGIÓN · BOLIVIA",
+            "tipo": "cifra",
+            "icono": "👥",
+            "aparecerEn": "Bolivia",
+            "duracionSeg": 3.2
+          }
+        ],
+        "fuente": {
+          "texto": "SERMIG · Censo 2024 (INE)",
+          "dice": "Migraciones"
+        },
+        "clave": [
+          "capital económica",
+          "vuelta",
+          "Migraciones",
+          "Bolivia"
+        ]
+      }
+    ],
+    "remate": "¿Qué debería pesar más para trazar una frontera: el mapa o la gente que vive ahí?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.5,
+          -21
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -75.5,
+        "lat": -21,
+        "texto": "¿EL MAPA?"
+      },
+      {
+        "lon": -63.5,
+        "lat": -24,
+        "texto": "¿O LA GENTE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "La Tercera, 12-02-2022: Sangre y salitre, la migración chilena que formó Antofagasta (censo boliviano de 1878, desembarco)",
+        "url": "https://www.latercera.com/culto/2022/02/12/sangre-y-salitre-la-migracion-chilena-que-formo-antofagasta-y-la-crisis-que-detono-la-guerra-del-pacifico/"
+      },
+      {
+        "texto": "Memoria Chilena: Antofagasta (1845-2006) — Juan López, ocupación del 14 de febrero de 1879",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-3296.html"
+      },
+      {
+        "texto": "Memoria Chilena: «Mayor importancia que Cobija» — 5.000 habitantes, en su mayoría chilenos",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-92222.html"
+      },
+      {
+        "texto": "Wikipedia: Ocupación de Antofagasta (Sotomayor, Zapata, buques, retiro a Cobija)",
+        "url": "https://es.wikipedia.org/wiki/Ocupaci%C3%B3n_de_Antofagasta"
+      },
+      {
+        "texto": "Wikipedia: War of the Pacific (impuesto de 10 centavos, art. 4 del tratado de 1874, posiciones de Bolivia y Chile)",
+        "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific"
+      },
+      {
+        "texto": "BCN, reporte comunal de Antofagasta: Censo 2024 (INE), 401.096 habitantes",
+        "url": "https://www.bcn.cl/siit/reportescomunales/comunas_v.html?anno=2026&idcom=2101"
+      },
+      {
+        "texto": "Servicio Nacional de Migraciones: minuta regional de Antofagasta (Bolivia, primer país de origen)",
+        "url": "https://serviciomigraciones.cl/wp-content/uploads/estudios/Minutas-Region/Antofagasta.pdf"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 2,
+      "centro": [
+        -68.5,
+        -21
+      ],
+      "zoomInicial": 4.4,
+      "zoomFinal": 4.6,
+      "paises": [
+        "Bolivia",
+        "Chile",
+        "Peru"
+      ],
+      "lineas": [
+        {
+          "id": "retiro",
+          "puntos": [
+            [
+              -70.4,
+              -23.65
+            ],
+            [
+              -70.3,
+              -23.1
+            ],
+            [
+              -70.25,
+              -22.55
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "Cobija",
+          "etiqueta": "RETIRO A COBIJA"
+        }
+      ]
+    }
+  }
+}

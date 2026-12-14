@@ -1,0 +1,529 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-covadonga",
+  "titulo": "La Covadonga era española, peleó por Chile y yace en Perú 🇨🇱🇵🇪",
+  "descripcion": "La goleta Covadonga nació española, Chile la capturó frente a Papudo en 1865 y hoy sus restos están en el fondo del mar de Chancay, en Perú.\nEn 1879, en Punta Gruesa, la fragata peruana Independencia encalló persiguiéndola. En 1880 la hundió un bote con explosivos que sus marinos izaron a bordo. En noviembre de 2025 el Congreso del Perú aprobó en primera votación, 71 a 3, declarar de interés nacional la recuperación de sus restos en tanto su estado de conservación lo permita; los especialistas dicen que queda poco más que la quilla. Su timón está en el Museo Histórico Nacional, en Santiago. ¿De quién deberían ser sus restos?\n\nFuentes:\n- Memoria Chilena: Guerra contra España (1865-1866)\n- FRUS 1866 (Departamento de Estado de EE. UU.): captura de la Covadonga y muerte de Pareja\n- Parte oficial de Carlos Condell sobre Punta Gruesa (1879)\n- Congreso de la República del Perú (06-11-2025): PL 10049/2024-CR\n- La República (2025), Radio U. de Chile y Emol (2021): hundimiento y estado del pecio\n- SURDOC, Museo Histórico Nacional: rueda de timón de la Covadonga\n\nFotos con licencia libre (Wikimedia Commons):\n- Timón de la Covadonga: Juan Villalobos, CC BY-SA 4.0\n- Cañón de la fragata Independencia: Alexxxos, CC BY-SA 3.0\n- Maqueta de la Covadonga (obra de Alfredo Urrutia): Rodrigo Fernández, CC BY-SA 4.0\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#peru",
+    "#covadonga"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-covadonga",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "CHANCAY — LA COVADONGA",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Frente a Chancay, en Perú, hay un barco chileno hundido desde 1880. Nació español. Y el Congreso peruano aprobó, en primera votación, recuperar sus restos.",
+      "rotulo": "COVADONGA",
+      "planos": [
+        {
+          "centro": [
+            -74.5,
+            -14.5
+          ],
+          "zoom": 4.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -77.27,
+            -11.57
+          ],
+          "zoom": 7.4,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "Nació"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -75.2,
+          "lat": -9.8,
+          "mirar": [
+            -77.27,
+            -11.57
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -72.2,
+          "lat": -19.6,
+          "mirar": [
+            -77.27,
+            -11.57
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -77.27,
+          "lat": -11.57,
+          "texto": "CHANCAY",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "clave": [
+        "Chancay",
+        "1880",
+        "español",
+        "primera votación"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Noviembre de 1865, frente a Papudo. Chile está en guerra con España. La corbeta chilena Esmeralda sorprende a la goleta española Covadonga y la captura.",
+        "rotulo": {
+          "texto": "PAPUDO",
+          "dice": "Papudo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.45,
+              -32.51
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.45,
+              -32.51
+            ],
+            "zoom": 9.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Esmeralda"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.45,
+            "lat": -32.51,
+            "texto": "PAPUDO",
+            "tipo": "pin",
+            "aparecerEn": "Papudo"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Captura de la Covadonga por la Esmeralda.jpg",
+            "buscar": "Captura de la Covadonga por la Esmeralda",
+            "pie": "LA CAPTURA EN PAPUDO",
+            "aparecerEn": "sorprende",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1865",
+          "Papudo",
+          "Esmeralda",
+          "Covadonga"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Días después, el almirante español Pareja se dispara en su camarote, frente a Valparaíso. España exige la goleta, entre otras satisfacciones. Chile se niega, y meses después la escuadra española bombardea Valparaíso.",
+        "rotulo": {
+          "texto": "SE NIEGA",
+          "dice": "niega"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.62,
+              -33.03
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.03
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "exige"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.62,
+            "lat": -33.03,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Valparaíso"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:ValparaisoBombardment.jpeg",
+            "buscar": "Bombardment of Valparaiso 1866",
+            "pie": "BOMBARDEO DE VALPARAÍSO",
+            "aparecerEn": "exige",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Pareja",
+          "satisfacciones",
+          "bombardea"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Catorce años después, la Covadonga pelea con bandera chilena contra Perú. Mayo de 1879, Punta Gruesa: la fragata blindada Independencia la persigue para embestirla. Carlos Condell pasa rozando un bajo. La Independencia encalla en las rocas.",
+        "rotulo": {
+          "texto": "PUNTA GRUESA",
+          "dice": "Gruesa"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.18,
+              -20.36
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.18,
+              -20.36
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Condell"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.18,
+            "lat": -20.36,
+            "texto": "PUNTA GRUESA",
+            "tipo": "pin",
+            "aparecerEn": "Gruesa"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Cañón Fragata Independencia, Museo Naval, Valparaíso.jpg",
+            "buscar": "Cañón Fragata Independencia",
+            "pie": "CAÑÓN DE LA INDEPENDENCIA",
+            "aparecerEn": "persigue",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Catorce años",
+          "1879",
+          "Independencia",
+          "encalla"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "En 1880, la Covadonga bloquea Chancay. Junto a ella aparece un bote de paseo. Sus marinos lo izan. Era una trampa peruana con explosivos. Se hunde en minutos, con su comandante, Pablo de Ferrari.",
+        "rotulo": {
+          "texto": "LA TRAMPA",
+          "dice": "trampa"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.27,
+              -11.57
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.27,
+              -11.57
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "trampa"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -76.4,
+            "lat": -12.3,
+            "mirar": [
+              -77.27,
+              -11.57
+            ],
+            "expresion": "triste",
+            "escala": 0.8,
+            "aparecerEn": "hunde"
+          },
+          {
+            "pais": "PE",
+            "lon": -76.6,
+            "lat": -11.0,
+            "mirar": [
+              -77.27,
+              -11.57
+            ],
+            "expresion": "triste",
+            "escala": 0.8,
+            "aparecerEn": "hunde"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.27,
+            "lat": -11.57,
+            "texto": "CHANCAY",
+            "tipo": "pin",
+            "aparecerEn": "Chancay"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:M Cal y Canto 20171031 fRF05 Urrutia, Alfredo - cdePuntaGruesa -Covadonga.jpg",
+            "buscar": "Covadonga maqueta Urrutia",
+            "pie": "LA COVADONGA · MAQUETA",
+            "aparecerEn": "bloquea",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1880",
+          "bote",
+          "trampa",
+          "Pablo de Ferrari"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Su timón está en un museo de Santiago. Del casco, según especialistas peruanos, quedan la quilla y algunas maderas. En 2025 el Congreso del Perú aprobó en primera votación, 71 a 3, recuperarlos si su estado lo permite.",
+        "rotulo": {
+          "texto": "71 A 3",
+          "dice": "Congreso"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.27,
+              -11.57
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.27,
+              -11.57
+            ],
+            "zoom": 10.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Congreso"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "71 A 3",
+            "sub": "CONGRESO DEL PERÚ · PRIMERA VOTACIÓN",
+            "tipo": "cifra",
+            "icono": "🇵🇪",
+            "aparecerEn": "Congreso",
+            "duracionSeg": 4
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Timon-de-la-covadonga-en-el-museo-historico-nacional 03.jpg",
+            "buscar": "Timón de la Covadonga museo",
+            "pie": "TIMÓN · MUSEO HISTÓRICO",
+            "aparecerEn": "timón",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "timón",
+          "quilla",
+          "2025",
+          "71 a 3"
+        ]
+      }
+    ],
+    "remate": "¿De quién deberían ser los restos de la Covadonga: de Perú, donde se hundió, o de Chile, que la tripulaba?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -74.5,
+          -22
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -76.5,
+        "lat": -11.0,
+        "texto": "¿PERÚ?"
+      },
+      {
+        "lon": -72.2,
+        "lat": -30.5,
+        "texto": "¿O CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena: Guerra contra España (1865-1866); Chile se niega a devolver la nave capturada en Papudo y España bombardea Valparaíso",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-92282.html"
+      },
+      {
+        "texto": "Departamento de Estado de EE. UU., FRUS 1866: correspondencia sobre la captura de la Covadonga y la muerte del almirante Pareja",
+        "url": "https://history.state.gov/historicaldocuments/frus1866p2/d308"
+      },
+      {
+        "texto": "Parte oficial de Carlos Condell sobre el combate de Punta Gruesa (27-05-1879)",
+        "url": "https://es.wikisource.org/wiki/Parte_oficial_del_Comandante_de_la_Covadonga_Carlos_Condell_sobre_el_Combate_de_Punta_Gruesa"
+      },
+      {
+        "texto": "Congreso de la República del Perú, 06-11-2025: aprueba el PL 10049/2024-CR (71 a favor, 3 en contra, 13 abstenciones)",
+        "url": "https://comunicaciones.congreso.gob.pe/?p=433345"
+      },
+      {
+        "texto": "La República, 23-11-2025: especialistas sobre el estado del pecio (quilla y maderas sueltas)",
+        "url": "https://larepublica.pe/politica/2025/11/23/reflotar-la-covadonga-especialistas-advierten-que-es-una-medida-populista-y-que-no-hay-nada-que-rescatar-hnews-1067844"
+      },
+      {
+        "texto": "Radio Universidad de Chile, 24-08-2021: «La hermana de la Esmeralda» (hundimiento en Chancay y estado del casco)",
+        "url": "https://radio.uchile.cl/2021/08/24/la-hermana-de-la-esmeralda/"
+      },
+      {
+        "texto": "Emol/EFE, 23-08-2021: el hundimiento en Chancay con un bote con explosivos",
+        "url": "https://www.emol.com/noticias/Internacional/2021/08/23/1030498/ministro-guerra-pacifico-covadonga-reflotar.html"
+      },
+      {
+        "texto": "SURDOC, Museo Histórico Nacional: rueda de timón de la Covadonga (registro 3-2636)",
+        "url": "https://surdoc.cl/registro/3-2636/pdf"
+      },
+      {
+        "texto": "Foto del timón: Juan Villalobos, CC BY-SA 4.0, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Timon-de-la-covadonga-en-el-museo-historico-nacional_03.jpg"
+      },
+      {
+        "texto": "Foto del cañón de la Independencia (Museo Marítimo Nacional, Valparaíso): Alexxxos, CC BY-SA 3.0, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3n_Fragata_Independencia,_Museo_Naval,_Valpara%C3%ADso.jpg"
+      },
+      {
+        "texto": "Foto de la maqueta de la Covadonga (obra de Alfredo Urrutia, metro Cal y Canto): Rodrigo Fernández, CC BY-SA 4.0, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:M_Cal_y_Canto_20171031_fRF05_Urrutia,_Alfredo_-_cdePuntaGruesa_-Covadonga.jpg"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 9,
+      "centro": [
+        -74.5,
+        -14.5
+      ],
+      "zoomInicial": 4.6,
+      "zoomFinal": 4.4,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "vida",
+          "puntos": [
+            [
+              -71.45,
+              -32.51
+            ],
+            [
+              -71.8,
+              -28
+            ],
+            [
+              -70.6,
+              -23.5
+            ],
+            [
+              -70.18,
+              -20.36
+            ],
+            [
+              -72.5,
+              -17
+            ],
+            [
+              -76.2,
+              -13.5
+            ],
+            [
+              -77.27,
+              -11.57
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "Santiago",
+          "etiqueta": "PAPUDO → CHANCAY"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,817 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-tren-trasandino",
+  "titulo": "1910: un tren cruzaba los Andes. 2026: el paso cerró 34 días 🇨🇱🇦🇷",
+  "descripcion": "En el invierno de 2026 la nieve cerró el paso Cristo Redentor un récord de 34 días (Reuters) y más de 1.500 camiones quedaron esperando en Mendoza. Hace más de cien años, por esa misma cordillera, pasaba un tren: el Ferrocarril Trasandino Los Andes–Mendoza, inaugurado en abril de 1910 por idea de los hermanos chilenos Juan y Mateo Clark. En 1984 pasó el último tren de carga; ese año un alud destruyó parte de la vía chilena y no se reconstruyó (Memoria Chilena). El túnel del tren está a la misma altura que el de los camiones. Hoy un consorcio privado propone un túnel ferroviario de 54 km por US$ 9.600 millones. ¿Quién debería pagarlo?\n\nFuentes:\n- Reuters, 18-08-2026: reabre el paso tras un récord de 34 días\n- Noticias NQN, 10-08-2026: camiones varados\n- Memoria Chilena (Biblioteca Nacional de Chile): El ferrocarril trasandino (1872-1984) y Ferrocarril Trasandino\n- Los Andes (Mendoza), 04-04-2020: crónica de la inauguración (Caras y Caretas)\n- La Nación (Argentina), 18-07-2019: túnel Caracoles a ~325 m del Cristo Redentor\n- Los Andes (Mendoza), 03-04-2024: suspensión de la obra del túnel Caracoles\n- Los Andes y Sitio Andino, junio de 2026: proyecto de túnel ferroviario de 54 km\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#trenes"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-tren-trasandino",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/watch?v=dQaZIcvIhjk",
+    "cabecera": "CRISTO REDENTOR — EL TREN QUE HUBO",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Invierno de 2026. La nieve cierra el paso Cristo Redentor 34 días, un récord según Reuters. Más de mil quinientos camiones esperan en Mendoza, según la prensa local. Hace más de cien años, por esta misma cordillera, pasaba un tren.",
+      "rotulo": "34 DÍAS",
+      "planos": [
+        {
+          "centro": [
+            -70.07,
+            -32.83
+          ],
+          "zoom": 8.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.07,
+            -32.83
+          ],
+          "zoom": 9.2,
+          "entrada": "zoom",
+          "en": "récord",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.3,
+            -32.75
+          ],
+          "zoom": 8.4,
+          "entrada": "zoom",
+          "en": "camiones",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.75,
+            -32.85
+          ],
+          "zoom": 8.6,
+          "entrada": "paneo",
+          "en": "tren",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.0,
+          "lat": -33.3,
+          "mirar": [
+            -70.07,
+            -32.83
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -68.6,
+          "lat": -33.3,
+          "mirar": [
+            -70.07,
+            -32.83
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.07,
+          "lat": -32.83,
+          "texto": "CRISTO REDENTOR",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -68.83,
+          "lat": -32.89,
+          "texto": "MENDOZA",
+          "tipo": "pin",
+          "aparecerEn": "camiones"
+        },
+        {
+          "lon": -70.6,
+          "lat": -32.83,
+          "texto": "LOS ANDES",
+          "tipo": "pin",
+          "aparecerEn": "tren"
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "34 DÍAS",
+          "sub": "PASO CERRADO POR NIEVE · 2026",
+          "tipo": "cifra",
+          "icono": "❄️",
+          "aparecerEn": "34",
+          "duracionSeg": 3.5
+        }
+      ],
+      "clave": [
+        "2026",
+        "34 días",
+        "camiones",
+        "un tren"
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Paso Internacional Los Libertadores en invierno desde silla Juncalillo.jpg",
+          "buscar": "Paso Internacional Los Libertadores invierno",
+          "pie": "LOS LIBERTADORES · INVIERNO",
+          "aparecerEn": "nieve",
+          "duracionSeg": 4
+        }
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Una crónica de la época cuenta que en abril de 1910 una comitiva chilena y una argentina se juntaron en la cordillera para inaugurarlo. La idea venía de dos hermanos chilenos, Juan y Mateo Clark, que pidieron los primeros permisos casi cuarenta años antes.",
+        "rotulo": {
+          "texto": "1910",
+          "dice": "1910"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "en": "inaugurarlo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.4,
+              -32.85
+            ],
+            "zoom": 9.4,
+            "entrada": "paneo",
+            "en": "Clark",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Postal Estación Juncal 1910.png",
+            "buscar": "Estación Juncal 1910",
+            "pie": "ESTACIÓN JUNCAL · 1910",
+            "aparecerEn": "comitiva",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Ferrocarril trasandino - Hermanos Clark.JPG",
+            "buscar": "Ferrocarril trasandino Hermanos Clark",
+            "pie": "JUAN Y MATEO CLARK",
+            "aparecerEn": "Clark",
+            "duracionSeg": 4
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.16,
+            "lat": -32.87,
+            "texto": "JUNCAL",
+            "tipo": "pin",
+            "aparecerEn": "comitiva"
+          }
+        ],
+        "clave": [
+          "crónica",
+          "1910",
+          "comitiva",
+          "Clark"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Arriba, el tren cruzaba por un túnel de más de tres kilómetros, justo en el límite. Valparaíso y Buenos Aires quedaban unidos por tierra. En sus dos primeras décadas, el Trasandino llevó unos cien mil pasajeros al año.",
+        "rotulo": {
+          "texto": "EL TÚNEL",
+          "dice": "túnel"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 10.4,
+            "entrada": "corte",
+            "en": "límite",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.7,
+              -32.85
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "en": "décadas",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.07,
+            "lat": -32.83,
+            "texto": "TÚNEL DE LA CUMBRE",
+            "tipo": "pin",
+            "aparecerEn": "túnel"
+          },
+          {
+            "lon": -70.0,
+            "lat": -32.81,
+            "texto": "LAS CUEVAS",
+            "tipo": "pin",
+            "aparecerEn": "límite"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "100.000",
+            "sub": "PASAJEROS AL AÑO · 1910–1930",
+            "tipo": "cifra",
+            "icono": "🚂",
+            "aparecerEn": "cien",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Winter scene on Argentine Transandine Railway.jpg",
+            "buscar": "Winter scene Argentine Transandine Railway",
+            "pie": "EL TRASANDINO EN INVIERNO",
+            "aparecerEn": "límite",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Memoria Chilena · Ferrocarril trasandino",
+          "dice": "décadas"
+        },
+        "clave": [
+          "túnel",
+          "límite",
+          "por tierra",
+          "cien mil"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Pero la montaña cobraba caro. En las pendientes más duras había que subir con cremallera, una rueda dentada enganchada a la vía. Un aluvión dejó la vía argentina inservible una década. Los pasajeros dejaron de viajar a fines de los setenta, y en 1984 pasó el último tren de carga.",
+        "rotulo": {
+          "texto": "ALUVIÓN",
+          "dice": "aluvión"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.5,
+              -32.75
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.5,
+              -32.75
+            ],
+            "zoom": 9.2,
+            "entrada": "corte",
+            "en": "aluvión",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.92,
+              -32.82
+            ],
+            "zoom": 9.6,
+            "entrada": "paneo",
+            "en": "pasajeros",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.35,
+            "lat": -32.59,
+            "texto": "USPALLATA",
+            "tipo": "pin",
+            "aparecerEn": "vía"
+          },
+          {
+            "lon": -69.92,
+            "lat": -32.82,
+            "texto": "PUENTE DEL INCA",
+            "tipo": "pin",
+            "aparecerEn": "pasajeros"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Puente del Inca, estación 1994 01.jpg",
+            "buscar": "Puente del Inca estación 1994",
+            "pie": "PUENTE DEL INCA · 1994",
+            "aparecerEn": "inservible",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "aluvión",
+          "una década",
+          "pasajeros",
+          "1984"
+        ],
+        "tarjetas": [
+          {
+            "texto": "1984",
+            "sub": "ÚLTIMO TREN DE CARGA",
+            "tipo": "cifra",
+            "icono": "🚂",
+            "aparecerEn": "1984",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Ese año, un alud destruyó parte de la vía del lado chileno, y no se reconstruyó. Nunca volvió a cruzar. Según Memoria Chilena, el tren ya salía caro: costos altos, poca rentabilidad y dependencia de subsidios del Estado.",
+        "rotulo": {
+          "texto": "ALUD",
+          "dice": "alud"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.2,
+              -32.87
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.2,
+              -32.87
+            ],
+            "zoom": 10.4,
+            "entrada": "corte",
+            "en": "reconstruyó",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 10.6,
+            "entrada": "paneo",
+            "en": "rentabilidad",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.07,
+            "lat": -32.83,
+            "texto": "LOS LIBERTADORES",
+            "tipo": "pin",
+            "aparecerEn": "alud"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Complejo adueno Los Libertadores 1985.jpg",
+            "buscar": "Complejo aduanero Los Libertadores 1985",
+            "pie": "ADUANA TRAS EL ALUD · 1985",
+            "aparecerEn": "alud",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "alud",
+          "no se reconstruyó",
+          "rentabilidad",
+          "subsidios"
+        ],
+        "fuenteEnVoz": true,
+        "fuente": {
+          "texto": "Memoria Chilena · Ferrocarril Trasandino",
+          "dice": "Memoria"
+        }
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: el tren no esquivaba la nieve. Su túnel está a la misma altura que el de los camiones, unos 3.200 metros, y a solo trescientos metros de distancia. Argentina incluso empezó a convertirlo en túnel para vehículos, pero la obra quedó a medias.",
+        "rotulo": {
+          "texto": "MISMA ALTURA",
+          "dice": "altura"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 10.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 11.6,
+            "entrada": "corte",
+            "en": "trescientos",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.03,
+              -32.82
+            ],
+            "zoom": 11.6,
+            "entrada": "paneo",
+            "en": "vehículos",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -69.7,
+            "lat": -32.95,
+            "mirar": [
+              -70.07,
+              -32.83
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "altura"
+          },
+          {
+            "pais": "CL",
+            "lon": -70.45,
+            "lat": -32.95,
+            "mirar": [
+              -70.07,
+              -32.83
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "altura"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.05,
+            "lat": -32.82,
+            "texto": "TÚNEL DEL TREN",
+            "tipo": "pin",
+            "aparecerEn": "túnel"
+          },
+          {
+            "lon": -70.08,
+            "lat": -32.835,
+            "texto": "TÚNEL CRISTO REDENTOR",
+            "tipo": "pin",
+            "aparecerEn": "camiones"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Tunel del Cristo Redentor - Chilean entrance.jpg",
+            "buscar": "Tunel del Cristo Redentor Chilean entrance",
+            "pie": "TÚNEL CRISTO REDENTOR · CHILE",
+            "aparecerEn": "camiones",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "no esquivaba",
+          "misma altura",
+          "300 metros",
+          "se frenó"
+        ],
+        "tarjetas": [
+          {
+            "texto": "~3.200 M",
+            "sub": "ALTURA DE LOS DOS TÚNELES",
+            "tipo": "cifra",
+            "icono": "montana",
+            "aparecerEn": "3.200",
+            "duracionSeg": 3.5
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Por eso la propuesta nueva va por abajo: un consorcio privado plantea un túnel de tren de 54 kilómetros entre Uspallata y Los Andes, para cruzar sin depender de la nieve. Costaría unos 9.600 millones de dólares, y todavía busca el apoyo de los gobiernos de los dos países.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "54 KM",
+          "dice": "54"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 10.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.95,
+              -32.72
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "Uspallata",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.95,
+              -32.72
+            ],
+            "zoom": 8.8,
+            "entrada": "corte",
+            "en": "millones",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "54 KM",
+            "sub": "TÚNEL DE TREN PROPUESTO",
+            "tipo": "cifra",
+            "icono": "🚂",
+            "aparecerEn": "54",
+            "duracionSeg": 3.5
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.35,
+            "lat": -32.59,
+            "texto": "USPALLATA",
+            "tipo": "pin",
+            "aparecerEn": "Uspallata"
+          },
+          {
+            "lon": -70.6,
+            "lat": -32.83,
+            "texto": "LOS ANDES",
+            "tipo": "pin",
+            "aparecerEn": "Uspallata"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Vía FFCC Trasandino, Los Andes 20230517.jpg",
+            "buscar": "Vía FFCC Trasandino Los Andes",
+            "pie": "VÍA EN LOS ANDES · 2023",
+            "aparecerEn": "consorcio",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Los Andes · 11-06-2026",
+          "dice": "Costaría"
+        },
+        "clave": [
+          "54 kilómetros",
+          "sin depender",
+          "9.600 millones",
+          "dos gobiernos"
+        ]
+      }
+    ],
+    "remate": "¿Quién debería pagar ese túnel: Chile, Argentina o los privados?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.7,
+          -32.85
+        ],
+        "zoom": 7.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.4,
+        "lat": -33.4,
+        "texto": "¿CHILE O ARGENTINA?"
+      },
+      {
+        "lon": -69.3,
+        "lat": -32.4,
+        "texto": "¿LOS PRIVADOS?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena (Biblioteca Nacional de Chile): El ferrocarril trasandino (1872-1984): inaugurado en abril de 1910; ~100.000 pasajeros al año en sus dos primeras décadas; aluvión de 1934; pasajeros hasta 1979; carga hasta 1984; alud en el lado chileno",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-100607.html"
+      },
+      {
+        "texto": "Memoria Chilena: Ferrocarril Trasandino — cerró en 1984 por altos costos de operación, escasa rentabilidad y dependencia de subsidios estatales",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-122716.html"
+      },
+      {
+        "texto": "Memoria Chilena: Ferrocarril Trasandino (hermanos Juan y Mateo Clark desde 1872; cremalleras; inaugurado en abril de 1910; cierre en 1984)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-122716.html"
+      },
+      {
+        "texto": "Los Andes (Mendoza), Luciana Sabina, 04-04-2020: las comitivas argentina y chilena se reunieron en Los Caracoles (crónica de Caras y Caretas)",
+        "url": "https://www.losandes.com.ar/cuando-todo-el-mundo-hablo-de-argentina-como-ejemplo-por-luciana-sabina"
+      },
+      {
+        "texto": "La Nación (Argentina), 18-07-2019: ampliación del viejo túnel ferroviario Caracoles para vehículos (de 4,9 a 10,6 m de ancho; a ~325 m del Cristo Redentor)",
+        "url": "https://www.lanacion.com.ar/economia/destinan-us750-millones-ampliar-tunel-cristo-redentor-nid2269010"
+      },
+      {
+        "texto": "Diario Uno (Mendoza), 25-12-2022: Vialidad Nacional confirma la paralización por el hallazgo de maderos del túnel original, dos palas, un pico y un clavo",
+        "url": "https://www.diariouno.com.ar/sociedad/la-historia-detras-del-fortuito-hallazgo-centenario-que-paralizo-la-obra-del-tunel-caracoles-n1065296"
+      },
+      {
+        "texto": "Los Andes (Mendoza), 03-04-2024: obra pausada en octubre de 2022; las empresas se retiraron a fines de 2023",
+        "url": "https://www.losandes.com.ar/sociedad/tren-trasandino-a-114-anos-de-la-inauguracion-del-tunel-suspendieron-las-obras-para-convertirlo-en-vehicular"
+      },
+      {
+        "texto": "Reuters, 18-08-2026: el paso Cristo Redentor reabre tras un cierre récord de 34 días",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/08/18/key-border-crossing-between-argentina-and-chile-reopens-after-weather-closure"
+      },
+      {
+        "texto": "Noticias NQN, 10-08-2026: al menos 1.500 camiones documentados esperando cruzar a Chile",
+        "url": "https://www.noticiasnqn.com.ar/amp/noticias/2026/08/10/347389-el-paso-cristo-redentor-rompio-un-record-y-crece-la-incertidumbre-por-su-reapertura"
+      },
+      {
+        "texto": "Los Andes (Mendoza), 11-06-2026: consorcio Beler S.A. e International Nusantara Investment propone un túnel ferroviario de 54 km Uspallata–Los Andes (USD 9.600 millones), en etapa preliminar",
+        "url": "https://www.losandes.com.ar/sociedad/nuevo-tren-mendoza-chile-los-detalles-del-megaproyecto-usd-9600-millones-construir-4-anos-n5994470"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -69.7,
+        -32.85
+      ],
+      "zoomInicial": 7.4,
+      "zoomFinal": 7.8,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "ferrocarril-trasandino",
+          "puntos": [
+            [
+              -70.6,
+              -32.83
+            ],
+            [
+              -70.32,
+              -32.91
+            ],
+            [
+              -70.16,
+              -32.87
+            ],
+            [
+              -70.13,
+              -32.84
+            ],
+            [
+              -70.07,
+              -32.83
+            ],
+            [
+              -70.0,
+              -32.81
+            ],
+            [
+              -69.92,
+              -32.82
+            ],
+            [
+              -69.76,
+              -32.85
+            ],
+            [
+              -69.35,
+              -32.59
+            ],
+            [
+              -69.2,
+              -32.95
+            ],
+            [
+              -68.83,
+              -32.89
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "cruzaba",
+          "etiqueta": "FERROCARRIL TRASANDINO"
+        },
+        {
+          "id": "tunel-propuesto",
+          "puntos": [
+            [
+              -69.35,
+              -32.59
+            ],
+            [
+              -70.6,
+              -32.83
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 5,
+          "dice": "54",
+          "etiqueta": "TÚNEL PROPUESTO 54 KM"
+        }
+      ]
+    }
+  }
+}

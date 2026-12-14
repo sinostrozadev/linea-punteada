@@ -1,0 +1,557 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-13-frontera-grau-prat",
+  "titulo": "Hundió la Esmeralda en Iquique y devolvió la espada de Prat 🇵🇪🇨🇱",
+  "descripcion": "En 1879, el marino peruano Miguel Grau hundió a la corbeta Esmeralda en Iquique; Arturo Prat murió en la cubierta del Huáscar. Doce días después, desde Pisagua, Grau le escribió a la viuda, Carmela Carvajal, y le devolvió la espada, el anillo de matrimonio y las fotografías de su marido. Ella le respondió desde Valparaíso el 1 de agosto: no lo culpaba. Grau murió en Angamos el 8 de octubre; hoy el Huáscar es museo de la Armada de Chile en Talcahuano, y un homenaje de bronce de la Armada marca el lugar donde cayó Grau. ¿Quién fue más héroe?\n\nFuentes:\n- Mineduc (Currículum Nacional): las dos cartas\n- Wikisource: carta, inventario y respuesta\n- Memoria Chilena: Arturo Prat\n- Andina: los restos de Grau\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#chile",
+    "#peru",
+    "#iquique",
+    "#mapas"
+  ],
+  "props": {
+    "id": "2026-12-13-frontera-grau-prat",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "HUÁSCAR — LA ESPADA DE PRAT",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "En Talcahuano, la Armada de Chile honra a Miguel Grau en el mismo barco con que hundió a la Esmeralda en 1879. Fue en Iquique, el 21 de mayo.",
+      "rotulo": "HUÁSCAR",
+      "planos": [
+        {
+          "centro": [
+            -72,
+            -28
+          ],
+          "zoom": 4.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.15,
+            -20.22
+          ],
+          "zoom": 7,
+          "entrada": "zoom",
+          "en": "Iquique",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -74,
+          "lat": -17,
+          "mirar": [
+            -73.11,
+            -36.72
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -68.5,
+          "lat": -30,
+          "mirar": [
+            -73.11,
+            -36.72
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -73.11,
+          "lat": -36.72,
+          "texto": "TALCAHUANO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.15,
+          "lat": -20.22,
+          "texto": "IQUIQUE",
+          "tipo": "pin",
+          "aparecerEn": "Iquique",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Monitor Huáscar vista en lateral.jpg",
+          "buscar": "Monitor Huáscar Talcahuano",
+          "pie": "EL HUÁSCAR · TALCAHUANO HOY",
+          "aparecerEn": "barco",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "Talcahuano",
+        "Armada de Chile",
+        "Grau",
+        "Esmeralda"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Arturo Prat salta al abordaje del Huáscar y muere en su cubierta. Tenía 31 años. Los peruanos anotan lo que llevaba encima: una espada sin vaina, su anillo de matrimonio y tres fotografías, una de su esposa.",
+        "rotulo": {
+          "texto": "INVENTARIO",
+          "dice": "anotan"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.15,
+              -20.22
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.15,
+              -20.22
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "en": "anotan",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.3,
+            "lat": -20.22,
+            "texto": "OCÉANO PACÍFICO",
+            "tipo": "mar",
+            "aparecerEn": "Prat"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.25,
+            "lat": -20.16,
+            "icono": "⚔️",
+            "escala": 1,
+            "aparecerEn": "espada"
+          },
+          {
+            "lon": -70.12,
+            "lat": -20.24,
+            "icono": "💍",
+            "escala": 0.9,
+            "aparecerEn": "anillo"
+          },
+          {
+            "lon": -70.2,
+            "lat": -20.3,
+            "icono": "🖼️",
+            "escala": 0.9,
+            "aparecerEn": "fotografías"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Combate Naval Iquique-Thomas Somerscales.jpg",
+            "buscar": "Combate Naval Iquique Somerscales",
+            "pie": "COMBATE DE IQUIQUE · ÓLEO",
+            "aparecerEn": "salta",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Arturo Prat por Boltz.jpg",
+            "buscar": "Arturo Prat retrato",
+            "pie": "ARTURO PRAT · ÓLEO",
+            "aparecerEn": "Tenía",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "3 FOTOS",
+            "sub": "UNA ESPADA · UN ANILLO",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "tres",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Prat",
+          "31 años",
+          "espada sin vaina",
+          "anillo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Doce días después, desde Pisagua, Grau le escribe a la viuda, Carmela Carvajal: «Un sagrado deber me autoriza a dirigirme a usted». La carta y la espada viajan hasta Valparaíso.",
+        "rotulo": {
+          "texto": "LA CARTA",
+          "dice": "escribe"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.21,
+              -19.6
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "en": "Valparaíso",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.21,
+            "lat": -19.6,
+            "texto": "PISAGUA",
+            "tipo": "pin",
+            "aparecerEn": "Pisagua"
+          },
+          {
+            "lon": -71.62,
+            "lat": -33.04,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Valparaíso"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Retrato de busto del Almirante Miguel Grau Seminario.jpg",
+            "buscar": "Miguel Grau retrato",
+            "pie": "MIGUEL GRAU · RETRATO",
+            "aparecerEn": "sagrado",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Doce días",
+          "Pisagua",
+          "sagrado deber",
+          "Valparaíso"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Carmela contesta en agosto. Le agradece «la hidalguía del caballero antiguo». Le aclara que no lo culpa de la muerte de su marido. Y escribe que esa espada vale más por no haber sido rendida.",
+        "rotulo": {
+          "texto": "NO LO CULPA",
+          "dice": "culpa"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "en": "espada",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Valparaiso Port Dusk Time Lapse (CC).webm",
+            "buscar": "Valparaiso port time lapse",
+            "pie": "VALPARAÍSO · HOY",
+            "aparecerEn": "contesta",
+            "duracionSeg": 4,
+            "desdeSeg": 6
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Carmela carvajal.JPG",
+            "buscar": "Carmela Carvajal",
+            "pie": "CARMELA CARVAJAL",
+            "aparecerEn": "aclara",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "agosto",
+          "caballero antiguo",
+          "no lo culpa",
+          "rendida"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "El 8 de octubre, en Angamos, un proyectil chileno da en la torre de mando del Huáscar. Grau muere ahí, a los 45 años. Chile captura su barco.",
+        "rotulo": {
+          "texto": "ANGAMOS",
+          "dice": "Angamos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71,
+              -28
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.52,
+              -23.02
+            ],
+            "zoom": 8,
+            "entrada": "zoom",
+            "en": "Angamos",
+            "deriva": 0.3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -71.4,
+            "lat": -22.4,
+            "mirar": [
+              -70.52,
+              -23.02
+            ],
+            "expresion": "triste",
+            "escala": 0.9,
+            "aparecerEn": "muere"
+          },
+          {
+            "pais": "CL",
+            "lon": -69.6,
+            "lat": -23.7,
+            "mirar": [
+              -70.52,
+              -23.02
+            ],
+            "expresion": "triste",
+            "escala": 0.9,
+            "aparecerEn": "muere"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.52,
+            "lat": -23.02,
+            "texto": "PUNTA ANGAMOS",
+            "tipo": "pin",
+            "aparecerEn": "Angamos"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Combate naval de Angamos - Somerscales (1890).jpg",
+            "buscar": "Combate naval de Angamos Somerscales",
+            "pie": "COMBATE DE ANGAMOS · ÓLEO",
+            "aparecerEn": "proyectil",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "8 de octubre",
+          "torre de mando",
+          "45 años"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy el Huáscar es museo flotante en Talcahuano. Donde cayó Grau, la Armada chilena marcó el lugar con un homenaje de bronce. En Perú lo llaman el Caballero de los Mares.",
+        "rotulo": {
+          "texto": "BRONCE",
+          "dice": "bronce"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72,
+              -30
+            ],
+            "zoom": 5,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.11,
+              -36.72
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "Talcahuano",
+            "deriva": 0.3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -73.11,
+            "lat": -36.72,
+            "texto": "TALCAHUANO",
+            "tipo": "pin",
+            "aparecerEn": "Talcahuano"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Huascar en Talcahuano 01.jpg",
+            "buscar": "Huascar Talcahuano Grau",
+            "pie": "HUÁSCAR · DONDE CAYÓ GRAU",
+            "aparecerEn": "cayó",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "museo flotante",
+          "homenaje de bronce",
+          "Caballero de los Mares"
+        ]
+      }
+    ],
+    "remate": "¿Quién fue más héroe: Prat, que saltó al abordaje, o Grau, que devolvió su espada?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -72.5,
+          -26
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -75.5,
+        "lat": -14,
+        "texto": "¿GRAU?"
+      },
+      {
+        "lon": -70,
+        "lat": -33.5,
+        "texto": "¿O PRAT?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Ministerio de Educación de Chile (Currículum Nacional): carta de Grau (Pisagua, 2-6-1879) y respuesta de Carmela Carvajal (Valparaíso, 1-8-1879)",
+        "url": "https://www.curriculumnacional.cl/614/articles-31206_recurso_pdf.pdf"
+      },
+      {
+        "texto": "Wikisource: texto de la carta de Grau, inventario de los objetos de Prat y respuesta de Carmela Carvajal",
+        "url": "https://es.wikisource.org/wiki/Carta_de_condolencias_de_Miguel_Grau_Seminario_a_Carmela_Carvajal_vda._de_Prat"
+      },
+      {
+        "texto": "Memoria Chilena: Arturo Prat Chacón (1848-1879)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-3308.html"
+      },
+      {
+        "texto": "Andina (agencia estatal del Perú): Grau, sus restos y la cripta de la Escuela Naval",
+        "url": "https://andina.pe/agencia/noticia-miguel-grau-conoce-donde-estan-los-restos-del-heroe-naval-del-peru-video-1002640.aspx"
+      },
+      {
+        "texto": "Wikimedia Commons: lugar del Huáscar donde cayó Grau, homenaje de la Armada de Chile",
+        "url": "https://commons.wikimedia.org/wiki/File:Huascar_en_Talcahuano_01.jpg"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 5,
+      "centro": [
+        -70.6,
+        -21
+      ],
+      "zoomInicial": 5.6,
+      "zoomFinal": 7.2,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "carta",
+          "puntos": [
+            [
+              -70.21,
+              -19.6
+            ],
+            [
+              -70.6,
+              -23.5
+            ],
+            [
+              -71.2,
+              -28
+            ],
+            [
+              -71.62,
+              -33.04
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "viajan",
+          "etiqueta": "LA CARTA"
+        }
+      ]
+    }
+  }
+}

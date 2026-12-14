@@ -1,0 +1,766 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-tren-arica-la-paz",
+  "titulo": "Chile le debía un tren a Bolivia. Lo hizo y hoy casi no corre 🇨🇱🇧🇴",
+  "descripcion": "En mayo de 2021, un tren salió del puerto de Arica con 422 toneladas de acero para Bolivia: el primero con carga desde 2005. A los ocho días, la prueba se suspendió.\nEl ferrocarril Arica–La Paz nace del Tratado de Paz y Amistad de 1904: Chile se obligó a construirlo a su costo, y se inauguró en 1913. En el lado chileno, una crecida del río Lluta se llevó dos puentes en 2001 y la arrendataria paró en 2005. Chile lo rehabilitó (más de 45 millones de dólares, según su canciller en 2013) y dijo haber cumplido el tratado; la Cancillería boliviana respondió que el tramo llevaba años paralizado. En 2021 fue el gobierno boliviano el que suspendió la prueba, tras un acuerdo con sus transportistas. En octubre de 2026 Bolivia anunció un plan para reactivarlo, y un sindicato de choferes dijo que no lo dejará operar. ¿Tren o camión?\n\nFuentes:\n- Tratado de Paz y Amistad entre Chile y Bolivia (1904), art. III\n- Ministerio de Transportes de Chile, 13-05-2013: centenario y rehabilitación\n- Mundo Marítimo y Cooperativa, mayo de 2013: Piñera en el centenario y respuesta de Bolivia\n- Correo del Sur, 08-05-2021; El Dínamo, 13-05-2021; El Periodista, 19-05-2021: la prueba de carga y su suspensión\n- Ministerio de Obras Públicas de Bolivia, 17-10-2026, y Emol, 19-10-2026: plan de reactivación\n- El Deber / eju.tv, 27-10-2026, y Correo del Sur, 20-10-2026: la operadora y los choferes\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#bolivia",
+    "#arica"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-tren-arica-la-paz",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/JdUCY8-PSU8",
+    "cabecera": "ARICA — EL TREN DE 1904",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Un tratado obligó a Chile a darle a Bolivia un tren hasta el mar. Mayo de 2021: ese tren sale de Arica con 422 toneladas de acero, el primero con carga en casi dieciséis años. A los ocho días, la prueba se suspende. ¿Quién paró el tren?",
+      "rotulo": "ARICA–LA PAZ",
+      "planos": [
+        {
+          "centro": [
+            -69.4,
+            -17.7
+          ],
+          "zoom": 6.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.31,
+            -18.47
+          ],
+          "zoom": 8.6,
+          "entrada": "zoom",
+          "en": "Arica",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.31,
+            -18.47
+          ],
+          "zoom": 9.2,
+          "entrada": "corte",
+          "en": "dieciséis",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -70.9,
+          "lat": -19.6,
+          "mirar": [
+            -68.15,
+            -16.5
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "BO",
+          "lon": -67.6,
+          "lat": -17.2,
+          "mirar": [
+            -70.31,
+            -18.47
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.31,
+          "lat": -18.47,
+          "texto": "PUERTO DE ARICA",
+          "tipo": "pin",
+          "aparecerEn": "Arica"
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "422 T",
+          "sub": "ACERO · ARICA → BOLIVIA",
+          "tipo": "cifra",
+          "icono": "🚂",
+          "aparecerEn": "422",
+          "duracionSeg": 3.5
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Estación Chinchorro, de Arica, Chile, con locomotora diésel General Electric, FCALP, tren turístico.jpg",
+          "buscar": "Estacion Chinchorro Arica FCALP",
+          "pie": "LOCOMOTORA DEL FCALP · ARICA",
+          "aparecerEn": "acero",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "tratado",
+        "422 toneladas",
+        "dieciséis años",
+        "¿Quién paró el tren?"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Lo dice el artículo tercero del Tratado de Paz y Amistad de 1904: Chile construiría a su costo un ferrocarril de Arica al Alto de La Paz. Era parte de lo que Bolivia recibía a cambio de su costa.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "1904",
+          "dice": "1904"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.3,
+              -17.5
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.6,
+              -16.9
+            ],
+            "zoom": 6.6,
+            "entrada": "paneo",
+            "en": "Paz",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.6,
+              -20.6
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "en": "costa",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.15,
+            "lat": -16.5,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": "Paz"
+          },
+          {
+            "lon": -70.4,
+            "lat": -22.0,
+            "texto": "ANTIGUA COSTA BOLIVIANA",
+            "tipo": "pin",
+            "aparecerEn": "costa"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ferrocarril-Arica-La-Paz.jpg",
+            "buscar": "Ferrocarril Arica La Paz map",
+            "pie": "PLANO DEL FERROCARRIL · 1913",
+            "aparecerEn": "Tratado",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Tratado de Paz y Amistad · 1904 · art. III",
+          "dice": "Tratado"
+        },
+        "clave": [
+          "1904",
+          "artículo tercero",
+          "a su costo",
+          "su costa"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Se inauguró en 1913. Sube desde el mar a más de cuatro mil metros, y en el tramo más empinado usaba cremallera: un riel dentado donde engancha un piñón de la locomotora.",
+        "rotulo": {
+          "texto": "CREMALLERA",
+          "dice": "cremallera"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.75,
+              -18.1
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.75,
+              -18.1
+            ],
+            "zoom": 8.4,
+            "entrada": "corte",
+            "en": "cremallera",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.56,
+            "lat": -17.75,
+            "texto": "CUMBRE DE LA VÍA",
+            "tipo": "pin",
+            "aparecerEn": "metros"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "+4.000 M",
+            "sub": "ALTURA MÁXIMA DE LA VÍA",
+            "tipo": "cifra",
+            "icono": "montana",
+            "aparecerEn": "cuatro",
+            "duracionSeg": 3.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:FCALP Dzz1' Esslingen 3561-62 1910.jpg",
+            "buscar": "FCALP Esslingen rack locomotive",
+            "pie": "LOCOMOTORA DE CREMALLERA",
+            "aparecerEn": "Sube",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1913",
+          "cuatro mil metros",
+          "cremallera",
+          "riel dentado"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En el lado chileno, una crecida del río Lluta se llevó dos puentes. La vía se reparó, pero ya perdía carga frente a las carreteras. En noviembre de 2005, la empresa que arrendaba el tramo paró los trenes. Al año siguiente, quebró.",
+        "rotulo": {
+          "texto": "QUEBRÓ",
+          "dice": "quebró"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.1,
+              -18.42
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.1,
+              -18.42
+            ],
+            "zoom": 9.8,
+            "entrada": "corte",
+            "en": "noviembre",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.2,
+            "lat": -18.4,
+            "texto": "RÍO LLUTA",
+            "tipo": "pin",
+            "aparecerEn": "Lluta"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2 PUENTES",
+            "sub": "SE LOS LLEVÓ LA CRECIDA",
+            "tipo": "cifra",
+            "icono": "🌊",
+            "aparecerEn": "puentes",
+            "duracionSeg": 3.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Línea del Tren Visviri.jpg",
+            "buscar": "Linea del Tren Visviri",
+            "pie": "VÍA DEL TREN · VISVIRI 2025",
+            "aparecerEn": "noviembre",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "río Lluta",
+          "dos puentes",
+          "2005",
+          "quebró"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En el centenario, con la vía ya rehabilitada, el presidente Piñera viajó en tren hasta Poconchile y dijo que Chile había cumplido el tratado religiosamente. Bolivia respondió que el tramo chileno llevaba años paralizado, y que eso era incumplir el tratado.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "¿CUMPLIDO?",
+          "dice": "cumplido"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.08,
+              -18.45
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.3,
+              -17.6
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "en": "Bolivia",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.08,
+            "lat": -18.45,
+            "texto": "POCONCHILE",
+            "tipo": "pin",
+            "aparecerEn": "Poconchile"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -70.9,
+            "lat": -19.6,
+            "mirar": [
+              -67.6,
+              -17.2
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Bolivia"
+          },
+          {
+            "pais": "BO",
+            "lon": -67.6,
+            "lat": -17.2,
+            "mirar": [
+              -70.9,
+              -19.6
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Bolivia"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:San Jerónimo, Poconchile, Chile.jpg",
+            "buscar": "San Jeronimo Poconchile",
+            "pie": "POCONCHILE · VALLE DE LLUTA",
+            "aparecerEn": "Piñera",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Mundo Marítimo y Cooperativa · mayo 2013",
+          "dice": "Piñera"
+        },
+        "clave": [
+          "centenario",
+          "religiosamente",
+          "paralizado",
+          "incumplir"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: en 2021, la prueba no la frenó Chile. El tren cruzó por Charaña y llegó a Viacha, cerca de La Paz. Tras cinco días de bloqueos de camioneros, el gobierno boliviano, los transportistas y la operadora acordaron suspenderla. Según la entonces gerenta de Ferroviaria Andina, el tren volvió vacío.",
+        "rotulo": {
+          "texto": "VOLVIÓ VACÍO",
+          "dice": "vacío"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.45,
+              -17.59
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.6,
+              -16.9
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "en": "Viacha",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.2,
+              -17.6
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "en": "camioneros",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.45,
+            "lat": -17.59,
+            "texto": "CHARAÑA",
+            "tipo": "pin",
+            "aparecerEn": "Charaña"
+          },
+          {
+            "lon": -68.3,
+            "lat": -16.65,
+            "texto": "VIACHA",
+            "tipo": "pin",
+            "aparecerEn": "Viacha"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -70.9,
+            "lat": -19.6,
+            "mirar": [
+              -67.6,
+              -17.2
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "camioneros"
+          },
+          {
+            "pais": "BO",
+            "lon": -67.6,
+            "lat": -17.2,
+            "mirar": [
+              -70.9,
+              -19.6
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "camioneros"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Charaña, Bolivia en 2009.jpg",
+            "buscar": "Charana Bolivia",
+            "pie": "CHARAÑA, BOLIVIA · 2009",
+            "aparecerEn": "Charaña",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "no la frenó Chile",
+          "Viacha",
+          "cinco días",
+          "vacío"
+        ],
+        "tarjetas": [
+          {
+            "texto": "5 DÍAS",
+            "sub": "DE BLOQUEOS DE CAMIONEROS",
+            "tipo": "cifra",
+            "icono": "🚛",
+            "aparecerEn": "cinco",
+            "duracionSeg": 3.5
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy, en el lado chileno corre sobre todo un tren turístico, de Arica a Poconchile. Según el gobierno boliviano, más del 80 % de su comercio exterior sale por Arica y Antofagasta, en unos 300 camiones al día. En octubre anunció que quiere volver al tren. Un dirigente de choferes respondió que eso les quita trabajo: «No vamos a dejar que opere el tren».",
+        "rotulo": {
+          "texto": "300 CAMIONES",
+          "dice": "300"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.8,
+              -18.3
+            ],
+            "zoom": 6.8,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.3,
+              -17.6
+            ],
+            "zoom": 6.8,
+            "entrada": "paneo",
+            "en": "octubre",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.6,
+            "lat": -18.25,
+            "icono": "🚛",
+            "ruta": [
+              [
+                -70.31,
+                -18.48
+              ],
+              [
+                -70.05,
+                -18.42
+              ],
+              [
+                -69.75,
+                -18.25
+              ],
+              [
+                -69.56,
+                -18.2
+              ],
+              [
+                -69.3,
+                -18.2
+              ],
+              [
+                -69.04,
+                -18.29
+              ]
+            ],
+            "duracionSeg": 4,
+            "escala": 0.9,
+            "aparecerEn": "camiones"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "+80 %",
+            "sub": "COMERCIO EXTERIOR BOLIVIANO POR CHILE",
+            "tipo": "cifra",
+            "icono": "🚛",
+            "aparecerEn": "80",
+            "duracionSeg": 3.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Tren vs transporte carretero (33221134632).jpg",
+            "buscar": "Tren vs transporte carretero Arica",
+            "pie": "TREN Y CAMIONES · ARICA 2017",
+            "aparecerEn": "turístico",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Min. de Obras Públicas de Bolivia · oct. 2026",
+          "dice": "gobierno"
+        },
+        "clave": [
+          "tren turístico",
+          "80 %",
+          "300 camiones",
+          "No vamos a dejar"
+        ]
+      }
+    ],
+    "remate": "¿Chile cumplió con el tratado, o le debe a Bolivia un tren que funcione?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.3,
+          -17.6
+        ],
+        "zoom": 7.0,
+        "entrada": "corte",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.9,
+        "lat": -19.4,
+        "texto": "¿CUMPLIÓ?"
+      },
+      {
+        "lon": -68.2,
+        "lat": -16.9,
+        "texto": "¿LE DEBE UN TREN?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Tratado de Paz y Amistad entre Chile y Bolivia (20-10-1904), art. III: ferrocarril Arica–Alto de La Paz a costo de Chile",
+        "url": "https://cooperativa.cl/noticias/pais/relaciones-exteriores/bolivia/texto-completo-del-tratado-de-paz-y-amistad-de-1/2004-10-20/100031.html"
+      },
+      {
+        "texto": "Ministerio de Transportes de Chile, 13-05-2013: el ferrocarril Arica–La Paz celebra 100 años (inversión US$ 45 millones)",
+        "url": "https://mtt.gob.cl/ferrocarril-arica-la-paz-celebra-100-anos-de-historia/"
+      },
+      {
+        "texto": "Mundo Marítimo, 17-05-2013: Piñera recorre el tramo hasta Poconchile; 'lo cumplió religiosamente'; canciller: más de 45 millones de dólares",
+        "url": "https://mundomaritimo.cl/noticias/presidente-pinera-estuvo-en-recorrido-de-tramo-de-ferrocarril-arica-la-paz"
+      },
+      {
+        "texto": "Cooperativa, 17-05-2013: la Cancillería boliviana dice que el tramo chileno está paralizado desde hace varios años",
+        "url": "https://www.cooperativa.cl/noticias/site/artic/20130517/pags-amp/20130517190214.html"
+      },
+      {
+        "texto": "Correo del Sur, 08-05-2021: el tren con 422 toneladas de acero llega a Visviri y Charaña rumbo a Viacha",
+        "url": "https://correodelsur.com/economia/20210508/ferrocarril-cumple-tramo-arica-viacha-la-primera-parte-del-plan-de-reactivacion.html"
+      },
+      {
+        "texto": "El Dínamo, 13-05-2021: Bolivia suspende la prueba técnica ante la presión de los camioneros",
+        "url": "https://www.eldinamo.cl/mundo/2021/05/13/bolivia-suspende-prueba-tecnica-tren-arica-la-paz-ante-presion-de-camioneros/"
+      },
+      {
+        "texto": "El Periodista, 19-05-2021: crecida del Lluta (2001), cierre (2005), prueba de 2021 y bloqueo de cinco días",
+        "url": "https://www.elperiodista.cl/2021/05/ferrocarril-entre-bolivia-y-chile-arranca-marcha-atras/"
+      },
+      {
+        "texto": "Ministerio de Obras Públicas de Bolivia, 17-10-2026: plan para reactivar el corredor Arica–La Paz; más del 80 % de la carga por Arica y Antofagasta, unos 300 camiones diarios",
+        "url": "https://www.oopp.gob.bo/nota_prensa/paz-y-zamora-proyectan-reactivar-el-ferrocarril-arica-la-paz-para-incrementar-el-movimiento-de-carga-boliviana/"
+      },
+      {
+        "texto": "eju.tv / El Deber, 27-10-2026: el tren de 2021 volvió vacío, según Cynthia Aramayo; los choferes: 'No vamos a dejar que opere el tren'",
+        "url": "https://eju.tv/2026/10/tras-20-anos-el-ferrocarril-arica-la-paz-busca-volver-y-mover-400-000-toneladas-por-ano/"
+      },
+      {
+        "texto": "Correo del Sur, 20-10-2026: choferes asalariados rechazan el tren a Chile",
+        "url": "https://correodelsur.com/sociedad/20261020/choferes-asalariados-rechazan-el-tren-a-chile-y-advierten-con-defender-sus-empleos.html"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 5,
+      "centro": [
+        -69.4,
+        -17.7
+      ],
+      "zoomInicial": 6.4,
+      "zoomFinal": 6.4,
+      "paises": [
+        "Chile",
+        "Bolivia",
+        "Peru"
+      ],
+      "lineas": [
+        {
+          "id": "ferrocarril",
+          "puntos": [
+            [
+              -70.31,
+              -18.48
+            ],
+            [
+              -70.07,
+              -18.45
+            ],
+            [
+              -69.85,
+              -18.3
+            ],
+            [
+              -69.7,
+              -18.1
+            ],
+            [
+              -69.56,
+              -17.75
+            ],
+            [
+              -69.47,
+              -17.6
+            ],
+            [
+              -69.45,
+              -17.59
+            ],
+            [
+              -69.1,
+              -17.2
+            ],
+            [
+              -68.6,
+              -16.9
+            ],
+            [
+              -68.3,
+              -16.65
+            ],
+            [
+              -68.19,
+              -16.5
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "ferrocarril",
+          "etiqueta": "ARICA–LA PAZ"
+        }
+      ]
+    }
+  }
+}

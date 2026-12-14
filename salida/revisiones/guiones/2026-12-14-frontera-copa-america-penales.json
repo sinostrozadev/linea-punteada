@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-14-frontera-copa-america-penales",
+  "canal": "linea-punteada",
+  "titulo": "Chile ganó 2 finales a la Argentina de Messi sin hacerle gol 🇨🇱🇦🇷",
+  "ranura": "2026-12-16T12:00",
+  "ronda": 3,
+  "aprobado": true,
+  "bloqueantes": { "B1": false, "B2": false, "B3": false, "B4": false, "B5": false, "B6": false, "B7": false },
+  "maquina": {
+    "validar_guion": "208 palabras, ~87,2 s estimados (sin cierre), título 65 chars, schema + fórmula (directa) + cámara OK",
+    "camara": "13 planos en 87,6 s, 6,73 s/plano, 5 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": { "gancho": 5, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 3 },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos verificados abriendo fuentes: FIFA (2803933): 0-0, 4-2 en penales, fallan Vidal, Messi (por arriba) y Biglia, Bravo ataja a Biglia, Silva cierra, final en Nueva Jersey. FIFA 27-06-2016: Messi 'se terminó para mí la selección'. Fox Sports (tanda 2015): 4-1, Higuaín por arriba, Bravo ataja a Banega, Alexis cierra (SI: 'scuffed Panenka'; 'picado' correcto); Eurosport/Al Jazeera/ESPN: primer título en 99 años, Estadio Nacional, 4-jul-2015. 82.026 espectadores (Soccer America) y 8.267 km (gran círculo) OK. 8 de 9 en penales = 4/4 + 4/5 OK.",
+    "Trofeo del Centenario (el punto pedido): ESPN/Télam 2016 dice que el campeón 'se quedará con ella de manera definitiva en sus vitrinas' (trofeo especial dorado, no el histórico); CNN Chile 2019 cita a CONMEBOL: 'la Copa Centenario fue única y Chile se quedó con la original en sus vitrinas' (cada ganador normal recibe réplica). La frase de la voz ('se hizo una sola vez, para que el campeón se la quedara para siempre. Hoy está en Chile') está sostenida por dos fuentes; no afirma dónde se exhibe. Aceptable. Matiz: ninguna fuente abierta confirma el paradero actual con fecha reciente (la última es 2019), 'hoy' descansa en esa declaración; riesgo bajo.",
+    "Disputa de estatus (no bloqueante, pero atender): en 2019 CONMEBOL dijo que la Centenario fue 'conmemorativa' y que el título oficial de Copa América es solo el de 2015, aunque 'Chile es bicampeón del continente'; la ANFP sostiene que vale igual (La Opinión, CNN Chile, Emol). La voz usa 'bicampeón' sin 'de la Copa América' y el título habla de 'finales', así que es defendible. La DESCRIPCIÓN dice 'ganó sus dos únicas Copas América' y 'bicampeón' sin matiz: ahí sí se da por cierta la versión de la ANFP.",
+    "Gancho 5: paradoja completa en la 1.ª frase ('dos finales a la Argentina de Messi sin hacerle un gol en 240 minutos de juego'), número temprano, y la 2.ª frase pone la escena humana con lugar y fecha (Santiago, julio 2015, Alexis, penal picado). Corregidos los problemas de la ronda 2 (Panenka, choque con los goles de penal).",
+    "Claridad 4: 2015 → 'al año siguiente' → 2016 limpio; 'cancha neutral' y 'a más de ocho mil kilómetros de Santiago' sin afirmar hinchada. Fricción menor: 'Vidal falla el primer penal de Chile' y luego 'Messi manda el suyo' en una sola frase corrida.",
+    "Ritmo/cámara 4: 0 errores y 0 avisos, 6,73 s/plano, 6 fotos/clip de 4 s con pies que nombran lo que se ve (MEADOWLANDS para el humedal es honesto). Quitada la repetición de MetLife. Los Andes en satelital siguen siendo algo decorativos.",
+    "Giro 4: renuncia de Messi esa noche y 'en agosto vuelve' es inversión humana real; el cierre con el trofeo 'para siempre en Chile' y '240 minutos / ocho de nueve' añade huella actual.",
+    "Variedad 4: frases propias, sin andamiaje de plantilla.",
+    "Cierre 4: '¿Chile ganó las dos finales o Argentina las perdió?' divide a ambos públicos con honestidad; el trofeo en Chile da una huella 'hoy' que antes faltaba.",
+    "Parecido viral 3: contra Huáscar y Ushuaia abre con escena humana y una paradoja que se entiende en una frase (bien), pero sigue siendo trivia de fútbol: no hay objeto/lugar de un país en manos del otro ni paradoja práctica de frontera (el trofeo 'del otro lado de la cordillera' es un ancla débil). Techo del tema; se aprueba por promedio exacto 4,0 sin ninguna nota < 3."
+  ],
+  "cambios": [
+    "Descripción (obligatorio antes de subir): sustituir 'Chile ganó sus dos únicas Copas América' por 'sus dos títulos continentales' (o 'dos finales de Copa América') y añadir una línea neutra: 'CONMEBOL considera la Centenario un torneo conmemorativo; la ANFP la cuenta como una Copa América más'. Quitar 'bicampeón' de la descripción o acotarlo igual.",
+    "Opcional (voz): en la escena 3, partir en dos frases 'Vidal falla el primer penal de Chile. Y Messi manda el suyo por encima del travesaño' sin cambiar el sentido.",
+    "Opcional: acortar el clip satelital de los Andes o dejarlo solo cuando la voz diga 'cordillera'.",
+    "Decisión del orquestador, no del revisor: la nota de parecido_viral (3) es el techo del tema; programar con esa expectativa de rendimiento."
+  ],
+  "hechos_dudosos": [
+    "Estatus de la Copa Centenario: disputa CONMEBOL (conmemorativa, solo 2015 oficial) vs ANFP (vale igual). La voz no toma partido; la descripción sí ('dos únicas Copas América').",
+    "'Hoy está en Chile': respaldado por declaración de CONMEBOL 2019 vía El Mercurio/CNN Chile y por ESPN/Télam 2016 ('de manera definitiva'); sin fuente de paradero reciente ni de museo (el guion no lo afirma).",
+    "'En agosto vuelve': comunicado del 12-08-2016; el regreso en cancha fue el 1-09. Aceptable."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-13",
+  "fuentes_revisor": [
+    "https://inside.fifa.com/en/news/chile-claim-copa-america-as-argentina-pay-the-penalty-2803933",
+    "https://inside.fifa.com/es/news/messi-se-termino-para-mi-la-seleccion-2803964",
+    "https://www.foxsports.com/stories/soccer/copa-america-final-penalty-shootout",
+    "https://www.si.com/soccer/2015/07/04/chile-argentina-copa-america-final-penalties-alexis-sanchez",
+    "https://espndeportes.espn.com/futbol/copa-america/nota/_/id/2713173/edicion-especial-del-trofeo-para-la-copa-centenario",
+    "https://www.cnnchile.com/deportes/se-abrio-la-polemica-chile-es-o-no-es-bicampeon-de-america_20190627/",
+    "https://laopinion.com/2019/06/27/chile-no-es-bicampeon-de-la-copa-america-aclara-conmebol/",
+    "https://www.emol.com/noticias/Deportes/2019/07/07/953848/Finalmente-la-Conmebol-puso-la-placa-de-Chile-campeon-2016-en-el-trofeo-de-la-Copa-America.html",
+    "https://www.socceramerica.com/publications/article/69348/crowd-count-copa-centenario-averages-more-than-46.html"
+  ]
+}

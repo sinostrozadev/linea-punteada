@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-14-frontera-antofagasta",
+  "canal": "linea-punteada",
+  "titulo": "Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱",
+  "ranura": "2026-12-17T18:00",
+  "ronda": 1,
+  "brazo": "C (110-140 s)",
+  "aprobado": false,
+  "bloqueantes": {
+    "hechos": false,
+    "imagenes_bajo_1200px": true
+  },
+  "maquina": {
+    "validar_guion": "OK: schema + formula + camara; 319 palabras, ~138,7 s, titulo 58 chars",
+    "camara": "15 planos en 138,2 s, 9,21 s/plano, 3 cortes, 0 errores, 0 avisos",
+    "imagenes": "Por API de Commons (13-12): Antofagasta-3.jpg 800x524; Vista del muelle ... 1876 815x550; Sotomayor 429x567 -> las 3 bajo 1200 px, el pipeline las omite en silencio. Cochrane 1212x782 (justo, OK); Muelle historico 1600x1200; Ejercito chileno 2270x1447; Av. Grecia 5184x3456."
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.57,
+  "motivos": "HECHOS (verificados por mi en La Tercera 12-02-2022, es.wikipedia Ocupacion de Antofagasta y en.wikipedia War of the Pacific; la busqueda web se agoto, asi que lo de SERMIG/Mercurio NO pude confirmarlo): (1) Censo boliviano 1878: La Tercera dice textualmente 8.508 habitantes, 6.554 chilenos (77,03 %) segun un censo de la autoridad boliviana; '3 de cada 4' esta bien redondeado y la voz lo atribuye ('Segun un censo boliviano de 1878'); correcto, aunque es una sola fuente de prensa para la cifra exacta (no bloqueante porque va atribuida y es la lectura conservadora). (2) Desembarco 14-02-1879: confirmado, sin resistencia; Cochrane y O'Higgins llegan ~6:10, Blanco Encalada ya estaba en la bahia desde el 26-12-1878; la frase del gancho 'tres barcos amanecen frente a Antofagasta' es una simplificacion (uno ya estaba ahi), tolerable. Sotomayor y 'unos doscientos' (100+100 en La Tercera; es.wiki habla de una compania por regimiento) OK; Zapata 35-40 y la cita 'no hay fuerzas con que contrarrestar a tres buques blindados' OK; retiro a Cobija OK. (3) Impuesto de 10 centavos por quintal: confirmado; la Asamblea lo aprobo en febrero de 1878 (la voz dice 'ese ano', ok); ambas versiones presentes (Bolivia: condicion del contrato y tribunales bolivianos; Chile: art. 4 del tratado de 1874, 25 anos), sin opinion: bien. Remate fijado para el 14-02-1879: confirmado. (4) 'Hoy el primer pais de origen de los inmigrantes en la region es Bolivia': NO pude abrir el PDF de SERMIG (imagen sin texto) ni el Mercurio; la tabla dice 38,2 % como ESTIMACION de SERMIG y ~40 % por Censo 2024. Esta dicho sin atribucion en la voz como hecho firme. No es bloqueante porque va acotado a 'la region', pero conviene atribuirlo ('segun el Servicio de Migraciones') y la descripcion ya cita la fuente. (5) 'Semanas despues Bolivia declaro la guerra': las fuentes difieren (1-03 vs anuncio 14-03); 'semanas' sirve. (6) En el gancho la frase 'La mayoria de la ciudad no era boliviana: era chilena' va sin atribucion antes de que el censo aparezca 40 s despues; respaldado por Memoria Chilena y es.wiki, pero conviene atribuirlo o abrir con la cifra.\n\nRUBRICA: gancho 4 (fecha + lugar nombrado + paradoja completa en 3 frases; pero la paradoja llega en la frase 4 y el numero 3 de cada 4 recien en la escena 2, no es temprano). claridad 4. ritmo_camara 4 (9,2 s/plano, 0 errores; ojo que 3 de las 7 fotos no apareceran). giro 3: 'Y aqui esta el giro: hoy la historia se ve al reves' es frase de plantilla, el dato de inmigrantes es regional y sin cifra ni escena humana, y llega justo antes de un cierre de 'hoy' (400 mil habitantes) que lo diluye. variedad 3: 'Y aqui esta el giro', escena 'hoy' de relleno con 400 mil, cadena de escenas fechas+nombres (Sotomayor, Zapata, Cobija) con tono de apunte escolar; mucho andamiaje de contexto para 139 s. cierre 4: pregunta-dilema honesta que divide (mapa o gente), sin tomar partido; el cierre actual funciona. parecido_viral 3: contra Huascar y Ushuaia, no abre con escena humana ni paradoja practica Chile-vecino de una frase; abre con una fecha y buques (escena de batalla), y la gente aparece despues. La paradoja es buena pero esta enterrada bajo la cronologia diplomatica (impuesto, tratado, tribunales, remate = 2 escenas de 'quien tiene la razon').\n\nPromedio 3,57 (<4) y 2 requisitos de imagen: no aprobado.",
+  "cambios": [
+    "IMAGENES (obligatorio; el pipeline omite en silencio todo lo menor a 1200 px de lado mayor): reemplazar 'File:Antofagasta-3.jpg' (800x524, gancho), 'File:Vista del muelle ferroviario y salitreras en Antofagasta 1876.jpg' (815x550, escena 1) y 'File:Emilio Sotomayor Baeza (1826-1894).jpg' (429x567, retrato vertical, escena 5) por archivos de Commons >= 1200 px con licencia permitida y con el pie ajustado a lo que se ve; si no hay, quitar el medio y aceptar mapa-solo. Sin esto el gancho y la escena del mito quedan sin foto y la escena Sotomayor/Cochrane queda con una sola foto (el Cochrane mide 1212 px: justo sobre el piso, verificar que pase).",
+    "PIES: 'File:Antofagasta-3.jpg' con pie 'ANTOFAGASTA · 1879' aparece en 'tropas' pero muestra la vista de la ciudad, no tropas: mover el aparecerEn a 'Antofagasta' o 'puerto'. 'File:Ejercito chileno en Antofagasta (1879).jpg' es un batallon en la Plaza Colon, no el desembarco: pie 'TROPAS CHILENAS · 1879' esta bien, pero no lo muestres con 'empezo' (la guerra); usa 'TROPAS CHILENAS EN ANTOFAGASTA · 1879'. 'MUELLE SALITRERO · HOY' (foto de 2005) OK. 'BLINDADO COCHRANE' es foto de 1903: aceptable sin ano. Retrato de Sotomayor: el pie esta bien.",
+    "GANCHO: abre con la paradoja humana y el numero en la primera frase, p. ej. 'En 1879, de cada 4 habitantes de Antofagasta, 3 eran chilenos. Pero la ciudad era de Bolivia.' (atribuir en la frase siguiente: 'segun un censo boliviano de 1878'), y recien despues el desembarco del 14 de febrero. Cambiar 'Tres barcos de guerra amanecen' por 'Barcos de guerra chilenos llegan' o 'Dos barcos llegan y un tercero ya estaba en la bahia' (el Blanco Encalada estaba desde el 26-12-1878).",
+    "ESCENA 'IMPUESTO + REMATE' (2 escenas, ~25 s): comprimir a una sola, manteniendo ambas versiones y el 25 anos / tribunales / remate el 14-02, y liberar ~15 s para una escena humana del 1878/1879 (quien eran esos chilenos: mineros, obreros del ferrocarril, la gente que recibio las tropas, sin inventar detalle: sale de Memoria Chilena / La Tercera).",
+    "GIRO: reemplazar 'Y aqui esta el giro: hoy la historia se ve al reves.' (frase de plantilla) por el dato directo atribuido: 'Hoy, segun el Servicio Nacional de Migraciones, el primer pais de origen de los inmigrantes en la region de Antofagasta es Bolivia.' Idealmente con la cifra (38 % estimado, verificar el PDF o el Censo 2024 del INE antes de decirla; yo no pude abrir esa fuente) o, si no se puede verificar, mantenerlo sin cifra pero atribuido y acotado a 'la region'.",
+    "ESCENA 'HOY' (400 mil habitantes, capital economica): borrar o fusionar con el giro; resta fuerza al cierre y es relleno (frase informativa sin tension). Con eso se cae a ~125 s, dentro de 110-140 s.",
+    "'Ese ano' en la escena del impuesto: la escena anterior es 1878 y el desembarco es 1879, asi que 'ese ano' es ambiguo; decir 'En 1878, la Asamblea boliviana...' (ley aprobada en febrero de 1878 segun La Tercera y en.wikipedia; la voz ya evita la fecha exacta porque las fuentes difieren: 14 vs 23-02).",
+    "Fuente en descripcion/fuentes: agregar La Tercera como fuente de la cifra 8.508/6.554 ya esta; anadir en el pie de cierre del censo 'La Tercera' (ya esta) y NO subir la cifra de 85-95 % de otras fuentes."
+  ]
+}

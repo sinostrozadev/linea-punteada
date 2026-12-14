@@ -1,0 +1,632 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-sag-manzana",
+  "titulo": "Manzana sin declarar al entrar a Chile: ¿218 mil de multa? 🇨🇱🇦🇷",
+  "descripcion": "Entrar a Chile con una manzana sin declarar puede costar más que un pasaje en bus desde Mendoza. ¿Por qué el SAG es tan estricto?\nTodo producto de origen animal o vegetal se declara bajo juramento al entrar a Chile. Si se declara, el SAG lo revisa y, si no puede entrar, lo elimina sin multa; olvidarlo cuenta como no declararlo. Quien falta a la verdad paga de 3 a 30 UTM; con reincidencia o un agravante, de 31 a 150 UTM; con dos o más agravantes o reincidencia reiterada, de 151 a 300 UTM (DL 3.557, art. 42). La UTM de diciembre de 2026 vale $72.802. La razón: la mosca del Mediterráneo. Chile está declarado libre de ella desde 1995 y exporta unos US$ 6.600 millones al año en fruta fresca. La Patagonia argentina tiene su propia barrera contra la misma plaga. ¿Multa solo al que esconde o también al que olvida?\n\nFuentes:\n- DL 3.557, art. 42 (multas por faltar a la verdad en la declaración SAG)\n- SII: valor de la UTM 2026\n- SAG: Declaración Jurada de ingreso, Brigada Canina y mosca de la fruta\n- ODEPA: boletín de fruta, septiembre de 2026\n- SENASA: Barrera Zoofitosanitaria Patagónica\n\nFoto «Paso Los Libertadores en 2026»: Ministerio de Obras Públicas, Gobierno de Chile, CC BY 3.0, vía Wikimedia Commons.\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#chile",
+    "#argentina",
+    "#frontera",
+    "#sag",
+    "#viajes"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-sag-manzana",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "LOS LIBERTADORES — LA MANZANA",
+    "acento": "coral",
+    "gancho": {
+      "texto": "Cada día, en el paso de Mendoza a Chile, una manzana sin declarar puede costar 218 mil pesos. Más que un pasaje en bus. Y la huelen perros del SAG.",
+      "rotulo": "UNA MANZANA",
+      "planos": [
+        {
+          "centro": [
+            -70.0,
+            -33.2
+          ],
+          "zoom": 6.2,
+          "entrada": "corte",
+          "deriva": 0.3
+        },
+        {
+          "centro": [
+            -70.1,
+            -32.85
+          ],
+          "zoom": 8.2,
+          "entrada": "zoom",
+          "en": "pesos",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.2,
+          "lat": -33.9,
+          "mirar": [
+            -70.1,
+            -32.85
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -68.6,
+          "lat": -33.6,
+          "mirar": [
+            -70.1,
+            -32.85
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.1,
+          "lat": -32.85,
+          "texto": "LOS LIBERTADORES",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 1
+        },
+        {
+          "lon": -68.84,
+          "lat": -32.89,
+          "texto": "MENDOZA",
+          "tipo": "pin",
+          "aparecerEn": "bus",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Beagle Brigade - Animal and Plant Health Inspection Service (APHIS), U.S. Department of Agriculture.jpg",
+          "buscar": "Beagle Brigade detector dog",
+          "pie": "PERRO DETECTOR · EE. UU.",
+          "aparecerEn": "Mendoza",
+          "duracionSeg": 4
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "$218.000",
+          "sub": "MULTA MÍNIMA · 3 UTM",
+          "tipo": "cifra",
+          "icono": "🍎",
+          "aparecerEn": "pesos",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "Mendoza",
+        "218 mil",
+        "perros del SAG"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Al entrar a Chile, todo lo animal o vegetal se declara bajo juramento. Si lo declaras, el SAG lo revisa y, si no puede pasar, lo elimina sin multa. Olvidarla cuenta como no declararla.",
+        "rotulo": {
+          "texto": "DECLARAR",
+          "dice": "declaras"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.1,
+              -32.85
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.1,
+              -32.85
+            ],
+            "zoom": 9.8,
+            "entrada": "corte",
+            "en": "sin",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Paso Los Libertadores en 2026.jpg",
+            "buscar": "Paso Los Libertadores",
+            "pie": "COMPLEJO LOS LIBERTADORES",
+            "aparecerEn": "juramento",
+            "duracionSeg": 4
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.0,
+            "lat": -32.95,
+            "icono": "📝",
+            "escala": 1,
+            "aparecerEn": "declaras"
+          }
+        ],
+        "clave": [
+          "juramento",
+          "sin multa",
+          "no declararla"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La multa va de 3 a 30 UTM. Con reincidencia o un agravante, hasta 150. Con dos agravantes, o reincidir más de una vez, hasta 300 UTM: más de 21 millones de pesos. Según el SAG, en lo que va de 2026 lo más decomisado en el aeropuerto de Santiago son manzanas.",
+        "rotulo": {
+          "texto": "300 UTM",
+          "dice": "300"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.1,
+              -32.85
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.79,
+              -33.39
+            ],
+            "zoom": 9.0,
+            "entrada": "paneo",
+            "en": "aeropuerto",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "300 UTM",
+            "sub": "MÁS DE $21 MILLONES · TOPE",
+            "tipo": "cifra",
+            "icono": "dinero",
+            "aparecerEn": "300",
+            "duracionSeg": 4
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.79,
+            "lat": -33.39,
+            "texto": "AEROPUERTO DE SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "aeropuerto"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Secretary Perdue visits APHIS Detector Dog Trainers and Trainees (20190404-OSEC-LSC-0171).jpg",
+            "buscar": "detector dog apple",
+            "pie": "LA FRUTA MÁS DECOMISADA",
+            "aparecerEn": "decomisado",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "3 a 30 UTM",
+          "150",
+          "300 UTM",
+          "manzanas"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La razón es una mosca. La mosca del Mediterráneo pone huevos en la fruta y sus larvas la pudren por dentro. Chile es libre de ella desde 1995.",
+        "rotulo": {
+          "texto": "LA MOSCA",
+          "dice": "mosca"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.0,
+              -34.3
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ceratitis capitata mediterranean fruit fly.jpg",
+            "buscar": "Ceratitis capitata",
+            "pie": "MOSCA DEL MEDITERRÁNEO",
+            "aparecerEn": "Mediterráneo",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "video",
+            "archivo": "File:Ceratitis Capitata, saut de la larve.webm",
+            "buscar": "Ceratitis capitata larva",
+            "pie": "LARVA DE LA MOSCA",
+            "aparecerEn": "larvas",
+            "duracionSeg": 4,
+            "desdeSeg": 0
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1995",
+            "sub": "CHILE, LIBRE DE LA MOSCA",
+            "tipo": "cifra",
+            "icono": "🪰",
+            "aparecerEn": "1995",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "mosca",
+          "larvas",
+          "1995"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Según el SAG, es el único país del continente con ese estatus. Y eso vale: según ODEPA, Chile exportó unos 6.600 millones de dólares en fruta fresca la última temporada.",
+        "rotulo": {
+          "texto": "ÚNICO",
+          "dice": "único"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.0,
+              -30.0
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.0,
+              -34.6
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "en": "ODEPA",
+            "deriva": 0.3
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "US$ 6.600 M",
+            "sub": "FRUTA FRESCA EXPORTADA · ODEPA",
+            "tipo": "cifra",
+            "icono": "🍒",
+            "aparecerEn": "6.600",
+            "duracionSeg": 4
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.9,
+            "lat": -34.2,
+            "icono": "🍒",
+            "escala": 1,
+            "aparecerEn": "fruta"
+          },
+          {
+            "lon": -71.3,
+            "lat": -35.4,
+            "icono": "🍎",
+            "escala": 1,
+            "aparecerEn": "fresca"
+          },
+          {
+            "lon": -70.7,
+            "lat": -32.9,
+            "icono": "🍇",
+            "escala": 1,
+            "aparecerEn": "temporada"
+          }
+        ],
+        "fuente": {
+          "texto": "ODEPA, boletín de fruta, sept. 2026",
+          "dice": "ODEPA"
+        },
+        "clave": [
+          "único",
+          "6.600 millones",
+          "fruta fresca"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Argentina hace lo mismo dentro de su propio país. La Patagonia es libre de esa mosca, y en el río Colorado el SENASA revisa autos y equipajes. Un argentino no puede llevar una naranja de Buenos Aires a su propia Patagonia.",
+        "rotulo": {
+          "texto": "PATAGONIA",
+          "dice": "Patagonia"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.0,
+              -40.0
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -71.1,
+                -36.4
+              ],
+              [
+                -70.4,
+                -36.4
+              ],
+              [
+                -69.4,
+                -37.0
+              ],
+              [
+                -68.3,
+                -37.6
+              ],
+              [
+                -66.0,
+                -38.3
+              ],
+              [
+                -64.3,
+                -39.0
+              ],
+              [
+                -62.2,
+                -39.9
+              ],
+              [
+                -63.6,
+                -41.2
+              ],
+              [
+                -65.2,
+                -42.8
+              ],
+              [
+                -67.3,
+                -45.9
+              ],
+              [
+                -68.5,
+                -52.4
+              ],
+              [
+                -71.9,
+                -52.0
+              ],
+              [
+                -71.8,
+                -44.0
+              ],
+              [
+                -71.4,
+                -40.0
+              ],
+              [
+                -71.1,
+                -37.5
+              ]
+            ],
+            "color": "verde",
+            "trama": "solida",
+            "etiqueta": "LIBRE DE MOSCA",
+            "aparecerEn": "Patagonia"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -63.0,
+            "lat": -36.2,
+            "mirar": [
+              -64.1,
+              -39.0
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": 0
+          },
+          {
+            "pais": "CL",
+            "lon": -73.2,
+            "lat": -37.0,
+            "mirar": [
+              -64.1,
+              -39.0
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": 0
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -64.1,
+            "lat": -38.99,
+            "icono": "🍊",
+            "escala": 1,
+            "tachado": true,
+            "aparecerEn": "naranja"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -64.1,
+            "lat": -38.99,
+            "texto": "RÍO COLORADO",
+            "tipo": "pin",
+            "aparecerEn": "Colorado"
+          }
+        ],
+        "fuente": {
+          "texto": "SENASA, Barrera Zoofitosanitaria Patagónica",
+          "dice": "SENASA"
+        },
+        "clave": [
+          "Patagonia",
+          "río Colorado",
+          "naranja"
+        ]
+      }
+    ],
+    "remate": "¿Multa solo para quien esconde fruta, o también para quien se la olvida?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.0,
+          -36.5
+        ],
+        "zoom": 5.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.6,
+        "lat": -34.0,
+        "texto": "¿SOLO AL QUE ESCONDE?"
+      },
+      {
+        "lon": -66.5,
+        "lat": -35.0,
+        "texto": "¿TAMBIÉN AL QUE OLVIDA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "DL 3.557 (Minagri), art. 42: 3 a 30 UTM a quien falte a la verdad en la declaración del art. 21; 31–150 UTM con reincidencia o un agravante; 151–300 UTM con reincidencia dos o más veces o dos o más agravantes",
+        "url": "https://iura.cl/dl-3557-minagri/42"
+      },
+      {
+        "texto": "SII: valores de la UTM 2026 (diciembre: $72.802)",
+        "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm"
+      },
+      {
+        "texto": "SAG: Declaración Jurada SAG de ingreso a Chile",
+        "url": "https://www.sag.gob.cl/ambitos-de-accion/declaracion-jurada-sag-de-ingreso-chile"
+      },
+      {
+        "texto": "Radio Agricultura, 16-06-2026: el SAG en el aeropuerto de Santiago; multas solo al ocultar; productos más decomisados entre enero y mayo de 2026",
+        "url": "https://www.radioagricultura.cl/noticias/nacional/sag-advierte-a-viajeros-ocultar-productos-en-la-maleta-puede-generar-sanciones_20260616/"
+      },
+      {
+        "texto": "SAG: la Brigada Canina en Los Libertadores, Chacalluta y Cardenal Samoré",
+        "url": "https://www.sag.gob.cl/noticias/nuevos-guias-y-perros-detectores-potencian-el-trabajo-de-la-brigada-canina-del-sag"
+      },
+      {
+        "texto": "SAG, 2026: Chile, único país del continente reconocido libre de la mosca del Mediterráneo",
+        "url": "https://www.sag.gob.cl/noticias/sag-intensifica-fiscalizacion-por-mosca-de-la-fruta-con-controles-carreteros-simultaneos-en-tres-regiones-del-pais"
+      },
+      {
+        "texto": "Diario Oficial, 27-02-2026: cita la Res. 3.513 de 1995 que declara a Chile libre de Ceratitis capitata",
+        "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/02/27/44387/01/2774941.pdf"
+      },
+      {
+        "texto": "ODEPA, boletín de fruta de septiembre de 2026: fruta fresca 2025/26, US$ 6,6 mil millones FOB",
+        "url": "https://www.odepa.gob.cl/publicaciones/boletines/boletin-de-fruta-septiembre-2026"
+      },
+      {
+        "texto": "SENASA (Argentina), 08-07-2026: la Patagonia, área libre de moscas de la fruta; controles en rutas y aeropuertos",
+        "url": "https://www.argentina.gob.ar/noticias/patagonia-region-protegida-atencion-viajeros-por-las-vacaciones-de-invierno"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -70.0,
+        -33.2
+      ],
+      "zoomInicial": 6.2,
+      "zoomFinal": 6.0,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "ruta-mendoza",
+          "puntos": [
+            [
+              -68.84,
+              -32.89
+            ],
+            [
+              -69.3,
+              -32.95
+            ],
+            [
+              -69.95,
+              -32.83
+            ],
+            [
+              -70.1,
+              -32.85
+            ],
+            [
+              -70.6,
+              -32.83
+            ],
+            [
+              -70.7,
+              -33.45
+            ]
+          ],
+          "color": "coral",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "juramento",
+          "etiqueta": "MENDOZA–SANTIAGO"
+        }
+      ]
+    }
+  }
+}

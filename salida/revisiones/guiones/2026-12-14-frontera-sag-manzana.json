@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-14-frontera-sag-manzana",
+  "canal": "linea-punteada",
+  "titulo": "Manzana sin declarar al entrar a Chile: ¿218 mil de multa? 🇨🇱🇦🇷",
+  "ranura": "2026-12-15T12:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "228 palabras, ~93,1 s estimados (sin cierre), título 63 chars; schema + fórmula + cámara OK (3 s sobre el techo de 90 s de la directa, el validador no lo marca)",
+    "camara": "11 planos en 93,5 s, 8,50 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "RESUELTO bloqueante 1 (rangos de multa): la voz ahora dice 3–30 UTM; con reincidencia o un agravante hasta 150; con dos agravantes o reincidir más de una vez hasta 300 UTM (> 21 millones). Contrastado con DL 3.557 art. 42 (iura.cl / BCN, vigente sin modificaciones): falsedad en la declaración 3–30; 31–150 con reincidencia o una circunstancia (grave riesgo sanitario, alto ocultamiento, alto valor, cantidad excesiva); 151–300 con reincidencia dos o más veces o dos o más circunstancias en un mismo hecho. Coincide. La descripción, props.fuentes[0] y la tabla quedaron alineadas. UTM dic-2026 $72.802 → 3 UTM = $218.406, 300 UTM = $21.840.600: OK.",
+    "RESUELTO bloqueante 2 (CC BY 3.0): la descripción acredita 'Paso Los Libertadores en 2026: Ministerio de Obras Públicas, Gobierno de Chile, CC BY 3.0, vía Wikimedia Commons'. Commons confirma autor MOP, CC BY 3.0 (atribución 'Estado de Chile'), foto del 18-08-2026. Suficiente. Resto de medios: USDA dominio público, mosca dominio público, video CC0; todas las tarjetas y medios en 4 s (la '1995' ya subió de 3 a 4).",
+    "NUEVO hecho verificado, naranja Buenos Aires → Patagonia (SENASA): CORRECTO en lo sustancial. Las listas de SENASA de productos que no pueden ingresar a la Patagonia incluyen la naranja entre los hospedantes de la mosca de los frutos (cítricos excepto limón) y la restricción no distingue origen: aplica a cualquier viajero, argentino o no. Hay puesto de la barrera en la RN 3 sobre el río Colorado (Pedro Luro, Funbapa por SENASA). El nota de SENASA del 08-07-2026 citada confirma área libre, 'cítricos', controles de 'vehículos y equipajes' en rutas y aeropuertos, pero NO nombra la naranja ni el río Colorado; la nota de la Barrera tampoco nombra el río Colorado ni cítricos, y la tabla le atribuye 'puesto Río Colorado, RN 22' (RN 22 no está respaldado). Los hechos son ciertos pero las fuentes citadas no los prueban: hay que sustituir/añadir la fuente que sí los dice.",
+    "B3 FALLA (matiz legal dicho como hecho, nuevo en esta ronda): la escena 1 afirma 'Olvidarla cuenta como no declararla' y el gancho original de 'olvidada' se reencuadró, pero la afirmación sigue como hecho sin fuente. La propia tabla lo admite ('la ley no distingue olvido de ocultamiento': es inferencia). La única fuente institucional que habla del caso (SAG vía Radio Agricultura, 16-06-2026) dice 'las multas y sanciones se aplican solo cuando se oculta información', y las guías de viajes dicen que la multa llega al esconder, no al declarar. Dicho como hecho de la ley contradice al SAG y es justamente el nudo del remate. Corrección barata: atribuir y mostrar las dos lecturas (la ley sanciona 'faltar a la verdad' en la declaración; el SAG dice que la multa es para quien oculta) y dejar la pregunta del remate como la disputa real.",
+    "Gancho y remate mejoraron: gancho de 28 palabras, lugar nombrado (Los Libertadores/Mendoza), 218 mil antes de la palabra 15, vecino presente desde el segundo 0, escena marcada 'Cada día' (típica, no caso fechado) y pie del beagle dice 'EE. UU.'. 'Más que un pasaje en bus' sin tarifa fija es prudente (comparadores 35–70 mil CLP). Remate '¿Multa solo para quien esconde fruta, o también para quien se la olvida?' es un dilema honesto que divide, sin partido; subió de 3 a 4 aunque descansa en el punto del B3.",
+    "Giro 4 (antes 3): 'un argentino no puede llevar una naranja de Buenos Aires a su propia Patagonia' es una inversión concreta y verificable que mueve la mirada de Chile a Argentina; sin cifra, por eso no 5. Parecido_viral sigue en 3: Huáscar y Ushuaia abren con un OBJETO o lugar de un país en manos del otro, con orgullo de ambos lados; acá el protagonista es una norma y una manzana, no una persona ni una rivalidad Chile–Argentina; el vecino es solo el punto de partida del viajero y recién aparece como actor en el último acto (~70 s).",
+    "Duración: 228 palabras, ~93 s estimados, por sobre el rango 70–90 s del brazo D (en el límite de 230 palabras). Con +18 % la voz real será más corta, no bloquea, pero conviene podar ~10 palabras (p. ej. la oración 'Y eso vale' o 'Según el SAG, es el único país del continente con ese estatus' si se une a la siguiente). Tramos de 8,5 s/plano con medios cada 4 s: sin tramos > 8 s sin cambio visual declarado; ritmo_camara 4.",
+    "Mapa Patagonia: el borde norte del polígono 'LIBRE DE MOSCA' bajó a -36,4 (arreglo de ronda 1 aplicado); sigue aproximado en la cordillera y en el sur de Mendoza, y la tabla lo declara. Aceptable para un Short.",
+    "Promedio 3,86 < 4 y B3 abierto → no aprobado. Los dos bloqueantes pedidos están resueltos; falta un bloqueante nuevo menor y subir parecido_viral."
+  ],
+  "cambios": [
+    "Escena 1 (voz): sustituir 'Olvidarla cuenta como no declararla.' por la disputa atribuida, p. ej. 'La ley castiga faltar a la verdad en la declaración; el SAG dice que la multa es para quien oculta.' Alinear con la descripción ('olvidarlo cuenta como no declararlo') y con clave ['no declararla'] de esa escena; el remate ya queda como pregunta real.",
+    "Fuentes SENASA (props.fuentes y tabla): añadir la fuente que sí nombra la naranja (argentina.gob.ar: 'Productos que no pueden ingresar a la Patagonia por ser vehículo de plagas y enfermedades') y el puesto en el río Colorado (Pedro Luro, RN 3); corregir en la tabla 'puesto Río Colorado, RN 22', que no está respaldado.",
+    "Parecido_viral: subirlo exige una escena humana o un objeto en disputa. Opción barata: abrir con una persona concreta ('Un mendocino cruza a Chile con una manzana en la mochila…', marcado como escena típica) y llevar a Argentina antes del último acto (p. ej. en el gancho: 'y en su propio país pasa lo mismo con una naranja').",
+    "Podar ~10 palabras para quedar ≤ 220 palabras y ≤ 90 s estimados (brazo D).",
+    "Tras los cambios, re-correr validar-guion.mts y camara.mts y actualizar contenido/verificaciones/sag-manzana.md (fuentes SENASA y la fila de 'olvidarla')."
+  ],
+  "hechos_dudosos": [
+    "'Olvidarla cuenta como no declararla': inferencia legal sin fuente; el SAG dice que multa solo si se oculta.",
+    "'En lo que va de 2026 lo más decomisado en el aeropuerto son manzanas': una sola nota de prensa (Radio Agricultura 16-06-2026, ene–may), atribuida al SAG y con periodo.",
+    "Puesto 'Río Colorado': existe en la RN 3 (Pedro Luro), pero las dos páginas SENASA citadas no lo nombran.",
+    "'Más que un pasaje en bus desde Mendoza': precios de comparadores 35–70 mil CLP; sin tarifa oficial."
+  ]
+}

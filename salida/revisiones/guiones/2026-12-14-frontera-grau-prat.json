@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-14-frontera-grau-prat",
+  "canal": "linea-punteada",
+  "titulo": "Hundió la Esmeralda en Iquique y devolvió la espada de Prat 🇵🇪🇨🇱",
+  "ranura": "2026-12-14T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": { "B1": false, "B2": false, "B3": false, "B4": false, "B5": false, "B6": false, "B7": false },
+  "maquina": {
+    "validar_guion": "205 palabras, ~84,4 s estimados (sin cierre), título 64 chars, schema + fórmula + cámara OK",
+    "camara": "13 planos en 84,8 s, 6,52 s/plano, 3 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": { "gancho": 4, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4 },
+  "promedio": 4.0,
+  "motivos": [
+    "Cambios de ronda 1 resueltos: gancho ya no invierte el tiempo (abre en Talcahuano/Huáscar y pasa a 21 de mayo en Iquique, y la escena 2 dice 'Doce días después', que calza: 21-5 a 2-6); 'placa' pasó a 'homenaje de bronce'; Angamos ahora tiene óleo de Somerscales; remate nuevo que divide (Prat vs Grau) en 87 caracteres.",
+    "Hechos nuevos verificados con web: (1) Commons File:Huascar_en_Talcahuano_01.jpg: 'lugar donde cayó Grau, Homenaje de la Armada de Chile', foto de 2015, CC BY-SA 4.0 (Ciberprofe); 'bronce' sale de la Revista de Marina 2009 (extracto) y El Comercio 2013, no de Commons: defendible, media-alta, no bloqueante. (2) Grau, 27-7-1834 a 8-10-1879 = 45 años; muerte por proyectil en la torre de mando (El Comercio, Andina, Wikipedia); Chile captura el Huáscar. (3) Óleo 'Combate naval de Angamos' de Thomas Somerscales, 1890, autor fallecido en 1927: dominio público (Commons, Public Domain Mark; PD en EE. UU. por ser anterior a 1931). Sin problema de licencia. (4) File:Monitor Huáscar vista en lateral.jpg (gancho): CC BY-SA 4.0, Biankiwi, 1600x738, permitida; no figura en la tabla de licencias de la verificación (ver cambios).",
+    "Gancho: paradoja completa en la 1.ª frase (la Armada de Chile honra a Grau en el barco con que hundió a la Esmeralda), lugar nombrado, 1879 y fecha antes de la palabra 30. Es una paradoja de honra más que práctica y abre con un objeto/lugar y no con una escena humana: por eso 4 y no 5.",
+    "Giro: Angamos es la inversión real (el héroe de la carta muere y Chile se queda con su barco) y 'Hoy' la cierra con el bronce en el Huáscar chileno; la escena Angamos no trae cifra más allá de 45 años.",
+    "Cierre: '¿Quién fue más héroe: Prat… o Grau…?' divide y es simétrico, sin sugerir respuesta. Riesgo moderado de comentarios nacionalistas, no de insulto; ambos presentados con respeto.",
+    "Parecido viral: se acerca a Huáscar (SWR-tOLjGls) por mismo barco y combate y la paradoja Chile-Perú se entiende en una frase; sin la escena humana inicial de Ushuaia. Ritmo: 13 planos, 8 medios y 1 tarjeta en 85 s, 0 errores y 0 avisos; algo menos denso que en ronda 1 (15 planos) pero cada imagen ≥ 4 s y los pies nombran lo que se ve (óleos marcados como ÓLEO)."
+  ],
+  "cambios": [
+    "Opcional: agregar 'Monitor Huáscar vista en lateral.jpg' (CC BY-SA 4.0, Biankiwi) a la tabla de medios de grau-prat.md para que el pipeline atribuya (Ciberprofe, Biankiwi y el autor del video CC BY 3.0).",
+    "Opcional: si el retrato de Carmela (282x447) pixela a pantalla completa, usar la alternativa ya anotada en la duda 2 tras verificar licencia.",
+    "Opcional: citar a la Armada o la Revista de Marina como fuente del bronce en la tabla de hechos con su texto exacto (hoy solo vista en extracto de buscador), o decir 'homenaje' sin 'de bronce' si no se confirma."
+  ],
+  "hechos_dudosos": [
+    "'Homenaje de bronce': Commons dice solo 'Homenaje de la Armada de Chile'; bronce respaldado por Revista de Marina 2009 y El Comercio 2013 (media-alta).",
+    "Grau 'muere en la torre de mando': versión estándar peruana y chilena (proyectil del Cochrane); algunos relatos dicen que el cuerpo quedó destrozado, sin contradecir el lugar."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-13",
+  "fuentes_revisor": [
+    "https://commons.wikimedia.org/wiki/File:Combate_naval_de_Angamos_-_Somerscales_(1890).jpg",
+    "https://commons.wikimedia.org/wiki/File:Huascar_en_Talcahuano_01.jpg",
+    "https://commons.wikimedia.org/wiki/File:Monitor_Hu%C3%A1scar_vista_en_lateral.jpg",
+    "https://andina.pe/agencia/noticia-8-octubre-dia-gloria-eterno-heroismo-miguel-grau-1003121.aspx",
+    "https://elcomercio.pe/bicentenario/1879-la-muerte-de-grau-1979-cien-anos-de-la-muerte-de-miguel-grau-bicentenario-noticia/",
+    "https://en.wikipedia.org/wiki/Miguel_Grau"
+  ]
+}

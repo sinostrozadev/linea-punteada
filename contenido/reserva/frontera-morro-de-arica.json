@@ -1,0 +1,536 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-morro-de-arica",
+  "titulo": "Chile y Perú celebran el mismo día por el Morro de Arica 🇨🇱🇵🇪",
+  "descripcion": "Chile y el Perú celebran el mismo día por el mismo cerro: el Morro de Arica, peruano en 1880 y hoy chileno. El 5 de junio de 1880, el mayor chileno Juan de la Cruz Salvo pidió al coronel Francisco Bolognesi que rindiera Arica, y Bolognesi se negó. El 7 de junio las tropas chilenas tomaron el Morro; murieron Bolognesi y Alfonso Ugarte (en el Perú se recuerda que Ugarte se lanzó desde el Morro con la bandera; un historiador del Ejército de Chile sostiene que cayó en el combate). Hoy la fecha es el Día de las Glorias de la Infantería en Chile y el Día de la Bandera en el Perú. En 1885 Salvo escribió que Bolognesi no dijo \"quemaré el último cartucho\" delante de él; Ricardo Palma le respondió que sí la dijo, citando a Benjamín Vicuña Mackenna. ¿A quién le crees?\n\nFuentes:\n- Wikipedia: Batalla de Arica (intimación de Salvo el 5-06-1880, consulta a los jefes, 1.858 defensores, asalto final de 55 min, conmemoraciones)\n- Wikisource: Ricardo Palma, 'Francisco Bolognesi' y su respuesta a la rectificación de Salvo (Lima, 18-09-1885)\n- Panamericana (Perú): militar chileno negó la frase de Bolognesi; Palma respondió citando a Vicuña Mackenna\n- El Peruano: ¿Por qué se celebra el Día de la Bandera el 7 de junio en Perú? (Ugarte y la bandera)\n- El Mostrador, 09-06-2026: mitos y verdades del asalto y toma del Morro desde la óptica chilena (historiador del Ejército Rodrigo Arredondo)\n- BCN: Ley 20.663, feriado del 7 de junio en la Región de Arica y Parinacota\n- Wikipedia: Francisco Bolognesi (la respuesta y el lema del Ejército del Perú)\n- Andina: renovación del juramento a la bandera cada 7 de junio\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA. Imágenes de Wikimedia Commons (dominio público y CC BY-SA).",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#peru",
+    "#chile",
+    "#arica"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-morro-de-arica",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "ARICA — EL MORRO, 7 DE JUNIO",
+    "acento": "coral",
+    "gancho": {
+      "texto": "Chile y el Perú celebran el mismo día por el mismo cerro: el Morro de Arica, que en 1880 era peruano y hoy está en Chile. Cada 7 de junio, Chile recuerda una victoria, y el Perú, su bandera.",
+      "rotulo": "EL MISMO DÍA",
+      "planos": [
+        {
+          "centro": [
+            -70.6,
+            -18.2
+          ],
+          "zoom": 6.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.32,
+            -18.48
+          ],
+          "zoom": 8.2,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Morro"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -71.3,
+          "lat": -17.6,
+          "mirar": [
+            -70.3236,
+            -18.4805
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -71.3,
+          "lat": -19.2,
+          "mirar": [
+            -70.3236,
+            -18.4805
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.3236,
+          "lat": -18.4805,
+          "texto": "MORRO DE ARICA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:ElMorroDeArica.jpg",
+          "buscar": "El Morro de Arica",
+          "pie": "MORRO DE ARICA · HOY",
+          "aparecerEn": "hoy",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "mismo día",
+        "Morro de Arica",
+        "1880",
+        "7 de junio"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Todo empieza con una visita. El 5 de junio de 1880, el mayor chileno Juan de la Cruz Salvo llega a Arica y le pide al coronel Francisco Bolognesi que rinda la plaza. Lo manda el general Manuel Baquedano. Bolognesi tiene 63 años. Consulta a sus jefes, y la respuesta es no.",
+        "rotulo": {
+          "texto": "LA VISITA",
+          "dice": "visita"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.31,
+              -18.48
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.31,
+              -18.48
+            ],
+            "zoom": 10.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Bolognesi"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:La respuesta de Bolognesi.jpg",
+            "buscar": "La respuesta de Bolognesi Lepiani",
+            "pie": "«LA RESPUESTA» · LEPIANI",
+            "aparecerEn": "Bolognesi",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "5 de junio",
+          "Salvo",
+          "Bolognesi",
+          "63 años"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La tradición peruana guarda esa respuesta así: tengo deberes sagrados que cumplir, y los cumpliré hasta quemar el último cartucho. Al día siguiente, a otro enviado, le dio una versión más corta: resistiremos hasta el último cartucho. Hoy esa frase es el lema del Ejército del Perú.",
+        "rotulo": {
+          "texto": "ÚLTIMO CARTUCHO",
+          "dice": "cartucho"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.32,
+              -18.48
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.32,
+              -18.48
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "lema"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "ÚLTIMO CARTUCHO",
+            "sub": "LEMA DEL EJÉRCITO DEL PERÚ",
+            "tipo": "cifra",
+            "icono": "🎖",
+            "aparecerEn": "lema",
+            "duracionSeg": 3.5
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -70.0,
+            "lat": -17.9,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "deberes"
+          }
+        ],
+        "clave": [
+          "deberes sagrados",
+          "último cartucho",
+          "lema"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "fuenteEnVoz": true,
+        "texto": "Dos días después, de madrugada, las tropas chilenas del coronel Pedro Lagos atacaron. Bolivia, la aliada del Perú, ya se había retirado de los combates después de Tacna. Arriba esperaban cerca de dos mil defensores peruanos. El asalto final a la cima duró menos de una hora. Murieron Bolognesi y el coronel Alfonso Ugarte. Según El Peruano, el diario oficial del Perú, Ugarte se lanzó desde el Morro para que no capturaran la bandera. Según un historiador del Ejército de Chile, cayó en el combate.",
+        "rotulo": {
+          "texto": "MENOS DE 1 HORA",
+          "dice": "hora"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.3,
+              -18.49
+            ],
+            "zoom": 10.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.32,
+              -18.48
+            ],
+            "zoom": 10.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "cima"
+          },
+          {
+            "centro": [
+              -70.325,
+              -18.481
+            ],
+            "zoom": 11.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Peruano"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Pedro Lagos - MHN.jpg",
+            "buscar": "Pedro Lagos retrato",
+            "pie": "CORONEL PEDRO LAGOS",
+            "aparecerEn": "Lagos",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Toma de Arica (1880).jpg",
+            "buscar": "Toma de Arica 1880",
+            "pie": "LITOGRAFÍA CHILENA · 1880",
+            "aparecerEn": "asalto",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Alfonso Ugarte.jpg",
+            "buscar": "Alfonso Ugarte retrato",
+            "pie": "CORONEL ALFONSO UGARTE",
+            "aparecerEn": "Ugarte",
+            "duracionSeg": 4
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -70.0,
+            "lat": -18.2,
+            "mirar": [
+              -70.3236,
+              -18.4805
+            ],
+            "expresion": "normal",
+            "escala": 0.7,
+            "aparecerEn": "Peruano"
+          },
+          {
+            "pais": "CL",
+            "lon": -70.0,
+            "lat": -18.75,
+            "mirar": [
+              -70.3236,
+              -18.4805
+            ],
+            "expresion": "normal",
+            "escala": 0.7,
+            "aparecerEn": "historiador"
+          }
+        ],
+        "fuente": {
+          "texto": "El Peruano · Ejército de Chile",
+          "dice": "Peruano"
+        },
+        "clave": [
+          "Pedro Lagos",
+          "dos mil",
+          "una hora",
+          "Ugarte"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: la frase más famosa la puso en duda el mismo mensajero. En 1885, Salvo escribió en El Mercurio de Valparaíso que Bolognesi no dijo quemaré el último cartucho, al menos delante de él. Ricardo Palma le contestó desde Lima que la respuesta sí fue esa, y citó al historiador chileno Benjamín Vicuña Mackenna, que la había registrado. Y remató: si la frase era falsa, el que la inventó habría sido el propio Salvo.",
+        "rotulo": {
+          "texto": "EL MENSAJERO",
+          "dice": "mensajero"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.5,
+              -18.3
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.4,
+              -25.5
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Palma"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1885",
+            "sub": "SALVO DESMIENTE · PALMA RESPONDE",
+            "tipo": "cifra",
+            "icono": "✉",
+            "aparecerEn": "1885",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ricardo Palma.jpg",
+            "buscar": "Ricardo Palma retrato",
+            "pie": "RICARDO PALMA",
+            "aparecerEn": "Palma",
+            "duracionSeg": 4
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.62,
+            "lat": -33.05,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Valparaíso"
+          },
+          {
+            "lon": -77.04,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Lima"
+          }
+        ],
+        "clave": [
+          "mensajero",
+          "1885",
+          "delante de él",
+          "Vicuña Mackenna"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy, cada 7 de junio, Arica tiene feriado regional por la toma del Morro, y el Perú renueva el juramento a su bandera.",
+        "rotulo": {
+          "texto": "DOS FIESTAS",
+          "dice": "feriado"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.32,
+              -18.48
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.5,
+              -16.0
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Perú"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Cañon ubicado en el Morro de Arica.JPG",
+            "buscar": "Cañon Morro de Arica",
+            "pie": "CAÑÓN EN EL MORRO · HOY",
+            "aparecerEn": "feriado",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "feriado regional",
+          "juramento",
+          "bandera"
+        ]
+      }
+    ],
+    "remate": "¿A quién le crees: a Salvo, que estaba ahí, o a Palma, que defendió la frase?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70.5,
+          -18.3
+        ],
+        "zoom": 7.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.4,
+        "lat": -19.0,
+        "texto": "¿SALVO?"
+      },
+      {
+        "lon": -71.4,
+        "lat": -17.7,
+        "texto": "¿O PALMA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Wikipedia: Batalla de Arica (intimación de Salvo el 5-06-1880, consulta a los jefes, 1.858 defensores, asalto final de 55 min, conmemoraciones)",
+        "url": "https://es.wikipedia.org/wiki/Batalla_de_Arica"
+      },
+      {
+        "texto": "Wikisource: Ricardo Palma, 'Francisco Bolognesi' y su respuesta a la rectificación de Salvo (Lima, 18-09-1885)",
+        "url": "https://es.wikisource.org/wiki/Francisco_Bolognesi"
+      },
+      {
+        "texto": "Panamericana (Perú): militar chileno negó la frase de Bolognesi; Palma respondió citando a Vicuña Mackenna",
+        "url": "https://panamericana.pe/cultura/295429-dia-militar-chileno-nego-historica-frase-bolognesi-quemar-cartucho"
+      },
+      {
+        "texto": "El Peruano: ¿Por qué se celebra el Día de la Bandera el 7 de junio en Perú? (Ugarte y la bandera)",
+        "url": "https://www.elperuano.pe/noticia/214764-por-que-se-celebra-el-dia-de-la-bandera-el-7-de-junio-en-peru"
+      },
+      {
+        "texto": "El Mostrador, 09-06-2026: mitos y verdades del asalto y toma del Morro desde la óptica chilena (historiador del Ejército Rodrigo Arredondo)",
+        "url": "https://www.elmostrador.cl/noticias/pais/2026/06/09/mitos-y-verdades-sobre-el-asalto-y-toma-del-morro-de-arica-desde-la-optica-chilena/"
+      },
+      {
+        "texto": "BCN: Ley 20.663, feriado del 7 de junio en la Región de Arica y Parinacota",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=1050508"
+      },
+      {
+        "texto": "Wikipedia: Francisco Bolognesi (la respuesta y el lema del Ejército del Perú)",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Bolognesi"
+      },
+      {
+        "texto": "Andina: renovación del juramento a la bandera cada 7 de junio",
+        "url": "https://andina.pe/agencia/noticia-junin-celebra-144°-aniversario-de-batalla-arica-y-renueva-juramento-a-bandera-988541.aspx"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 6,
+      "centro": [
+        -70.6,
+        -18.2
+      ],
+      "zoomInicial": 6.4,
+      "zoomFinal": 7.0,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "cartas",
+          "puntos": [
+            [
+              -71.62,
+              -33.05
+            ],
+            [
+              -72.6,
+              -26
+            ],
+            [
+              -72.8,
+              -18.5
+            ],
+            [
+              -77.04,
+              -12.05
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "Palma",
+          "etiqueta": "VALPARAÍSO → LIMA"
+        }
+      ]
+    }
+  }
+}

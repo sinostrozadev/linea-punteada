@@ -1,0 +1,613 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-13-frontera-libros-lima",
+  "titulo": "Chile se llevó libros de Lima. 126 años después, volvieron 🇵🇪🇨🇱",
+  "descripcion": "A fines de 1883, Ricardo Palma encontró 738 volúmenes en la Biblioteca Nacional del Perú, que antes de la ocupación chilena de Lima (1881–1883) tenía unos 56.000. Según la BNP, la biblioteca sirvió de cuadra al batallón Curicó y los libros salieron en cajones hacia Chile; otros se vendieron por monedas en Lima. Palma la reconstruyó pidiendo donaciones: el «bibliotecario mendigo».\nEl 5 de noviembre de 2007, la DIBAM devolvió en Lima 3.788 volúmenes y piezas con el sello «Biblioteca de Lima» que estaban en la Biblioteca Nacional de Chile y en la Severín de Valparaíso (la revista Fénix de la BNP cuenta 2.219 volúmenes en ese lote). En 2017 volvieron otros 730, según la BNP. ¿Quedan más?\n\nFuentes:\n- DIBAM / Memoria Chilena: devolución de 3.788 volúmenes o piezas (2007)\n- Emol, 05-11-2007\n- Biblioteca Nacional del Perú: revista Fénix n.º 50 (2022) y comunicado de 2018\n- Carlos Aguirre, «Una tragedia cultural», 2016\n- AFP / El Universo, 26-11-2017\n- Revista Paula (La Tercera): el saqueo de libros peruanos\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#peru",
+    "#chile",
+    "#lima"
+  ],
+  "props": {
+    "id": "2026-12-13-frontera-libros-lima",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "LIMA — LOS LIBROS DEL SELLO",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Noviembre de 1883. Tras la ocupación chilena, Ricardo Palma entra a la Biblioteca Nacional del Perú. Había más de 56 mil volúmenes. Encuentra 738. Miles, con el sello de Lima, terminarían en bibliotecas de Chile.",
+      "rotulo": "738 LIBROS",
+      "planos": [
+        {
+          "centro": [
+            -73.5,
+            -24.5
+          ],
+          "zoom": 4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -77.03,
+            -12.05
+          ],
+          "zoom": 7.2,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Biblioteca"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -74,
+          "lat": -9,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -77,
+          "lat": -33,
+          "mirar": [
+            -77.03,
+            -12.05
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -77.03,
+          "lat": -12.05,
+          "texto": "LIMA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "738",
+          "sub": "DE MÁS DE 56 MIL VOLÚMENES",
+          "tipo": "cifra",
+          "icono": "📚",
+          "aparecerEn": "738",
+          "duracionSeg": 3.5
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Ricardo Palma at the National Library of Peru.jpg",
+          "buscar": "Ricardo Palma National Library of Peru",
+          "pie": "RICARDO PALMA · 1907",
+          "aparecerEn": "Palma",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "1883",
+        "Ricardo Palma",
+        "738",
+        "sello de Lima"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "La respuesta fácil es que se perdieron en Lima. La Biblioteca Nacional del Perú lo documenta: algunos sí, vendidos por monedas en plena ocupación. Pero la mayoría salió de la ciudad, rumbo al sur.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "POR MONEDAS",
+          "dice": "monedas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 9.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "monedas"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Flag of Chile in Lima, 1881.jpg",
+            "buscar": "Flag of Chile in Lima 1881",
+            "pie": "LIMA OCUPADA · 1881",
+            "aparecerEn": "monedas",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Biblioteca Nacional del Perú · Fénix 2022",
+          "dice": "Biblioteca"
+        },
+        "clave": [
+          "perdieron",
+          "monedas",
+          "ocupación"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Enero de 1881. En la Guerra del Pacífico, el ejército chileno ocupa Lima. Sus salas, cuenta la propia biblioteca, pasan a ser la cuadra del batallón Curicó, y se pierden todos los anaqueles. Los libros salen en cajones y viajan por mar hasta Valparaíso.",
+        "rotulo": {
+          "texto": "LIMA 1881",
+          "dice": "1881"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.5,
+              -24.5
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "en": "libros",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.05
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "en": "Valparaíso",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.05,
+            "texto": "BIBLIOTECA NACIONAL",
+            "tipo": "pin",
+            "aparecerEn": "salas"
+          },
+          {
+            "lon": -71.62,
+            "lat": -33.05,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Valparaíso"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Entrada del ejército chileno a Lima (1881).jpg",
+            "buscar": "Entrada del ejército chileno a Lima 1881",
+            "pie": "EJÉRCITO CHILENO · LIMA 1881",
+            "aparecerEn": "ocupa",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1881",
+          "ocupa Lima",
+          "Curicó",
+          "cajones"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En Lima, Palma escribe cartas a medio mundo pidiendo donaciones y se gana un apodo: el bibliotecario mendigo. Lo que quedaba eran sobre todo libros en latín, varios comidos por la polilla. Hay vecinos que tenían libros con el sello y se los devuelven. En menos de un año, la biblioteca vuelve a abrir.",
+        "rotulo": {
+          "texto": "BIBLIOTECARIO MENDIGO",
+          "dice": "mendigo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "en": "vecinos",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Palma1.jpg",
+            "buscar": "Ricardo Palma tradicionista",
+            "pie": "RICARDO PALMA",
+            "aparecerEn": "mendigo",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "cartas",
+          "bibliotecario mendigo",
+          "sello",
+          "vuelve a abrir"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: según la DIBAM, 3.788 volúmenes y piezas estaban en dos bibliotecas públicas chilenas, la Nacional de Santiago y la Severín de Valparaíso. Con el sello de la Biblioteca de Lima puesto: 126 años, en sus catálogos.",
+        "rotulo": {
+          "texto": "126 AÑOS",
+          "dice": "126"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.5,
+              -24.5
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Santiago"
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.05
+            ],
+            "zoom": 8.6,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Severín"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.44,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          },
+          {
+            "lon": -71.62,
+            "lat": -33.05,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Severín"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "3.788",
+            "sub": "VOLÚMENES Y PIEZAS · DIBAM",
+            "tipo": "cifra",
+            "icono": "📚",
+            "aparecerEn": "3.788",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Biblioteca Nacional de Chile, Santiago.JPG",
+            "buscar": "Biblioteca Nacional de Chile Santiago",
+            "pie": "BIBLIOTECA NACIONAL · CHILE",
+            "aparecerEn": "Nacional",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Biblioteca Santiago Severín 1.jpg",
+            "buscar": "Biblioteca Santiago Severín",
+            "pie": "BIBLIOTECA SEVERÍN · HOY",
+            "aparecerEn": "puesto",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "3.788",
+          "sello",
+          "Santiago",
+          "Valparaíso"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El 5 de noviembre de 2007, la DIBAM los devolvió en Lima, al director de la Biblioteca Nacional del Perú, Hugo Neira. Memoria Chilena recoge la razón que dio Chile: una investigación de sus propios catálogos.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "DEVUELTOS",
+          "dice": "devolvió"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.62,
+              -33.05
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.5,
+              -24.5
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Lima"
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Neira"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Biblioteca nacional del Peru.JPG",
+            "buscar": "Biblioteca nacional del Peru",
+            "pie": "BIBLIOTECA NACIONAL · PERÚ",
+            "aparecerEn": "Neira",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "DIBAM · Memoria Chilena · 2007",
+          "dice": "Memoria"
+        },
+        "clave": [
+          "2007",
+          "devolvió",
+          "Hugo Neira",
+          "catálogos"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "La biblioteca peruana registra otros 730 volúmenes devueltos en 2017. Expertos peruanos citados por la agencia AFP estiman que se llevaron más de cuarenta mil. Y el historiador Carlos Aguirre escribe que sigue en disputa si quedan cientos o miles en Chile.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "+730",
+          "dice": "730"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.5,
+              -24.5
+            ],
+            "zoom": 4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.5,
+              -24.5
+            ],
+            "zoom": 4.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Aguirre"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -74,
+            "lat": -9,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Expertos"
+          },
+          {
+            "pais": "CL",
+            "lon": -77,
+            "lat": -33,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Aguirre"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "730",
+            "sub": "VOLÚMENES · 2017 · SEGÚN LA BNP",
+            "tipo": "cifra",
+            "icono": "📦",
+            "aparecerEn": "730",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "2017",
+          "730",
+          "cuarenta mil",
+          "en disputa"
+        ]
+      }
+    ],
+    "remate": "¿Lo que se llevó una guerra hay que devolverlo siempre, o hay deudas que se cierran con el tiempo?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -73.5,
+          -24.5
+        ],
+        "zoom": 4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72,
+        "lat": -11,
+        "texto": "¿DEVOLVER SIEMPRE?"
+      },
+      {
+        "lon": -77.5,
+        "lat": -36,
+        "texto": "¿O SE CIERRA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "DIBAM / Memoria Chilena: devolución de 3.788 volúmenes a la Biblioteca Nacional del Perú, Lima, 05-11-2007",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-122650.html"
+      },
+      {
+        "texto": "Emol, 05-11-2007: Chile concreta devolución de miles de libros a biblioteca de Lima",
+        "url": "https://www.emol.com/noticias/magazine/2007/11/05/280891/chile-concreta-devolucion-de-miles-de-libros-a-biblioteca-de-lima.html"
+      },
+      {
+        "texto": "Fénix n.º 50 (Biblioteca Nacional del Perú, 2022): cuadra del batallón Curicó; 730 volúmenes devueltos en 2017",
+        "url": "https://revistafenix.bnp.gob.pe/index.php/fenix/article/download/617/2083/977"
+      },
+      {
+        "texto": "Biblioteca Nacional del Perú, comunicado de prensa (2018): 730 volúmenes devueltos por la DIBAM en 2017",
+        "url": "https://www.bnp.gob.pe/comunicado-de-prensa/"
+      },
+      {
+        "texto": "Carlos Aguirre, «Una tragedia cultural: el incendio de la Biblioteca Nacional del Perú», 2016 (Palma: 738 de 56.000; el bibliotecario mendigo)",
+        "url": "https://darkwing.uoregon.edu/~caguirre/Aguirre_Tragedia.pdf"
+      },
+      {
+        "texto": "AFP / El Universo, 26-11-2017: Chile devolverá 720 libros; expertos peruanos estiman más de 40.000 saqueados",
+        "url": "https://www.eluniverso.com/noticias/2017/11/26/nota/6500302/chile-devolvera-720-libros-peru-saqueados-guerra-pacifico"
+      },
+      {
+        "texto": "Revista Paula (La Tercera): el saqueo de libros peruanos (informe de Palma, 56.127 y 738; sello de la Biblioteca de Lima)",
+        "url": "https://www.latercera.com/paula/saqueo-de-libros-peruanos/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 11,
+      "centro": [
+        -73.5,
+        -24.5
+      ],
+      "zoomInicial": 4,
+      "zoomFinal": 4.2,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "cajones",
+          "puntos": [
+            [
+              -77.15,
+              -12.05
+            ],
+            [
+              -76.8,
+              -15
+            ],
+            [
+              -73.5,
+              -18.5
+            ],
+            [
+              -71.2,
+              -22
+            ],
+            [
+              -71.8,
+              -28
+            ],
+            [
+              -71.62,
+              -33.05
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "cajones",
+          "etiqueta": "LIMA → VALPARAÍSO"
+        }
+      ]
+    }
+  }
+}

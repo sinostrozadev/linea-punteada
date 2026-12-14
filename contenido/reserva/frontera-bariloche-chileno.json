@@ -1,0 +1,685 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-bariloche-chileno",
+  "titulo": "Bariloche empezó como el almacén de un chileno de Osorno 🇦🇷🇨🇱",
+  "descripcion": "San Carlos de Bariloche, en la Patagonia argentina, empezó alrededor del almacén de Carlos Wiederhold, un comerciante nacido en Osorno (Chile) en 1867, hijo de colonos alemanes. En 1895 abrió La Alemana junto al lago Nahuel Huapi, abastecida desde Puerto Montt por lagos y cordillera; el almacén pasó a llamarse San Carlos y el decreto de 1902 habla del \"paraje conocido como San Carlos\". La anécdota de la carta dirigida a \"San Carlos\" en vez de \"Don Carlos\" no tiene documento que la pruebe. Durante años la lana salió hacia Puerto Montt y Europa; el tren desde Buenos Aires llegó en 1934. Wiederhold murió en Santiago en 1935 y está sepultado en el Cementerio General; en 2026 la Municipalidad de Bariloche inició los trámites para repatriar sus restos. ¿Tú qué dices?\n\nFuentes:\n- ANB / Ricardo D. Fuentes: Las tres fundaciones de Bariloche\n- ANB: El nombre de San Carlos de Bariloche, ¿un error? (según J. M. Biedma)\n- Consulado de Chile en Bariloche: antecedentes históricos\n- ANB (2026): Bariloche inició en Chile los trámites para repatriar los restos de Carlos Wiederhold\n- ANB (2026): Puerto Montt rinde homenaje al fundador de Bariloche\n- Diario Río Negro: los años bisagra (el tren, 1934)\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#bariloche"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-bariloche-chileno",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "NAHUEL HUAPI — SAN CARLOS",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "En 1895, Bariloche empezó como el almacén de un chileno de Osorno, a orillas del lago Nahuel Huapi.",
+      "rotulo": "BARILOCHE",
+      "planos": [
+        {
+          "centro": [
+            -72.1,
+            -41.0
+          ],
+          "zoom": 7.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -71.31,
+            -41.13
+          ],
+          "zoom": 8.2,
+          "entrada": "zoom",
+          "en": "Nahuel",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -73.0,
+          "lat": -40.4,
+          "mirar": [
+            -71.31,
+            -41.13
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -70.6,
+          "lat": -40.5,
+          "mirar": [
+            -73.13,
+            -40.57
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -73.13,
+          "lat": -40.57,
+          "texto": "OSORNO",
+          "tipo": "pin",
+          "aparecerEn": "Osorno",
+          "quedarse": 0
+        },
+        {
+          "lon": -71.31,
+          "lat": -41.13,
+          "texto": "BARILOCHE",
+          "tipo": "pin",
+          "aparecerEn": "Bariloche",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "video",
+          "archivo": "File:San Carlos de Bariloche, Argentina.ogv",
+          "buscar": "San Carlos de Bariloche",
+          "pie": "BARILOCHE · HOY",
+          "aparecerEn": "almacén",
+          "duracionSeg": 4,
+          "desdeSeg": 2
+        }
+      ],
+      "clave": [
+        "1895",
+        "Bariloche",
+        "Osorno"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Carlos Wiederhold, hijo de colonos alemanes, traía la mercadería desde Puerto Montt a lomo de mula: lagos, cordillera y otra vez lagos. Hasta un vapor cruzó desarmado, en piezas, para navegar el Nahuel Huapi.",
+        "rotulo": {
+          "texto": "A LOMO DE MULA",
+          "dice": "mula"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.94,
+              -41.47
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.1,
+              -41.15
+            ],
+            "zoom": 8.4,
+            "entrada": "paneo",
+            "en": "lagos",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.6,
+              -41.08
+            ],
+            "zoom": 8.8,
+            "entrada": "paneo",
+            "en": "vapor",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.94,
+            "lat": -41.47,
+            "texto": "PUERTO MONTT",
+            "tipo": "pin",
+            "aparecerEn": "Puerto"
+          },
+          {
+            "lon": -72.2,
+            "lat": -41.12,
+            "texto": "LAGO TODOS LOS SANTOS",
+            "tipo": "mar",
+            "aparecerEn": "lagos"
+          },
+          {
+            "lon": -71.55,
+            "lat": -41.0,
+            "texto": "NAHUEL HUAPI",
+            "tipo": "mar",
+            "aparecerEn": "navegar"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -72.6,
+            "lat": -41.3,
+            "icono": "🐴",
+            "escala": 1,
+            "aparecerEn": "mula"
+          },
+          {
+            "lon": -71.5,
+            "lat": -41.1,
+            "icono": "🚢",
+            "escala": 0.9,
+            "aparecerEn": "vapor"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:En Puerto Peulla. Lago Todos los Santos. Región de Los Lagos. Chile.jpg",
+            "buscar": "Peulla Lago Todos los Santos",
+            "pie": "PEULLA · LA RUTA HOY",
+            "aparecerEn": "cordillera",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Wiederhold",
+          "Puerto Montt",
+          "mula",
+          "vapor"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Su almacén se llamaba La Alemana. Según la Municipalidad, después se llamó San Carlos. La anécdota local: una carta llegó dirigida a «San Carlos» en vez de «Don Carlos». No hay documento que lo pruebe.",
+        "rotulo": {
+          "texto": "SAN CARLOS",
+          "dice": "Carlos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.31,
+              -41.13
+            ],
+            "zoom": 9.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.31,
+              -41.13
+            ],
+            "zoom": 10.2,
+            "entrada": "corte",
+            "en": "carta",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -71.33,
+            "lat": -41.15,
+            "icono": "🏪",
+            "escala": 1,
+            "aparecerEn": "almacén"
+          },
+          {
+            "lon": -71.28,
+            "lat": -41.11,
+            "icono": "✉️",
+            "escala": 1,
+            "aparecerEn": "carta"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Carlos Wiederhold.jpg",
+            "buscar": "Carlos Wiederhold",
+            "pie": "CARLOS WIEDERHOLD",
+            "aparecerEn": "almacén",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "La Alemana",
+          "San Carlos",
+          "Don Carlos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En mayo de 1902, Buenos Aires firmó el decreto que reservó tierras para el pueblo. El papel ya decía «el paraje conocido como San Carlos».",
+        "rotulo": {
+          "texto": "1902",
+          "dice": "1902"
+        },
+        "planos": [
+          {
+            "centro": [
+              -65.0,
+              -37.5
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.31,
+              -41.13
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "en": "papel",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1902",
+            "sub": "DECRETO · «PARAJE SAN CARLOS»",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "1902",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1902",
+          "decreto",
+          "San Carlos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Pero el pueblo seguía mirando al oeste. La lana salía por Puerto Montt rumbo a Europa. Harina, azúcar y vino llegaban desde Chile.",
+        "rotulo": {
+          "texto": "AL OESTE",
+          "dice": "oeste"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.1,
+              -41.25
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.94,
+              -41.47
+            ],
+            "zoom": 8.4,
+            "entrada": "paneo",
+            "en": "Europa",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -71.2,
+            "lat": -41.25,
+            "icono": "🐑",
+            "escala": 1,
+            "aparecerEn": "lana"
+          },
+          {
+            "lon": -73.1,
+            "lat": -41.6,
+            "icono": "🚢",
+            "escala": 0.9,
+            "aparecerEn": "Europa"
+          },
+          {
+            "lon": -72.6,
+            "lat": -41.35,
+            "icono": "🌾",
+            "escala": 0.9,
+            "aparecerEn": "Harina"
+          }
+        ],
+        "clave": [
+          "oeste",
+          "lana",
+          "Puerto Montt",
+          "Chile"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "El tren desde Buenos Aires llegó recién en 1934, casi cuarenta años después del almacén.",
+        "rotulo": {
+          "texto": "1934",
+          "dice": "1934"
+        },
+        "planos": [
+          {
+            "centro": [
+              -65.0,
+              -37.8
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.31,
+              -41.13
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "en": "cuarenta",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -66.5,
+            "lat": -39.5,
+            "mirar": [
+              -71.31,
+              -41.13
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": 0
+          },
+          {
+            "pais": "CL",
+            "lon": -72.6,
+            "lat": -38.8,
+            "mirar": [
+              -71.31,
+              -41.13
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "almacén"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1934",
+            "sub": "LLEGA EL TREN DESDE BUENOS AIRES",
+            "tipo": "cifra",
+            "icono": "🚂",
+            "aparecerEn": "1934",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Estacion bariloche en 1936.jpg",
+            "buscar": "Estacion Bariloche 1936",
+            "pie": "ESTACIÓN BARILOCHE · 1936",
+            "aparecerEn": "cuarenta",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "tren",
+          "1934",
+          "cuarenta años"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Wiederhold siguió dirigiendo desde Puerto Montt, fue cónsul de Alemania y murió en Santiago. En 2026, Bariloche inició los trámites para llevarse sus restos y preparó un mausoleo para recibirlo.",
+        "rotulo": {
+          "texto": "SUS RESTOS",
+          "dice": "restos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.0,
+              -37.3
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.0,
+            "entrada": "paneo",
+            "en": "Santiago",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.0,
+              -37.3
+            ],
+            "zoom": 6.8,
+            "entrada": "paneo",
+            "en": "2026",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          },
+          {
+            "lon": -71.31,
+            "lat": -41.13,
+            "texto": "BARILOCHE",
+            "tipo": "pin",
+            "aparecerEn": "Bariloche"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Cementerio General de Santiago exterior.jpg",
+            "buscar": "Cementerio General de Santiago",
+            "pie": "CEMENTERIO GENERAL",
+            "aparecerEn": "Santiago",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Municipalidad de Bariloche, vía ANB, 2026",
+          "dice": "trámites"
+        },
+        "clave": [
+          "Puerto Montt",
+          "Santiago",
+          "2026",
+          "mausoleo"
+        ]
+      }
+    ],
+    "remate": "Su almacén dio nombre a Bariloche, pero él descansa en Santiago. ¿Sus restos deben cruzar la cordillera o quedarse en Chile?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -71.0,
+          -37.3
+        ],
+        "zoom": 6.8,
+        "entrada": "corte",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.31,
+        "lat": -40.53,
+        "texto": "¿BARILOCHE?"
+      },
+      {
+        "lon": -70.65,
+        "lat": -34.050000000000004,
+        "texto": "¿O CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "ANB, 03-05-2013, Ricardo D. Fuentes: Las tres fundaciones de Bariloche (llegada de Wiederhold en 1895, decreto de 1902, circuito Puerto Montt–Bariloche–Hamburgo)",
+        "url": "https://www.anbariloche.com.ar/noticias/2013/05/03/35329-las-tres-fundaciones-de-bariloche"
+      },
+      {
+        "texto": "ANB, 03-05-2022: El nombre de San Carlos de Bariloche (Biedma; la carta «Don Carlos» sin documento)",
+        "url": "https://www.anbariloche.com.ar/noticias/2022/05/03/84866-el-nombre-de-san-carlos-de-bariloche-un-error"
+      },
+      {
+        "texto": "Consulado de Chile en Bariloche: antecedentes históricos (comercio Puerto Montt–Bariloche, informe consular de 1907)",
+        "url": "https://www.chile.gob.cl/bariloche/antecedentes-historicos-de-bariloche-y-el-consulado-de-chile-en-la-ciudad"
+      },
+      {
+        "texto": "ANB, 12-02-2026: la Municipalidad de Bariloche inicia en Chile los trámites para repatriar los restos de Wiederhold",
+        "url": "https://www.anbariloche.com.ar/noticias/2026/02/12/102371-bariloche-inicio-en-chile-los-tramites-para-repatriar-los-restos-de-carlos-wiederhold-"
+      },
+      {
+        "texto": "ANB, 28-07-2026: Puerto Montt rinde homenaje al fundador de Bariloche (nacido en Osorno en 1867, hijo de colonos alemanes)",
+        "url": "https://www.anbariloche.com.ar/noticias/2026/07/28/112374-video-puerto-montt-rinde-homenaje-al-fundador-de-bariloche-con-una-placa-conmemorativa"
+      },
+      {
+        "texto": "Diario Río Negro: los años bisagra de la historia local (llegada del tren en mayo de 1934)",
+        "url": "https://www.rionegro.com.ar/los-anos-bisagra-de-la-historia-local-EH4922530/"
+      },
+      {
+        "texto": "ANB, 15-07-2026: la obra del mausoleo que albergará los restos de Wiederhold entra en su etapa final",
+        "url": "https://www.anbariloche.com.ar/noticias/2026/07/15/111280-la-obra-del-mausoleo-que-albergara-los-restos-de-carlos-wiederhold-entra-en-su-etapa-final"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -72.1,
+        -41.0
+      ],
+      "zoomInicial": 7.2,
+      "zoomFinal": 8.2,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "ruta",
+          "puntos": [
+            [
+              -72.94,
+              -41.47
+            ],
+            [
+              -72.98,
+              -41.32
+            ],
+            [
+              -72.53,
+              -41.21
+            ],
+            [
+              -72.4,
+              -41.14
+            ],
+            [
+              -72.03,
+              -41.1
+            ],
+            [
+              -71.82,
+              -41.03
+            ],
+            [
+              -71.31,
+              -41.13
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "cordillera",
+          "etiqueta": "LA RUTA DE WIEDERHOLD"
+        },
+        {
+          "id": "tren",
+          "puntos": [
+            [
+              -58.38,
+              -34.6
+            ],
+            [
+              -62.27,
+              -38.72
+            ],
+            [
+              -65.0,
+              -40.75
+            ],
+            [
+              -69.2,
+              -41.33
+            ],
+            [
+              -71.31,
+              -41.13
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 4,
+          "dice": "tren",
+          "etiqueta": "EL TREN · 1934"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-14-frontera-covadonga",
+  "canal": "linea-punteada",
+  "titulo": "La Covadonga era española, peleó por Chile y yace en Perú 🇨🇱🇵🇪",
+  "ranura": "2026-12-17T12:00",
+  "ronda": 2,
+  "formula": "D (directa 70-90 s)",
+  "aprobado": true,
+  "bloqueantes": {
+    "B-hechos": false,
+    "B-legal": false,
+    "B-duracion": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 210 palabras, ~98,3 s estimados antes del +18 % => ~83,3 s con vozRitmo +18 %; schema + fórmula + cámara OK",
+    "camara": "13 planos en 98,7 s (pre +18 %), 7,59 s/plano, 6 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Round-1 changes verified in the script: Valparaiso now 'meses después la escuadra española bombardea' and 'España exige la goleta, entre otras satisfacciones' (Memoria Chilena: Chile refused to return the ship and the other satisfactions; bombardment 31-03-1866). Congress: 'aprobó en primera votación, 71 a 3, recuperarlos si su estado lo permite' matches comunicaciones.congreso.gob.pe/?p=433345 (06-11-2025, PL 10049/2024-CR, 71-3-13, primera votación, 'en tanto su estado de conservación lo permita'). Gancho also says 'en primera votación'. Remate now 'de Perú, donde se hundió'.",
+    "Licencias verificadas por API de Commons: ValparaisoBombardment.jpeg dominio público (grabado 1866, 2362x1538); Captura de la Covadonga por la Esmeralda dominio público (Swinburn 1889); cañón de la Independencia CC BY-SA 3.0 (Alexxxos, 1600x1200; Armstrong de la Independencia); maqueta Urrutia CC BY-SA 4.0 (Rodrigo Fernández); timón CC BY-SA 4.0 (Juan Villalobos). Créditos de las tres CC BY-SA presentes en descripcion y en fuentes. Pies exactos; 'LA COVADONGA · MAQUETA' deja claro que es una maqueta; 'BOMBARDEO DE VALPARAÍSO' es un grabado y no promete otra cosa. B-legal resuelto.",
+    "Duración: 210 palabras, ~98,3 s antes del +18 % => ~83 s reales, bajo 90 s con margen de ~7 s. Cada imagen 4 s, 0 errores de cámara.",
+    "Hechos de ronda 1 (Papudo 26-11-1865, Pareja, Punta Gruesa 'rozando un bajo', trampa del bote en Chancay 13-09-1880, Ferrari, timón en el MHN) siguen sin errores. Menor: '71 a 3' omite 13 abstenciones; no es error y la cifra aparece en la fuente.",
+    "Rúbrica: gancho 4 (paradoja de tres países en la primera frase, Chancay y 1880 temprano, pero abre con mapa y no con escena humana); claridad 4; ritmo 4; giro 4 (el bote de paseo); variedad 4 ('Días después / Catorce años después' sigue siendo andamiaje cronológico tolerable en D); cierre 4 (pregunta que divide, sin burla); parecido_viral 4 (familia Huáscar, techo por falta de escena humana inicial)."
+  ],
+  "cambios": [
+    "Ninguno obligatorio. Opcional: medir la voz real a +18 % (debería rondar 83-88 s); poner en el comentario fijado la propuesta de canje Humala (Covadonga por Huáscar)."
+  ]
+}

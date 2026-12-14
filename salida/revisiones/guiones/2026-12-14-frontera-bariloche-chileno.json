@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-14-frontera-bariloche-chileno",
+ "canal": "linea-punteada",
+ "titulo": "Bariloche empezó como el almacén de un chileno de Osorno",
+ "ranura": "2026-12-18 12:00 (brazo D, directa)",
+ "ronda": 3,
+ "aprobado": false,
+ "bloqueantes": {
+  "B_hecho_remate": "El remate dice 'Su almacén dio nombre a Bariloche'. Falso en rigor: el almacén 'San Carlos' dio nombre a la CIUDAD (San Carlos de Bariloche, según la Municipalidad en ANB 12-02-2026); 'Bariloche' viene de 'Vuriloche' (la misma nota). Lo pidió el encargo: 'dio nombre a Bariloche' no se sostiene tal cual."
+ },
+ "maquina": {
+  "validar": "OK schema + fórmula + cámara; 201 palabras, ~89,4 s, título 61 chars",
+  "camara": "17 planos en 89,8 s (5,28 s/plano), 3 cortes, 0 errores, 0 avisos"
+ },
+ "verificacion": {
+  "San_Carlos": "OK atribuido: ANB 12-02-2026 (Municipalidad): 'Su almacén San Carlos dio nombre a la ciudad'; La Alemana es el nombre de 1895. 'Según la Municipalidad, después se llamó San Carlos' es defendible; el orden La Alemana -> San Carlos coincide con Wikipedia ES.",
+  "tramites_y_mausoleo": "OK: ANB 12-02-2026 (delegación municipal, Cementerio General, pasos para exhumación/traslado, mausoleo en construcción); ANB 08-04-2026 ('basamento central donde se dispondrá el cofre'); ANB 15-07-2026 (etapa final, soporte instalado). Cuidado: en julio el mausoleo estaba en 'etapa final', no terminado; 'preparó un mausoleo para recibirlo' suena a listo.",
+  "restos_no_trasladados": "Confirmado: ANB 08-04 ('el traslado aún no se concretó'), 15-07 (usa futuro) y búsqueda web: sin noticia de exhumación ni llegada hasta hoy. La voz no afirma traslado; el remate 'él descansa en Santiago' es correcto hoy.",
+  "Osorno_1867_hijo_de_colonos": "OK: ANB 28-07-2026 (nació en Osorno, 1867, hijo de colonos alemanes asentados en el sur de Chile).",
+  "otros": "Tren 1934, decreto 1902 'paraje conocido como San Carlos', cónsul alemán y la carta 'Don Carlos' sin documento: coherentes con la tabla. 'A lomo de mula' (media-alta) y 'siguió dirigiendo desde Puerto Montt' (inferido de ANB 28-07: casa comercial en Puerto Montt) son aceptables pero débiles."
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 3,
+  "variedad": 4,
+  "cierre": 4,
+  "parecido_viral": 4
+ },
+ "promedio": 3.86,
+ "motivos": [
+  "Gancho: paradoja completa en la 1.ª frase (Bariloche + chileno de Osorno + 1895), lugar nombrado y número temprano; no tiene la escena humana de Huáscar/Ushuaia pero se entiende en una frase.",
+  "Claridad buena: el camino almacén -> San Carlos -> decreto -> tren 1934 es lineal; la aclaración 'no hay documento' es honesta.",
+  "Ritmo/cámara: 0 avisos, 5,3 s/plano, medios de 4 s con pies que nombran lo que se ve.",
+  "Giro flojo (3): el tren en 1934 es un dato, no un vuelco; el verdadero giro (sus restos siguen en Santiago y Bariloche quiere traerlos) llega al final y compite con el remate.",
+  "Cierre: dilema honesto y que divide, pero el primer enunciado del remate contiene el error de hecho.",
+  "Promedio 3,86 < 4 y hay un bloqueante de hecho en el remate: no aprobado."
+ ],
+ "cambios": [
+  "props.remate: 'Su almacén dio nombre a Bariloche, pero él descansa en Santiago.' -> 'Su almacén dio nombre a la ciudad, pero él descansa en Santiago.' (o 'dio el nombre San Carlos a Bariloche'). Mantener la pregunta-dilema.",
+  "escenas[5].texto: 'preparó un mausoleo para recibirlo' -> 'construye un mausoleo para recibirlo' (en julio estaba en etapa final, no inaugurado).",
+  "Opcional para subir giro/ritmo: mover 'sus restos siguen en Santiago' como contraste explícito justo antes del remate, y reducir el peso del dato 1934 a una sola frase.",
+  "Antes de publicar el 18-12, reconsultar ANB por si el traslado ocurrió; si ocurrió, el remate cambia."
+ ],
+ "revisor": "sonnet",
+ "fecha": "2026-12-13"
+}

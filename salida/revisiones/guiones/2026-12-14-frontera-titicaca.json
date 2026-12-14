@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-14-frontera-titicaca",
+  "canal": "linea-punteada",
+  "titulo": "Copacabana es boliviana, pero por tierra se llega por Perú 🇧🇴🇵🇪",
+  "ranura": "2026-12-15T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-hecho-premisa": true,
+    "B-hecho-contradiccion-interna": true,
+    "B-fuente-fechada": false,
+    "B-legal": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 320 palabras, ~130 s estimados (sin cierre), título 63 caracteres, schema + fórmula + cámara OK",
+    "camara": "15 planos en 129,5 s, 8,63 s/plano, 5 cortes, 0 errores, 0 avisos",
+    "voz_real": "El estimador no aplica el ritmo: 130 s / 1,08 ≈ 120 s + remate; pasa el mínimo de 110 s de la nube con margen corto (~10 s)."
+  },
+  "puntajes": {
+    "gancho": 2,
+    "claridad": 2,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.14,
+  "motivos": [
+    "BLOQUEANTE (premisa falsa): título y gancho dicen que a Copacabana 'por tierra solo se llega cruzando Perú'. Falso: la carretera La Paz–Copacabana es toda boliviana y cruza el estrecho de Tiquina en balsa (Wikipedia Strait of Tiquina; Wikivoyage Copacabana; guías Bushop/Moon; Los Tiempos). Perú es la alternativa larga por el istmo de Yunguyo, no el camino obligado. La premisa solo es cierta si se agrega 'sin tocar el agua'.",
+    "BLOQUEANTE (autocontradicción): el mismo gancho dice 'solo se llega cruzando Perú' y a continuación 'desde La Paz cada bus cruza Tiquina en balsa' para llegar a Copacabana. El espectador entiende de inmediato que sí se llega sin Perú. La escena 3 lo repite ('habría que pasar por Perú' sin tocar el agua) pero sin el matiz en el gancho ni en el título. El título 'por tierra se llega por Perú' es incorrecto tal como está.",
+    "Hechos que SÍ verifiqué: estrecho de ~850 m en el punto más angosto (Wikipedia; el texto dice '850 metros de lago' como si fuera el trayecto de cada cruce: decir 'hasta 850 m'); buses en balsa y pasajeros aparte en lancha (OK); península unida a tierra firme por el istmo de Yunguyo, Perú (es.wikipedia Península de Copacabana, OK); Isla del Sol y leyenda Garcilaso (OK, atribuida); Sacopenapã, capilla con réplica de la Virgen y renombre de la playa (en.wikipedia y pt.wikipedia, OK).",
+    "Virgen de 1583: 'En 1583 llegó ahí una virgen tallada por Tito Yupanqui' es aceptable si 1583 = entronización en Copacabana (la talla es de 1576–1582 según fuentes y se terminó en La Paz). Mejor 'en 1583 se entronizó'. No bloquea.",
+    "Río: 'una copia cruzó el continente… capilla sobre una roca' simplifica una versión disputada: la leyenda dice peruleiros del s. XVII; pt.wikipedia dice que los historiadores la atribuyen a pescadores a inicios del s. XVIII y que la imagen vino de Bolivia a fines del XVIII. La roca y la capilla son correctas. Conviene 'según la tradición' o 'siglos después' para no dar como hecho 'cruzó el continente'. No bloquea, pero pesa en claridad.",
+    "Puente en Tiquina: el único respaldo de 'han llegado a bloquear el paso' que abrí (eju.tv ?p=295872) es del 28-05-2013 (bloqueo de 24 h; Resolución 244 de la Asamblea Departamental); Wikipedia habla de bloqueos por tarifas y por el puente. La frase 'Hoy, en Tiquina, hay vecinos que llevan años pidiendo un puente… balseros y lancheros se oponen' se presenta como actual sin fuente reciente. Sin bloqueante si se agrega año o se cita una nota de 2025–26; la tabla de hechos no distingue 2013 de hoy.",
+    "Gancho 2: paradoja que no se entiende en una frase (porque está mal planteada); lugar nombrado y número (850) tempranos, pero la primera frase de 29 palabras no es una escena humana (no hay persona ni día concreto). Claridad 2 por la contradicción y porque la escena 3 aterriza la paradoja recién a los ~35 s.",
+    "Ritmo/cámara 4: 0 errores, 8,6 s/plano, medios de 4 s con pies cortos y licencias permitidas (CC0, CC BY, CC BY-SA, PD). Giro 4: Copacabana de Río es un giro fuerte y verificable. Variedad 3: 'Y aquí está el giro' y 'Y no es un pueblo cualquiera' son andamiaje de plantilla (permitido en C, pero se nota). Cierre 4: dilema honesto, sin tomar partido, aunque 'aunque los balseros pierdan su trabajo' carga un lado.",
+    "Parecido viral 3: no hay Chile, falta la rivalidad Chile–vecino que la semana dio como ganadora (Huáscar, Ushuaia); es Bolivia–Perú y trivia. Sí tiene el 'objeto/lugar de un país en manos de otro' (Copacabana en Rio y Bolivia) y orgullo de ambos lados, pero abre con dato, no con escena humana."
+  ],
+  "cambios": [
+    "GANCHO/TÍTULO: reformular la premisa verdadera: 'Copacabana es boliviana, pero está en una península unida a tierra por Perú: para llegar desde La Paz sin pasar por Perú, tu bus tiene que subirse a una balsa de madera.' Título sugerido: 'Para llegar a Copacabana desde La Paz hay que cruzar un lago en balsa 🇧🇴🇵🇪' (o 'Copacabana: Bolivia la alcanza por una balsa'). Quitar 'por tierra solo se llega cruzando Perú' de gancho, título, descripción y ficha de hechos.",
+    "Abrir con escena humana: ej. 'Un bus lleno de turistas se detiene a la orilla del lago. Todos bajan; el bus sube solo a una balsa de tablones.' Primera cifra (850 m) antes de la palabra 22; 'hasta 850 metros' en lugar de '850 metros de lago'.",
+    "Escena 'acto' de Yunguyo: dejar claro que Perú es la ruta alternativa, no la única: 'Hay otra ruta, por tierra, pero pasa por Perú (Yunguyo–Kasani) y es mucho más larga.' Eliminar 'sin tocar el agua' como único matiz.",
+    "Virgen: cambiar 'llegó ahí en 1583' por 'en 1583 se entronizó en Copacabana' (mantiene rótulo 1583).",
+    "Río: agregar 'según la tradición' o 'con los siglos' antes de 'una copia de esta virgen cruzó el continente'; no afirmar quién la llevó ni cuándo.",
+    "Puente: fechar o sustentar con nota reciente la frase 'hoy… vecinos piden un puente… balseros se oponen'; si no hay fuente 2025–26, decir 'en 2013 los balseros bloquearon el estrecho contra un puente' o 'han llegado a bloquear' sin 'hoy'. Agregar la nota fechada a la tabla de hechos.",
+    "Si se puede, atar a Chile (brief: Chile + vecino): p. ej. el paso Chile–Bolivia, o dejarlo como excepción justificada; hoy el tema no tiene ángulo chileno.",
+    "Reverificar voz ≥ 110 s tras los cambios con vozRitmo +8 % (hoy ~120 s: sin margen si se recorta)."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-14-frontera-chilenos-en-argentina",
+  "canal": "linea-punteada",
+  "titulo": "Santa Cruz, Argentina: en 1960 casi 1 de cada 3 era chileno 🇨🇱🇦🇷",
+  "ranura": "2026-12-19T18:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-hecho-turbio": true,
+    "B-hecho-1960": false,
+    "B-hecho-expulsados": false,
+    "B-hecho-censo": false,
+    "B-hecho-1973": false
+  },
+  "maquina": {
+    "validar_guion": "321 palabras, ~134,4 s estimados, titulo 64 chars, schema + formula + camara OK",
+    "camara": "23 planos en 133,9 s, 5,82 s/plano, 8 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "BLOQUEANTE (Río Turbio): la voz dice 'entre los años cuarenta y ochenta casi seis de cada diez [mineros] eran chilenos'. La fuente real (Ormeño, Ampuero y Ciselli 2023, que cita a Gamboni 2013) dice solo: 'de un total de 2.500 mineros, alrededor de 1.400 eran obreros chilenos, lo que significaba un 60% de la mano de obra total de la mina' (leído en el PDF de Dialnet) SIN fecha ni período para esa proporción. 1943–1980 es el período de estudio de la tesis (relatos de ex mineros chilenos), no el período al que se refiere el 60 %. Convertir una foto de un momento sin fechar en un promedio de cuatro décadas es un error de hecho. Además: es una tesis de licenciatura cualitativa citada de segunda mano; no pude abrir el PDF de la tesis (repositorio.uchile.cl bloqueó la descarga), y ninguna otra fuente independiente que encontré da el porcentaje de chilenos en YCF. Tampoco coincide con lo que dice la tabla de hechos ('Gamboni Giordano', 60 %): la tabla no verificó el período. 1.400/2.500 = 56 %, así que 'casi seis de cada diez' es redondeo aceptable pero la tarjeta '6 DE CADA 10' ya está en 60 %.",
+    "1960 (31 %): lo confirmé solo en la cadena académica UNPA/Cuadra 2000; la frase de Ormeño 2023 que pude leer dice 'inmigrantes provenientes de Chile, que representaban el 31% de un total de 38%' (ambigua: 31 de 38 puntos de extranjeros, o 31 % de la población), y no encontré una segunda fuente independiente con el censo de 1960 de Santa Cruz. La voz lo atribuye bien ('según una compilación de censos') y el gancho es defendible; pero el TÍTULO ('en 1960 casi 1 de cada 3 era chileno') y el rótulo '1 DE CADA 3' van sin atribución. No bloqueante, pero conviene poner 'según censos' o 'según estudios' en la tarjeta/descripción y dejar el titular como pregunta o con 'según'.",
+    "Chubut (5 expulsados): bien tratado. La fuente (Pérez Álvarez y Gatica 2020, Páginas n.º 28, carpeta 'Expulsados' del Archivo de Prontuarios Policiales, 'cinco prontuarios de obreros chilenos expulsados del país en los años setenta') está atribuida en la voz ('encontraron cinco...'), con chip de fuente y sin generalizar a 'se expulsaba a los chilenos'. La búsqueda confirma el hallazgo y también 'necesarios en una región con escasez de mano de obra' y 'latente amenaza'. Ojo: el artículo no fija si fue durante la dictadura (1976) o antes; el guion dice 'años setenta' (correcto) pero lo pone justo después de la escena de 1973, lo que sugiere esa lectura: el '5' como giro es además un dato muy pequeño para sostener 'amenaza'.",
+    "1973: 'miles de chilenos cruzaron la cordillera huyendo de la dictadura' es verdadero y se queda en 'miles' (Azconegui/ACNUR; Norambuena 2000 sobre ~51 % de exiliados en Argentina). Pero la escena dibuja una ruta Santiago→Mendoza dentro de un video sobre Patagonia, y la 'escena' no tiene nada humano (ningún caso, persona ni lugar de llegada): es una frase de transición, no 'una escena de exilio'. Sin error de hecho.",
+    "Censo 2010→2022: 149.082 y 191.147 correctos (Consulado/INDEC; el consulado escribe '28 %' pero la cuenta da −22 %: el guion lo evita y está bien); 59.434 de 65+ = 39,9 % → 'cuatro de cada diez' correcto; Patagonia 78.829/149.082 = 52,9 % → 'más de la mitad' correcto con la definición habitual (Río Negro, Neuquén, Chubut, Santa Cruz, Tierra del Fuego; confirmado también por Wikipedia/INDEC). Nota para el pie: 'RÍO GALLEGOS · 2010' bien; 'según el censo' dicho en voz.",
+    "Resto de hechos: peones chilenos y chilotes en las estancias, barrio Nuestra Señora del Carmen / 'Barrio Chileno' (Norambuena et al. 2014) y 'poca defensa' sin problemas; 'Dos historiadores de la Universidad de la Patagonia' es correcto (UNPSJB).",
+    "gancho 4: paradoja completa en la primera frase y el lugar nombrado (Santa Cruz, Río Gallegos) con cifra temprana; pero la primera frase es larga (~30 palabras) y no hay escena humana. claridad 4: una idea por escena, atribuciones limpias. ritmo_camara 4: 5,8 s/plano, 0 errores. giro 3: el giro ('necesarios pero vistos como amenaza' + 5 expulsados) llega tarde, es abstracto y la evidencia (5 prontuarios) no lo sostiene con fuerza; el verdadero giro del tema (la cifra baja de 191 a 149 mil, o que la Patagonia sea chilena por mitad) está dicho sin dramatismo. variedad 4: se usa el andamiaje de la clásica ('Y aquí está el giro') permitido por el zod; el resto es variado. cierre 4: dilema honesto, sin partido ('¿un poco chilena o solo historia?') aunque divide menos que el de Ushuaia (la respuesta fácil es 'las dos'). parecido_viral 3: contra Huáscar y Ushuaia no abre con una escena humana ni con una paradoja práctica Chile–vecino de una frase; es un recorrido histórico lana → carbón → petróleo → exilio → censo, que es el patrón de 'historia de fechas' que rindió 500–1.500. La mejor idea (un barrio de Río Gallegos con el nombre de la patrona de Chile) está en la primera frase pero se abandona.",
+    "Medios: licencias CC BY / CC BY-SA / PD según la tabla; todas las imágenes ≥ 4 s y pies cortos. Pie 'MINA DE RÍO TURBIO · 2013' para foto de 2013 correcto. Foto de la parroquia 2011 con pie 'PARROQUIA DEL CARMEN · 2011' correcto (el gancho habla del barrio y se ve la iglesia: aceptable)."
+  ],
+  "cambios": [
+    "BLOQUEANTE, Río Turbio (escena 3): quitar 'entre los años cuarenta y ochenta casi seis de cada diez eran chilenos'. Texto sugerido: 'Según una tesis de la Universidad de Chile, de unos dos mil quinientos mineros, unos mil cuatrocientos eran chilenos: más de la mitad.' (sin período; o 'en algún momento de esos años' solo si se verifica la fecha en la tesis). Cambiar la tarjeta '6 DE CADA 10' / 'SEGÚN TESIS U. CHILE' por '1.400 DE 2.500' o 'MÁS DE LA MITAD'. Alternativa más segura: abrir la tesis (repositorio.uchile.cl/handle/2250/115676) y fijar año y fuente del conteo; si no se puede, atribuirlo a Ormeño et al. 2023.",
+    "Atribuir 1960 en pantalla y título: la tarjeta '1 DE CADA 3 / CHILENOS EN SANTA CRUZ · 1960' → añadir 'SEGÚN CENSOS'; título: 'Santa Cruz, Argentina: ¿1 de cada 3 era chileno en 1960?' o 'según censos' (cuidar los 70 UTF-16).",
+    "Giro (escena 6): subir el peso del giro. Opciones: (a) cambiar el orden y poner el dato más fuerte al final del giro: 'más de la mitad de los chilenos de Argentina vive hoy en la Patagonia, no en Buenos Aires' ya está en la escena 1; quitar 'Y aquí está el giro' si no es el giro real; (b) dejar claro que son cinco casos en un archivo, no una política general: 'es una muestra pequeña, pero muestra cómo los miraban'.",
+    "Escena 1973: añadir UN detalle humano o geográfico verificable (p. ej. un paso fronterizo concreto: Paso Cristo Redentor o Puyehue) en vez de una ruta Santiago→Mendoza genérica, o quitar la ruta. No mover el dato de 'miles'.",
+    "parecido_viral: reabrir la primera frase con la imagen del barrio (el nombre de la patrona de Chile en una calle argentina) como escena humana: 'En Río Gallegos, Argentina, hay un barrio que se llama como la patrona de Chile. Le decían el Barrio Chileno.' y dejar la cifra de 1960 para la segunda frase; acortar la frase inicial a ≤ 20 palabras.",
+    "Remate: hacerlo más divisivo, por ejemplo '¿Santa Cruz es una provincia con alma chilena o argentina, o simplemente de frontera?'. Evitar la respuesta 'las dos'."
+  ]
+}

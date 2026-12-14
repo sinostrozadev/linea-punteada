@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-14-frontera-tren-trasandino",
+  "canal": "linea-punteada",
+  "titulo": "1910: un tren cruzaba los Andes. 2026: el paso cerró 34 días 🇨🇱🇦🇷",
+  "ranura": "2026-12-17T18:00",
+  "ronda": 3,
+  "aprobado": false,
+  "bloqueantes": {
+    "hechos": true,
+    "camara": false,
+    "disputa_sin_opinion": false,
+    "licencias_medios": false,
+    "titulo": false
+  },
+  "maquina": {
+    "validar_guion": "317 palabras, ~134,5 s estimados, schema + formula + camara OK",
+    "camara": "23 planos en 134,0 s, 5,83 s/plano, 7 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 4
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "BLOQUEANTE de hechos: la voz dice 'un consorcio privado plantea un túnel de tren de 54 kilómetros... Costaría unos 9.600 millones de dólares' sin atribuir la cifra. En Los Andes (11-06-2026) los US$9.600 M son la inversión estimada de TODA la iniciativa (consorcio Beler S.A. + International Nusantara Investment): vía doble electrificada de unos 420 km, centro de carga en Longotomo y puerto de aguas profundas en La Ligua, no solo el túnel. Decir que el túnel de 54 km costaría 9.600 M es un error de hecho y además una estimación del promotor dicha como dato. La misma cifra aparece en la descripción ('túnel ferroviario de 54 km por US$ 9.600 millones'), la tarjeta/etiqueta y la fila R2-i de la tabla. El remate ('¿quién debería pagar ese túnel?') se apoya en esa cifra.",
+    "Resto de hechos verificado con web, sin error: Memoria Chilena (abril 1910, ~100.000 pasajeros/año en dos décadas, aluvión argentino de 1934 con más de diez años fuera de servicio, pasajeros hasta 1979, carga hasta 1984, alud chileno 1984, túnel a ~3.200 m, Clark desde 1872); cierre de 34 días atribuido a Reuters y 1.500 camiones atribuidos a prensa local (correcto); comitiva atribuida a 'una crónica de la época'; Caracoles 'quedó a medias' es fiel. 'El tren no esquivaba la nieve' es inferencia razonable. Sin disputa mal tratada ni opinión.",
+    "gancho 4: abre en 2026 con lugar nombrado, 34 días en la primera frase y la paradoja 'hace más de cien años pasaba un tren' en una frase. Sin persona concreta, por eso no 5.",
+    "claridad 4: hilo 2026 -> 1910 -> 1984 -> giro -> propuesta, una idea por escena; da la razón institucional del cierre sin tomar partido.",
+    "ritmo_camara 4: 0 errores, 0 avisos, ~5,8 s/plano, fotos de 4 s con pies cortos que nombran lo que se ve, licencias PD/CC, 3 fechas (2026, 1910, 1984).",
+    "giro 4: 'su túnel está a la misma altura que el de los camiones y a 300 m' invierte la nostalgia y conecta con el gancho.",
+    "variedad 4: bajaron los 'según X' a tres y el texto suena más a relato; aún queda 'Y aquí está el giro:' como muleta de plantilla.",
+    "cierre 3: la pregunta Chile/Argentina/privados divide y tiene eje binacional, pero su premisa (el costo del túnel) es la cifra errónea; con la cifra corregida y atribuida vuelve a 4.",
+    "parecido_viral 4: situación actual y paradoja práctica Chile-Argentina entendible en una frase, cercana a Ushuaia/Huáscar; falta un objeto/persona concreta para llegar a 5."
+  ],
+  "cambios": [
+    "Corregir la cifra: US$9.600 M es la inversión estimada de todo el proyecto (unos 420 km de vía doble electrificada, centro de carga y puerto), no del túnel. Decir p. ej. 'el consorcio estima una inversión de unos 9.600 millones de dólares para todo el proyecto, con vía, puerto y el túnel de 54 kilómetros' (o quitar la cifra de la voz y la tarjeta).",
+    "Atribuir la cifra en la voz al promotor ('según el consorcio'/'estima el consorcio') y mantener 'etapa preliminar'; no usar condicional suelto 'Costaría'.",
+    "Corregir también la descripción (quitar 'túnel ferroviario de 54 km por US$ 9.600 millones'), la fila R2-i de la tabla de hechos y cualquier tarjeta que ate la cifra solo al túnel.",
+    "Ajustar el remate para que no presuponga el costo del túnel solo (p. ej. '¿Quién debería pagar este proyecto: Chile, Argentina o los privados?'), o dejarlo si la voz ya aclara que es el proyecto completo.",
+    "Opcional: sustituir 'Y aquí está el giro:' por una entrada propia de la escena."
+  ]
+}

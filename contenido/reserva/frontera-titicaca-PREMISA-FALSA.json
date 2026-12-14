@@ -1,0 +1,592 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-titicaca",
+  "titulo": "Copacabana es boliviana, pero por tierra se llega por Perú 🇧🇴🇵🇪",
+  "descripcion": "Copacabana, a orillas del lago Titicaca, es boliviana, pero su península se une a tierra firme por el istmo de Yunguyo, en Perú. Desde La Paz, los buses cruzan el estrecho de Tiquina (unos 850 m en su parte más angosta) sobre balsas de madera, mientras los pasajeros cruzan aparte en lancha.\nAllí está la Virgen de Copacabana, tallada por Francisco Tito Yupanqui y entronizada en 1583, patrona de Bolivia. Frente a la costa, la Isla del Sol; según el Inca Garcilaso, Manco Cápac salió del Titicaca para fundar el Cusco. Una copia de la virgen llegó a una playa de Río de Janeiro llamada Sacopenapã, que tomó el nombre de su capilla. En Tiquina, unos vecinos piden un puente y los balseros se oponen. ¿Puente o balsa?\n\nFuentes:\n- Wikipedia: Strait of Tiquina; Península de Copacabana; Copacabana (Bolivia); Copacabana (Río de Janeiro)\n- Real Academia de la Historia: Francisco Tito Yupanqui\n- Inca Garcilaso de la Vega, Comentarios reales, libro I\n- Diário do Rio, 04-11-2026\n- eju.tv: Tiquina bloquea contra el puente\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA. Fotos de Wikimedia Commons (CC0, CC BY, CC BY-SA, dominio público).",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#bolivia",
+    "#peru",
+    "#titicaca"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-titicaca",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "TITICACA — EL CRUCE DE TIQUINA",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Copacabana es boliviana, pero por tierra solo se llega cruzando Perú. Desde La Paz, cada bus se detiene en Tiquina y cruza 850 metros de lago arriba de una balsa de madera.",
+      "rotulo": "COPACABANA",
+      "planos": [
+        {
+          "centro": [
+            -68.9,
+            -16.3
+          ],
+          "zoom": 6.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.95,
+            -16.2
+          ],
+          "zoom": 8.4,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Tiquina"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -67.6,
+          "lat": -16.9,
+          "mirar": [
+            -69.087,
+            -16.166
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "PE",
+          "lon": -70.3,
+          "lat": -15.4,
+          "mirar": [
+            -69.087,
+            -16.166
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -69.087,
+          "lat": -16.166,
+          "texto": "COPACABANA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -68.85,
+          "lat": -16.21,
+          "texto": "TIQUINA",
+          "tipo": "pin",
+          "aparecerEn": "Tiquina"
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Transbordador en el Estrecho de Tiquina 20240703 165903.jpg",
+          "buscar": "Transbordador Estrecho de Tiquina",
+          "pie": "BALSA EN TIQUINA",
+          "aparecerEn": "balsa",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "Copacabana",
+        "Perú",
+        "Tiquina",
+        "850"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Los pasajeros se bajan y cruzan aparte, en una lancha, por unos pocos bolivianos. El bus se queda solo sobre los tablones, flotando entre las dos orillas. Del otro lado, todos vuelven a subir.",
+        "rotulo": {
+          "texto": "850 METROS",
+          "dice": "lancha"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.85,
+              -16.21
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.86,
+              -16.2
+            ],
+            "zoom": 10.8,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "tablones"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.84,
+            "lat": -16.225,
+            "texto": "SAN PEDRO",
+            "tipo": "pin",
+            "aparecerEn": "pasajeros"
+          },
+          {
+            "lon": -68.86,
+            "lat": -16.195,
+            "texto": "SAN PABLO",
+            "tipo": "pin",
+            "aparecerEn": "orillas"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Traslado de autos en el estrecho de Tiquina, marzo de 2025.jpg",
+            "buscar": "Traslado de autos estrecho de Tiquina",
+            "pie": "AUTOS SOBRE LA BALSA",
+            "aparecerEn": "tablones",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "pasajeros",
+          "lancha",
+          "tablones",
+          "orillas"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Mira el mapa. La península de Copacabana cuelga dentro del Titicaca y se une a tierra firme por el istmo de Yunguyo, que es peruano. La frontera la corta: la punta, con Copacabana, quedó en Bolivia. Desde Perú se entra caminando, por el paso de Kasani. Para ir de La Paz a Copacabana sin tocar el agua, habría que pasar por Perú.",
+        "rotulo": {
+          "texto": "YUNGUYO",
+          "dice": "Yunguyo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.05,
+              -16.2
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.09,
+              -16.25
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Kasani"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.09,
+            "lat": -16.25,
+            "texto": "YUNGUYO",
+            "tipo": "pin",
+            "aparecerEn": "Yunguyo"
+          },
+          {
+            "lon": -69.06,
+            "lat": -16.22,
+            "texto": "KASANI",
+            "tipo": "pin",
+            "aparecerEn": "Kasani"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Yunguyo plaza.jpg",
+            "buscar": "Yunguyo plaza",
+            "pie": "YUNGUYO · PERÚ",
+            "aparecerEn": "frontera",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "península",
+          "Yunguyo",
+          "peruano",
+          "Kasani"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Y no es un pueblo cualquiera. En 1583 llegó ahí una virgen tallada por Francisco Tito Yupanqui, un escultor indígena de la zona. Hoy la Virgen de Copacabana es la patrona de Bolivia, y cada agosto llegan peregrinos de los dos países.",
+        "rotulo": {
+          "texto": "1583",
+          "dice": "1583"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.087,
+              -16.166
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.08,
+              -16.17
+            ],
+            "zoom": 10.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "patrona"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Virgen de Copacabana, ubicado en el Santuario Nacional de la Virgen de Copacabana en Bolivia.jpg",
+            "buscar": "Virgen de Copacabana santuario",
+            "pie": "VIRGEN DE COPACABANA",
+            "aparecerEn": "tallada",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Bolivia - Santuario Nacional de la Virgen de Copacabana.jpg",
+            "buscar": "Santuario Nacional Virgen de Copacabana",
+            "pie": "BASÍLICA DE COPACABANA",
+            "aparecerEn": "peregrinos",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1583",
+          "Tito Yupanqui",
+          "patrona",
+          "peregrinos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "fuenteEnVoz": true,
+        "texto": "Frente a la costa está la Isla del Sol, llena de ruinas incas. Según los Comentarios reales del Inca Garcilaso, el primer inca, Manco Cápac, salió del lago Titicaca para fundar el Cusco. La capital quedó en Perú; el lago de su leyenda, repartido entre los dos.",
+        "rotulo": {
+          "texto": "ISLA DEL SOL",
+          "dice": "Isla"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.17,
+              -16.02
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.5,
+              -14.8
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Cusco"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.17,
+            "lat": -16.02,
+            "texto": "ISLA DEL SOL",
+            "tipo": "pin",
+            "aparecerEn": "Isla"
+          },
+          {
+            "lon": -71.97,
+            "lat": -13.53,
+            "texto": "CUSCO",
+            "tipo": "pin",
+            "aparecerEn": "Cusco"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Isla del Sol, Bolivia (36581007830).jpg",
+            "buscar": "Isla del Sol Bolivia",
+            "pie": "ISLA DEL SOL",
+            "aparecerEn": "ruinas",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Inca Garcilaso · Comentarios reales",
+          "dice": "Garcilaso"
+        },
+        "clave": [
+          "Isla del Sol",
+          "Garcilaso",
+          "Manco Cápac",
+          "Cusco"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: una copia de esta virgen cruzó el continente. En Río de Janeiro le levantaron una capilla sobre una roca de la playa, que se llamaba Sacopenapã. Por esa capilla, la playa más famosa de Brasil hoy se llama Copacabana.",
+        "rotulo": {
+          "texto": "RÍO DE JANEIRO",
+          "dice": "Río"
+        },
+        "planos": [
+          {
+            "centro": [
+              -56,
+              -19
+            ],
+            "zoom": 3.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -43.18,
+              -22.97
+            ],
+            "zoom": 7,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Sacopenapã"
+          }
+        ],
+        "areas": [
+          {
+            "pais": "Brazil",
+            "color": "amarillo",
+            "trama": "plena",
+            "aparecerEn": "Río"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -64.5,
+            "lat": -17,
+            "mirar": [
+              -43.18,
+              -22.97
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.8,
+            "aparecerEn": "giro"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -43.18,
+            "lat": -22.97,
+            "texto": "COPACABANA, RÍO",
+            "tipo": "pin",
+            "aparecerEn": "Río"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Igrejinha de Copacabana em 1906.jpg",
+            "buscar": "Igrejinha de Copacabana 1906",
+            "pie": "LA CAPILLITA, RÍO",
+            "aparecerEn": "capilla",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "copia",
+          "Río de Janeiro",
+          "Sacopenapã",
+          "Copacabana"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy, en Tiquina, hay vecinos que llevan años pidiendo un puente. Pero muchos en el estrecho viven del cruce: balseros y lancheros se oponen, y han llegado a bloquear el paso contra el puente. Mientras tanto, los buses siguen cruzando el lago arriba de los tablones.",
+        "rotulo": {
+          "texto": "¿UN PUENTE?",
+          "dice": "puente"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.85,
+              -16.21
+            ],
+            "zoom": 10.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.85,
+              -16.21
+            ],
+            "zoom": 11.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "balseros"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:00 1653 Lake Titicaca (Bolivien) - Fährverbindung.jpg",
+            "buscar": "Lake Titicaca Fährverbindung",
+            "pie": "CRUCE EN TIQUINA",
+            "aparecerEn": "balseros",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "puente",
+          "balseros",
+          "bloqueado",
+          "tablones"
+        ]
+      }
+    ],
+    "remate": "¿Puente en Tiquina, aunque los balseros pierdan su trabajo, o balsa para siempre?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.95,
+          -16.2
+        ],
+        "zoom": 8.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -68.5,
+        "lat": -16.05,
+        "texto": "¿PUENTE?"
+      },
+      {
+        "lon": -69.2,
+        "lat": -16.4,
+        "texto": "¿O BALSA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Wikipedia: Strait of Tiquina — 850 m, buses en balsas, debate del puente",
+        "url": "https://en.wikipedia.org/wiki/Strait_of_Tiquina"
+      },
+      {
+        "texto": "Wikipedia: Península de Copacabana — unida a tierra firme por el istmo de Yunguyo",
+        "url": "https://es.wikipedia.org/wiki/Pen%C3%ADnsula_de_Copacabana"
+      },
+      {
+        "texto": "Wikipedia: Copacabana (Bolivia) — basílica, patrona de Bolivia, peregrinos de Bolivia y el sur del Perú",
+        "url": "https://en.wikipedia.org/wiki/Copacabana,_Bolivia"
+      },
+      {
+        "texto": "Real Academia de la Historia: Francisco Tito Yupanqui",
+        "url": "https://dbe.rah.es/biografias/49036/francisco-tito-yupanqui"
+      },
+      {
+        "texto": "Wikipedia: Manco Cápac — leyenda del lago Titicaca según Garcilaso",
+        "url": "https://es.wikipedia.org/wiki/Manco_C%C3%A1pac"
+      },
+      {
+        "texto": "Wikipedia: Copacabana (Río de Janeiro) — Sacopenapã y la capilla de Nuestra Señora de Copacabana",
+        "url": "https://en.wikipedia.org/wiki/Copacabana,_Rio_de_Janeiro"
+      },
+      {
+        "texto": "Diário do Rio, 04-11-2026: Copacabana ya se llamó Sacopenapã",
+        "url": "https://diariodorio.com/variedades/2026/11/04/copacabana-ja-foi-chamada-de-sacopenapa-e-ganhou-nome-famoso-por-causa-de-uma-pequena-igreja-que-acabou-demolida.html"
+      },
+      {
+        "texto": "eju.tv: Tiquina bloquea contra el puente en el lago Titicaca",
+        "url": "https://eju.tv/?p=295872"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 10,
+      "centro": [
+        -68.9,
+        -16.3
+      ],
+      "zoomInicial": 6.2,
+      "zoomFinal": 8.6,
+      "paises": [
+        "Bolivia",
+        "Peru"
+      ],
+      "lineas": [
+        {
+          "id": "ruta",
+          "puntos": [
+            [
+              -68.15,
+              -16.5
+            ],
+            [
+              -68.6,
+              -16.3
+            ],
+            [
+              -68.85,
+              -16.21
+            ],
+            [
+              -68.95,
+              -16.18
+            ],
+            [
+              -69.087,
+              -16.166
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "Tiquina",
+          "etiqueta": "LA PAZ → COPACABANA"
+        }
+      ]
+    }
+  }
+}

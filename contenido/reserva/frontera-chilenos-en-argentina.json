@@ -1,0 +1,969 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-chilenos-en-argentina",
+  "titulo": "Santa Cruz, Argentina: en 1960 casi 1 de cada 3 era chileno 🇨🇱🇦🇷",
+  "descripcion": "En 1960, según una compilación de censos que citan historiadores de la Universidad Nacional de la Patagonia Austral, casi uno de cada tres habitantes de la provincia argentina de Santa Cruz era chileno. En Río Gallegos, el barrio Nuestra Señora del Carmen, por la patrona de Chile, era el \"Barrio Chileno\".\nLlegaron por la lana, el carbón de Río Turbio y el petróleo de Comodoro Rivadavia; después del golpe de 1973, por la dictadura. El censo argentino de 2022 cuenta 149.082 nacidos en Chile (191.147 en 2010), más de la mitad en la Patagonia.\n\nFuentes:\n- Consulado de Chile, con datos del INDEC: Censo 2022 (149.082 nacidos en Chile vs. 191.147 en 2010; por provincia; 59.434 de 65 años o más): https://www.consulado.gob.cl/chilenos-en-argentina-y-resultados-del-censo-trasandino-2022\n- Sosa, P. (2015), Odisea n.º 2: en 1960 los chilenos eran el 31 % de la población de Santa Cruz (Cuadra, 2000): https://dialnet.unirioja.es/descarga/articulo/6161256.pdf\n- Ormeño, Ampuero y Ciselli (2023), UNPA: chilenos en la cuenca carbonífera de Río Turbio (unos 1.400 de 2.500 mineros chilenos, tesis de Gamboni 2013 sobre 1943–1980; 31 % en 1960): https://dialnet.unirioja.es/descarga/articulo/9001710.pdf\n- Norambuena, Ampuero y otros (2014), UNPA: Barrios de inmigración chilena en Río Gallegos (barrio Nuestra Señora del Carmen, ex Barrio Chileno): https://dialnet.unirioja.es/descarga/articulo/5123584.pdf\n- Pérez Álvarez y Gatica (2020), IIHS-UNPSJB, Revista Páginas: trabajadores chilenos en Chubut, necesarios y vistos como amenaza; cinco obreros chilenos expulsados en los años setenta (archivo de prontuarios policiales): https://dialnet.unirioja.es/descarga/articulo/7222241.pdf\n- Azconegui (UFPR): refugiados chilenos en Argentina, 1973–1983 (red con ACNUR que atendió a miles): https://revistas.ufpr.br/historia/article/view/68737\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#patagonia"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-chilenos-en-argentina",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "SANTA CRUZ — UNO DE CADA TRES",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "En 1960, casi uno de cada tres habitantes de Santa Cruz, en Argentina, era chileno, según una compilación de censos. En Río Gallegos, un barrio lleva el nombre de la patrona de Chile: Nuestra Señora del Carmen. Le decían el Barrio Chileno.",
+      "rotulo": "1 DE CADA 3",
+      "planos": [
+        {
+          "centro": [
+            -70,
+            -49.2
+          ],
+          "zoom": 5.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.22,
+            -51.62
+          ],
+          "zoom": 10.6,
+          "entrada": "zoom",
+          "en": "Gallegos",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.22,
+            -51.62
+          ],
+          "zoom": 11.4,
+          "entrada": "corte",
+          "en": "decían",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "poligono": [
+            [
+              -71.75,
+              -46
+            ],
+            [
+              -67.6,
+              -46
+            ],
+            [
+              -67.3,
+              -46.6
+            ],
+            [
+              -66.4,
+              -47.1
+            ],
+            [
+              -65.8,
+              -47.8
+            ],
+            [
+              -67.3,
+              -48.9
+            ],
+            [
+              -67.7,
+              -49.4
+            ],
+            [
+              -68.4,
+              -50.1
+            ],
+            [
+              -69,
+              -50.7
+            ],
+            [
+              -69.1,
+              -51.6
+            ],
+            [
+              -68.4,
+              -52.35
+            ],
+            [
+              -69.6,
+              -52.15
+            ],
+            [
+              -71,
+              -52.05
+            ],
+            [
+              -72,
+              -51.9
+            ],
+            [
+              -72.4,
+              -51.5
+            ],
+            [
+              -72.3,
+              -50.6
+            ],
+            [
+              -73.4,
+              -49.5
+            ],
+            [
+              -73,
+              -48.6
+            ],
+            [
+              -72.5,
+              -48
+            ],
+            [
+              -72.3,
+              -47.2
+            ],
+            [
+              -71.9,
+              -46.6
+            ]
+          ],
+          "color": "azul",
+          "trama": "plena",
+          "etiqueta": "SANTA CRUZ",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -73.6,
+          "lat": -47,
+          "mirar": [
+            -69.22,
+            -51.62
+          ],
+          "expresion": "normal",
+          "escala": 0.9,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -68.2,
+          "lat": -48,
+          "mirar": [
+            -73,
+            -47.5
+          ],
+          "expresion": "normal",
+          "escala": 0.9,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -69.22,
+          "lat": -51.62,
+          "texto": "RÍO GALLEGOS",
+          "tipo": "pin",
+          "aparecerEn": "Gallegos"
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "1 DE CADA 3",
+          "sub": "CHILENOS EN SANTA CRUZ · 1960",
+          "tipo": "cifra",
+          "icono": "👤",
+          "aparecerEn": "tres",
+          "duracionSeg": 3.5
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Parroquia Nuestra Señora del Carmen (2011 02) - panoramio.jpg",
+          "buscar": "Parroquia Nuestra Señora del Carmen Rio Gallegos",
+          "pie": "PARROQUIA DEL CARMEN · 2011",
+          "aparecerEn": "barrio",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "1960",
+        "uno de cada tres",
+        "Barrio Chileno"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Más de la mitad de los nacidos en Chile que viven en Argentina no está en Buenos Aires. Según el censo argentino de 2022, vive en la Patagonia.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "LA PATAGONIA",
+          "dice": "Patagonia"
+        },
+        "planos": [
+          {
+            "centro": [
+              -63.5,
+              -41
+            ],
+            "zoom": 3.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.5,
+              -44
+            ],
+            "zoom": 4.4,
+            "entrada": "corte",
+            "en": "censo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.5,
+              -45.5
+            ],
+            "zoom": 4.9,
+            "entrada": "corte",
+            "en": "Patagonia",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Aires"
+          },
+          {
+            "lon": -68.5,
+            "lat": -44.5,
+            "texto": "PATAGONIA",
+            "tipo": "region",
+            "aparecerEn": "Patagonia"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "MÁS DE LA MITAD",
+            "sub": "NACIDOS EN CHILE · EN LA PATAGONIA",
+            "tipo": "cifra",
+            "icono": "📍",
+            "aparecerEn": "mitad",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Time-lapse of Patagonia, Argentina.webm",
+            "buscar": "Time-lapse of Patagonia Argentina",
+            "pie": "PATAGONIA ARGENTINA · HOY",
+            "aparecerEn": "censo",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "INDEC · Censo 2022",
+          "dice": "censo"
+        },
+        "clave": [
+          "la mitad",
+          "Buenos Aires",
+          "censo",
+          "Patagonia"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Al principio fue la lana. A comienzos del siglo veinte, la mayoría de los peones de las estancias de ovejas de Santa Cruz eran chilenos. Muchos venían de Chiloé: viajaban en barco hasta Punta Arenas y de ahí cruzaban a Argentina.",
+        "rotulo": {
+          "texto": "LA LANA",
+          "dice": "lana"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70,
+              -50.2
+            ],
+            "zoom": 6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.8,
+              -43.2
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "en": "Chiloé",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.2,
+              -52
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "en": "Punta",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.8,
+            "lat": -50.6,
+            "icono": "🐑",
+            "escala": 1,
+            "aparecerEn": "ovejas"
+          },
+          {
+            "lon": -73.76,
+            "lat": -42.48,
+            "icono": "🚢",
+            "escala": 0.9,
+            "ruta": [
+              [
+                -73.76,
+                -42.48
+              ],
+              [
+                -74.4,
+                -45
+              ],
+              [
+                -75,
+                -48.5
+              ],
+              [
+                -74.6,
+                -51
+              ],
+              [
+                -72.6,
+                -53.1
+              ],
+              [
+                -70.91,
+                -53.16
+              ]
+            ],
+            "duracionSeg": 4,
+            "aparecerEn": "barco"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -73.76,
+            "lat": -42.48,
+            "texto": "CHILOÉ",
+            "tipo": "pin",
+            "aparecerEn": "Chiloé"
+          },
+          {
+            "lon": -70.91,
+            "lat": -53.16,
+            "texto": "PUNTA ARENAS",
+            "tipo": "pin",
+            "aparecerEn": "Punta"
+          }
+        ],
+        "polaroid": {
+          "archivo": "File:Estancia Killik Aike Norte. La vista muestra la línea decauville pasando frente a la casa original del gerente.jpg",
+          "buscar": "Estancia Killik Aike Norte",
+          "pie": "Estancia Killik Aike Norte, Santa Cruz",
+          "anio": "c. 1900",
+          "lado": "derecha",
+          "aparecerEn": "estancias",
+          "duracionSeg": 4
+        },
+        "clave": [
+          "lana",
+          "peones",
+          "Chiloé",
+          "Punta Arenas"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Después llegó el carbón. En Río Turbio, a pocos kilómetros de Chile, está la gran mina de Argentina. Según una tesis de la Universidad de Chile sobre sus mineros, entre los años cuarenta y ochenta casi seis de cada diez eran chilenos. Muchos tenían la familia en Puerto Natales y cruzaban en sus días libres.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "EL CARBÓN",
+          "dice": "carbón"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72,
+              -51.6
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.3,
+              -51.54
+            ],
+            "zoom": 10,
+            "entrada": "zoom",
+            "en": "mina",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.4,
+              -51.65
+            ],
+            "zoom": 10,
+            "entrada": "corte",
+            "en": "Natales",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.3,
+            "lat": -51.54,
+            "texto": "RÍO TURBIO",
+            "tipo": "pin",
+            "aparecerEn": "Turbio"
+          },
+          {
+            "lon": -72.5,
+            "lat": -51.73,
+            "texto": "PUERTO NATALES",
+            "tipo": "pin",
+            "aparecerEn": "Natales"
+          }
+        ],
+        "cotas": [
+          {
+            "desde": [
+              -72.3,
+              -51.54
+            ],
+            "hasta": [
+              -72.5,
+              -51.73
+            ],
+            "texto": "PASO FRONTERIZO",
+            "aparecerEn": "Natales"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "6 DE CADA 10",
+            "sub": "MINEROS CHILENOS · SEGÚN TESIS U. CHILE",
+            "tipo": "cifra",
+            "icono": "⛏️",
+            "pictos": {
+              "icono": "👷",
+              "n": 10
+            },
+            "aparecerEn": "seis",
+            "duracionSeg": 4
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Interior rio turbio.jpg",
+            "buscar": "Interior rio turbio coal mine",
+            "pie": "MINA DE RÍO TURBIO · 2013",
+            "aparecerEn": "mina",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "carbón",
+          "Río Turbio",
+          "seis de cada diez",
+          "Puerto Natales"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En Chubut, el imán fue el petróleo de Comodoro Rivadavia. Dos historiadores de la Universidad de la Patagonia lo resumen así: en una región con poca gente, los obreros chilenos eran necesarios.",
+        "rotulo": {
+          "texto": "PETRÓLEO",
+          "dice": "petróleo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.5,
+              -46.5
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.48,
+              -45.86
+            ],
+            "zoom": 9,
+            "entrada": "zoom",
+            "en": "Comodoro",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.48,
+              -45.86
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "en": "necesarios",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -67.48,
+            "lat": -45.86,
+            "texto": "COMODORO RIVADAVIA",
+            "tipo": "pin",
+            "aparecerEn": "Comodoro"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -67.9,
+            "lat": -45.95,
+            "icono": "🛢️",
+            "escala": 1,
+            "aparecerEn": "petróleo"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:AR Comodoro Rivadavia 0702 006 (17213548912).jpg",
+            "buscar": "Oil pump Comodoro Rivadavia",
+            "pie": "BOMBA DE PETRÓLEO · COMODORO",
+            "aparecerEn": "historiadores",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Chubut",
+          "petróleo",
+          "historiadores",
+          "necesarios"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1973 vino otra ola, y no fue por trabajo. Tras el golpe de Estado en Chile, miles de chilenos cruzaron la cordillera huyendo de la dictadura.",
+        "rotulo": {
+          "texto": "1973",
+          "dice": "1973"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.5,
+              -40
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "en": "golpe",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.8,
+              -33.5
+            ],
+            "zoom": 6.2,
+            "entrada": "paneo",
+            "en": "cordillera",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "golpe"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "icono": "🧳",
+            "escala": 0.9,
+            "ruta": [
+              [
+                -70.65,
+                -33.45
+              ],
+              [
+                -69.9,
+                -32.8
+              ],
+              [
+                -68.83,
+                -32.89
+              ]
+            ],
+            "duracionSeg": 3,
+            "aparecerEn": "cruzaron"
+          }
+        ],
+        "clave": [
+          "1973",
+          "golpe",
+          "miles",
+          "dictadura"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: según esos dos historiadores, a los obreros chilenos que la Patagonia necesitaba también se los miraba como una amenaza. En los archivos de la policía de Chubut encontraron cinco obreros chilenos expulsados del país en los años setenta.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "AMENAZA",
+          "dice": "amenaza"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69,
+              -44.5
+            ],
+            "zoom": 6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.8,
+              -45.2
+            ],
+            "zoom": 6.4,
+            "entrada": "corte",
+            "en": "Chubut",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -71.8,
+                -42
+              ],
+              [
+                -63.6,
+                -42
+              ],
+              [
+                -65,
+                -44.8
+              ],
+              [
+                -67.6,
+                -46
+              ],
+              [
+                -71.7,
+                -46
+              ],
+              [
+                -71.6,
+                -44
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "rayas",
+            "etiqueta": "CHUBUT",
+            "aparecerEn": "Chubut"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -73.2,
+            "lat": -43,
+            "mirar": [
+              -67,
+              -44
+            ],
+            "expresion": "triste",
+            "escala": 0.9,
+            "aparecerEn": "amenaza"
+          },
+          {
+            "pais": "AR",
+            "lon": -66,
+            "lat": -46.6,
+            "mirar": [
+              -72.5,
+              -43
+            ],
+            "expresion": "triste",
+            "escala": 0.9,
+            "aparecerEn": "amenaza"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "5",
+            "sub": "OBREROS CHILENOS EXPULSADOS · CHUBUT",
+            "tipo": "cifra",
+            "icono": "📁",
+            "aparecerEn": "cinco",
+            "duracionSeg": 3.5
+          }
+        ],
+        "fuente": {
+          "texto": "Pérez Álvarez y Gatica · UNPSJB 2020",
+          "dice": "historiadores"
+        },
+        "clave": [
+          "amenaza",
+          "archivos",
+          "cinco",
+          "expulsados"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Según el censo argentino de 2022, hoy viven allá 149 mil nacidos en Chile; en 2010 eran 191 mil. Cuatro de cada diez tienen 65 años o más. Sus hijos y nietos no aparecen en esa cifra: nacieron en Argentina.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "149 MIL",
+          "dice": "149"
+        },
+        "planos": [
+          {
+            "centro": [
+              -65.5,
+              -40
+            ],
+            "zoom": 3.9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66,
+              -40.5
+            ],
+            "zoom": 4.4,
+            "entrada": "corte",
+            "en": "nietos",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "pais": "Argentina",
+            "color": "azul",
+            "trama": "solida",
+            "aparecerEn": "Argentina",
+            "quedarse": "siempre"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "191 → 149 MIL",
+            "sub": "NACIDOS EN CHILE · CENSOS 2010 Y 2022",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "2010",
+                "valor": 191
+              },
+              {
+                "etiqueta": "2022",
+                "valor": 149
+              }
+            ],
+            "aparecerEn": "191",
+            "duracionSeg": 4
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Viejo muelle, costanera de Río Gallegos, Santa Crruz, Argentina - panoramio.jpg",
+            "buscar": "Viejo muelle costanera Rio Gallegos",
+            "pie": "RÍO GALLEGOS · 2010",
+            "aparecerEn": "hijos",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "INDEC · Censos 2010 y 2022",
+          "dice": "censo"
+        },
+        "clave": [
+          "149 mil",
+          "191 mil",
+          "65 años",
+          "nietos"
+        ]
+      }
+    ],
+    "remate": "¿Santa Cruz todavía es un poco chilena, o eso ya es solo historia?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70,
+          -49
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -74,
+        "lat": -50,
+        "texto": "¿UN POCO CHILENA?"
+      },
+      {
+        "lon": -67.8,
+        "lat": -48,
+        "texto": "¿SOLO HISTORIA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Consulado de Chile, con datos del INDEC: Censo 2022 (149.082 nacidos en Chile vs. 191.147 en 2010; por provincia; 59.434 de 65 años o más)",
+        "url": "https://www.consulado.gob.cl/chilenos-en-argentina-y-resultados-del-censo-trasandino-2022"
+      },
+      {
+        "texto": "Sosa, P. (2015), Odisea n.º 2: en 1960 los chilenos eran el 31 % de la población de Santa Cruz (Cuadra, 2000)",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/6161256.pdf"
+      },
+      {
+        "texto": "Ormeño, Ampuero y Ciselli (2023), UNPA: chilenos en la cuenca carbonífera de Río Turbio (unos 1.400 de 2.500 mineros chilenos, tesis de Gamboni 2013 sobre 1943–1980; 31 % en 1960)",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/9001710.pdf"
+      },
+      {
+        "texto": "Norambuena, Ampuero y otros (2014), UNPA: Barrios de inmigración chilena en Río Gallegos (barrio Nuestra Señora del Carmen, ex Barrio Chileno)",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/5123584.pdf"
+      },
+      {
+        "texto": "Pérez Álvarez y Gatica (2020), IIHS-UNPSJB, Revista Páginas: trabajadores chilenos en Chubut, necesarios y vistos como amenaza; cinco obreros chilenos expulsados en los años setenta (archivo de prontuarios policiales)",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/7222241.pdf"
+      },
+      {
+        "texto": "Azconegui (UFPR): refugiados chilenos en Argentina, 1973–1983 (red con ACNUR que atendió a miles)",
+        "url": "https://revistas.ufpr.br/historia/article/view/68737"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -70,
+        -48.5
+      ],
+      "zoomInicial": 5.4,
+      "zoomFinal": 5,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "ruta-chiloe",
+          "puntos": [
+            [
+              -73.76,
+              -42.48
+            ],
+            [
+              -74.4,
+              -45
+            ],
+            [
+              -75,
+              -48.5
+            ],
+            [
+              -74.6,
+              -51
+            ],
+            [
+              -72.6,
+              -53.1
+            ],
+            [
+              -70.91,
+              -53.16
+            ],
+            [
+              -70,
+              -52.3
+            ],
+            [
+              -69.22,
+              -51.62
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "barco",
+          "etiqueta": "CHILOÉ → SANTA CRUZ"
+        }
+      ]
+    }
+  }
+}

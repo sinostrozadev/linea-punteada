@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-14-frontera-tren-arica-la-paz",
+  "canal": "linea-punteada",
+  "titulo": "Chile le debía un tren a Bolivia. Lo hizo y hoy casi no corre 🇨🇱🇧🇴",
+  "ranura": "2026-12-15T18:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": false,
+    "B2": false,
+    "B3": true,
+    "B4": false,
+    "B5": false,
+    "B6": false,
+    "B7": false
+  },
+  "maquina": {
+    "validar_guion": "332 palabras, ~136,1 s estimados (sin cierre), título 66 chars, schema + fórmula (clásica 110–140 s) + cámara OK",
+    "camara": "18 planos en 135,6 s, 7,53 s/plano, 5 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Bloqueante B3 (cifra de prensa dicha como hecho): 'Tras cinco días de bloqueos de camioneros… acordaron suspenderla' + tarjeta '5 DÍAS'. Solo El Periodista (19-05-2021) dice 'bloqueo vial de cinco días'. Las demás fuentes no cuadran: Sputnik (14-05) habla de 'cuatro días' de bloqueo; el paro empezó ~10-11-05 en Suticollo; el acta con Ferroviaria Andina para suspender las pruebas es del 12-05 (los camioneros de Cochabamba la rechazaron y siguieron); el nuevo acuerdo gobierno–transportistas–operadora es del 14-05 (Mundo Marítimo); los bloqueos se levantaron entre el 13 y el 17-05 según la fuente. Es decir, 'tras cinco días' no es una cifra firme y la tarjeta la convierte en dato duro. La tabla de hechos ya la marca 'media-alta' con una sola fuente explícita.",
+    "Resto de hechos verificados (ronda 1 y 2): 422 t, salida 5-05-2021, suspensión anunciada el jueves 13 ('ocho días', El Periodista), Charaña/Viacha, acuerdo del 14-05 con las tres partes nombradas (Mundo Marítimo: Ferroviaria Andina suspende 'libre y voluntaria'), 'volvió vacío' atribuido a Aramayo, cifra de 45 M ya retirada de la voz, 80 % como 'comercio exterior' atribuido al gobierno boliviano, cita de Quispe. El matiz de quién suspendió quedó resuelto (nombra gobierno, transportistas y operadora).",
+    "Cambios de la ronda 1 comprobados: (1) gancho abre ahora con la tensión del título (tratado, tren hasta el mar, 422 t, ocho días, ¿quién paró el tren?): resuelto. (2) cierre reescrito y atado a la disputa de la escena 4: resuelto. (3) giro nombra a las tres partes: resuelto, pero introdujo el problema de 'cinco días'. (4) escena 4 sigue con tres atribuciones pero el 45 M se fue: resuelto en parte. (5) 'comercio exterior': resuelto. (6) pin de cumbre sin cifra: resuelto. (7) tabla de hechos actualizada: resuelto.",
+    "Gancho 4: paradoja completa en la 1.ª frase (un tratado obligó a Chile a darle un tren a Bolivia), lugar nombrado, 422 t y fecha temprano, pregunta final. Sigue sin escena humana (es un tren) y 'quién paró el tren' queda a ~45 palabras de la apertura, pero cumple B5.",
+    "Claridad 4: sigue denso en fechas y topónimos (1904, 1913, 2001, 2005, 2013, 2021, 2026; Charaña, Viacha, Visviri, Poconchile) en 136 s; la escena 3 (Lluta, arrendataria, quiebra) es la que más pierde al oyente que no conoce el tema.",
+    "Ritmo 4: 0 errores, 0 avisos, ~7,9 planos/min; 7 fotos de 4 s, 5 tarjetas de 3,2–3,5 s, pies que nombran lo que se ve (VISVIRI 2025 para una foto de 2025, ARICA 2017, CHARAÑA 2009). Licencias CC BY/BY-SA/PD permitidas; sin personas vivas.",
+    "Giro 4: 'la prueba no la frenó Chile' es inversión real que responde al gancho. Baja de 5 por la cifra 'cinco días' insegura y porque la cifra del giro no es limpia.",
+    "Variedad 4: sin andamiaje de plantilla salvo la frase exigida por el esquema (no se castiga). Estructura propia.",
+    "Cierre 4: '¿Chile cumplió con el tratado, o le debe a Bolivia un tren que funcione?' (72 caracteres) divide, recoge la disputa de la escena 4 y toca al espectador chileno. No llega a 5 porque 'o le debe… un tren que funcione' empuja un poco la respuesta.",
+    "Parecido viral 3: contra Huáscar (SWR-tOLjGls) y Ushuaia (V9r7aHUI6Is) mejora (la paradoja Chile–Bolivia ya está en la 1.ª frase), pero no abre con escena humana, es más logístico y denso (332 palabras, 7 fechas) y la paradoja práctica se entiende en dos frases, no en una."
+  ],
+  "cambios": [
+    "BLOQUEANTE: quitar 'cinco días'. Reemplazar por algo defendible, p. ej. 'Tras varios días de bloqueos de camioneros, el gobierno boliviano, los transportistas y la operadora acordaron suspenderla' (acuerdo del 14-05), y cambiar la tarjeta '5 DÍAS' por otra cifra firme (p. ej. '8 DÍAS' / 'DESDE EL 5-05' sin inventar duración) o quitarla. Actualizar fila 18 de la tabla de hechos con el rango real (paro desde ~10-05, acta 12-05, acuerdo 14-05, levantamiento 13–17-05) y el 'cuatro días' de Sputnik 14-05.",
+    "Escena 3: recortar una cláusula (p. ej. 'La vía se reparó, pero ya perdía carga frente a las carreteras' o la quiebra) para aligerar densidad; opcional.",
+    "Parecido viral: si se puede sin romper el esquema, abrir el gancho con una imagen concreta (el tren cargado de acero saliendo de Arica) antes de la frase del tratado; opcional."
+  ],
+  "hechos_dudosos": [
+    "Duración del bloqueo: 'cinco días' solo en El Periodista; Sputnik 14-05 'cuatro días'; Mundo Marítimo y Los Tiempos sugieren levantamiento entre el 13 y el 17-05. Sin cifra firme.",
+    "'Volvió vacío': versión de Aramayo (eju.tv 2026); correcto como atribución.",
+    "'Casi dieciséis años' desde nov. 2005 a mayo 2021 = 15,5: correcto como 'casi'."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-12-13",
+  "fuentes_revisor": [
+    "https://www.elperiodista.cl/2021/05/ferrocarril-entre-bolivia-y-chile-arranca-marcha-atras/",
+    "https://mundomaritimo.cl/noticias/transportistas-de-bolivia-acuerdan-levantar-bloqueos-en-protesta-contra-el-ferrocarril-arica-la-paz",
+    "https://mundo.sputniknews.com/20210514/se-cumplen-cuatro-dias-de-bloqueo-carretero-en-bolivia-contra-ferrocarril-a-chile-1112199860.html",
+    "https://m.lostiempos.com/actualidad/pais/20210513/ministro-montano-pide-transportistas-recapacitar-levantar-bloqueos-de-camino",
+    "https://www.opinion.com.bo/articulo/cochabamba/choferes-levantan-paro/20210512170627819362.html",
+    "https://www.eldinamo.cl/mundo/2021/05/13/bolivia-suspende-prueba-tecnica-tren-arica-la-paz-ante-presion-de-camioneros/"
+  ]
+}

@@ -1,0 +1,534 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-abrazo-del-estrecho",
+  "titulo": "Casi en guerra, se encontraron en el Estrecho de Magallanes 🇨🇱🇦🇷",
+  "descripcion": "En febrero de 1899, con Chile y Argentina en plena carrera armamentista naval, el presidente argentino Julio A. Roca llegó a Punta Arenas en el crucero Belgrano y cruzó en bote al O'Higgins, donde lo recibió el presidente chileno Federico Errázuriz. Al día siguiente hablaron de paz. El encuentro, conocido como el Abrazo del Estrecho, abrió el camino a los Pactos de Mayo de 1902, que pusieron un tope a las flotas: los cruceros argentinos en construcción terminaron en Japón y pelearon en Tsushima; los acorazados chilenos, en la marina británica. ¿Qué crees que evitó la guerra?\n\nFuentes:\n- Memoria Chilena (Biblioteca Nacional de Chile): el Abrazo del Estrecho, Punta Arenas, 15 de febrero de 1899: https://www.memoriachilena.gob.cl/602/w3-article-93860.html\n- Wikipedia (es), Abrazo del Estrecho: buques Belgrano y O'Higgins, himnos y brindis (cita a la Armada Argentina, Depto. de Estudios Históricos Navales): https://es.wikipedia.org/wiki/Abrazo_del_Estrecho\n- Canal26 (Argentina): Roca cruza al O'Higgins y los brindis del 16 de febrero: https://www.canal26.com/historia/el-ano-en-el-que-julio-argentino-roca-evito-una-guerra-contra-chile-con-un-abrazo--411843\n- Memoria Chilena: folleto 'Los Pactos de Mayo' (1902), con la convención de armamentos navales: https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0053556.pdf\n- American Journal of International Law: Convención Chile–Argentina sobre limitación de armamentos navales, 28-05-1902: https://www.cambridge.org/core/journals/american-journal-of-international-law/article/convention-between-chile-and-the-argentine-republic-respecting-the-limitation-of-naval-armaments-signed-may-28-19021/A9374B15C813C4FFAF6BE9D1326AD7B9\n- Cruceros Rivadavia y Moreno vendidos a Japón (Kasuga y Nisshin), Tsushima 1905: https://en.wikipedia.org/wiki/Kasuga-class_cruiser\n- Acorazados Constitución y Libertad comprados por la Royal Navy (Swiftsure y Triumph), 1903: https://en.wikipedia.org/wiki/Swiftsure-class_battleship\n\nRetrato de Federico Errázuriz Echaurren: Spencer y Ca., Biblioteca del Congreso Nacional de Chile, CC BY 3.0 CL (Wikimedia Commons).\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#puntaarenas"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-abrazo-del-estrecho",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/hYzFaRO0_C8",
+    "cabecera": "ESTRECHO DE MAGALLANES — 1899",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Argentina encargó dos cruceros para una guerra con Chile, y en 1905 pelearon por Japón contra Rusia.",
+      "rotulo": "POR JAPÓN",
+      "planos": [
+        {
+          "centro": [
+            -69.5,
+            -52.6
+          ],
+          "zoom": 6.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.91,
+            -53.16
+          ],
+          "zoom": 7.4,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Japón"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -68.4,
+          "lat": -51.6,
+          "mirar": [
+            -72.3,
+            -52.2
+          ],
+          "expresion": "enojo",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -72.3,
+          "lat": -52.2,
+          "mirar": [
+            -68.4,
+            -51.6
+          ],
+          "expresion": "enojo",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:IJN Kasuga at Sasebo in 1905.jpg",
+          "buscar": "Kasuga Sasebo 1905",
+          "pie": "KASUGA · JAPÓN, 1905",
+          "aparecerEn": "pelearon",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "dos cruceros",
+        "1905",
+        "Japón"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Febrero de 1899, frente a Punta Arenas. Los dos países llevan años comprando barcos de guerra en Europa por sus límites. Julio Roca llega en el Belgrano, un crucero hecho en Italia.",
+        "rotulo": {
+          "texto": "PUNTA ARENAS",
+          "dice": "Punta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.91,
+              -53.16
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.5,
+              -46
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Roca"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.91,
+            "lat": -53.16,
+            "texto": "PUNTA ARENAS",
+            "tipo": "pin",
+            "aparecerEn": "Punta"
+          },
+          {
+            "lon": -62.27,
+            "lat": -38.72,
+            "texto": "BAHÍA BLANCA",
+            "tipo": "pin",
+            "aparecerEn": "Belgrano"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -74.5,
+            "lat": -45,
+            "icono": "⚓",
+            "escala": 1,
+            "aparecerEn": "barcos"
+          },
+          {
+            "lon": -60.5,
+            "lat": -45,
+            "icono": "⚓",
+            "escala": 1,
+            "aparecerEn": "límites"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Incrociatore corazzato General Belgrano, 1896 - san dl SAN IMG-00001371.jpg",
+            "buscar": "General Belgrano 1896 Livorno",
+            "pie": "EL BELGRANO · LIVORNO",
+            "aparecerEn": "Belgrano",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1899",
+          "Punta Arenas",
+          "Belgrano"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "No espera la visita: baja a un bote y cruza al O'Higgins, un crucero chileno salido de un astillero inglés. Ahí lo recibe el presidente Federico Errázuriz, y la banda toca el himno argentino.",
+        "rotulo": {
+          "texto": "EL BOTE",
+          "dice": "bote"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.91,
+              -53.16
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.91,
+              -53.16
+            ],
+            "zoom": 9,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Errázuriz"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.5,
+            "lat": -53.55,
+            "texto": "ESTRECHO DE MAGALLANES",
+            "tipo": "mar",
+            "aparecerEn": "cruza"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:O'Higgins - Brassey's Naval Annual 1899.jpg",
+            "buscar": "O'Higgins Brassey 1899",
+            "pie": "CRUCERO O'HIGGINS",
+            "aparecerEn": "cruza",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Abrazo del Estrecho (1899).jpg",
+            "buscar": "Abrazo del Estrecho 1899",
+            "pie": "PUNTA ARENAS · 1899",
+            "aparecerEn": "recibe",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "bote",
+          "O'Higgins",
+          "himno argentino"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Al día siguiente, en los discursos, Errázuriz llama a la paz un don de la Divina Providencia. Roca responde que es un deber moral y práctico.",
+        "rotulo": {
+          "texto": "LOS DISCURSOS",
+          "dice": "discursos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.91,
+              -53.16
+            ],
+            "zoom": 8.8,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.91,
+              -53.16
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Roca"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:El abrazo del Estrecho - por Casanova Zenteno.jpg",
+            "buscar": "El abrazo del Estrecho Casanova Zenteno",
+            "pie": "PINTURA DE CASANOVA ZENTENO",
+            "aparecerEn": "siguiente",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Federico Errázuriz Echaurren - BNC (cropped).jpg",
+            "buscar": "Federico Errázuriz Echaurren",
+            "pie": "FEDERICO ERRÁZURIZ",
+            "aparecerEn": "Divina",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Divina Providencia",
+          "deber moral"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En mayo de 1902, en Santiago, firman los Pactos de Mayo: arbitraje para los límites y un tope para las flotas. Los barcos que aún se construían, se venden.",
+        "rotulo": {
+          "texto": "PACTOS DE MAYO",
+          "dice": "Pactos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "arbitraje"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1902",
+            "sub": "PACTOS DE MAYO · SANTIAGO",
+            "tipo": "cifra",
+            "icono": "✍️",
+            "aparecerEn": "1902",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Convención de armamentos navales, 28-05-1902",
+          "dice": "tope"
+        },
+        "clave": [
+          "1902",
+          "Pactos de Mayo",
+          "se venden"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Los dos cruceros argentinos terminan en Japón y pelean en Tsushima. Los dos acorazados chilenos pasan a la marina británica. Y aquel encuentro en el agua quedó como el Abrazo del Estrecho.",
+        "rotulo": {
+          "texto": "VENDIDOS",
+          "dice": "terminan"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68,
+              -40
+            ],
+            "zoom": 3.9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.91,
+              -53.16
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "encuentro"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -64,
+            "lat": -38,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": 0
+          },
+          {
+            "pais": "CL",
+            "lon": -73.5,
+            "lat": -41,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": 0
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:HMS Swiftsure (1903).jpg",
+            "buscar": "HMS Swiftsure 1903",
+            "pie": "SWIFTSURE · EX CONSTITUCIÓN",
+            "aparecerEn": "acorazados",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "video",
+            "archivo": "File:PuntaArenas vom Cerro-de-la-Cruz.webm",
+            "buscar": "Punta Arenas Cerro de la Cruz",
+            "pie": "PUNTA ARENAS · HOY",
+            "aparecerEn": "encuentro",
+            "duracionSeg": 4,
+            "desdeSeg": 10
+          }
+        ],
+        "clave": [
+          "Japón",
+          "Tsushima",
+          "marina británica"
+        ]
+      }
+    ],
+    "remate": "¿Qué evitó la guerra: el abrazo de dos presidentes, o lo caro que salía seguir comprando barcos?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70.91,
+          -53.16
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -68.6,
+        "lat": -51.9,
+        "texto": "¿EL ENCUENTRO?"
+      },
+      {
+        "lon": -72.6,
+        "lat": -54.3,
+        "texto": "¿O LA CUENTA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena (Biblioteca Nacional de Chile): el Abrazo del Estrecho, Punta Arenas, 15 de febrero de 1899",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-93860.html"
+      },
+      {
+        "texto": "Wikipedia (es), Abrazo del Estrecho: buques Belgrano y O'Higgins, himnos y brindis (cita a la Armada Argentina, Depto. de Estudios Históricos Navales)",
+        "url": "https://es.wikipedia.org/wiki/Abrazo_del_Estrecho"
+      },
+      {
+        "texto": "Canal26 (Argentina): Roca cruza al O'Higgins y los brindis del 16 de febrero",
+        "url": "https://www.canal26.com/historia/el-ano-en-el-que-julio-argentino-roca-evito-una-guerra-contra-chile-con-un-abrazo--411843"
+      },
+      {
+        "texto": "Memoria Chilena: folleto 'Los Pactos de Mayo' (1902), con la convención de armamentos navales",
+        "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0053556.pdf"
+      },
+      {
+        "texto": "American Journal of International Law: Convención Chile–Argentina sobre limitación de armamentos navales, 28-05-1902",
+        "url": "https://www.cambridge.org/core/journals/american-journal-of-international-law/article/convention-between-chile-and-the-argentine-republic-respecting-the-limitation-of-naval-armaments-signed-may-28-19021/A9374B15C813C4FFAF6BE9D1326AD7B9"
+      },
+      {
+        "texto": "Cruceros Rivadavia y Moreno vendidos a Japón (Kasuga y Nisshin), Tsushima 1905",
+        "url": "https://en.wikipedia.org/wiki/Kasuga-class_cruiser"
+      },
+      {
+        "texto": "Acorazados Constitución y Libertad comprados por la Royal Navy (Swiftsure y Triumph), 1903",
+        "url": "https://en.wikipedia.org/wiki/Swiftsure-class_battleship"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 2,
+      "centro": [
+        -69.5,
+        -52.6
+      ],
+      "zoomInicial": 6.4,
+      "zoomFinal": 7.4,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "belgrano",
+          "puntos": [
+            [
+              -62.27,
+              -38.72
+            ],
+            [
+              -61.8,
+              -42
+            ],
+            [
+              -64.8,
+              -47.5
+            ],
+            [
+              -67.6,
+              -51.6
+            ],
+            [
+              -68.3,
+              -52.45
+            ],
+            [
+              -69.6,
+              -52.6
+            ],
+            [
+              -70.91,
+              -53.16
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "Belgrano",
+          "etiqueta": "RUTA DEL BELGRANO"
+        }
+      ]
+    }
+  }
+}

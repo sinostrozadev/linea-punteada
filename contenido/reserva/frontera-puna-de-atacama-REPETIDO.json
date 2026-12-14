@@ -1,0 +1,742 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-puna-de-atacama",
+  "titulo": "La Puna de Atacama la ocupaba Chile. Hoy es argentina 🇨🇱🇦🇷",
+  "descripcion": "Susques y Antofagasta de la Sierra son hoy pueblos argentinos, pero antes de 1899 estaban en la Puna de Atacama que ocupaba Chile, y antes eran de Bolivia.\nEl 24 de marzo de 1899, en la legación de Estados Unidos en Buenos Aires, el argentino José Evaristo Uriburu, el chileno Enrique Mac Iver y el ministro William Buchanan votaron la frontera tramo por tramo. Buchanan votó cuatro veces con Argentina y dos con Chile; Argentina se quedó con más de tres cuartas partes de unos 75.000 km². Bolivia había cedido la Puna a Argentina en 1889 y se la reconoció a Chile en 1891. ¿De quién tenía que ser?\n\nFuentes:\n- ONU, Reports of International Arbitral Awards vol. XXVIII: laudo de la Puna de Atacama, 24-03-1899: https://legal.un.org/riaa/cases/vol_XXVIII/323-330.pdf\n- Memoria Chilena: conflicto limítrofe con Argentina (Puna de Atacama, 1898–1899): https://www.memoriachilena.gob.cl/602/w3-article-93860.html\n- Wikipedia: Litigio de la Puna de Atacama: https://es.wikipedia.org/wiki/Litigio_de_la_Puna_de_Atacama\n- Wikipedia: Puna de Atacama dispute: https://en.wikipedia.org/wiki/Puna_de_Atacama_dispute\n- Wikipedia: Territorio Nacional de Los Andes (ley 3906 de 1900): https://es.wikipedia.org/wiki/Territorio_Nacional_de_Los_Andes\n- Memoria Chilena: Francisco J. San Román, estudios y mapa del desierto y puna de Atacama: https://www.memoriachilena.gob.cl/602/w3-article-656285.html\n- La Gaceta (Tucumán): Susques y el Paso de Jama: https://www.lagaceta.com.ar/nota/1139874/sociedad/pueblito-magico-jujuy-ubicado-casi-4000-metros-altura-esconde-fascinante-secreto-historico.html\n- El Cronista: Rio Tinto amplía Fénix, Salar del Hombre Muerto, Antofagasta de la Sierra: https://www.cronista.com/negocios/otra-mega-inversion-minera-bajo-el-rigi-rio-tinto-amplia-su-proyecto-de-litio-con-us-530-millones\n- Wikipedia: Salar de Olaroz mine (Susques, Jujuy): https://en.wikipedia.org/wiki/Salar_de_Olaroz_mine\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#bolivia"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-puna-de-atacama",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "PUNA DE ATACAMA — 1899",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Susques y Antofagasta de la Sierra son pueblos argentinos. Antes de 1899 estaban en tierra que ocupaba Chile, y antes, de Bolivia. Se decidió en una sola reunión, entre tres hombres.",
+      "rotulo": "LA PUNA",
+      "planos": [
+        {
+          "centro": [
+            -66.8,
+            -24.8
+          ],
+          "zoom": 5.0,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -67.2,
+            -24.6
+          ],
+          "zoom": 5.4,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Chile"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "poligono": [
+            [
+              -67.0,
+              -23.0
+            ],
+            [
+              -66.2,
+              -23.0
+            ],
+            [
+              -66.1,
+              -24.0
+            ],
+            [
+              -66.3,
+              -24.9
+            ],
+            [
+              -66.8,
+              -25.6
+            ],
+            [
+              -67.0,
+              -26.6
+            ],
+            [
+              -67.7,
+              -27.0
+            ],
+            [
+              -68.3,
+              -26.9
+            ],
+            [
+              -68.45,
+              -26.0
+            ],
+            [
+              -68.5,
+              -25.2
+            ],
+            [
+              -68.55,
+              -24.7
+            ],
+            [
+              -68.25,
+              -24.4
+            ],
+            [
+              -67.33,
+              -24.03
+            ]
+          ],
+          "color": "amarillo",
+          "trama": "plena",
+          "etiqueta": "LA PUNA",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -70.6,
+          "lat": -26.5,
+          "mirar": [
+            -67.3,
+            -24.8
+          ],
+          "expresion": "sorpresa",
+          "escala": 0.8,
+          "aparecerEn": "Chile",
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -64.2,
+          "lat": -26.5,
+          "mirar": [
+            -67.3,
+            -24.8
+          ],
+          "expresion": "sorpresa",
+          "escala": 0.8,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "BO",
+          "lon": -66.0,
+          "lat": -20.8,
+          "mirar": [
+            -67.3,
+            -24.8
+          ],
+          "expresion": "sorpresa",
+          "escala": 0.8,
+          "aparecerEn": "Bolivia",
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -66.37,
+          "lat": -23.4,
+          "texto": "SUSQUES",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -67.4,
+          "lat": -26.06,
+          "texto": "ANTOFAGASTA DE LA SIERRA",
+          "tipo": "pin",
+          "aparecerEn": "Antofagasta",
+          "quedarse": 0
+        }
+      ],
+      "clave": [
+        "argentinos",
+        "1899",
+        "Chile",
+        "Bolivia"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Buenos Aires, 24 de marzo de 1899, diez de la mañana. En la legación de Estados Unidos se sientan el argentino José Evaristo Uriburu, el chileno Enrique Mac Iver y el ministro estadounidense William Buchanan. En la mesa, unos 75.000 kilómetros cuadrados de puna.",
+        "rotulo": {
+          "texto": "24 DE MARZO",
+          "dice": "marzo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -58.4,
+              -34.6
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -58.4,
+              -34.6
+            ],
+            "zoom": 5.9,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "legación"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Aires"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:William Insco Buchanan (circa 1903).jpg",
+            "buscar": "William Insco Buchanan",
+            "pie": "WILLIAM BUCHANAN · EE. UU.",
+            "aparecerEn": "ministro",
+            "duracionSeg": 4,
+            "encuadre": "arriba"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "75.000 KM²",
+            "sub": "LA PUNA EN DISPUTA",
+            "tipo": "cifra",
+            "icono": "🏔️",
+            "aparecerEn": "75.000",
+            "duracionSeg": 2.5
+          }
+        ],
+        "clave": [
+          "24 de marzo",
+          "Uriburu",
+          "Mac Iver",
+          "Buchanan"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Esa puna era el borde del Atacama boliviano. En 1879, en la Guerra del Pacífico, Chile ocupó San Pedro de Atacama y la meseta. El ingeniero chileno Francisco San Román la puso en sus mapas, con Antofagasta de la Sierra adentro.",
+        "rotulo": {
+          "texto": "1879",
+          "dice": "1879"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.6,
+              -24.2
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.2,
+              -23.0
+            ],
+            "zoom": 6.2,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Pedro"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.2,
+            "lat": -22.91,
+            "texto": "SAN PEDRO DE ATACAMA",
+            "tipo": "pin",
+            "aparecerEn": "Atacama#2"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Antofagasta de la Sierra 1892.jpg",
+            "buscar": "Antofagasta de la Sierra 1892",
+            "pie": "MAPA DE SAN ROMÁN",
+            "aparecerEn": "ingeniero",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1879",
+          "Guerra del Pacífico",
+          "San Román"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Pero Bolivia, todavía sin firmar la paz, se la cedió en secreto a Argentina, a cambio de que Argentina soltara su reclamo sobre Tarija. Dos años después, firmó otro papel que se la reconocía a Chile. Dos firmas, una misma tierra.",
+        "rotulo": {
+          "texto": "DOS FIRMAS",
+          "dice": "firmas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.0,
+              -23.0
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -64.9,
+              -21.8
+            ],
+            "zoom": 6.4,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Tarija"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -64.73,
+            "lat": -21.53,
+            "texto": "TARIJA",
+            "tipo": "pin",
+            "aparecerEn": "Tarija"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -66.3,
+            "lat": -19.5,
+            "mirar": [
+              -64.7,
+              -21.5
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "Bolivia"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -66.9,
+            "lat": -24.6,
+            "icono": "📜",
+            "escala": 1.2,
+            "aparecerEn": "papel"
+          }
+        ],
+        "clave": [
+          "en secreto",
+          "Tarija",
+          "dos firmas"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Argentina dice que Bolivia podía cederla. Chile dice que la guerra lo había zanjado. Diez delegados, cinco por país, lo intentaron nueve días, sin acuerdo. Quedan tres, y desempata el estadounidense.",
+        "rotulo": {
+          "texto": "NUEVE DÍAS",
+          "dice": "nueve"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.3,
+              -24.8
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.3,
+              -24.8
+            ],
+            "zoom": 6.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Diez"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -64.2,
+            "lat": -26.5,
+            "mirar": [
+              -67.3,
+              -24.8
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "Argentina"
+          },
+          {
+            "pais": "CL",
+            "lon": -70.4,
+            "lat": -26.5,
+            "mirar": [
+              -67.3,
+              -24.8
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "Chile"
+          }
+        ],
+        "clave": [
+          "Argentina dice",
+          "Chile dice",
+          "sin acuerdo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Según el acta del laudo, Buchanan no propone una línea entera. Propone tramos rectos, de cumbre en cumbre, y se votan uno por uno. En cuatro vota con Argentina; en dos, con Chile. Argentina se queda con más de tres cuartas partes.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "TRAMO A TRAMO",
+          "dice": "tramos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.6,
+              -24.8
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.2,
+              -24.6
+            ],
+            "zoom": 6.8,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "cumbre"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Volcán Socompa.jpg",
+            "buscar": "Socompa volcano",
+            "pie": "VOLCÁN SOCOMPA · HITO",
+            "aparecerEn": "cumbre",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4 A 2",
+            "sub": "LOS VOTOS DE BUCHANAN · AR · CL",
+            "tipo": "cifra",
+            "icono": "⚖️",
+            "aparecerEn": "cuatro",
+            "duracionSeg": 3
+          }
+        ],
+        "fuente": {
+          "texto": "Acta del laudo, Buenos Aires, 24-03-1899",
+          "dice": "acta"
+        },
+        "clave": [
+          "tramos rectos",
+          "uno por uno",
+          "tres cuartas partes"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: el único tramo que los tres votaron igual fue el último, y no lo cerraron ellos. Lo amarraron al punto que fijara el gobierno británico, que arbitraba la frontera más al sur.",
+        "rotulo": {
+          "texto": "EL ÚLTIMO TRAMO",
+          "dice": "último"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.8,
+              -25.8
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.2,
+              -26.6
+            ],
+            "zoom": 7.0,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "británico"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.4,
+            "lat": -26.88,
+            "texto": "26° 52′ 45″ S",
+            "tipo": "pin",
+            "aparecerEn": "punto"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "GB",
+            "lon": -66.0,
+            "lat": -28.3,
+            "mirar": [
+              -68.4,
+              -26.88
+            ],
+            "expresion": "normal",
+            "escala": 0.7,
+            "aparecerEn": "británico"
+          }
+        ],
+        "clave": [
+          "el último",
+          "gobierno británico"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy, la ruta al Paso de Jama cruza Susques, y en los salares de Olaroz y del Hombre Muerto se extrae litio con bandera argentina. Una tierra que fue boliviana y que ocupó Chile.",
+        "rotulo": {
+          "texto": "LITIO",
+          "dice": "litio"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.7,
+              -23.5
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.0,
+              -25.0
+            ],
+            "zoom": 6.8,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Hombre"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -67.0,
+            "lat": -23.24,
+            "texto": "PASO DE JAMA",
+            "tipo": "pin",
+            "aparecerEn": "Jama"
+          },
+          {
+            "lon": -67.08,
+            "lat": -25.38,
+            "texto": "SALAR DEL HOMBRE MUERTO",
+            "tipo": "pin",
+            "aparecerEn": "Hombre"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Capilla Ntra Sra de Belén de Susques.jpg",
+            "buscar": "Capilla Susques",
+            "pie": "SUSQUES · JUJUY",
+            "aparecerEn": "Susques",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Lithium Mining at Salar del Hombre Muerto, Argentina.jpg",
+            "buscar": "Salar del Hombre Muerto lithium",
+            "pie": "LITIO · HOMBRE MUERTO",
+            "aparecerEn": "litio",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Paso de Jama",
+          "Susques",
+          "litio"
+        ]
+      }
+    ],
+    "remate": "¿La Puna tenía que quedar con Chile, que la ocupaba, o con Argentina, a quien Bolivia se la cedió?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -66.8,
+          -24.8
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.6,
+        "lat": -24.5,
+        "texto": "¿CHILE?"
+      },
+      {
+        "lon": -64.6,
+        "lat": -24.5,
+        "texto": "¿O ARGENTINA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "ONU, Reports of International Arbitral Awards vol. XXVIII: laudo de la Puna de Atacama, 24-03-1899",
+        "url": "https://legal.un.org/riaa/cases/vol_XXVIII/323-330.pdf"
+      },
+      {
+        "texto": "Memoria Chilena: conflicto limítrofe con Argentina (Puna de Atacama, 1898–1899)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-93860.html"
+      },
+      {
+        "texto": "Wikipedia: Litigio de la Puna de Atacama",
+        "url": "https://es.wikipedia.org/wiki/Litigio_de_la_Puna_de_Atacama"
+      },
+      {
+        "texto": "Wikipedia: Puna de Atacama dispute",
+        "url": "https://en.wikipedia.org/wiki/Puna_de_Atacama_dispute"
+      },
+      {
+        "texto": "Wikipedia: Territorio Nacional de Los Andes (ley 3906 de 1900)",
+        "url": "https://es.wikipedia.org/wiki/Territorio_Nacional_de_Los_Andes"
+      },
+      {
+        "texto": "Memoria Chilena: Francisco J. San Román, estudios y mapa del desierto y puna de Atacama",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-656285.html"
+      },
+      {
+        "texto": "La Gaceta (Tucumán): Susques y el Paso de Jama",
+        "url": "https://www.lagaceta.com.ar/nota/1139874/sociedad/pueblito-magico-jujuy-ubicado-casi-4000-metros-altura-esconde-fascinante-secreto-historico.html"
+      },
+      {
+        "texto": "El Cronista: Rio Tinto amplía Fénix, Salar del Hombre Muerto, Antofagasta de la Sierra",
+        "url": "https://www.cronista.com/negocios/otra-mega-inversion-minera-bajo-el-rigi-rio-tinto-amplia-su-proyecto-de-litio-con-us-530-millones"
+      },
+      {
+        "texto": "Wikipedia: Salar de Olaroz mine (Susques, Jujuy)",
+        "url": "https://en.wikipedia.org/wiki/Salar_de_Olaroz_mine"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -66.8,
+        -24.8
+      ],
+      "zoomInicial": 5.0,
+      "zoomFinal": 5.2,
+      "paises": [
+        "Argentina",
+        "Chile",
+        "Bolivia"
+      ],
+      "lineas": [
+        {
+          "id": "buchanan",
+          "puntos": [
+            [
+              -67.0,
+              -23.0
+            ],
+            [
+              -67.33,
+              -24.03
+            ],
+            [
+              -68.25,
+              -24.4
+            ],
+            [
+              -68.55,
+              -24.7
+            ],
+            [
+              -68.5,
+              -25.2
+            ],
+            [
+              -68.45,
+              -26.0
+            ],
+            [
+              -68.3,
+              -26.9
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "tramos",
+          "etiqueta": "LÍNEA DE 1899"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "id": "largo-tacna-arica",
+  "generado": "2026-12-14T01:42:06.964Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "28-0": {
+      "clave": "[\"Andean region puna\",\"File:THE ANDEAN REGION- A PLACE TO CONSERVE.webm\",\"commons\",2,4.9,\"centro\",\"horizontal\"]",
+      "pedido": {
+        "buscar": "Andean region puna",
+        "archivo": "File:THE ANDEAN REGION- A PLACE TO CONSERVE.webm",
+        "fuente": "commons",
+        "pie": "PUNA ANDINA · HOY",
+        "aparecerEn": "sierra",
+        "duracionSeg": 4.5,
+        "desdeSeg": 2,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/largo-tacna-arica/28-0.mp4",
+        "ancho": 1280,
+        "alto": 720,
+        "duracion": 4.9,
+        "titulo": "THE ANDEAN REGION- A PLACE TO CONSERVE",
+        "pagina": "https://commons.wikimedia.org/wiki/File:THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm",
+        "autor": "Wetlands International",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:THE ANDEAN REGION- A PLACE TO CONSERVE.webm",
+        "titulo": "THE ANDEAN REGION- A PLACE TO CONSERVE",
+        "pagina": "https://commons.wikimedia.org/wiki/File:THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm",
+        "autor": "Wetlands International",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "clase": "atribucion",
+        "ancho": 854,
+        "alto": 480,
+        "duracion": 12.83,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ed/THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm/THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm.480p.vp9.webm",
+        "anchoDescarga": 854,
+        "altoDescarga": 480
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3ATHE+ANDEAN+REGION-+A+PLACE+TO+CONSERVE.webm",
+        "consultado": "2026-12-14T01:41:57.301Z",
+        "extmetadata": {
+          "DateTime": "2026-10-15 10:54:59",
+          "ObjectName": "THE ANDEAN REGION- A PLACE TO CONSERVE",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Videos from YouTube|License review needed (video)|Videos of 2018|Uploaded with video2commons",
+          "Assessments": "",
+          "ImageDescription": "The Puna is a vast area of arid grasslands hidden away at altitude in the Andes. It is remote and removed from most people’s daily lives, far from most big cities and sits in the shadow of some of the Andes highest peaks. Straddling the borders of Argentina, Bolivia, Chile and Peru. Sitting above 3500m it is high enough to take your breath away, and lack of oxygen is not the only reason! It is a landscape of rugged beauty at an epic scale. Here the development of the Andes Mountains is laid bare before you; improbable geological convulsions exposed and rearranged by water and wind. Framed by an azure blue sky, the rocks give the landscape a rich and varied palette, a spectrum of mineral colours that changes continuously with the sun’s daily passage. Nestled between the hills and mountains lie oases of calm and life. Vibrant blue wetland lagoons give homes to rare and often endangered flamingos, ducks, wading birds and geese surrounded in the wet season by verdant green pastures. Arranged around them are communities whose way of life have been inextricably tied to them for hundreds, even thousands of years. More about the story: https://impakter.com/andean-region-place-conserve/ This a Wetlands International story Video credit: Wetlands International/Chris Baker www.wetlands.org",
+          "DateTimeOriginal": "2018-09-06",
+          "Credit": "YouTube : THE ANDEAN REGION: A PLACE TO CONSERVE – View/save archived versions on archive.org",
+          "Artist": "Wetlands International",
+          "LicenseShortName": "CC BY 3.0",
+          "UsageTerms": "Creative Commons Attribution 3.0",
+          "AttributionRequired": "true",
+          "Attribution": "Wetlands International",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-3.0"
+        },
+        "categorias": [
+          "Category:CC-BY-3.0",
+          "Category:License review needed (video)",
+          "Category:Uploaded with video2commons",
+          "Category:Videos from YouTube",
+          "Category:Videos of 2018"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ed/THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm/THE_ANDEAN_REGION-_A_PLACE_TO_CONSERVE.webm.480p.vp9.webm",
+        "bytes": 1446952,
+        "sha256": "2bac99fd4230413f5cca1b2529927e09fdbcca89ad9b70fa31ef3058a5ae5f91"
+      },
+      "extracto": {
+        "desdeSeg": 2,
+        "duracionSeg": 4.9,
+        "formato": "horizontal"
+      }
+    },
+    "45-0": {
+      "clave": "[\"Crab time lapse Arica\",\"File:Crab Time Lapse in Arica.webm\",\"commons\",10,4.4,\"centro\",\"horizontal\"]",
+      "pedido": {
+        "buscar": "Crab time lapse Arica",
+        "archivo": "File:Crab Time Lapse in Arica.webm",
+        "fuente": "commons",
+        "pie": "COSTA DE ARICA · HOY",
+        "aparecerEn": "Perú",
+        "duracionSeg": 4,
+        "desdeSeg": 10,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/largo-tacna-arica/45-0.mp4",
+        "ancho": 1280,
+        "alto": 720,
+        "duracion": 4.4,
+        "titulo": "Crab Time Lapse in Arica",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Crab_Time_Lapse_in_Arica.webm",
+        "autor": "Medullaoblongata Projekt",
+        "licencia": "CC BY-SA 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Crab Time Lapse in Arica.webm",
+        "titulo": "Crab Time Lapse in Arica",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Crab_Time_Lapse_in_Arica.webm",
+        "autor": "Medullaoblongata Projekt",
+        "licencia": "CC BY-SA 4.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "clase": "atribucion",
+        "ancho": 854,
+        "alto": 480,
+        "duracion": 43.21,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/06/Crab_Time_Lapse_in_Arica.webm/Crab_Time_Lapse_in_Arica.webm.480p.vp9.webm",
+        "anchoDescarga": 854,
+        "altoDescarga": 480
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3ACrab+Time+Lapse+in+Arica.webm",
+        "consultado": "2026-12-14T01:42:03.514Z",
+        "extmetadata": {
+          "DateTime": "2018-10-08 20:19:44",
+          "ObjectName": "Crab Time Lapse in Arica",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Arica|Self-published work|Time-lapse videos of animals|Videos of Malacostraca|Uncategorized Brachyura",
+          "Assessments": "",
+          "ImageDescription": "Timelapse of Crabs in Arica",
+          "DateTimeOriginal": "2018-01-03",
+          "Credit": "Own work",
+          "Artist": "Medullaoblongata Projekt",
+          "LicenseShortName": "CC BY-SA 4.0",
+          "UsageTerms": "Creative Commons Attribution-Share Alike 4.0",
+          "AttributionRequired": "true",
+          "LicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-sa-4.0"
+        },
+        "categorias": [
+          "Category:Arica",
+          "Category:CC-BY-SA-4.0",
+          "Category:Self-published work",
+          "Category:Time-lapse videos of animals",
+          "Category:Uncategorized Brachyura",
+          "Category:Videos of Malacostraca"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/06/Crab_Time_Lapse_in_Arica.webm/Crab_Time_Lapse_in_Arica.webm.480p.vp9.webm",
+        "bytes": 5715606,
+        "sha256": "098fdc776c38ac03cb6a2fab7ec6ee0ac2a987204f93b986761225f411bee2d4"
+      },
+      "extracto": {
+        "desdeSeg": 10,
+        "duracionSeg": 4.4,
+        "formato": "horizontal"
+      }
+    }
+  }
+}

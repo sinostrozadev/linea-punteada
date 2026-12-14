@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-14-frontera-libros-lima",
+  "canal": "linea-punteada",
+  "titulo": "Chile se llevó libros de Lima. 126 años después, volvieron 🇵🇪🇨🇱",
+  "ranura": "2026-12-14T18:00",
+  "ronda": 3,
+  "aprobado": true,
+  "bloqueantes": {
+    "B-hecho-o-cifra-de-prensa-como-hecho": false,
+    "B-tabla-de-hechos": false,
+    "B-disputa-sin-opinion": false
+  },
+  "maquina": {
+    "validar_guion": "OK: 305 palabras, ~134,0 s estimados (sin cierre), título 63 chars, schema + fórmula + cámara OK",
+    "camara": "18 planos en 133,5 s, 7,42 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos verificados en la web en esta ronda: Memoria Chilena/DIBAM (entrega en Lima lun 5-11-2007, 3.788 volúmenes o piezas, hallados en la Biblioteca Nacional de Chile y la Severín, sello 'Biblioteca de Lima' con escudo peruano, tras investigación histórica, bibliográfica y de catálogos, recibe Hugo Neira); La Tercera/Paula (Palma: 'de los 56.127 volúmenes… sólo he encontrado 738'; coronel Lagos usa la biblioteca de cuartel desde enero de 1881); AFP/El Universo 26-11-2017 (720 en el acta, expertos peruanos estiman más de 40.000, muchos en colecciones privadas: la voz lo atribuye); búsqueda BNP (730 devueltos en 2017, acta de 720 en prensa: la voz atribuye el 730 a la BNP). Sin errores de hecho ni cifras de prensa como hecho.",
+    "No pude verificar de forma independiente el batallón Curicó, 'se pierden todos los anaqueles', el latín/polilla ni la nota de Aguirre (el PDF de Fénix no se deja leer en mi entorno y las búsquedas no devuelven el pasaje; La Tercera solo dice cuartel). Los tres van atribuidos en voz ('cuenta la propia biblioteca', 'Aguirre escribe'), la tabla cita pasaje y fuente: riesgo bajo, no bloqueante. Conviene que el autor mantenga la atribución a la BNP tal cual.",
+    "Gancho 4: escena humana con fecha (nov. 1883, Palma entra a la BNP), lugar, 56 mil y 738 en la primera frase, y ahora 'ocupación chilena' y 'bibliotecas de Chile' en la misma frase: la paradoja Chile-Perú se entiende en el cuadro 0. No es 5 porque no es un objeto vivo y visible como el Huáscar.",
+    "Variedad 4: las atribuciones ya no repiten molde (la propia biblioteca / según la DIBAM / Memoria Chilena recoge / la biblioteca peruana registra / expertos citados por AFP / Aguirre escribe) y se quitó la fuente en pantalla de la escena hoy. Sigue habiendo tres tarjetas de cifra, aceptable.",
+    "Giro 4: 738 de 56 mil contra 3.788 con el sello puesto, 126 años en sus catálogos; inversión con cifra, algo seca en la última frase. Cierre 4: pregunta-dilema de ~100 caracteres que divide sin tomar partido. Ritmo 4: 18 planos, 0 errores, 8 fotos de 4 s, licencias PD/CC BY/CC BY-SA, pies honestos (Palma 1907, Severín HOY).",
+    "Parecido viral 4: abre como Huáscar/Ushuaia con escena humana y objeto de un país en manos del otro, aunque libros pesan menos visualmente que un buque. Promedio 4,0, ninguno < 3, sin bloqueantes: aprobado."
+  ],
+  "cambios": [
+    "Ninguno obligatorio. Opcional: mover el rótulo '126 AÑOS' al instante en que se dice la cifra y, si se puede verificar el texto de Fénix n.º 50 antes de render, confirmar la cita del batallón Curicó; si no se confirma, dejar la atribución a la BNP como está."
+  ]
+}
