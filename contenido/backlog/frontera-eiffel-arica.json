@@ -1,0 +1,694 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-eiffel-arica",
+  "titulo": "La iglesia de Eiffel en Arica la pagó Perú. ¿Es de Eiffel? 🇵🇪🇨🇱",
+  "descripcion": "En Arica, Chile, está la Catedral de San Marcos, una iglesia de hierro que el gobierno del Perú hizo levantar tras el terremoto de 1868, cuando Arica era peruana. La versión tradicional dice que salió de los talleres de Gustave Eiffel y que iba para Ancón, cerca de Lima. Un estudio de 2020 (Darci Gutiérrez-Pinto, Revista de Arquitectura, Bogotá) no encontró rastro de la iglesia en el archivo de Eiffel y, con documentos peruanos de la obra, sostiene que vino de Estados Unidos; la obra de Eiffel en Arica sería la antigua Aduana. Desde el Tratado de Lima de 1929, Arica es chilena. Según el estudio, la placa del frontis nombra a Eiffel. ¿Qué debería decir?\n\nFuentes:\n- Gutiérrez-Pinto, D. (2020). Entre mito o realidad: Gustave Eiffel y el templo San Marcos de Arica. Revista de Arquitectura (Bogotá) 22(2): https://www.redalyc.org/journal/1251/125166907007/html/\n- Wikipedia: St. Mark's Cathedral, Arica (Balta, Estados Unidos, sin evidencia en archivos franceses; terremoto 1868; 1876): https://en.wikipedia.org/wiki/St._Mark%27s_Cathedral,_Arica\n- Wikipedia: Catedral de San Marcos de Arica (versión Eiffel/Ancón; comité de mujeres; monumento nacional 1984): https://es.wikipedia.org/wiki/Catedral_de_San_Marcos_de_Arica\n- Fundación Futuro: Monumentos Nacionales de Chile, arquitectura (San Marcos, Monumento Nacional 1984): https://www.fundacionfuturo.cl/wp-content/uploads/2019/10/VMNG-arquitectura.pdf\n- Wikipedia: Arica House of Culture (ex Aduana atribuida a Eiffel): https://en.wikipedia.org/wiki/Arica_House_of_Culture\n- Memoria Chilena: Tratado de 1929: https://www.memoriachilena.gob.cl/602/w3-article-92277.html\n- Congreso del Perú: texto del Tratado de Lima y Protocolo Complementario (1929): https://www.congreso.gob.pe/Docs/comisiones2008/sub-comision-seguimiento-demanda-an/files/tratadodelimayprotocolocomplementario1929.pdf\n\nImágenes (Wikimedia Commons):\n- Catedral de San Marcos, Arica, Chile / Catedral de San Marcos from El Morro / Arica Aduana 2: Till Niermann, CC BY-SA 3.0\n- Catedral de San Marcos-Arica (2), (5) y (35): Lorna-Lorna, CC BY-SA 3.0\n- Foto Catedral San Marcos de Arica: EsteffaniRojas, CC BY-SA 4.0\n- Morro de Arica desde la playa: Jowyto, CC BY-SA 3.0\n- Señor Don José Balta: USMC Archives from Quantico, USA, CC BY 2.0\n- Grabado del maremoto de Arica (C. T. Winter), foto de Arica después del terremoto de 1868, Gustave Eiffel por Nadar (1888) y Arica, vista de la Aduana (Fernando Garreaud): dominio público\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#arica",
+    "#peru",
+    "#chile"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-eiffel-arica",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "ARICA — LA IGLESIA DE HIERRO",
+    "acento": "cian",
+    "gancho": {
+      "texto": "En Arica, Chile, los turistas se sacan fotos frente a una iglesia de hierro de 1876 que pagó el Perú y que todos llaman la iglesia de Eiffel. Puede que Eiffel nunca la haya tocado.",
+      "rotulo": "¿EIFFEL?",
+      "planos": [
+        {
+          "centro": [
+            -73,
+            -17
+          ],
+          "zoom": 4.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.6,
+            -18.6
+          ],
+          "zoom": 6.2,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "Eiffel"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -75,
+          "lat": -12.5,
+          "mirar": [
+            -70.32,
+            -18.48
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -69.5,
+          "lat": -22.5,
+          "mirar": [
+            -70.32,
+            -18.48
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.32,
+          "lat": -18.48,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Catedral de San Marcos, Arica, Chile.jpg",
+          "buscar": "Catedral de San Marcos Arica",
+          "pie": "SAN MARCOS · ARICA",
+          "aparecerEn": "turistas",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "turistas",
+        "1876",
+        "hierro",
+        "Eiffel"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Agosto de 1868. Un terremoto y un maremoto arrasan Arica, entonces peruana. La iglesia de San Marcos, que llevaba más de dos siglos en pie, queda en el suelo. Según la tradición, un grupo de mujeres le pidió al presidente José Balta un templo nuevo.",
+        "rotulo": {
+          "texto": "TERREMOTO",
+          "dice": "terremoto"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -18.5
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.36,
+              -18.49
+            ],
+            "zoom": 8.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "San"
+          },
+          {
+            "centro": [
+              -70.33,
+              -18.48
+            ],
+            "zoom": 8.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "tradición"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Fearful earthquake and tidal wave at Arica South America.jpeg",
+            "buscar": "earthquake tidal wave Arica",
+            "pie": "MAREMOTO · ARICA",
+            "aparecerEn": "maremoto",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Arica after the earthquake (1868).JPG",
+            "buscar": "Arica after the earthquake 1868",
+            "pie": "ARICA DESPUÉS DEL SISMO",
+            "aparecerEn": "suelo",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Senor Don Jose Balta (14243136573).jpg",
+            "buscar": "Jose Balta",
+            "pie": "JOSÉ BALTA",
+            "aparecerEn": "Balta",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "DOS SIGLOS",
+            "sub": "MÁS DE · LA IGLESIA ANTERIOR",
+            "tipo": "cifra",
+            "icono": "⛪",
+            "aparecerEn": "siglos",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1868",
+          "maremoto",
+          "dos siglos",
+          "Balta"
+        ]
+      },
+      {
+        "tipo": "mito",
+        "texto": "La versión tradicional es esta: el gobierno peruano había encargado una iglesia de hierro a los talleres de Gustave Eiffel, en Francia, para Ancón, un balneario cerca de Lima. Y el presidente la mandó a Arica.",
+        "rotulo": {
+          "texto": "ANCÓN",
+          "dice": "Ancón"
+        },
+        "planos": [
+          {
+            "centro": [
+              -74.5,
+              -15
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.17,
+              -11.77
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Ancón"
+          },
+          {
+            "centro": [
+              -77.17,
+              -11.77
+            ],
+            "zoom": 6.5,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "presidente"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.17,
+            "lat": -11.77,
+            "texto": "ANCÓN",
+            "tipo": "pin",
+            "aparecerEn": "Ancón"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Gustave Eiffel 1888 Nadar2.jpg",
+            "buscar": "Gustave Eiffel Nadar",
+            "pie": "GUSTAVE EIFFEL",
+            "aparecerEn": "Gustave",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "tradicional",
+          "Eiffel",
+          "Francia",
+          "Ancón"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Llegó en piezas, por barco, y la armaron sobre las ruinas de la anterior. Es toda de hierro, salvo las puertas, que son de madera. Un templo armado como un mecano.",
+        "rotulo": {
+          "texto": "EN PIEZAS",
+          "dice": "piezas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.33,
+              -18.48
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.33,
+              -18.48
+            ],
+            "zoom": 10.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "hierro"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Catedral de San Marcos-Arica (35).JPG",
+            "buscar": "Catedral de San Marcos Arica",
+            "pie": "LA TORRE · SAN MARCOS",
+            "aparecerEn": "hierro",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Foto Catedral San Marcos de Arica.jpg",
+            "buscar": "Foto Catedral San Marcos de Arica",
+            "pie": "PUERTAS DE MADERA",
+            "aparecerEn": "madera",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "piezas",
+          "barco",
+          "hierro",
+          "madera"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: según un estudio de Darci Gutiérrez-Pinto, publicado en 2020 en la Revista de Arquitectura de Bogotá, en el archivo de Eiffel no hay ni una línea sobre esta iglesia. Los papeles peruanos de la obra dicen que vino de Estados Unidos, con un maestro de obras enviado desde allá.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "HECHA EN EE. UU.",
+          "dice": "Estados Unidos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.33,
+              -18.48
+            ],
+            "zoom": 10.3,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.33,
+              -18.48
+            ],
+            "zoom": 10.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "archivo"
+          },
+          {
+            "centro": [
+              -70.33,
+              -18.48
+            ],
+            "zoom": 9.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Estados"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -69.2,
+            "lat": -19.4,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.8,
+            "aparecerEn": "giro"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Catedral de San Marcos-Arica (5).JPG",
+            "buscar": "Catedral de San Marcos Arica",
+            "pie": "SAN MARCOS · ARICA",
+            "aparecerEn": "archivo",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Revista de Arquitectura (Bogotá) · 2020",
+          "dice": "Revista"
+        },
+        "clave": [
+          "2020",
+          "archivo de Eiffel",
+          "Estados Unidos",
+          "maestro de obras"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Arica sí aparece en el archivo de Eiffel, pero por otro edificio: la antigua Aduana, a pasos de la iglesia. De ella hay un plano de fachada de la casa Eiffel. Según el estudio, la fama de un edificio se le pegó al otro.",
+        "rotulo": {
+          "texto": "LA ADUANA",
+          "dice": "Aduana"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.328,
+              -18.479
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.325,
+              -18.478
+            ],
+            "zoom": 10.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Aduana"
+          },
+          {
+            "centro": [
+              -70.325,
+              -18.478
+            ],
+            "zoom": 10.7,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "estudio"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.325,
+            "lat": -18.477,
+            "texto": "EX ADUANA",
+            "tipo": "pin",
+            "aparecerEn": "Aduana"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Arica Aduana 2.jpg",
+            "buscar": "Arica Aduana",
+            "pie": "EX ADUANA · ARICA",
+            "aparecerEn": "Aduana",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:N° 373. Arica, Vista de la Aduana.png",
+            "buscar": "Arica Vista de la Aduana",
+            "pie": "LA ADUANA · ARICA, c. 1900",
+            "aparecerEn": "estudio",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Aduana",
+          "plano",
+          "fachada",
+          "Eiffel"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Tras la Guerra del Pacífico, Arica quedó en manos de Chile, y el Tratado de Lima de 1929 lo hizo definitivo. La iglesia que pagó el Perú pasó a ser chilena.",
+        "rotulo": {
+          "texto": "TRATADO DE LIMA",
+          "dice": "Tratado"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -18.3
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.4,
+              -18.2
+            ],
+            "zoom": 7.3,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "1929"
+          },
+          {
+            "centro": [
+              -70.3,
+              -18.2
+            ],
+            "zoom": 8.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "chilena"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -71.5,
+            "lat": -16.8,
+            "mirar": [
+              -70.32,
+              -18.48
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "Perú"
+          },
+          {
+            "pais": "CL",
+            "lon": -69.6,
+            "lat": -19.3,
+            "mirar": [
+              -70.32,
+              -18.48
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "Chile"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Morro de Arica desde la playa.JPG",
+            "buscar": "Morro de Arica",
+            "pie": "MORRO DE ARICA",
+            "aparecerEn": "chilena",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Guerra del Pacífico",
+          "1929",
+          "Tratado de Lima",
+          "chilena"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy San Marcos es la catedral de Arica y monumento nacional de Chile. Y, según ese mismo estudio, la placa del frontis nombra a Eiffel como autor.",
+        "rotulo": {
+          "texto": "MONUMENTO NACIONAL",
+          "dice": "monumento"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.33,
+              -18.48
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.33,
+              -18.48
+            ],
+            "zoom": 10.3,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "frontis"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Catedral de San Marcos from El Morro, Arica, Chile.jpg",
+            "buscar": "Catedral de San Marcos from El Morro",
+            "pie": "SAN MARCOS DESDE EL MORRO",
+            "aparecerEn": "catedral",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Catedral de San Marcos-Arica (2).JPG",
+            "buscar": "Catedral de San Marcos Arica",
+            "pie": "SAN MARCOS DE NOCHE",
+            "aparecerEn": "frontis",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "catedral",
+          "monumento nacional",
+          "placa",
+          "Eiffel"
+        ]
+      }
+    ],
+    "remate": "¿La placa debe seguir con la tradición de Eiffel, o cambiar según el estudio?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -73,
+          -17
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -76.8,
+        "lat": -19.5,
+        "texto": "¿EIFFEL?"
+      },
+      {
+        "lon": -66.5,
+        "lat": -15.5,
+        "texto": "¿EE. UU.?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Gutiérrez-Pinto, D. (2020). Entre mito o realidad: Gustave Eiffel y el templo San Marcos de Arica. Revista de Arquitectura (Bogotá) 22(2)",
+        "url": "https://www.redalyc.org/journal/1251/125166907007/html/"
+      },
+      {
+        "texto": "Wikipedia: St. Mark's Cathedral, Arica (Balta, Estados Unidos, sin evidencia en archivos franceses; terremoto 1868; 1876)",
+        "url": "https://en.wikipedia.org/wiki/St._Mark%27s_Cathedral,_Arica"
+      },
+      {
+        "texto": "Wikipedia: Catedral de San Marcos de Arica (versión Eiffel/Ancón; comité de mujeres; monumento nacional 1984)",
+        "url": "https://es.wikipedia.org/wiki/Catedral_de_San_Marcos_de_Arica"
+      },
+      {
+        "texto": "Fundación Futuro: Monumentos Nacionales de Chile, arquitectura (San Marcos, Monumento Nacional 1984)",
+        "url": "https://www.fundacionfuturo.cl/wp-content/uploads/2019/10/VMNG-arquitectura.pdf"
+      },
+      {
+        "texto": "Wikipedia: Arica House of Culture (ex Aduana atribuida a Eiffel)",
+        "url": "https://en.wikipedia.org/wiki/Arica_House_of_Culture"
+      },
+      {
+        "texto": "Memoria Chilena: Tratado de 1929",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-92277.html"
+      },
+      {
+        "texto": "Congreso del Perú: texto del Tratado de Lima y Protocolo Complementario (1929)",
+        "url": "https://www.congreso.gob.pe/Docs/comisiones2008/sub-comision-seguimiento-demanda-an/files/tratadodelimayprotocolocomplementario1929.pdf"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 10,
+      "centro": [
+        -73,
+        -17
+      ],
+      "zoomInicial": 4.6,
+      "zoomFinal": 4.8,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "barco",
+          "puntos": [
+            [
+              -77.17,
+              -11.77
+            ],
+            [
+              -76.6,
+              -14
+            ],
+            [
+              -74,
+              -16.5
+            ],
+            [
+              -71.5,
+              -18
+            ],
+            [
+              -70.32,
+              -18.48
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "Arica",
+          "etiqueta": "SEGÚN LA TRADICIÓN"
+        }
+      ]
+    }
+  }
+}
