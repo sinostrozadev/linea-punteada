@@ -1,0 +1,59 @@
+{
+ "id": "2026-11-13-frontera-por-que-este-campo-era-india-dentro",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué este campo era India dentro de Bangladesh dentro de India?",
+ "ranura": "vie 2026-11-13",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "17 planos en 138,9 s (8,17 s/plano), 1 corte, 0 errores, 1 aviso (R3: el zoom sube y baja en escenas[2].planos[1] → escenas[3].planos[1])",
+  "palabras_estimadas": "≈306 (dentro de 300–480, cerca del mínimo)",
+  "escenas": 7,
+  "promesa": "'Y al final…' en la palabra ≈63 (antes del límite de ≈77)",
+  "verificacion_propia": [
+   "Dahala Khagrabari: enclave indio dentro de Upanchowki Bhajni (Bangladesh), dentro de Balapara Khagrabari (India), dentro de Debiganj (Bangladesh); 7.000 m² ≈ 0,7 ha → 'menos de una hectárea' OK (Wikipedia: Dahala Khagrabari)",
+   "111 enclaves indios / 51 bangladesíes intercambiables; tratado de 1713 Koch Bihar–mogoles como origen 'aparente'; Whyte 2002, Universidad de Melbourne (Waiting for the Esquimo) OK",
+   "≈1.000 personas de los enclaves indios eligieron India; 'ninguno' de los residentes de enclaves bangladesíes eligió Bangladesh → el guion dice 'casi nadie', impreciso pero no falso"
+  ]
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 3,
+  "cierre": 4,
+  "parecido_nerd": 4
+ },
+ "promedio": 4,
+ "motivos": [
+  "Los bloqueantes pasan: 0 errores de cámara, la fuente se dice en voz (Universidad de Melbourne), las cifras centrales coinciden con fuente independiente y no hay ninguna persona viva en imagen.",
+  "Gancho fuerte: el lugar aparece señalado en el cuadro 0, las cuatro capas se dicen bien y la pregunta llega en 28 palabras.",
+  "Variedad en 3: repite tal cual 'La verdad es más rara', 'Y aquí está el giro' y la secuencia Primero/Segundo/Tercero de la tanda (la decisión sobre esas frases sigue abierta).",
+  "Claridad: en el acto 2, '51 de Bangladesh' y luego '51.000 personas' en el giro se pueden confundir al oído.",
+  "El origen de 1713 se presenta con más certeza de la que tienen las fuentes ('aparentemente'); está atribuido a Whyte, así que lo acepto.",
+  "'Casi nadie se fue': la fuente dice que nadie. Conviene precisarlo.",
+  "Queda 1 aviso R3, el ritmo es de ≈7,3 planos/min (bajo 8) y está en el borde inferior de palabras."
+ ],
+ "cambios": [
+  "escenas[3].planos[0].zoom 8.4 → 9.2 (mantener la escala del plano anterior y quitar el aviso R3)",
+  "'Del otro lado, casi nadie se fue.' → 'Y de los enclaves de Bangladesh, nadie pidió irse.'",
+  "'Según el estudio del geógrafo Brendan Whyte' → 'Según la explicación más aceptada, del geógrafo Brendan Whyte'",
+  "'unas 51.000 personas cambiaron de país' → 'unas cincuenta y un mil personas cambiaron de país' (para que no se confunda con los 51 enclaves) o mantener la cifra y cambiar en el acto 2 '51 de Bangladesh en India' → 'cincuenta y uno de Bangladesh dentro de India'",
+  "'La verdad es más rara.' → 'Pero el origen es un tratado de paz.' (conector propio que reemplaza la frase fija)"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:04:34.045Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

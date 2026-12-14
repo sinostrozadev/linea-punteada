@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-07-frontera-papa-peru-chile",
+  "canal": "linea-punteada",
+  "titulo": "La papa nació en Perú. ¿Por qué Chile dice que es suya? 🇵🇪🇨🇱",
+  "ranura": "2026-12-12T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-tabla-de-hechos": false,
+    "B-error-de-hecho": false,
+    "B-cifra-de-prensa-como-hecho": false
+  },
+  "maquina": {
+    "validar_guion": "OK: schema + formula + camara; 194 palabras, ~79,6 s estimados, titulo 60 chars",
+    "camara": "13 planos en 80,0 s, 6,15 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 3,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.57,
+  "motivos": [
+    "Hechos: sin bloqueantes. Verificado con web: IPS 04-08-2008 (Hornkohl, junio 2008, '99 percent of the world's potatoes are related to potatoes of Chilean origin'; Juan Risi, director del INIA: 'the Chilean potato is the grandchild of Peruvian potatoes'); NHM 2019 (muestras de Chile moderno con la variante europea de CDF1); FAO/Spooner 2005/USDA-ARS coherentes con la tabla. La tabla existe, con 2 fuentes por afirmacion y confianza. El 99 % se atribuye a la ministra (no se dice como hecho).",
+    "Gancho flojo para el molde Ushuaia: la 1.a frase son dos clausulas (~28 palabras) y el conflicto Peru-Chile NO esta en la frase; el 'Chile dice que es suya' vive solo en el titulo. La paradoja ('nacio en Peru' / 'las del mundo son parientes de Chiloe') es entendible pero abstracta (genetica), sin consecuencia practica ni rivalidad dicha en voz. El numero (8.000) llega pronto, bien; lugar nombrado, bien.",
+    "Giro debil y contradictorio con el cierre: 'primero llego la andina y despues se mezclo con la chilena' mas 'las chilenas llevan genes europeos' resuelve a medias la disputa y convierte el remate binario en pregunta ya contestada por la ciencia; ademas son dos datos apilados en una escena. La NHM no afirma explicitamente la secuencia (eso lo respalda Max Planck): la frase es defendible pero conviene suavizarla.",
+    "Atribucion borrosa en 'CHILE DICE': el estudio de 2008 (Ames y Spooner, USDA) es estadounidense y la voz lo presenta como argumento de Chile; el dilema 'X dice / Y dice' queda mas honesto si se nombra quien lo concluyo ('un estudio de 2008 ... lo usa Chile'). Escena 1 igual: 'Perú dice' pero el estudio de 2005 es de Spooner (EE. UU.). No es error de hecho; si es imprecision de postura.",
+    "Medios: 7 imagenes, todas con duracion >= 4 s, licencias permitidas (CC BY, CC BY-SA, PD), pies cortos y mayormente honestos. Reparo: 'HOJA DE HERBARIO ANTIGUA' (Bauhin, s. XVI-XVII) aparece justo cuando se habla del estudio de 2008; sugiere que es el material del estudio (el herbario de la tabla es de 1700 en adelante). La escena 3 (99 %) no tiene medio, solo tarjeta y banderas: 3 s de tarjeta, tramo plano.",
+    "Variedad: rotulos 'PERU DICE' / 'CHILE DICE' y tres escenas seguidas con la misma mecanica 'X dijo -> Y respondio' se sienten de plantilla; la escena 'nieta' es la mas viva. Camara limpia (6,15 s/plano, 0 errores) pero solo 2 cortes en 80 s.",
+    "Cierre: '¿De quien es la papa: de Peru o de Chile?' es honesto y divide, pero es generico (sin 'o' practico como el barco de Ushuaia) y, tras el giro, cuesta defender cualquiera de los dos polos. Parecido viral moderado: tiene rivalidad Chile-vecino (como Pisco), pero tema de genetica y sin consecuencia cotidiana.",
+    "Duracion D 79,6 s (70-90 OK), voz +18 % correcta."
+  ],
+  "cambios": [
+    "Gancho: reescribir la 1.a frase en una sola clausula con la disputa dentro, p. ej. 'Perú dice que la papa nació en sus Andes. Chile dice que la papa del mundo es suya.' y mover 'Titicaca / 8.000 años' a la 2.a frase. Asi el conflicto y el numero estan en los primeros 6 s.",
+    "Atribucion: 'Chile dice' -> 'Chile cita un estudio de 2008...' y 'Perú dice' -> 'Perú cita un estudio de 2005...' (nombrar que son estudios internacionales, no gobiernos); mantener sin opinion.",
+    "Giro: dejar UNA sola idea. Opcion: quitar 'Y las chilenas de hoy llevan genes europeos' o la secuencia andina->chilena y cerrar con el dato mas nitido (las papas de Darwin 1834). Suavizar a 'una parte de las papas europeas llego primero de los Andes y mas tarde se mezclo con las chilenas'. Ajustar el remate para que siga siendo una pregunta abierta, idealmente mas concreta (p. ej. quien merece llamarla 'suya' / la sede del origen vs. la papa que comemos).",
+    "Pie de la foto de herbario: cambiar a algo que no insinue que es del estudio ('HERBARIO · SIGLO XVII' o 'PAPA EN UN HERBARIO ANTIGUO') o buscar un herbario fechado >= 1700; o quitar la foto.",
+    "Escena 3 (99 %): anadir un medio o un cuadro distinto (foto de papas chilenas / mapa con el reparto 99 %) para no dejar tarjeta + banderas por ~10 s; verificar que ninguna imagen se queda > 8 s sin cambio.",
+    "Variedad: romper la mecanica 'dice / respondio' en una de las 3 escenas (p. ej. fusionar escena 3 y 4 en un intercambio con cita corta) y ganar 1-2 cortes de camara.",
+    "Verificar el pie 'PAPAS DE CHILOE · CASTRO' (ubicacion exacta de la foto) o dejar solo 'PAPAS DE CHILOE'."
+  ]
+}

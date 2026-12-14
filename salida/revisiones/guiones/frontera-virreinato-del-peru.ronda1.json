@@ -1,0 +1,61 @@
+{
+  "id": "frontera-virreinato-del-peru",
+  "canal": "linea-punteada",
+  "titulo": "Todo esto era el Virreinato del Perú. ¿Cómo se partió? 🇵🇪",
+  "ranura": "2026-11-27T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "204 palabras, ~90,2 s estimados, título 57 chars, schema + fórmula + cámara OK",
+    "camara": "21 planos en 90,6 s, 4,31 s/plano, 1 corte, 0 errores, 4 avisos R3 (diente de sierra de zoom, uno por escena)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Hechos y fechas bien sustentados (1717/1723/1739, 1776, 1798, Cevallos, Cuyo, O'Higgins-Avilés, Potosí). Bloqueantes OK; falla el promedio (3,71 < 4) por claridad visual.",
+    "Claridad 3: las áreas amarillas de la apertura tienen quedarse 'siempre' y las de azul, violeta y verde se pintan encima (Mapa.tsx: trama plena = fillOpacity 0,8, apiladas). El amarillo no desaparece, solo se tiñe: azul/violeta sobre amarillo queda sucio y el espectador no ve 'salirse' del virreinato. Al final el mapa es un mosaico y 'Al Perú le quedó el Perú' se lee mal.",
+    "Panamá se pinta azul con la palabra 'Nueva' (1717), pero Panamá NO estaba en la cédula de 1717 (se agregó en 1739; el Virreinato de Nueva Granada de 1717 incluía Venezuela, que el guion no pinta, y Quito volvió al Perú en 1720). Anacronismo visual dentro de un video sobre fechas.",
+    "Referente 3: el arranque de Ñerd dice un lugar y una paradoja en 6 s; aquí el gancho es solo 'todo esto era el Virreinato' sin cifra ni contradicción fuerte (los países tienen que adivinarse del mapa amarillo)."
+  ],
+  "cambios": [
+    "Apilado de colores: en el gancho, Colombia y Ecuador amarillo con quedarse 1 (en vez de 'siempre'); Bolivia y Argentina amarillo con quedarse 2; Chile amarillo con quedarse 3; en la escena Potosí, Panamá amarillo quedarse 0 y Paraguay y Uruguay quedarse 1. Perú queda 'siempre'. Así cada país cambia de color al salir del virreinato en lugar de teñirse encima.",
+    "Escena 1717: mover Panamá azul de aparecerEn 'Nueva' a '1739' (o quitarlo de ese bloque y pintarlo con la tarjeta 1739); Colombia (y Ecuador, Quito sí estaba en la cédula de 1717) se quedan en 'Nueva'. La voz puede mantenerse.",
+    "Escena 1798: cambiar 'declaró al reino de Chile independiente del virreinato' por 'separó a Chile del virreinato' (o 'independiente del virreinato del Perú' con 'administrativamente'), para que no se lea como independencia nacional; la fuente dice 'independiente de ese virreinato'.",
+    "Gancho: abrir con la contradicción antes de la fecha, p. ej. 'Todo esto era un solo país: el Virreinato del Perú. Lo creó Carlos I en 1542 y, desde Lima, se mandaba casi toda la Sudamérica española.' (mismo largo; ninguna cifra nueva).",
+    "Opcional: en la escena 'hoy' mantener Perú amarillo y dejar su etiqueta; si tras el cambio de quedarse el mapa está limpio, no hace falta más."
+  ],
+  "hechos_dudosos": [
+    "Nueva Granada: es.wikipedia: cédula 27-05-1717, suprimida 5-11-1723, restablecida 20-08-1739 (coincide con el guion). Matiz: Quito volvió al Perú en 1720 y Panamá solo entró en 1739; la voz dice 'Bogotá y Quito' en 1717, que es cierto pero omite que Quito salió en 1720.",
+    "Río de la Plata: provisional 1-08-1776, definitivo 27-10-1777 (el guion usa 1776, bien). Banda Oriental (Uruguay) no figura en la lista del decreto aunque era parte de la campaña de Cevallos; Uruguay pintado amarillo (bajo Perú) y violeta es una aproximación; ya está avisado en la descripción.",
+    "Potosí: 120.000 hab. (1573), ~114.000 (1611) o ~150.000 según la parte del artículo; '+100.000 hacia 1600' se sostiene. La cita a 'mayor mina de plata del mundo' vale para mediados s. XVI–XVII.",
+    "Capitanía de Chile: orden del 15-03-1798 (es.wikipedia); en.wikipedia/otras dan 1789 para la capitanía general borbónica. El guion usa bien 1798.",
+    "Argentina completa en violeta y Chile completo en amarillo desde 1542 son aproximaciones con países actuales; advertido en la descripción."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Virreinato_de_Nueva_Granada",
+    "https://es.wikipedia.org/wiki/Virreinato_del_Río_de_la_Plata",
+    "https://es.wikipedia.org/wiki/Capitanía_General_de_Chile",
+    "https://es.wikipedia.org/wiki/Potosí",
+    "src/plantillas/frontera/Mapa.tsx (apilado de áreas, fillOpacity 0,8)",
+    "src/plantillas/comun/direccion.ts (semántica de quedarse)"
+  ]
+}

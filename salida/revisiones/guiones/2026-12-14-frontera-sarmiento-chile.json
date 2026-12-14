@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-14-frontera-sarmiento-chile",
+ "canal": "linea-punteada",
+ "titulo": "Facundo, clásico argentino, se publicó en Santiago de Chile 🇦🇷🇨🇱",
+ "ranura": "2026-12-17 18:00",
+ "ronda": 2,
+ "aprobado": false,
+ "bloqueantes": {"B1": true, "B2": true, "B3": true, "B4": true, "B5": true, "B6": true, "B7": true},
+ "maquina": {
+  "validar": "323 palabras, ~134,6 s, schema + fórmula + cámara OK",
+  "camara": "19 planos en 134,1 s (7,06 s/plano), 4 cortes, 0 errores, 0 avisos",
+  "verificacion": "Gobernó San Juan 1862-1864: confirmado (Memoria Chilena: legislatura lo nombra en 1861 y ocupa la gobernación en 1862, en 1864 va a Chile y Perú; búsqueda: 1862 a 9-04-1864; la voz no da años, solo 'gobernó su provincia natal'). El resto de los hechos ya verificados en ronda 1 (1842, 1845, Rosas/García, 11-sep Asunción, cierre 1974). 'Sin clases' ahora solo primaria (El Cronista). Zonda atribuido a Sarmiento. Queda sin cotejar de forma independiente 'la luz de la prensa chilena llegara al otro lado de los Andes' (atribuido a lo que escribió él)."
+ },
+ "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 3, "cierre": 4, "parecido_viral": 3},
+ "promedio": 3.71,
+ "motivos": [
+  "Mejora real: el gancho (25 palabras) trae la paradoja Chile-Argentina con el 11 de septiembre en la palabra 8, termina en pregunta y el lugar sale en el cuadro 0. Pero la paradoja es cultural, no práctica: no es una escena humana inmediata como Huáscar o Ushuaia.",
+  "Los hechos ya no tienen errores ni sobregeneralizaciones; el nuevo dato de San Juan 1862-64 es correcto.",
+  "Variedad 3: 'Y aquí está el giro:' sigue siendo muletilla de plantilla (el schema la exige, pero el BRIEF la pide fuera para C) y la escena 1 abre con 'Empieza con un destierro', que es andamiaje. Los actos 'La escuela.' y 'El libro.' sí son con nombre propio.",
+  "Parecido viral 3: tema histórico con 3 fechas y rivalidad solo implícita; el remate-dilema es honesto, pero no hay un objeto o territorio en disputa visible hoy. Con 134 s y 7 s/plano el ritmo es correcto pero no vivo.",
+  "Promedio 3,71 < 4,0. Dos puntajes en 3 (permitido) pero no alcanza el umbral. Según CRITERIOS-GUION §3, tras una reescritura fallida va a reserva."
+ ],
+ "cambios": [
+  "Recomendación: pasar a contenido/reserva/ y priorizar un tema con paradoja práctica Chile-vecino para la ranura del jue 17-12.",
+  "Si el autor insiste en una ronda 3: cambiar 'Y aquí está el giro:' por un conector propio (verificar si el schema clásica lo acepta con otra frase o se puede relajar) y abrir la escena 1 sin 'Empieza con un destierro'.",
+  "Para subir parecido_viral: abrir con una escena humana concreta (Sarmiento escribiendo con carbón en Zonda) y sacar la pregunta 'Cómo pasó' a favor de una paradoja práctica de hoy (por ej. un objeto o lugar que existe en ambos países).",
+  "Verificar 'la luz de la prensa chilena…' contra el texto de Facundo antes de dejarlo en voz."
+ ]
+}

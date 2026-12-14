@@ -1,0 +1,55 @@
+{
+ "id": "frontera-por-que-ningun-pais-quiere-estos-2-000",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué ningún país quiere estos 2.000 km² de desierto?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "26 planos en 135,2 s (5,20 s/plano, ≈11,5 cambios/min) · 3 cortes · 0 errores · 2 avisos R3 (diente de sierra de zoom en gancho.planos[1–2] → escenas[0].planos[0–1])",
+  "palabras_estimadas": "≈315 (rango 300–480)",
+  "escenas": 7,
+  "promesa": "'Y al final, alguien llegó a reclamarlo con una bandera' en la palabra ≈61 (≈22 s), antes de los 28 s",
+  "verificacion_revisor": "Revisé de nuevo en Wikipedia Bir Tawil y Hala'ib Triangle: superficie de 2.060 km²; acuerdo del 19-1-1899 con el paralelo 22; línea administrativa del 4-11-1902; los pozos de Bir Tawil los usaban los ababda, de Asuán, y por eso pasaron a Egipto; Halaib pasó a Sudán; Halaib mide 20.580 km² (≈10×); Egipto lo administra desde los años 90 (1994–2000); Sudán reclamó ante el Consejo de Seguridad en 1994 y renovó el reclamo en 2004. El informe ya traía el dato de Heaton 2014. Encontré dos detalles sin respaldo: 'escuelas' en Halaib, que la fuente no menciona, y 'solo pastores de paso' en Bir Tawil, que omite los campamentos de minería de oro. Ninguno es una cifra ni un hecho central."
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 3,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4.14,
+ "motivos": [
+  "Gancho completo en 28 palabras: el lugar señalado en la tarjeta del cuadro 0 (pin BIR TAWIL), la contradicción ('ninguno de los dos quiere… y no es por falta de mapas') y la pregunta.",
+  "El giro es una inversión real con cifra: pedir Bir Tawil obliga a aceptar la línea que entrega Halaib, que es 10 veces más grande y tiene costa. El remate espejo tiene 79 caracteres.",
+  "Presenta las dos versiones de la disputa (Egipto con 1899, Sudán con 1902) sin opinar. No aparecen personas vivas en imagen: a Heaton solo lo representan íconos.",
+  "El tema no está en la lista de temas que Ñerd ya hizo (REFERENTES §6) ni repite otro guion del canal.",
+  "Variedad 3: repite el andamiaje fijo 'La verdad es más rara' y 'Y aquí está el giro' (decisión abierta de Santiago), más la secuencia Primero/Segundo.",
+  "Ritmo 4: 0 errores, pero hay 2 avisos de diente de sierra de zoom en el arranque, justo donde Santiago se queja de los cambios bruscos.",
+  "Dos detalles menores sin fuente: 'escuelas' en Halaib y 'solo pastores de paso' en Bir Tawil (hay mineros de oro). No hacen fallar B3, pero conviene corregirlos."
+ ],
+ "cambios": [
+  "hoy: 'con pueblos y escuelas' → 'con pueblos y carreteras'",
+  "hoy: 'ni habitantes fijos: solo pastores de paso' → 'ni habitantes fijos: solo pastores y mineros de paso'",
+  "acto 1899: 'Recta, de punta a punta del desierto, del Nilo al mar Rojo.' → 'Recta, de Libia al mar Rojo, cruzando el Nilo.' (el paralelo 22 empieza en la frontera con Libia, no en el Nilo; si la cota del mapa sigue en 31,4°E, se puede dejar 'Recta, cruzando el Nilo hasta el mar Rojo')",
+  "gancho.planos[2]: zoom 7.2 → 8.4, y escenas[0].planos[0]: zoom 9 → 8.6. Así se mantiene la escala y desaparecen los 2 avisos R3 de diente de sierra",
+  "mito: 'La verdad es más rara.' → 'Pero el problema no es la arena: son los mapas.' (ancla el gancho y rompe la muletilla repetida en la tanda)"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:01:32.257Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

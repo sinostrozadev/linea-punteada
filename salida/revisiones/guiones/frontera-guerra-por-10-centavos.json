@@ -1,0 +1,50 @@
+{
+  "id": "frontera-guerra-por-10-centavos",
+  "titulo": "Antofagasta: la guerra de 3 países empezó por 10 centavos 🇨🇱🇧🇴🇵🇪",
+  "ranura": "2026-11-30T18:00",
+  "canal": "linea-punteada",
+  "ronda": 2,
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "202 palabras, ~92,8 s estimados, schema + fórmula + cámara OK",
+    "camara": "19 planos en 93,2 s, 4,90 s/plano, 11 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Ronda 2: guarnición de 40 hombres fuera; escena 5 ahora trae las dos versiones ('Chile dijo… Bolivia habló de invasión'); título 'empezó con'. Neutralidad correcta y remate honesto.",
+    "Promedio 3,86 solo por el giro (3: alianza secreta correcta pero poco sorpresiva); ningún puntaje < 3 y todos los bloqueantes true: se acepta sin exigir cambios."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Cifra 'unos 200' soldados: varía por fuente (200–1.500), 'unos' basta."
+  ],
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+    "https://www.latercera.com/culto/2022/02/12/sangre-y-salitre-la-migracion-chilena-que-formo-antofagasta-y-la-crisis-que-detono-la-guerra-del-pacifico/",
+    "https://mercurioantofagasta.cl/impresa/2016/02/07/full/cuerpo-principal/2",
+    "https://correodelsur.com/panorama/20170319_toma-de-antofagasta-la-tragica-noticia-del-inicio-de-una-guerra.html",
+    "https://www.memoriachilena.gob.cl/602/w3-article-96541.html"
+  ]
+}

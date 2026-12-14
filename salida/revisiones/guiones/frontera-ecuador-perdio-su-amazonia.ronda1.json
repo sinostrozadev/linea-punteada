@@ -1,0 +1,63 @@
+{
+  "id": "frontera-ecuador-perdio-su-amazonia",
+  "canal": "linea-punteada",
+  "titulo": "Ecuador se dice amazónico. ¿Por qué no llega al Amazonas? 🇪🇨🇵🇪",
+  "ranura": "2026-12-02T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "192 palabras, ~94,6 s estimados (sin cierre), título 62 chars, schema + fórmula + cámara OK",
+    "camara": "19 planos en 95,0 s, 5,00 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 3,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 3.9,
+  "motivos": [
+    "B3 falla por dos frases de la voz que sobreafirman: (a) \"donde ya estaba Iquitos\" (en 1802 era como mucho una misión jesuita; la tabla solo respalda que hoy es capital de Loreto, anacronismo); (b) \"tomó Puerto Bolívar con paracaidistas\": en.wikipedia (Paratrooper Company) dice que 3 paracaidistas (Brandariz, Raffo, Orozco) 'tomaron' el puerto, pero el artículo del conflicto territorial describe el desembarco naval del 31-jul como el que ocupó el puerto, y las fechas discrepan (27 vs 31). \"Los primeros en combate en América\" descansa en Wikipedia y una revista militar peruana: fuentes de una sola vertiente.",
+    "Título: es geográficamente cierto. El río Amazonas propiamente dicho nace en Perú (Marañón + Ucayali, cerca de Nauta/Iquitos) y la frontera ecuatoriana no lo toca; los ríos amazónicos de Ecuador (Napo, Pastaza, Santiago) son afluentes del Marañón/Amazonas, y la voz dice con precisión \"lo dejó lejos del río Amazonas\" y al final \"junto al Marañón para navegar al Amazonas\". Compatible con \"se dice amazónico\" (Ecuador SÍ tiene cuenca amazónica; no tiene salida a su cauce principal). No requiere cambio.",
+    "Verificado con fuentes: Protocolo de Río 29-01-1942 y renuncia al acceso directo al Marañón/Amazonas; vuelos USAAF 1943-46 que hallaron el Cenepa entre Zamora y Santiago (Wikipedia, ESRI, Peace Park); 78 km sin demarcar (nativeweb y Wikipedia); Dias de Aguiar 1945; nulidad 1960; guerra del Cenepa 1995; Brasilia 26-10-1998; 150 ha en Saramiriza y Pijuayal (PA-X, ambos sobre el Marañón: coordenadas -77,4/-77,6 lo confirman).",
+    "B6 OK: dos versiones atribuidas (\"según Ecuador… según Perú…\", \"Para Ecuador…\", \"Ecuador invocaba… Perú…\"), cero opinión; el remate es honesto, aunque divide fuerte (\"nunca fue suya\" puede leerse como tesis peruana): matiz aceptable porque el cuerpo ya dio las dos partes.",
+    "Mapa plausible: Maynas lon -78,56 a -69,96 y lat -4,83 a -0,12 (zona correcta de Loreto, aproximado como dice la tabla); El Oro lon -80,25 a -79,30 y lat -3,95 a -3,05 (coincide con la provincia). Pines OSM de la tabla coherentes (Quito, Iquitos, Puerto Bolívar).",
+    "Ritmo 3: 95,0 s estimados en cámara (tope real 95; el estimador sobrestima ~10 %, o sea ~86 s reales), margen suficiente, pero 7 escenas de una cadena muy densa en fechas; conviene aliviar con los recortes de abajo."
+  ],
+  "cambios": [
+    "Escena 1: \"Ecuador invocaba la Audiencia de Quito, de 1563. Perú, una real cédula de 1802 que le daba Maynas, donde ya estaba Iquitos.\" → \"Ecuador invocaba la Audiencia de Quito, de 1563. Perú, una real cédula de 1802 que le daba Maynas, la región de Iquitos.\" (evita el anacronismo; ahorra 1 palabra)",
+    "Escena 2: \"Perú ocupó la provincia de El Oro y tomó Puerto Bolívar con paracaidistas, los primeros en combate en América.\" → \"Perú ocupó la provincia de El Oro y lanzó paracaidistas sobre Puerto Bolívar, los primeros usados en combate en América.\" (describe el hecho sin decir que ellos tomaron el puerto). Alternativa más segura: borrar \"los primeros en combate en América\" (-6 palabras, ~2,5 s) si se prefiere no depender de Wikipedia + fuente peruana.",
+    "Recorte opcional si se quiere más margen de duración (≈ −3 s): escena 0 \"En 1542, Francisco de Orellana salió de Quito y bajó el gran río hasta el Atlántico. Para Ecuador, el Amazonas se descubrió desde Quito.\" → \"En 1542, Francisco de Orellana salió de Quito rumbo al Amazonas. Para Ecuador, el Amazonas se descubrió desde Quito.\" (−7 palabras). No borrar la escena de 1960/1995: sostiene el hilo."
+  ],
+  "hechos_dudosos": [
+    "Paracaidistas en Puerto Bolívar: fecha 27 vs 31 de julio; la voz no da fecha. Tres paracaidistas según una fuente; tomaron el puerto según Paratrooper Company; el desembarco naval según el artículo del conflicto. 'Primero en América' sale de Wikipedia + revista militar peruana.",
+    "Iquitos en 1802: fundación como misión (siglo XVIII) vs ciudad actual; la tabla no respalda 'ya estaba'.",
+    "'Para Ecuador, el Amazonas se descubrió desde Quito': versión ecuatoriana (El Universo, discurso del país amazónico); dicha como tal, riesgo bajo.",
+    "200.000 km²: cifra atribuida a cada país; Ecuador vs Perú difieren mucho (Expreso la llama 'fabricación'); la voz lo atribuye bien.",
+    "Orellana 'salió de Quito': la expedición de Gonzalo Pizarro salió de Quito (1541); Orellana se separó en el Napo. Simplificación aceptable, 'salió de Quito' es cierto.",
+    "78 km sin hitos: Wikipedia y nativeweb; es.wikipedia habla de un tramo pendiente sin cifra única."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Paratrooper_Company",
+    "https://en.wikipedia.org/wiki/Ecuadorian%E2%80%93Peruvian_territorial_dispute",
+    "https://en.wikipedia.org/wiki/Battle_of_Zarumilla",
+    "http://ecuador.nativeweb.org/border/border1.html",
+    "https://acig.org/artman/publish/article_164.shtml",
+    "https://proceedings.esri.com/library/userconf/proc00/professional/papers/PAP562/p562.htm",
+    "https://www.environmentalpeacebuilding.org/assets/documents/d3900ff65776.pdf"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "frontera-rapa-nui-chilena",
+  "canal": "linea-punteada",
+  "titulo": "Rapa Nui está a 3.500 km de Chile. ¿Por qué es chilena? 🇨🇱",
+  "ranura": "2026-11-22T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "203 palabras, ~88,1 s estimados, schema + fórmula + cámara OK",
+    "camara": "17 planos en 88,5 s, 5,21 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: sin Salmon, sin departamento, sin 'siguen en debate'; zooms estabilizados.",
+    "203 palabras, ~88,1 s estimados, 17 planos de 5,2 s, 0 avisos de cámara.",
+    "Disputa con ambas lecturas y sin opinión de la voz; remate honesto."
+  ],
+  "cambios": [],
+  "hechos_dudosos": [
+    "Salmon como traductor: una sola fuente.",
+    "'Ariki' para Atamu Tekena: no verificado en la ceremonia (la fuente dice 'ari'i'/rey); la voz no lo usa, solo la descripción.",
+    "Ciudadanía por Ley Pascua 1966: lectura habitual; el texto de la ley crea el departamento."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://es.hispanopedia.com/wiki/Acuerdo_de_Voluntades_de_1888",
+    "https://www.memoriachilena.gob.cl/602/w3-article-94620.html",
+    "https://eldesconcierto.cl/2015/09/19/rapa-nui-y-chile-127-anos",
+    "https://en.wikipedia.org/wiki/Atamu_Tekena"
+  ]
+}

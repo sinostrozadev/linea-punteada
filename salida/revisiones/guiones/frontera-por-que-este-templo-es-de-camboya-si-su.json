@@ -1,0 +1,64 @@
+{
+ "id": "frontera-por-que-este-templo-es-de-camboya-si-su",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué este templo es de Camboya si su escalera sube de Tailandia?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "28 planos en 139,0 s (4,96 s/plano, ≈12 cambios/min) · 1 corte · 0 errores · 1 aviso (R3: zoom en diente de sierra en escenas[5].planos[0..2])",
+  "palabras": "≈315 (rango 300–480)",
+  "escenas": 7,
+  "rotulos": "8 (≥ 4)",
+  "promesa": "'Y al final…' cae en la palabra ≈63 (< 77), antes del segundo 28",
+  "titulo_caracteres": 68,
+  "verificacion_propia": [
+   "Combates de 2025 junto al templo, con cada país culpando al otro: correcto. Camboya acusa a la artillería tailandesa de dañar el templo en julio y diciembre de 2025; Tailandia dice que Camboya usó el templo como base militar. Lo dicen la Cambodia Daily, The Star y el Ministerio de Relaciones Exteriores de Tailandia en su carta a la UNESCO del 24-07-2025. Este dato NO está en el informe de verificación.",
+   "Fallo de la CIJ del 15-06-1962 por 9 votos a 3 y la visita de Damrong en 1930 recibido con bandera francesa: el informe lo cita textual de la CIJ y cuadra con la sentencia.",
+   "Sentencia del 11-11-2013, por unanimidad, sobre todo el promontorio: confirmada en el informe (párrafo 2 de la sentencia)."
+  ]
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 3,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4.14,
+ "motivos": [
+  "Gancho de nivel 5: el pin del templo está en la tarjeta del cuadro 0, la contradicción (la escalera sube desde Tailandia y el templo es camboyano) y la pregunta caben en 29 palabras.",
+  "Gira en torno a tres actos con nombre propio (tratado, mapa, silencio) y el giro es real: la Corte no falló por la geografía, falló por el silencio. El remate en espejo de 76 caracteres cierra con la escalera en 'hoy'.",
+  "La disputa va con las dos versiones ('Tailandia dice…', 'Camboya dice…') y sin opinión. La única persona en imagen es Damrong, que murió en 1943, así que no hay ninguna persona viva.",
+  "La fuente se dice en voz alta (Corte Internacional de Justicia) y aparece en pantalla.",
+  "Variedad en 3: el guion repite al pie de la letra 'La verdad es más rara' y 'Y aquí está el giro', además de 'Primero/Segundo/Tercero'. Es el mismo andamiaje del resto de la tanda, que ya está en discusión como decisión abierta.",
+  "Claridad en 4: las líneas 'MAPA DE 1907' y 'DIVISORIA' salen en el mismo instante y separadas por solo ~0,01°. A zoom 11–13 se ven casi pegadas, y en ese caso la discusión de 'dos lecturas' no se ve en el mapa.",
+  "El informe de verificación no tiene fila para los combates de 2025 ni para el fin de los choques en 2011. Los dos datos son correctos (los verifiqué), pero el informe debe documentarlos.",
+  "La polaroid de Damrong dice '1930', pero la foto que salga de la búsqueda probablemente no sea de ese año. Mostrarla con ese pie da a entender que es una foto de la visita."
+ ],
+ "cambios": [
+  "escenas[5].planos[1].zoom: 13.2 → 12.3 (quita el diente de sierra R3; el último plano sigue en 11.6 como cambio claro)",
+  "escenas[5].polaroid.anio: \"1930\" → (quitar el campo, o poner el año real de la foto que se use)",
+  "mapa.lineas[divisoria].dibujarEn: 3 → 4, con 'dice': \"divisoria\" → \"real\" (sale cuando la voz dice 'la divisoria real', después de la línea de 1907, y se ve la diferencia)",
+  "mapa.lineas[divisoria].puntos: lat ≈14.382–14.385 → ≈14.376–14.380 (despega la divisoria de la línea de 1907 para que el templo quede claramente entre las dos)",
+  "escenas[0].contexto.texto: \"LA VERDAD ES MÁS RARA\" → \"NO FUE POR LOS JEMERES\" (rompe la muletilla repetida en pantalla; la voz puede seguir igual hasta que Santiago decida)",
+  "escenas[5].texto: \"Y aquí está el giro: la Corte nunca dijo…\" → \"Lo raro: la Corte nunca dijo…\" (conector propio en vez de la fórmula fija)",
+  "VERIFICACION-frontera-por-que-este-templo-es-de-camboya-si-su.md: sin fila de 2025 → agregar 'Combates en 2025 junto al templo, acusaciones mutuas | ok | Cambodia Daily (CMAC), The Star 25-07-2025, carta del MRE de Tailandia a la UNESCO 24-07-2025'"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:04:47.868Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

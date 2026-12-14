@@ -1,0 +1,61 @@
+{
+ "id": "frontera-por-que-tres-paises-son-duenos-del-mismo",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué tres países son dueños del mismo mar a la vez?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "19 planos en 131,9 s (6,94 s/plano, ≈8,6 cambios/min), 3 cortes, 0 errores, 2 avisos R3 (diente de sierra de zoom en escenas[3]→[4])",
+  "palabras_estimadas": "≈310 (dentro de 300–480, cerca del mínimo)",
+  "escenas": 7,
+  "promesa": "'Y al final…' en mapa-de-ruta, ≈ palabra 68 (< 77)",
+  "fuenteEnVoz": "escenas[4] 'Según el fallo de la Corte Internacional de Justicia de 1992'",
+  "verificacion_propia": [
+   "Bryan–Chamorro 1914, US$3 M, opción de base naval en el golfo de Fonseca: ok (Wikipedia/Britannica)",
+   "Corte de Justicia Centroamericana 1917: el golfo es bahía histórica en copropiedad; EE. UU. no acata; la corte deja de existir en marzo de 1918: ok",
+   "Anulación del tratado: Britannica dice 1970 (convención firmada el 14-07-1970; un documento de la CIA la da como 1971, probablemente por la entrada en vigor). Aceptable"
+  ]
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 3,
+  "cierre": 4,
+  "parecido_nerd": 4
+ },
+ "promedio": 4,
+ "motivos": [
+  "Todos los bloqueantes OK; los hechos centrales coinciden con fuentes externas y con el informe de verificación (ya corrigió 'cinco' → 'seis kilómetros').",
+  "Gancho fuerte: el golfo señalado en el cuadro 0, la contradicción (agua de los tres a la vez) y la pregunta en ≈30 palabras.",
+  "Giro real (una corte desobedecida en 1917 tiene razón 75 años después; la base nunca se construyó), aunque sin una cifra fuerte que lo invierta.",
+  "Variedad en el umbral: repite 'La verdad es más rara' y 'Y aquí está el giro', además del andamiaje 'Primero/Segundo/Tercero' (decisión abierta de Santiago).",
+  "'Tercero, el segundo tribunal' se presta a confusión al oír.",
+  "Cámara: 2 avisos R3 de diente de sierra entre escenas[3] y escenas[4] (8,6→9,4→9,0→10); sin errores, pero mejorable.",
+  "La palabra 'anuló' simplifica: el tratado se dejó sin efecto por acuerdo entre las partes (convención de 1970)."
+ ],
+ "cambios": [
+  "escenas[4].texto 'Tercero, el segundo tribunal.' → 'Tercero, otro tribunal, 75 años después.'",
+  "escenas[4].planos[0].zoom 9 → 9.4 (iguala el último plano de escenas[3] y quita el diente de sierra R3)",
+  "escenas[0].contexto.texto 'LA VERDAD ES MÁS RARA' → 'NO FUE AMISTAD' (y escenas[0].texto 'La verdad es más rara.' → 'No fue amistad: fue una base naval.')",
+  "escenas[5].texto 'Y aquí está el giro: la idea…' → 'La idea…' (se mantiene el rótulo 'EL GIRO' en pantalla)",
+  "escenas[5].texto 'el Tratado Bryan-Chamorro se anuló en 1970' → 'Nicaragua y Estados Unidos dejaron sin efecto el tratado en 1970'",
+  "hashtags: agregar '#nicaragua' (los tres países son protagonistas)"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:01:18.599Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

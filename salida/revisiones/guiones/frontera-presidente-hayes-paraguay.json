@@ -1,0 +1,51 @@
+{
+  "id": "frontera-presidente-hayes-paraguay",
+  "canal": "linea-punteada",
+  "titulo": "Paraguay tiene un departamento con nombre de presidente de EE. UU.",
+  "ranura": "2026-11-25T12:00",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "198 palabras, ~92,1 s estimados (~83 s reales a 0,9x), schema + fórmula + cámara OK",
+    "camara": "14 planos en 92,5 s, 6,61 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos verificados (tratado 3-2-1876, laudo 12-11-1878, 185-184, Villa Occidental→Villa Hayes 1879, 72.907 km², 126.880 hab.); mortalidad dada como rango discutido; dos anécdotas fuertes (Rutherfraud, museo/busto).",
+    "El 12 de noviembre es feriado departamental, no nacional (ley 7305/2024 lo fija como día de conmemoración): la voz debe acotarlo."
+  ],
+  "cambios": [
+    "acto 5: 'y el 12 de noviembre es feriado.' → 'y el 12 de noviembre es feriado local.'",
+    "Opcional, remate: '¿Fue el fallo de Hayes pura justicia o también pura diplomacia?' → '¿Fue el fallo de Hayes justicia o diplomacia?' (más corto, misma pregunta)."
+  ],
+  "hechos_dudosos": [
+    "Museo con copia del fallo y busto en escuela: solo KPBS 2014, no confirmado en otra fuente.",
+    "Argentina 'reclamó entre el Verde y el Pilcomayo': simplificación de una disputa más amplia (Bahía Negra en el tratado de 1872); aceptable para 80 s."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://www.bacn.gov.py/leyes-paraguayas/12503/ley-n-7305-que-establece-el-dia-12-de-noviembre-de-cada-ano-como-dia-de-conmemoracion-del-laudo-hayes-de-1878",
+    "https://en.wikipedia.org/wiki/Laudo_Hayes_Firm_Day",
+    "https://www.abc.com.py/edicion-impresa/politica/laudo-hayes-a-140-anos-de-la-proeza-juridica-1758558.html",
+    "https://www.kpbs.org/news/2014/10/30/the-place-where-rutherford-b-hayes-is-a-really"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "canal": "linea-punteada",
+  "ronda": 2,
+  "aprobado": true,
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "id": "frontera-lago-con-dos-nombres",
+  "titulo": "El lago más grande de Chile se llama distinto en Argentina 🇨🇱🇦🇷",
+  "ranura": "2026-12-02T12:00",
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "218 palabras, ~93,4 s estimados, título 63 chars, schema + fórmula + cámara OK",
+    "camara": "20 planos en 93,8 s, 4,69 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: la frase no verificable sobre la tesis argentina salió; ahora la voz dice solo \"Argentina pedía las altas cumbres, otra línea\" y \"su línea cruzó el lago\" (respaldado por el texto del laudo).",
+    "El área \"SEGÚN ARGENTINA\" fue retirada del mapa de la escena 3 (queda solo \"SEGÚN CHILE\", que sí es consistente con 'el lago entero'): el mapa ya no afirma una porción.",
+    "Fotos Commons: Edward VII (Winterhalter, 1846, dominio público; retrato de niño, persona fallecida) y Capillas de Mármol: sin problema de licencia ni persona viva.",
+    "Duración ~93,4 s estimados = ~84 s reales con el factor 0,9."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "\"Más grande de Chile\" cuenta la porción chilena (970–978 km²) frente a Llanquihue (~860 km²); convención sostenida por en.wikipedia.",
+    "\"Chile pedía la divisoria de aguas, y con ella el lago entero\": inferencia lógica (drena al Pacífico por el Baker), sin cita textual de la pretensión chilena sobre el lago; riesgo bajo."
+  ],
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/General_Carrera_Lake",
+    "https://www.dipublico.org/3767/laudo-arbitral-de-su-majestad-britanica-eduardo-vii-1902/",
+    "https://commons.wikimedia.org/wiki/File:Edward_VII_(1841_–_1910).jpg"
+  ]
+}

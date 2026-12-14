@@ -1,0 +1,56 @@
+{
+  "id": "frontera-guerra-por-10-centavos",
+  "titulo": "Antofagasta: la guerra de 3 países empezó por 10 centavos 🇨🇱🇧🇴🇵🇪",
+  "ranura": "2026-11-30T18:00",
+  "canal": "linea-punteada",
+  "ronda": 1,
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "201 palabras, ~92,8 s estimados, schema + fórmula + cámara OK",
+    "camara": "19 planos en 93,2 s, 4,90 s/plano, 11 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Neutralidad en general buena: el gancho dice 'empezó con' (causa inmediata), las dos versiones (Chile/Bolivia) están atribuidas y el remate es una pregunta honesta.",
+    "B3 falla por 'La guarnición boliviana tenía unos 40 hombres': una sola fuente (es.wiki) y contestada (La Tercera dice que la fuerza boliviana ya se había retirado; Correo del Sur habla de escasa presencia). Además, sin contrapunto, la escena de desembarco queda sin la versión boliviana ('invasión') frente a la chilena.",
+    "'unos 200 soldados': en.wiki y La Tercera (100 Artillería de Marina + 100 Artillería N.º1) coinciden; otras fuentes dan 500-1.500. Aceptable con 'unos'.",
+    "El título dice 'empezó por 10 centavos', más tesis única que el gancho ('empezó con'). Alinear.",
+    "Giro (alianza secreta Perú-Bolivia 1873) es correcto pero poco sorpresivo: 3."
+  ],
+  "cambios": [
+    "Escena 5: 'La guarnición boliviana tenía unos 40 hombres.' → 'Chile dijo que Bolivia había roto el tratado; Bolivia habló de invasión.' (neutral, dos versiones; ~+4 palabras, la duración queda ~94 s estimados, real ~86 s)",
+    "Título: 'Antofagasta: la guerra de 3 países empezó por 10 centavos 🇨🇱🇧🇴🇵🇪' → 'Antofagasta: la guerra de 3 países empezó con 10 centavos 🇨🇱🇧🇴🇵🇪'"
+  ],
+  "hechos_dudosos": [
+    "Guarnición boliviana (35-40): fuente única y discutida → quitar de la voz.",
+    "Cifra de soldados chilenos: varía por fuente (200 a 1.500); 'unos 200' es la cifra más citada en inglés/La Tercera.",
+    "Postura boliviana de 1879 ('asunto interno') es la oficial de la época, no la historiografía actual: bien atribuida con 'respondió'."
+  ],
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+    "https://www.latercera.com/culto/2022/02/12/sangre-y-salitre-la-migracion-chilena-que-formo-antofagasta-y-la-crisis-que-detono-la-guerra-del-pacifico/",
+    "https://mercurioantofagasta.cl/impresa/2016/02/07/full/cuerpo-principal/2",
+    "https://correodelsur.com/panorama/20170319_toma-de-antofagasta-la-tragica-noticia-del-inicio-de-una-guerra.html",
+    "https://www.memoriachilena.gob.cl/602/w3-article-96541.html"
+  ]
+}

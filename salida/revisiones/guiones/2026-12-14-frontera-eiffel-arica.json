@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-14-frontera-eiffel-arica",
+  "canal": "linea-punteada",
+  "titulo": "La iglesia de Eiffel en Arica la pagó Perú. ¿Es de Eiffel? 🇵🇪🇨🇱",
+  "ranura": "2026-12-15T18:00",
+  "ronda": 3,
+  "aprobado": true,
+  "bloqueantes": {
+    "B-pie-imagen": false,
+    "B-hechos": false,
+    "B-disputa": false,
+    "B-legal": false
+  },
+  "maquina": {
+    "validar_guion": "schema + fórmula + cámara OK; 317 palabras, ~127,6 s",
+    "camara": "22 planos en 127,1 s, 5,78 s/plano, 13 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 3: se cumplió lo pedido. Apertura con turistas frente a la iglesia (escena humana en la frase 1; la imagen sigue siendo mapa + foto del templo, sin turistas visibles: afirmación genérica y cierta como atracción turística, no bloqueante). Tratado en 2 frases (el remate vuelve a la placa). Línea del mapa rotulada 'SEGÚN LA TRADICIÓN'. Foto (2) con pie 'SAN MARCOS DE NOCHE', que coincide con la imagen (vista nocturna).",
+    "Nada se rompió: mismas fotos ya verificadas en ronda 2 (descripción, licencia y vista), mismos hechos contrastados con Gutiérrez-Pinto (Redalyc); no hay hechos nuevos salvo 'los turistas se sacan fotos'. Se quitó la mención del plebiscito, sin pérdida de exactitud. Validador y cámara sin errores ni avisos.",
+    "Borderline: promedio exactamente 4,0; parecido_viral sube de 3 a 4 solo por la apertura humana en voz, sin turistas en pantalla."
+  ],
+  "cambios": []
+}

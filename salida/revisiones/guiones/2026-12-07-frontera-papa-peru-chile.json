@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-07-frontera-papa-peru-chile",
+  "canal": "linea-punteada",
+  "titulo": "La papa nació en Perú. ¿Por qué Chile dice que es suya? 🇵🇪🇨🇱",
+  "ranura": "2026-12-12T18:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {
+    "B-tabla-de-hechos": false,
+    "B-error-de-hecho": false,
+    "B-cifra-de-prensa-como-hecho": false
+  },
+  "maquina": {
+    "validar_guion": "OK: schema + formula + camara; 194 palabras, ~81,9 s, titulo 60 chars",
+    "camara": "12 planos en 82,3 s, 6,85 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Aplicados de ronda 1: gancho con la disputa en la 1.a frase y 8.000 anos en la 2.a; 'PERU CITA / CHILE CITA' con estudios nombrados; pie de herbario neutral ('PAPA EN UN HERBARIO ANTIGUO'); medio nuevo en la escena del 99 % (cosecha en Chiloe); escenas 3 y 4 fusionadas; pie 'CASTRO' quitado; 4 cortes. Maquinas OK.",
+    "Hechos: sin bloqueantes. Tabla actualizada con 2 fuentes por afirmacion. Nuevas: Dia Internacional de la Papa 30-may (resolucion ONU a propuesta de Peru, dic-2023) y Chiloe SIPAM/FAO, bien en voz sin ano. NO pude reverificar con web la frase 'sin ellas, dicen sus autores, no habrian confirmado el linaje chileno' (limite de uso de la herramienta web); queda respaldada solo por la tabla (Max Planck) y es una atribucion fuerte: el autor debe confirmar el texto exacto o suavizar a 'la coleccion de Darwin fue clave'.",
+    "Giro sigue siendo el punto debil: el dato de Darwin es un hallazgo, no una vuelta de la historia; ademas queda solo el lado 'linaje chileno' y se pierde el matiz de ronda 1 (a Europa llego primero la andina). Luego una escena 'HOY' (ONU/FAO) es coda informativa, no giro, y lleva el ritmo al cierre sin tension.",
+    "Remate: '¿Quien puede llamarla suya: Peru, donde nacio, o Chile, por la papa de Chiloe?' es honesto, mas concreto y divide; aunque 'donde nacio' ya da por zanjado el origen peruano (consistente con la ciencia citada, sin opinion).",
+    "Variedad: mejora, pero siguen tres escenas con la mecanica 'X cita / dijo' y el 'HOY' sin medio (solo tarjeta). Medios: 8 imagenes >= 4 s, licencias permitidas, pies honestos. Parecido viral moderado: rivalidad Chile-vecino buena pero tema genetico sin consecuencia cotidiana (no es Ushuaia)."
+  ],
+  "cambios": [
+    "Giro: convertir la escena Darwin en el giro real: restituir 'a Europa llego primero la andina y despues se mezclo con la chilena' (Max Planck) como vuelta que complica a ambos bandos, y dejar el 'sin ellas no habrian confirmado' solo si se confirma el texto exacto de los autores.",
+    "Fusionar o recortar la escena HOY: una sola linea (ONU 30-may a pedido de Peru + Chiloe FAO) pegada al remate, con un medio (foto de Chiloe/Peru) para que no sea tarjeta sola.",
+    "Opcional: romper una de las tres escenas 'X cita' con una cifra o imagen que cambie el ritmo."
+  ]
+}

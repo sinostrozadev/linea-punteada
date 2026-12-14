@@ -1,0 +1,60 @@
+{
+  "id": "frontera-forma-de-chile",
+  "canal": "linea-punteada",
+  "titulo": "Chile mide 4.270 km de largo y en su parte más angosta, 90 🇨🇱🇦🇷",
+  "ranura": "2026-11-25T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B4": false,
+    "B5": true,
+    "B6": true,
+    "B7": false
+  },
+  "maquina": {
+    "validar_guion": "199 palabras, ~91,2 s estimados, título 63 chars, schema + fórmula + cámara OK",
+    "camara": "16 planos en 91,6 s, 5,73 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 3,
+    "variedad": 3,
+    "cierre": 4,
+    "referente": 3
+  },
+  "promedio": 3.57,
+  "motivos": [
+    "B3 falla por una afirmación: 'Ojos del Salado ... el volcán activo más alto del mundo'. en.wikipedia lo describe como volcán durmiente/inactivo (última erupción ~750 d. C.); solo es seguro 'el volcán más alto del mundo'. Además, la cifra de 90 km: la fuente (es.wikipedia, Biblioteca Virtual de Defensa, ODEPA, mapa oficial 2012) la repite de forma consistente, pero en.wikipedia (Illapel) da 94 km en un paralelo; es estimación cartográfica sin medición oficial. Con 'unos 90' en la voz es defendible, pero el rótulo '90 KM' y el título la presentan sin matiz.",
+    "B4 falla: ninguna escena lleva fuenteEnVoz y la voz no nombra ninguna institución o documento fuente (GUION §2/§7 directa y checklist: ≥ 1 escena con fuenteEnVoz y la institución dicha).",
+    "B7 falla: el título termina en '90' sin unidad ('...en su parte más angosta, 90 🇨🇱🇦🇷') y se lee cortado/ambiguo (¿90 qué? ¿de ancho?). Pierde la contradicción que sí tiene el gancho de voz. Mezcla además dos cifras en 63 caracteres sin cerrar la frase.",
+    "Giro débil: el gancho pregunta cómo se estiró tanto (4.270 km), pero la única respuesta cuantificada es +600 km del norte; los ~3.600 restantes no se explican (cordillera/Pacífico solo describen la forma, 1843 es Magallanes sin cifra). El remate '¿geografía o guerra?' es un falso dilema que la propia estructura no resuelve.",
+    "Hechos verificados con web: 4.270 km largo y 90 km a 31°37' S / 445 km a 52°21' S (es.wikipedia); Ojos del Salado 6.893 m (en.wikipedia; otras fuentes 6.879/6.887); goleta Ancud 21-09-1843, 23 tripulantes, 21 cañonazos, fragata Phaéton al día siguiente y reclamo del comandante (es.wikipedia Goleta Ancud); tratado 1881 'cumbres más elevadas que dividan las aguas' (Ley 1116, según informe); límite norte paralelo 24 hasta 1879 y Tarapacá/Antofagasta/Arica 1929; 4.270/177 = 24,1; 24°S a 18,5°S ≈ 612 km."
+  ],
+  "cambios": [
+    "Escena 'Ojos del Salado': cambiar '...el volcán activo más alto del mundo' por '...el volcán más alto del mundo' (o 'una de las cumbres volcánicas más altas del planeta'). Mantener 6.893 m.",
+    "Escena 1881: añadir fuenteEnVoz: true y nombrar el documento, p. ej. 'Según el Tratado de Límites de 1881, la frontera correría por las cumbres más elevadas que dividan las aguas.' (texto verificado en Ley 1116, art. 1). Es lo que sube B4 sin inventar hechos.",
+    "Título: reemplazar por una frase completa con unidad, p. ej. 'Chile mide 4.270 km de largo, pero en su parte más angosta tiene solo 90 de ancho 🇨🇱🇦🇷' (revisar ≤ 70 caracteres; alternativa corta: 'Chile mide 4.270 km de largo y apenas 90 km de ancho 🇨🇱🇦🇷' agregando 'en su punto más angosto' si cabe). Siempre con unidad 'km' tras el 90 y 'de ancho'.",
+    "Cifra de 90 km: mantener 'unos 90' en la voz; en el hoy o en la descripción dejar claro 'según estimaciones cartográficas' (la descripción ya dice 'según las cifras oficiales citadas por las enciclopedias': cambiar 'oficiales' por 'repetidas por enciclopedias y mapas oficiales' o quitar 'oficiales', ya que no hay medición del IGM verificada). Opcional: mencionar en la descripción la variante de 94 km (Illapel).",
+    "Giro: en la escena del norte, hacer explícita la inversión con cifra: ya hay '600 km más'; añadir en 'hoy' o en el remate la proporción ('casi un séptimo de su largo vino de esa guerra': 600/4.270 = 14 %, calculable) en lugar de dejar '¿geografía o guerra?' sin respuesta parcial. No inventar hechos nuevos: usar solo el cálculo."
+  ],
+  "hechos_dudosos": [
+    "90 km de ancho mínimo: no se pudo reproducir con coordenadas (sin acceso a trazo de frontera exacto); fuentes repiten 90 km (tramo Punta Amolanas–Paso Casa de Piedra según una copia de enciclopedia) y en.wikipedia/Illapel da 94 km. Una fuente aislada da 64 km (descartada por el autor). Es cifra habitual, no medición oficial.",
+    "Ojos del Salado 'activo': en.wikipedia lo trata como durmiente; es.wikipedia y Guinness lo suelen llamar 'volcán activo más alto'. Controvertido: evitar.",
+    "Orden de escenas: 1881 antes de 1843 rompe la cronología sin aviso; no bloquea pero conviene que el conector lo diga ('Antes de eso, en 1843...')."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Chile",
+    "https://es.wikipedia.org/wiki/Goleta_Ancud",
+    "https://en.wikipedia.org/wiki/Ojos_del_Salado",
+    "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta_aut/registro.do?id=147882",
+    "https://en.wikipedia.org/wiki/Illapel",
+    "https://www.odepa.gob.cl/panorama_2019/20/"
+  ]
+}

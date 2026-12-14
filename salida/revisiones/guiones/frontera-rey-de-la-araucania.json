@@ -1,0 +1,52 @@
+{
+  "id": "frontera-rey-de-la-araucania",
+  "canal": "linea-punteada",
+  "titulo": "Un francés se proclamó rey de la Araucanía. Chile lo declaró loco 🇨🇱",
+  "ranura": "2026-12-01T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "198 palabras, ~92,0 s estimados, título 68 chars, schema + fórmula + cámara OK",
+    "camara": "19 planos en 92,4 s, 4,87 s/plano, 5 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: comprobado en el JSON que se quitó la coronación 2025 y el pretendiente (ya no hay personas vivas), se eliminó mapuche-nation.org de fuentes, se quitó \"cabo\" y \"río Malleco\", y el pin \"avisó\" está en Santiago [-70.65,-33.45].",
+    "La escena 5 nueva (casa real simbólica) tiene respaldo en Le Petit Journal y BBC Mundo, ya citadas; la descripción coincide con la voz.",
+    "Título \"Chile lo declaró loco\" sostenido por tribunal de Santiago 2-09-1862."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Rosales y lugar de captura: ya fuera de la voz salvo el nombre (2 fuentes).",
+    "Instancia judicial de la declaración de demencia: la voz no la precisa."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Or%C3%A9lie-Antoine_de_Tounens",
+    "https://www.wikiwand.com/es/articles/Or%C3%A9lie_Antoine_de_Tounens",
+    "https://www.memoriachilena.gob.cl/602/w3-article-96468.html",
+    "https://www.kingsleycollection.org/monarchies/adventurers/orelie-antoine-de-tounens-king-of-araucania-and-patagonia/",
+    "contenido/verificaciones/rey-de-la-araucania.md"
+  ]
+}

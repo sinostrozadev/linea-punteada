@@ -1,0 +1,60 @@
+{
+ "id": "frontera-por-que-para-llegar-a-este-pueblo-de-ee",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué para llegar a este pueblo de EE. UU. hay que cruzar Canadá?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "28 planos en 137,6 s (4,91 s/plano), 1 corte, 0 errores, 9 avisos R3 (los zooms van y vienen entre planos seguidos)",
+  "palabras_aprox": 330,
+  "escenas": 7,
+  "promesa": "'Y al final…' cae cerca de la palabra 73 (≈ 27 s): justo dentro del límite",
+  "verificacion_revisor": [
+   "Tratado de Oregón, Art. I, 15-06-1846 (Avalon/Yale br-1846.asp): 'to the middle of the channel which separates the continent from Vancouver's Island': OK",
+   "Point Roberts: 12,65 km², 1.191 hab. (2020), 3 km de norte a sur, escuela de kínder a 3.º, desde 4.º viajan ~40 min a Blaine con 4 cruces de frontera: OK (Wikipedia)",
+   "Calle 'Roosevelt Way': OK (Redfin y guías de viaje; Wikipedia dice 'Roosevelt Road', se usan los dos nombres)",
+   "'unos 40 kilómetros': no está en la fuente, la fuente da 40 MINUTOS; por carretera son ≈ 37–40 km, así que es aceptable pero no está verificado"
+  ]
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "ritmo_camara": 3,
+  "giro": 3,
+  "variedad": 4,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4,
+ "motivos": [
+  "Los hechos centrales coinciden con la fuente primaria (texto del tratado en Avalon/Yale) y con los datos de Point Roberts: B3 pasa.",
+  "El gancho señala el lugar en el cuadro 0, plantea la contradicción y la pregunta en 28 palabras.",
+  "Ritmo 3: hay 0 errores pero 9 avisos de zoom que va y viene, lejos del ideal de ≤ 3 avisos; es la clase de movimiento que a Santiago le molesta.",
+  "Giro 3: el cierre de 2020 es una consecuencia previsible, no una inversión. Hay un giro real y verificado que no se usa: Gran Bretaña después se dio cuenta de que el pueblo quedaba aislado y pidió quedárselo, y aun así siguió siendo de EE. UU.",
+  "El mito ('EE. UU. se lo quedó para tener un puerto') no tiene fuente y parece inventado para tener algo que desmentir. La versión verificada (Gran Bretaña pidió el territorio) es más fuerte y más honesta.",
+  "Las fórmulas 'La verdad es más…' y 'Y aquí está el giro' se repiten de un guion a otro (decisión todavía abierta en los criterios).",
+  "Cierre 5: la escena 'hoy' se ve y el remate espejo tiene 73 caracteres."
+ ],
+ "cambios": [
+  "'Dicen que Estados Unidos se quedó esa punta a propósito, para tener un puerto frente a Vancouver. La verdad es más simple.' → 'Gran Bretaña después pidió quedarse con esta punta: veía que iba a quedar aislada. No se la dieron. La razón es más simple.' (es verificable y deja de ser un mito sin fuente; cambiar el ícono ⚓ por 🇬🇧 tachado o por la tarjeta 'PIDIÓ LA PUNTA')",
+  "'unos 40 kilómetros por Canadá' → 'unos 40 minutos por Canadá' (la fuente da el tiempo, no la distancia)",
+  "'Y aquí está el giro: en marzo de 2020' → 'En marzo de 2020' (quitar la fórmula repetida; la tarjeta '2020 · FRONTERA CERRADA' ya marca el giro)",
+  "Avisos R3: escenas[0], [1] y [6] → mantener un zoom estable (|Δ| < 0,5) entre planos seguidos, o eliminar un plano intermedio por escena, para bajar de 9 a ≤ 3 avisos",
+  "Informe de verificación: fuente 'or1846.asp' → 'br-1846.asp' (la que usa el guion y que el revisor comprobó)"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:01:37.129Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "frontera-vice-city-existe-gta6",
+  "canal": "linea-punteada",
+  "titulo": "Vice City existe: la Florida real detrás del mapa de GTA 6 🌴🇺🇸",
+  "ranura": "2026-11-19T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "209 palabras, ~91,5 s estimados, schema + fórmula + cámara OK",
+    "camara": "14 planos en 91,9 s, 6,57 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: los 7 cambios de la ronda 1 aplicados y comprobados en el JSON; duración dentro de 62-95 s; sin 'Casi todo lo demás existe de verdad'; atribuciones a la prensa intactas; sin imágenes del juego.",
+    "Hechos verificados en la ronda 1 (ver frontera-vice-city-existe-gta6.ronda1.json)."
+  ],
+  "cambios": [
+    "descripcion: 'Recorremos con mapas satelitales los lugares…' → 'Recorremos con mapas los lugares…' (menor, no bloqueante; no se usa satélite si el render no lo usa)."
+  ],
+  "hechos_dudosos": [
+    "Port Gellhorn ≈ Panama City: solo mapeo de fans citado por GTA BOOM; Rockstar no nombra ciudad.",
+    "Mount Kalaga ≈ Georgia/Carolinas: una sola fuente de prensa (GTA BOOM); otras lo tratan como especulación.",
+    "Ambrosia ≈ Clewiston: comparación amplia de prensa, no confirmada por Rockstar.",
+    "Overseas Highway: algunas fuentes dan 127 millas (NPS) y la ceremonia oficial fue el 4-7-1938; 113 mi / 1938 es la cifra habitual. 'Unos 180 km' es seguro."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://www.igrandtheftauto.com/gta6/setting-and-story",
+    "https://www.gtaboom.com/real-world-regions-behind-gta-6-trailer-2-4844",
+    "https://gtaintel.com/news/gta-6-real-florida-inspirations",
+    "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District",
+    "https://en.wikipedia.org/wiki/Britton_Hill",
+    "https://www.jalopnik.com/2261592/overseas-highway-florida-keys-42-bridges/",
+    "https://en.wikipedia.org/wiki/The_Everglades:_River_of_Grass",
+    "https://www.nps.gov/ever/learn/historyculture/msdouglas.htm"
+  ]
+}

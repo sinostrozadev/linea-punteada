@@ -1,0 +1,34 @@
+{
+  "id": "frontera-estrecho-de-magallanes-1881",
+  "canal": "linea-punteada",
+  "titulo": "¿Por qué dos Osborn mediaron por el Estrecho de Magallanes? 🇨🇱🇦🇷",
+  "ranura": "2026-11-26T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {"B1": true, "B2": true, "B3": true, "B4": true, "B5": true, "B6": true, "B7": true},
+  "maquina": {
+    "validar_guion": "191 palabras, ~89,8 s estimados, schema + fórmula + cámara OK",
+    "camara": "20 planos en 90,2 s, 4,51 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo": 4, "giro": 4, "variedad": 4, "cierre": 4, "referente": 4},
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: comprobado en disco que se aplicaron título (pregunta, ya no calca el de Tierra del Fuego), gancho, 'La soberanía del Estrecho quedó en Chile', 'una goleta con 23 a bordo', Ancud como escena 'giro' y 'la Cancillería argentina ... los tratados de 1881 y 1984' con tarjeta ajustada.",
+    "La escena del tratado ya no repite la frase del Short de Tierra del Fuego del 24-11 (sin 'Patagonia oriental / Atlántico', sin Irigoyen/Echeverría)."
+  ],
+  "cambios": [
+    "Ninguno obligatorio. Recomendados: (a) la escena del Ancud (1843) viene tras 1881 sin conector; anteponer 'Antes,' o 'Todo empezó en 1843:' para que no desoriente; (b) en `fuentes`, la ficha Memoria Chilena art. 714 sigue titulada '23 tripulantes' y no respalda al barco francés: citar Museo de Ancud o Wikipedia (Phaéton, 24 h/dos días)."
+  ],
+  "hechos_dudosos": [
+    "Llegada francesa: 24 h (Memoria Chilena/El Ciudadano) o dos días (Emol); suavizado a 'un día o dos'.",
+    "Fecha de firma del tratado: solo 'julio' (23, 28 o 29 según fuente)."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://history.state.gov/historicaldocuments/frus1881/d4",
+    "https://www.emol.com/noticias/Nacional/2026/08/25/1209512/tratados-chileargentina-y-estrechomagallanes.html",
+    "https://www.memoriachilena.gob.cl/602/w3-article-714.html",
+    "contenido/guiones/2026-11-19-frontera-tierra-del-fuego-regla.json"
+  ]
+}

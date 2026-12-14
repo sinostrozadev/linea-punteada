@@ -1,0 +1,60 @@
+{
+  "id": "frontera-uruguay-reclama-a-brasil",
+  "canal": "linea-punteada",
+  "titulo": "Uruguay todavía reclama dos pedazos que administra Brasil 🇺🇾🇧🇷",
+  "ranura": "2026-12-01T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "207 palabras, ~94,7 s estimados (sin cierre), título 62 chars, schema + fórmula + cámara OK",
+    "camara": "16 planos en 95,1 s, 5,94 s/plano, 7 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Dos versiones y cero opinión: cada hecho disputado va atribuido ('Brasil dice… Uruguay dice…'); el remate es una pregunta abierta. B6 cumple, sin personas vivas en imagen (José Jorge Daniel murió en 2011).",
+    "Nota uruguaya de 2025 y parque eólico: SÍ se sostienen. Hay prensa uruguaya independiente de la brasileña (El Observador, Caras y Caretas, Teledoce) e Infobae (16-06-2025): Cancillería envió nota verbal a Brasil (11-06-2025) sobre el parque eólico Coxilha Negra en el Rincón de Artigas, diciendo que las obras no implican reconocer la soberanía brasileña. La voz solo dice 'en 2025', bien. Añadir esas fuentes a props.fuentes/descripción en lugar de depender solo de Gazeta do Povo.",
+    "Escena 2: 'Brasil se negó a corregir' (1934) tiene como único respaldo detallado es.wikipedia (la respuesta del 26-10-1934); Gazeta do Povo solo dice que Brasil mantuvo su posición. Una sola fuente en la voz: suavizar.",
+    "Escena 2: 'uno estaba en la cabecera equivocada' se dice como hecho cuando es la conclusión del capitán uruguayo; para neutralidad debe atribuirse a él.",
+    "Mapa: Masoller (-56.003,-31.084), confluencia Invernada-Moirones y polígono de la isla (centro -57.625,-30.185; Bella Unión -57.606,-30.261) coinciden con OSM; el borde este del polígono del Rincón es aproximado y así consta en la tabla (aceptable, el mapa solo ilustra el área en disputa).",
+    "Duración: 94,7 s estimados con el estimador que sobrestima ~10 %: real ≈ 86 s, bajo el tope de 95. No es obligatorio recortar; se proponen recortes opcionales por si la voz real resulta más lenta."
+  ],
+  "cambios": [
+    "Escena 2 voz: \"En 1933, un capitán uruguayo revisó los hitos: uno estaba en la cabecera equivocada. En 1934, Montevideo pidió estudiar el arroyo de nuevo. Brasil se negó a corregir.\" → \"En 1933, un capitán uruguayo revisó los hitos y concluyó que uno estaba en la cabecera equivocada. En 1934, Montevideo pidió estudiar el arroyo de nuevo. Brasil mantuvo su posición.\" (apoyado en Gazeta do Povo; Brasil reiteró en 1988 y la respuesta de 1934 consta en es.wikipedia).",
+    "Escena 5 voz: \"Hoy hay un parque eólico brasileño dentro del Rincón de Artigas. En 2025, Uruguay mandó una nota: eso no significa reconocer la soberanía de Brasil.\" → \"Hoy Brasil construye un parque eólico en el Rincón de Artigas. En 2025, Uruguay mandó una nota: la obra no significa reconocer su soberanía.\" (evita 'dentro' como afirmación de pertenencia; 'construye' o 'tiene' según lo que diga la tabla: la obra figuraba en construcción en 2025).",
+    "props.fuentes y descripción: añadir https://www.elobservador.com.uy/nacional/uruguay-envio-nota-brasil-la-construccion-un-parque-eolico-un-territorio-que-reclama-como-propio-n6003781 y https://www.infobae.com/america/america-latina/2025/06/16/empresa-estatal-de-brasil-construye-un-parque-eolico-en-territorio-que-uruguay-reclama-como-propio-hace-95-anos/ ; actualizar la tabla de verificación (ya hay prensa uruguaya de la nota). Fecha de la nota: 11-06-2025.",
+    "Recortes opcionales si hiciera falta bajar duración: escena 4 \"Mide menos de 3 kilómetros cuadrados y tuvo un solo habitante\" → \"Mide menos de 3 kilómetros cuadrados y tuvo un solo habitante\" se mantiene; borrable: \"Todo por un tratado de 1851.\" (gancho; el año ya se dice en la escena 0) y \"Brasil dice que ese es el del tratado.\" → \"Brasil dice que ese es.\" (≈ 8 palabras, ≈ 3,5 s)."
+  ],
+  "hechos_dudosos": [
+    "Respuesta brasileña de 1934: solo es.wikipedia en detalle; suavizado en la voz.",
+    "Superficie del Rincón de Artigas: 237 vs 273 km² según fuente; la voz dice 'más de 200', correcto.",
+    "Inicio de las obras del parque eólico: 2021 (Cancillería) vs 2024 (Telemundo); la voz no lo fecha, bien.",
+    "Hito de 1933 'en la cabecera equivocada': conclusión uruguaya (Villa Seré), atribuida ahora en la voz."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://www.elobservador.com.uy/nacional/uruguay-envio-nota-brasil-la-construccion-un-parque-eolico-un-territorio-que-reclama-como-propio-n6003781",
+    "https://www.carasycaretas.com.uy/politica/uruguay-envio-nota-brasil-construccion-parque-eolico-el-llamado-rincon-artigas-n85158",
+    "https://www.infobae.com/america/america-latina/2025/06/16/empresa-estatal-de-brasil-construye-un-parque-eolico-en-territorio-que-uruguay-reclama-como-propio-hace-95-anos/",
+    "https://www.teledoce.com/telemundo/nacionales/una-empresa-estatal-brasilena-construye-un-parque-eolico-en-un-territorio-de-frontera-que-uruguay-reclama-como-propio-desde-1930/",
+    "contenido/verificaciones/uruguay-reclama-a-brasil.md"
+  ]
+}

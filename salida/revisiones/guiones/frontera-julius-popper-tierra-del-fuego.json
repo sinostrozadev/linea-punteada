@@ -1,0 +1,50 @@
+{
+  "id": "frontera-julius-popper-tierra-del-fuego",
+  "canal": "linea-punteada",
+  "titulo": "Tierra del Fuego: un rumano tuvo su propia moneda de oro 🇨🇱🇦🇷",
+  "ranura": "2026-12-05T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "206 palabras, ~92,2 s estimados, título 61 chars, schema + fórmula + cámara OK",
+    "camara": "22 planos en 92,6 s, 4,21 s/plano, 5 cortes, 0 errores, 0 avisos (plano máx. 7,9 s)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: aplicados y comprobados en el JSON todos los cambios de la ronda 1: 'mandó acuñar' coherente con Buenos Aires; estampilla reformulada (reparto de cartas hasta un correo oficial); 'chocó con los dos primeros gobernadores'; 'participaron en las matanzas de los selk'nam, el pueblo originario de la isla' (sobrio, sin detalle gráfico, sin minimizar); banderas en expresión 'normal'; etiqueta selk'nam movida al norte; remate empresario/invasor; planos largos partidos.",
+    "Referente 4 por la paradoja completa en la primera frase y un giro real, aunque sigue siendo más lista de hitos que el outlier."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Muerte 5-6 de junio de 1893: la voz solo dice 1893. Gobernadores: respaldado en es.wikipedia (Paz, Cornero) y Hahr/Duke. Matanzas selk'nam: no se atribuye a Popper ningún episodio ni cifra concretos."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Julio_Popper",
+    "https://en.wikipedia.org/wiki/Julius_Popper",
+    "https://es.wikipedia.org/wiki/F%C3%A9lix_Mariano_Paz",
+    "https://es.wikipedia.org/wiki/Mario_Cornero",
+    "http://www.rchav.cl/2004_4_ame12_odone_&_palma.html"
+  ]
+}

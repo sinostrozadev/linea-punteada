@@ -1,0 +1,56 @@
+{
+  "id": "frontera-isla-de-aves",
+  "canal": "linea-punteada",
+  "titulo": "Isla de Aves: 4 hectáreas y 200 millas de mar. ¿Isla o roca? 🇻🇪🇩🇲",
+  "ranura": "2026-11-30T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true,
+    "B-duracion": true
+  },
+  "maquina": {
+    "validar_guion": "201 palabras, ~93,2 s estimados (sin cierre), título 65 chars, schema + fórmula + cámara OK",
+    "camara": "23 planos en 93,6 s, 4,07 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 5,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 3
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: los 6 cambios de la ronda 1 aplicados y comprobados en el JSON (reina, sin 'Su tamaño importa', 'la Armada', 'con Aves como base', 'han planteado', 'podría desaparecer').",
+    "Duración ~93,2 s estimados (~84 s reales con factor 0,9 de la voz): bajo el tope de 95 s con margen.",
+    "Hechos y disputa sin cambios respecto a la ronda 1: voto 130-4-17 con Venezuela, nunca firmó, dos versiones sin opinión."
+  ],
+  "cambios": [
+    "Ninguno obligatorio. Opcional: título '~4 hectáreas' (66 chars)."
+  ],
+  "hechos_dudosos": [
+    "\"Dominica ha respondido que es una roca\": la única fuente encontrada es prensa dominiqueña (The Dominican, 2016: 'Dominica and other Caribbean countries however argue that Aves Island is really not an island under the UN convention'), sin cita oficial; las declaraciones oficiales documentadas de Dominica son de 2006 (Skerrit: 'es un hecho'; luego un funcionario aclaró que no reconocía soberanía) y casi nada después. La postura de CARICOM/vecinos (2001) y la académica sí están. Por eso se pide 'han planteado' y se mantiene el disparador 'Dominica' (plano y etiqueta). No es falso, pero atribuirle a Dominica una respuesta formal sería pasarse de lo comprobable.",
+    "Estudio de 1968 (Maloney y Schubert, 'La Isla de Aves: ¿una isla que desaparecerá?'): una sola fuente (Lazo 2015) citándolo; no pude abrir el PDF de scielo (binario) para ver la cita textual. Coherente con la tabla; se pide condicional.",
+    "Superficie: 3,6–3,72 ha en fuentes académicas, 4,5 ha en es.wikipedia: 'menos de cuatro hectáreas' es defendible; el '4 hectáreas' del título es redondeo (NASA da 0,5 x 0,2 km = hasta ~10 ha de caja rectangular, no contradictorio).",
+    "Base de 1978: Vera y Buitrago 2012 + wikipedias dan 1978; la tabla ya descartó 2004. Aceptable. Ojo de claridad: la escena 5 menciona otros 1978 (tratados de límites) tras la base naval de 1978 en la escena 4; el oyente puede confundir los dos 1978. Se acepta porque la etiqueta 'BASE NAVAL 1978' y la voz los separan, pero es el punto más enredado del Short.",
+    "'Holanda dijo que el islote era de Saba' en 1854: la disputa neerlandesa documentada arranca ~1860 (es.wikipedia); la voz lo encadena a 1854 sin fecharlo, aceptable."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://history.state.gov/historicaldocuments/frus1981-88v41/d157",
+    "https://thedominican.net/2016/08/claim-to-bird-island.html",
+    "https://ve.scielo.org/pdf/te/v25n64/art26.pdf",
+    "https://legal.un.org/avl/ha/uncls/uncls.html",
+    "https://earthobservatory.nasa.gov/images/6667/aves-island"
+  ]
+}

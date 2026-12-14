@@ -1,0 +1,59 @@
+{
+ "id": "2026-11-13-frontera-por-que-bolivia-le-cedio-a-argentina",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué Bolivia le cedió a Argentina una tierra que tenía Chile?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "24 planos en 142,3 s (5,93 s/plano), 4 cortes, 0 errores, 5 avisos (4 R3 diente de sierra, 1 R4 ráfaga)",
+  "palabras": "≈322 (rango 300–480)",
+  "escenas": 7,
+  "promesa": "'Y al final…' cae cerca de la palabra 65, antes del segundo 28",
+  "verificacion": "Hay informe en contenido/verificaciones/ con 4 correcciones ya aplicadas. Revisé tres cosas por mi cuenta: el laudo del 24-03-1899 lo firmaron Buchanan y Uriburu, con líneas rectas entre cumbres (RIAA/italaw, wikisource); el reparto del 85 % para Argentina y el 15 % para Chile cuadra con 64.000/11.000 de 75.000 km²; el tramo de Jama se demarcó dentro del sector de la Puna. No encontré errores factuales."
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "ritmo_camara": 3,
+  "giro": 4,
+  "variedad": 4,
+  "cierre": 4,
+  "parecido_nerd": 4
+ },
+ "promedio": 4,
+ "motivos": [
+  "Pasa justo el umbral: todos los bloqueantes OK, promedio exacto de 4,0 y ningún puntaje bajo 3.",
+  "El gancho cumple todo el máximo de la rúbrica: la Puna está marcada en el primer cuadro, plantea la contradicción de ceder algo que ocupaba otro y hace la pregunta en 30 palabras.",
+  "Ritmo en 3 porque camara.mts da 5 avisos (el tope para 5 es 3). Cuatro son diente de sierra de zoom, justo lo que Santiago marcó como desorientador.",
+  "B6 pasa a medias: se da la postura de Chile ('dice que la Puna va incluida') pero no la de Bolivia y Argentina, que sostenían que la tregua no la incluía.",
+  "En escenas[4].clave sigue la palabra 'comisión', que ya no está en el texto tras la corrección, así que ese resaltado no va a encontrar dónde engancharse.",
+  "En escenas[4] se pinta Argentina y Chile enteros con la etiqueta 64.000/11.000. Con zoom 7 se entiende, pero un polígono de cada lado de la línea sería más exacto.",
+  "El texto 'Adelante, tres provincias' en el Paso de Jama es impreciso: adelante solo está Jujuy.",
+  "Ojo, 'La verdad es más rara' y 'Y aquí está el giro' son las frases de GUION.md que siguen en decisión abierta (Bolita Lab las prohibió por repetitivas)."
+ ],
+ "cambios": [
+  "escenas[1].planos[1] zoom 5.6 → 6.4 (sin cambio de escala, se quita el diente de sierra y la ráfaga de R4)",
+  "escenas[2].planos[0] zoom 5.4 → 6.2 (sigue el zoom del plano anterior)",
+  "escenas[3].planos[0] zoom 5.6 → 6.4 y escenas[3].planos[1] zoom 7 → 6.6 (se aplana la secuencia 6.6/5.6/7/6.4)",
+  "escenas[6].planos[0] zoom 8 → 7 (el salto 5.8→8→6.6 queda en cambios menores)",
+  "escenas[3].texto 'Una tierra que Bolivia ya no controlaba.' → 'Bolivia decía que seguía siendo suya; en el terreno, ya no la controlaba.'",
+  "escenas[4].clave 'comisión' → 'tres'",
+  "escenas[6].texto 'Adelante, tres provincias que se repartieron un territorio.' → 'Adelante, Jujuy: una de las tres provincias que se repartieron un territorio.'",
+  "escenas[4].areas pais 'Argentina'/'Chile' → polígonos de la Puna a cada lado de la línea de 1899 (las etiquetas 64.000/11.000 quedan solo sobre la parte repartida)"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:04:28.862Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

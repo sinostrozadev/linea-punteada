@@ -1,0 +1,95 @@
+{
+ "id": "2026-12-14-frontera-futaleufu",
+ "canal": "linea-punteada",
+ "titulo": "El Futaleufú nace en una represa argentina y Chile lo protege 🇨🇱🇦🇷",
+ "ranura": "vie 2026-12-18 18:00 (brazo C, 110-140 s)",
+ "ronda": 3,
+ "aprobado": true,
+ "bloqueantes": [],
+ "maquina": {
+  "validar-guion": "OK: 307 palabras (incluye remate), ~128,7 s estimados sin cierre, schema+formula+camara OK",
+  "camara": "23 planos en 128,2 s, 5,57 s/plano, 5 cortes, 0 errores, 0 avisos",
+  "duracion": "~129 s antes de +8 % => ~119 s reales: dentro de 110-140 (margen ~9 s sobre el piso; no recortar mas)."
+ },
+ "hechos": [
+  {
+   "afirmacion": "GIRO: en 1902 Chile pedia la divisoria de aguas, con los rios que van al Pacifico para Chile",
+   "veredicto": "confirmado (fuente primaria)",
+   "fuente": "RIAA vol. IX, informe del tribunal par. 10 (texto extraido del PDF de la ONU): Chile sostuvo 'a hydrographical line forming the water-parting between the Atlantic and Pacific Oceans... the basins of all rivers discharging into the Pacific within the Chilean coast-line, to Chile'; Argentina, 'orographical frontier... highest summits'."
+  },
+  {
+   "afirmacion": "Con esa regla toda la cuenca del Futaleufu, tambien donde esta la represa, habria sido chilena",
+   "veredicto": "inferencia valida, bien condicionada ('habria sido')",
+   "fuente": "Deduccion de par. 10 + hecho de que el Futaleufu desagua al Pacifico via lago Yelcho/rio Yelcho (en.wikipedia; Canal 26) y de que el embalse Amutui Quimey esta en la cabecera del mismo rio. No es afirmacion del laudo: es lo que implicaria la tesis chilena; la voz lo presenta con condicional, no lo atribuye al arbitro. No sobreafirma."
+  },
+  {
+   "afirmacion": "El arbitro no le dio la razon entera a ninguno",
+   "veredicto": "confirmado",
+   "fuente": "RIAA par. 15-17: ambos criterios 'frecuentemente irreconciliables'; el tribunal dice que la cuestion 'no es simplemente decidir cual de las dos lineas es correcta o erronea' sino fijar el limite 'within the limits defined by the extreme claims' y se 'abstiene de pronunciar juicio' sobre las tesis. Art. III reparte cuencas altas a Argentina y bajas a Chile. Matiz menor: 'no le dio la razon' puede leerse como que hubo ganador/perdedor; el texto es mas fuerte (ni siquiera juzgo las tesis). Aceptable."
+  },
+  {
+   "afirmacion": "Laudo: cuencas altas de Manso, Puelo, Futaleufu y Palena a Argentina, bajas a Chile",
+   "veredicto": "confirmado (fuente primaria)",
+   "fuente": "RIAA art. III (p. 37): 'awarding to Argentina the upper basins of those rivers above the points which We have fixed, including the Valleys of... Colonia de 16 Octubre...; and to Chile the lower basins below those points'. Los puntos obligatorios estan fijados en el rio Futaleufu (71 48 O). Nota: el art. III dice 'upper basins above the points', no 'toda la parte alta hasta el nacimiento' en lenguaje coloquial; la voz lo atribuye ('Segun el texto del laudo') y es correcto."
+  },
+  {
+   "afirmacion": "Represa de 120 m, en operacion 1978, cerca de Trevelin, para Aluar",
+   "veredicto": "confirmado",
+   "fuente": "argentina.gob.ar/node/148404 (abierto): 'Altura de presa: 120 m'; en.wikipedia: 120-metre embankment dam finished 1978; Aluar/iAgua segun la tabla. 472 MW no se usa (discrepancia con Aluar 560 MW)."
+  },
+  {
+   "afirmacion": "El rio nace en Chubut, dentro del PN Los Alerces; 105 km, 35 en Argentina y el resto en Chile hasta el lago Yelcho",
+   "veredicto": "confirmado, con matiz",
+   "fuente": "Canal 26 (abierto): 'nace del embalse Amutui Quimey en el Parque Nacional Los Alerces (Argentina)... 105 km, 70 de ellos en Chile'; en.wikipedia: cadena de lagos en el PN Los Alerces, el nombre Futaleufu se da al rio bajo la represa. 'Dentro' es defendible (embalse y cabecera en el parque); el limite exacto de la presa respecto del parque no lo verifique en fuente oficial de parques. Las dos fuentes lo ubican en el parque. No bloqueante."
+  },
+  {
+   "afirmacion": "2025: DGA declaro reservas de caudal en Futaleufu y Puelo; las hidroelectricas habian renunciado a derechos de agua; 'segun el gobierno chileno' es la primera vez que se reserva caudal para los ecosistemas",
+   "veredicto": "confirmado",
+   "fuente": "El Desconcierto 20-10-2025 (abierto): 'primeros protegidos por fines ecosistemicos en Chile'; 'la renuncia previa de derechos de aprovechamiento por parte de empresas hidroelectricas permitio que el agua regresara al Estado'; Canal 26/EFE: 'reserva para fines de preservacion ecosistemica'. 'Reserva de caudal... para los ecosistemas' esta bien formulado y atribuido. Matiz: 'las hidroelectricas' es generico (fuente: 'empresas hidroelectricas'); no se debe leer como 'todas'. Inocuo."
+  },
+  {
+   "afirmacion": "1902: arbitraje britanico, Holdich recorre los valles, colonos galeses votan en escuela del valle 16 de Octubre por Argentina",
+   "veredicto": "confirmado con confianza media (la voz lo dice sin atribucion)",
+   "fuente": "Compromiso/Holdich: RIAA (miembro del tribunal). El voto en la Escuela N.o 18: solo Wikipedia es/en (Dumrauf, Ray). Suavizable con 'segun las cronicas'. No bloqueante."
+  }
+ ],
+ "puntajes": {
+  "gancho": {
+   "nota": 4,
+   "motivo": "Una sola frase, lugar nombrado, escena humana (guias de rafting) y 120 m: paradoja que se entiende de una vez. 'Chile lo protegio' ya no esta en la voz del gancho (queda en el titulo)."
+  },
+  "claridad": {
+   "nota": 4,
+   "motivo": "Hilo rio -> 1902 -> giro -> reparto -> represa -> reserva; el giro ahora llega tras 1902 y se explica en la misma frase. Denso pero con mapa/tarjeta por dato."
+  },
+  "ritmo_camara": {
+   "nota": 4,
+   "motivo": "0 errores y 0 avisos, 23 planos, 5,57 s/plano, fotos 4 s con pies correctos; escenas mas parejas (36-47 palabras)."
+  },
+  "giro": {
+   "nota": 4,
+   "motivo": "Adelantado justo tras 1902; sin sobreafirmar (RIAA par. 10: Chile pedia cuencas al Pacifico; 'habria sido chileno' condicional; 'el Futaleufu entero' es algo fuerte pero consistente con la tesis). 'El arbitro repartio la cuenca' = art. III. Sigue la frase de plantilla 'Y aqui esta el giro'."
+  },
+  "variedad": {
+   "nota": 4,
+   "motivo": "Conectores propios; unica frase de plantilla la del giro."
+  },
+  "cierre": {
+   "nota": 4,
+   "motivo": "La renuncia de las empresas ahora esta en la escena 'hoy' y conecta con el dilema; neutral hacia Argentina."
+  },
+  "parecido_viral": {
+   "nota": 4,
+   "motivo": "Escena humana + paradoja Chile-vecino en una frase y giro de 1902 temprano; sigue siendo mas institucional que Ushuaia, nota justa en el limite."
+  }
+ },
+ "promedio": 4.0,
+ "motivos": [
+  "Aprobado en el limite: promedio 4,0, ningun puntaje < 3, sin bloqueantes. Se aplicaron los cambios de ronda 2 (gancho de una frase, giro adelantado, cierre conectado, 'el arbitro repartio la cuenca', voto galés atribuido).",
+  "Hechos nuevos verificados: renuncia de derechos de las hidroelectricas (El Desconcierto, abierto) y 'parte chilena sin represas' (en.wikipedia: libre tras la presa; Endesa retiro 3 represas en 2014); rafting (fuentes de tabla); 120 m (argentina.gob.ar). Art. III y par. 10/16 ya leidos en el PDF de la ONU en ronda 2.",
+  "Riesgo menor: 'Según la historia local de Trevelin' (confianza media, atribuido); 'Futaleufú entero... chileno' podria suavizarse a 'toda su cuenca'."
+ ],
+ "cambios": [
+  "Opcional, no bloqueante: cambiar 'el Futaleufú entero' por 'toda la cuenca del Futaleufú'. No sumar palabras (~119 s reales, piso 110)."
+ ]
+}

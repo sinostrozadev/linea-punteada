@@ -1,0 +1,61 @@
+{
+  "id": "frontera-peru-1975-trailer",
+  "canal": "linea-punteada",
+  "titulo": "Perú tenía 10 veces más tanques que Chile. ¿Y la guerra? 🇵🇪🇨🇱",
+  "ranura": "2026-12-06T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": false,
+    "B7": false,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "201 palabras, ~94,1 s estimados, título 61 chars (65 con banderas a 4), schema + fórmula + cámara OK",
+    "camara": "19 planos en 94,5 s, 4,98 s/plano, 6 cortes, 0 errores, 1 aviso R3 (escenas[0]→[1], diente de sierra -1,4→+0,7→-2,3)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 3
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Fórmula directa cumplida: 201 palabras, primera frase de 16 palabras con cifra y paradoja (400 contra 40 / la guerra nunca empezó), dos anécdotas (50 contra 2; el día D de Villacrez), giro (Tacnazo), huella 2020 y remate con pregunta honesta.",
+    "B7 FALLA: '10 veces más tanques' afirma como hecho el cociente 400/40, que es la cifra que dio la inteligencia chilena (FRUS 194: 'Chileans feel very concerned… Peru which now has more than 400 tanks (some without crews) to Chile's 40'). La embajada de EE. UU. daba '200 or more' (FRUS 303) y Contreras, en enero, 137 en el sur (FRUS 181): con esas cifras no son 10 veces. El gancho atribuye; el título no.",
+    "B3 FALLA: 'Su jefe de inteligencia pidió ayuda a la CIA para comprar 250 tanques' es impreciso: según FRUS 181 el pedido es un memorándum de Pinochet que pide a Estados Unidos (gobierno) ayuda para comprar armas defensivas, entregado por Contreras al subdirector de la CIA Walters.",
+    "B6 FALLA: (a) la escena 4 dice como hecho que Morales Bermúdez 'propuso llevar 50 tanques'; eso es solo el testimonio de Mena (Urrutia Bravo 2024, entrevista en La Estrella de Arica) y debe ir atribuido entero, no solo los 'dos'. (b) La cabecera 'TACNA — LA GUERRA DE 1975' da por existente una guerra que no ocurrió.",
+    "Mapa OK: Tacna, Arica, Lima, Santiago y La Concordia en su lugar; polígono de defensas sobre Arica (esquemático). Licencias: sin fotos. Sin persona viva en imagen.",
+    "Referente 3: el enlace es un largo (Factor Bélico), no un Short outlier del nicho; no prueba la fórmula del Short. Con los cambios obligatorios y el gancho igual, el promedio queda en 3,86: para aprobar en ronda 2 hace falta subir un punto (p. ej. referente con un Short outlier real, o un cuadro 0 más fuerte)."
+  ],
+  "cambios": [
+    "TÍTULO: \"Perú tenía 10 veces más tanques que Chile. ¿Y la guerra? 🇵🇪🇨🇱\" → \"Chile contó 400 tanques peruanos contra 40. ¿Y la guerra? 🇵🇪🇨🇱\" (66 con banderas a 4). Alternativa: \"Perú tenía más tanques que Chile en 1975. ¿Y la guerra? 🇵🇪🇨🇱\" (64). Cambiar también el título del informe contenido/verificaciones/peru-1975-trailer.md.",
+    "cabecera: \"TACNA — LA GUERRA DE 1975\" → \"TACNA — LA GUERRA QUE NO FUE\".",
+    "escenas[1].texto: \"En Santiago mandaba Pinochet. Su jefe de inteligencia pidió ayuda a la CIA para comprar 250 tanques.\" → \"En Santiago mandaba Pinochet. Por medio de su jefe de inteligencia, pidió a Estados Unidos ayuda para comprar 250 tanques.\" (rótulo dice \"250\" sigue; el plano con \"en\":\"CIA\" → \"en\":\"Unidos\").",
+    "escenas[3].texto: \"En 1974, en una ceremonia de amistad en la frontera, el general peruano Francisco Morales Bermúdez propuso llevar 50 tanques. El coronel chileno de Arica contó que en su regimiento tenía dos.\" → \"En 1974 hubo una ceremonia de amistad en la frontera. Según el coronel chileno de Arica, el general peruano Francisco Morales Bermúdez le propuso llevar 50 tanques. Él tenía dos en su regimiento.\" (rótulo \"dos\", tarjeta \"50\", planos \"tanques\"/\"regimiento\" y etiqueta \"frontera\" siguen presentes).",
+    "Recomendado: props.referente → un Short en español sobre Chile–Perú con ≥ 100 K vistas comprobadas (si no existe, dejarlo anotado y aceptar referente 3 subiendo otro criterio)."
+  ],
+  "hechos_dudosos": [
+    "'Según su propio primer ministro' (escena 0): Morales Bermúdez fue primer ministro desde el 1-2-1975 y la cita es de 2018 (vía Rodríguez Elizondo 2022, en Urrutia Bravo 2024). Atribuida: aceptable.",
+    "'Morales Bermúdez lo negó: según él, las armas solo equilibraban el sur': es la lectura de Urrutia Bravo ('desmiente que el plan… fuera a ponerse en ejecución'); aceptable por ir atribuida.",
+    "'casi 180 mil' minas: comunicado APMBC 3-3-2020 da 177.725 en 195 áreas, terminado el 27-2-2020 en la Quebrada Escritos (Arica y Parinacota). OK."
+  ],
+  "revisor": "opus",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d181",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d194",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d303",
+    "https://www.academiahistoriamilitar.cl/academia/wp-content/uploads/2024/09/LA-CRISIS-MILITAR-ENTRE-CHILE-Y-PERU-1974-1975-UNA-VISION-DESDE-LA-IDEOLOGIA-PERUANA.pdf",
+    "https://es.wikipedia.org/wiki/Tacnazo",
+    "https://www.apminebanconvention.org/fileadmin/_APMBC_SITE/News/2020-Comunicado-Chile-finaliza-desminado.pdf"
+  ]
+}

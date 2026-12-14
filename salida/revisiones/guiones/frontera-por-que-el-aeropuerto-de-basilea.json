@@ -1,0 +1,60 @@
+{
+ "id": "frontera-por-que-el-aeropuerto-de-basilea",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué el aeropuerto de Basilea, en Suiza, está en Francia?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "20 planos en 131,9 s (6,60 s/plano ≈ 9,1 cambios/min) · 3 cortes · 0 errores · 5 avisos R3 (diente de sierra de zoom en gancho→mito y en acto 2→acto 3)",
+  "palabras": "≈313 contadas a mano (≈305 sin remate), dentro de 300–480",
+  "escenas": 7,
+  "promesa": "'Y al final, un pasillo donde eliges país' en la palabra ≈56 (≈20 s), antes del s 28",
+  "fuenteEnVoz": "2 escenas (convención de 1949; 'según el propio aeropuerto')",
+  "verificacion_web": "Comprobado con la Wikipedia del EuroAirport, el sitio euroairport.com (página de presentación, aniversario de los 80 años y aniversario de los 75 del tratado) y el retrato del aeropuerto de la AFUT Sud-Alsace. Pista provisoria de 1.200 m inaugurada el 8-5-1946: OK. Convención firmada en Berna el 4-7-1949: OK. Francia pone el terreno y Suiza financia: OK. Ruta aduanera de 2,5 km con rejas, abierta en 1952–53: OK. Marca 'Basel-Mulhouse-Freiburg' desde 1987: OK, aunque se apoya sobre todo en Wikipedia. Códigos BSL/MLH/EAP: OK. 'Único del mundo manejado por dos países': las fuentes populares dicen 'único' y Airport Technology dice 'uno de los pocos'. El guion lo atribuye bien con 'según el propio aeropuerto'. 80 años (1946→2026): OK. No hay informe en contenido/verificaciones/: este veredicto sirve de informe y hay que archivarlo ahí."
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 5,
+  "ritmo_camara": 4,
+  "giro": 3,
+  "variedad": 3,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4.14,
+ "motivos": [
+  "Los hechos centrales salen verificados con fuentes. No encontré errores factuales y la afirmación de 'único' va atribuida al aeropuerto.",
+  "Gancho fuerte: pin en el cuadro 0, una contradicción clara (aeropuerto suizo en Francia) y la pregunta en 23 palabras.",
+  "Ritmo: 0 errores y ≈9 cambios/min, pero tiene 5 avisos R3 (el tope para un 5 es 3). Hay dientes de sierra de zoom en el gancho→mito y entre los actos 2 y 3.",
+  "El giro es flojo: la escena 'mapa-de-ruta' ya adelanta el pasillo donde eliges país, así que no sorprende. Además no trae cifra, y el remate sobre Friburgo lo diluye.",
+  "Variedad baja: usa 'La verdad es más rara', 'Y aquí está el giro' y 'Primero/Segundo/Tercero', el mismo andamiaje de la tanda.",
+  "Error visual: el pin MULHOUSE aparece con la palabra 'alemana', y quien mira puede leer Mulhouse como la ciudad alemana. Mulhouse es francesa.",
+  "El 'mito' de la compra parece un mito inventado para llevarle la contraria (no encontré que se diga de verdad). Funciona, pero es débil.",
+  "Cierre bueno: la huella 'hoy' se ve (tarjeta con los 3 códigos y foto) y el remate espejo es corto: 'Francia puso el suelo. Suiza puso el dinero.'"
+ ],
+ "cambios": [
+  "giro.etiquetas[MULHOUSE].aparecerEn: 'alemana' → 'nombre' (o quitar el pin de Mulhouse, que la voz no nombra)",
+  "giro.texto: 'Desde 1987 el nombre suma además una ciudad alemana: Friburgo.' → 'Y en el control de pasaportes, una línea en el piso marca dónde empieza Suiza.' (solo si se verifica; si no, dejar Friburgo pero pasarlo a la escena 'hoy'), para que el giro no termine en una tangente",
+  "mapa-de-ruta.texto: 'Y al final, un pasillo donde eliges país.' → 'Y al final, algo que ningún otro aeropuerto tiene.' (para no revelar el giro antes de tiempo)",
+  "mito.contexto.texto: 'LA VERDAD ES MÁS RARA' → 'NI UN METRO VENDIDO' (y en la voz: 'La verdad es más rara.' → 'Ni un metro cambió de dueño.')",
+  "giro.texto: 'Y aquí está el giro:' → 'Ahora lo más raro:' (variar el conector repetido de la tanda)",
+  "escenas[0].planos[1] zoom 12.6 'corte' → zoom 11.6 'paneo' (quita la ida y vuelta R3 entre gancho y mito)",
+  "escenas[3].planos[1] zoom 11.4 → 12.0 (suaviza el diente de sierra +0,5/−1,3/+0,6 entre los actos 2 y 3)",
+  "Archivar este veredicto como contenido/verificaciones/frontera-por-que-el-aeropuerto-de-basilea.md (cumple B3)"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:26:20.997Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

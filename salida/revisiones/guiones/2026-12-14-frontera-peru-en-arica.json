@@ -1,0 +1,35 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-14-frontera-peru-en-arica",
+  "titulo": "Perú tiene un muelle, una aduana y un tren en Arica, Chile",
+  "ranura": "2026-12-16 18:00 (brazo C, clásica 110-140 s)",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": [],
+  "maquina": {"validar-guion": "OK (317 palabras, ~135 s)", "camara": "20 planos, 6,72 s/plano, 8 cortes, 0 errores, 0 avisos"},
+  "puntajes": {"gancho": 5, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 3},
+  "promedio": 4.0,
+  "motivos": {
+    "gancho": "Escena concreta (barco, muelle 7), lugar y paradoja completa en 3 frases; el número 7 cae en la palabra ~9.",
+    "claridad": "Se sigue bien; tratado -> tren -> acta -> reglas peruanas en suelo chileno.",
+    "ritmo_camara": "camara.mts sin errores, 6,7 s/plano, medios de 4 s con pies fieles (2008 y 2019 rotulados).",
+    "giro": "Ahora es concreto: Enapu cobra tarifas y la aduana peruana presume abandonada la carga a los 65 días; deja claro que Perú pone las reglas en suelo chileno.",
+    "variedad": "Solo el andamiaje permitido por el zod ('Y aquí está el giro'); actos con nombre propio; sin 'dicen que'.",
+    "cierre": "Pregunta práctica que divide (ampliar Arica o llevar la carga a Ilo); la escena 'hoy' queda con escala correcta (20.000 t, +1.100) y 'abandonado' atribuido.",
+    "parecido_viral": "Mejor que en ronda 1 (abre con una escena), pero sigue siendo jurídico-histórico, sin persona ni costo cotidiano Chile-vecino como Ushuaia/Huáscar."
+  },
+  "hechos": [
+    {"afirmacion": "65 días y presunción de abandono", "veredicto": "correcto: SUNAT 2025 reproduce el art. 11 del Acta de Ejecución ('máximo de sesenta y cinco días' en bodega/áreas del malecón; vencido el plazo, 'presunción de abandono'; la Aduana del Perú dispone retiro a Tacna). Matiz: el plazo corre desde la numeración del manifiesto o el ingreso al malecón, y aplica a mercadería en tránsito. Una sola fuente web, pero que cita el texto literal; el reglamento general de abandono en Perú (15 días) es otro régimen."},
+    {"afirmacion": "Enapu fija y cobra tarifas; plena autonomía", "veredicto": "correcto (Acta art. 4, en Wikisource y SUNAT; Ositrán)."},
+    {"afirmacion": "Servidumbre perpetua en el tramo chileno del tren", "veredicto": "correcto (Acta, art. 3, citando el art. 7: 'sin perjuicio de la soberanía de Chile')."},
+    {"afirmacion": "Art. 7: 'al terminar la concesión pasa a ser del Perú'", "veredicto": "NO verificado por mí: no pude abrir el texto literal del art. 7. La tabla del autor decía antes solo 'pasará a ser del Perú'; la palabra 'concesión' es nueva. Debe respaldarse con el texto del tratado o quitarse."},
+    {"afirmacion": "Horario 'hasta 2025 salía a las seis'", "veredicto": "correcto y prudente (La República mar-2025: 6:00 y 16:00, 49 asientos)."},
+    {"afirmacion": "46 barcos, ~20.000 t, +1.100 t", "veredicto": "consistente con Ositrán (20.108 vs 18.982 t); fuente única, atribuida."}
+  ],
+  "cambios": [
+    "1. (condición) Escena 'El tren': confirmar contra el texto literal del art. 7 la frase 'al terminar la concesión'; si no está, decir 'según el artículo séptimo, pasa a ser del Perú, y Chile le constituye servidumbre perpetua...'.",
+    "2. Recomendado: en el giro decir 'la carga en tránsito', pues los 65 días aplican a mercadería en tránsito a Tacna.",
+    "3. Recomendado: añadir 'en 2025' a 'Congresistas tacneños'.",
+    "4. Opcional: una persona o escena cotidiana al inicio para acercarse a Ushuaia."
+  ]
+}

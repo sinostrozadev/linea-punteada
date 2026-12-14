@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-14-frontera-bandera-de-los-andes",
+  "canal": "linea-punteada",
+  "titulo": "La bandera que liberó Chile la custodian soldados argentinos",
+  "ranura": "2026-12-20T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": { "hechos": false, "disputa": false, "legal-medios": false },
+  "maquina": {
+    "validar_guion": "OK: 187 palabras, ~80,5 s estimados, titulo 65 chars",
+    "camara": "15 planos en 80,9 s, 5,39 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": { "gancho": 4, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4 },
+  "promedio": 4.0,
+  "motivos": [
+    "Hecho nuevo del gancho verificado: el Regimiento de Infanteria de Montaña 11 'General Las Heras' (Ejercito Argentino) custodia la bandera desde 1993; en el Memorial del Parque Cívico desde 2012 (Billiken; Gobierno de Mendoza, cambios de guardia; decreto 1720 que aprueba el convenio provincia-Ejercito). Guardia de honor de 4 soldados las 24 h (Gobierno de Mendoza). 'Soldados argentinos' queda respaldado.",
+    "'Su diseño es la bandera oficial de Mendoza' (ley 5.930, 1992) corrige la imprecision de la ronda 1. 'Proclamación' coincide con la fuente del Patrimonio Cultural (12-02-1818). Pie 'ILUSTRACIÓN' evita afirmar el tipo de obra. 1872/1877 sigue resuelto con 'años después'; damas vs monjas neutral ('mujeres mendocinas').",
+    "Gancho: paradoja completa en una frase (liberó Chile / la custodian soldados argentinos / Mendoza), clara y con tension Chile-vecino; sin cifra exacta temprana ('más de 200 años') y sin escena humana al inicio, por eso no mas de 4.",
+    "Ritmo: 187 palabras, 5,4 s/plano; la estimacion de la herramienta (~80 s) ya sigue la formula directa 70-90. Si la voz +18 % rindiera mas rapido, el piso de 70 s aun deberia cumplirse; comprobar la duracion real tras el TTS. Cierre: dilema divisivo y concreto. parecido_viral: patrimonial/simbolico, mas cercano a Huáscar que a la paradoja practica de Ushuaia; no lo supera, lo iguala en estructura."
+  ],
+  "cambios": [
+    "Opcional: medir la duracion real del TTS; si baja de 70 s, reponer la frase de 'más de cinco mil hombres' ya presente o una de las joyas.",
+    "Opcional: confirmar en el render que 'guardia de honor' en el plano del memorial coincide con la foto mostrada."
+  ]
+}

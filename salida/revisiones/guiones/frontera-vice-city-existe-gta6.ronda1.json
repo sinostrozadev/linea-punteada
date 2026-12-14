@@ -1,0 +1,72 @@
+{
+  "id": "frontera-vice-city-existe-gta6",
+  "canal": "linea-punteada",
+  "titulo": "Vice City existe: la Florida real detrás del mapa de GTA 6 🌴🇺🇸",
+  "ranura": "2026-11-19T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "schema + fórmula + cámara OK; 226 palabras (dentro de 180–230) pero ~97,3 s estimados (sin cierre): sobre el tope de render 62–95 s de la fórmula directa",
+    "camara": "14 planos en 97,7 s, 6,98 s/plano, 2 cortes, 0 errores, 0 avisos",
+    "nota": "B4/B5 no aplican a la fórmula directa (sin fuente en la voz ni promesa); se marcan true. El rechazo es por ritmo/duración y por tres afirmaciones que van más allá de lo que dicen las fuentes."
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 3,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Duración: 97,3 s estimados supera el tope de 95 s con el que se rechaza el render. Recortar ~17–19 palabras (objetivo ≈ 207 palabras ≈ 89 s). Con el recorte el ritmo sube a 4 y el promedio llega a 4,0.",
+    "Gancho: 'Casi todo lo demás existe de verdad' es una promesa excesiva: la propia prensa (GTA BOOM 18-09-2026) dice que Leonida compone y mezcla lugares, 'no es un mapa uno a uno', y el guion lo dice al final. Se quita; el gancho queda en 20 palabras con la paradoja completa y el primer número (105) antes de la palabra 10.",
+    "Rockstar: la frase 'darkest side of the sunniest place in America' es del sinopsis oficial bajo 'Vice City, USA' y describe dónde están Jason y Lucia, no a la ciudad en sí. 'Rockstar la describe como…' atribuye de más; se reformula. 'Vice City es Miami' se matiza con la propia redacción de Rockstar ('modern take on Miami').",
+    "Everglades: 'El nombre es un guiño' afirma una intención que ninguna fuente declara (GTA BOOM solo dice 'versión de los Everglades, hasta en el nombre'). Además el libro salió el 6-11-1947 y el parque se inauguró el 6-12-1947 (Truman): 'se volvieron parque nacional' es aceptable pero mejor 'se inauguró su parque nacional'.",
+    "Clewiston: 'apodo oficial' no está verificado; es el lema con que el pueblo se presenta (GTA BOOM lo cita así). Se dice 'se apoda'.",
+    "Port Gellhorn: gtaintel solo ancla a la 'costa olvidada' del Panhandle y aclara que Rockstar no nombra ciudad; el vínculo con Panama City viene de mapas de fans (GTA BOOM: 'strongest community mapping comparisons'). El guion ya lo atribuye bien; se acorta sin perder la atribución. Es la afirmación más débil: no agregar nada más sobre ella.",
+    "Mount Kalaga ≈ sierras de Georgia y Carolinas: respaldado SOLO por GTA BOOM ('Blue Ridge and southern Appalachian country of Georgia and the Carolinas'); gtaintel habla de la frontera Florida-Georgia y otras fuentes lo llaman especulación de fans. Mantener la atribución 'la prensa compara' (no 'es'). Aceptable con ese verbo.",
+    "Verificado OK: Britton Hill 345 ft = 105 m (Walton County; 30°59′N 86°17′W, coincide con [-86.28, 30.99]); Miami Beach Architectural District en el Registro Nacional el 14-05-1979 con 'más de 800' edificios (el recuento actual es ~960; 'más de 800' es correcto y prudente); Overseas Highway 113 mi (~182 km), 42 puentes, 29-03-1938; River of Grass 1947; Clewiston 'America's Sweetest Town'; Vice City=Miami, Leonida Keys=Cayos, Grassrivers=Everglades, Ambrosia≈sugar country/Clewiston según prensa. Cota ~500 KM: Britton Hill [-86.28,30.99] a Brasstown Bald [-83.81,34.87] ≈ 490 km (431 km en latitud, 231 km en longitud): '~500' es correcto.",
+    "Reglas especiales: sin imágenes del juego, trailers ni logos; solo mapa y texto; correspondencias atribuidas a la prensa; sin filtraciones. Cumple. Ojo en el render: no usar tipografía ni paleta que imite la marca GTA/Vice City (rosa-celeste) con el rótulo 'VICE CITY'.",
+    "Fórmula directa: paradoja con lugar en la primera frase, sin andamiaje ni 'mito', cadena de hechos cada 5–8 s, cierre con pregunta que se contesta en una palabra. Anécdotas: solo ~2 (los 800 edificios en un día de registro, 'el pueblo más dulce'); justas. Humor seco: ninguno (opcional)."
+  ],
+  "cambios": [
+    "gancho.texto: 'El punto más alto de Florida mide 105 metros, pero el mapa de GTA 6, inspirado en Florida, tiene montañas. Casi todo lo demás existe de verdad.' → 'El punto más alto de Florida mide 105 metros, pero el mapa de GTA 6, inspirado en Florida, tiene montañas.'",
+    "escenas[0].texto: 'Vice City es Miami. Rockstar la describe como el lado más oscuro del lugar más soleado de Estados Unidos. Su playa de hoteles pastel recuerda a Miami Beach, donde en 1979 más de 800 edificios entraron juntos al registro histórico.' → 'Vice City es el Miami de Leonida. Rockstar pone a sus protagonistas en el lado más oscuro del lugar más soleado de Estados Unidos. Sus hoteles pastel recuerdan a Miami Beach, donde en 1979 más de 800 edificios entraron juntos al registro histórico.'",
+    "escenas[2].texto: 'Grassrivers son los Everglades. El nombre es un guiño: en 1947 la periodista Marjory Stoneman Douglas los llamó río de hierba, el mismo año en que se volvieron parque nacional.' → 'Grassrivers son los Everglades, hasta en el nombre: en 1947 Marjory Stoneman Douglas los llamó río de hierba, el año en que se inauguró su parque nacional.'",
+    "escenas[3].texto: 'Ambrosia, el pueblo del azúcar, recuerda a Clewiston, junto al lago Okeechobee. Por la caña, su apodo oficial es el pueblo más dulce de Estados Unidos.' → 'Ambrosia, tierra del azúcar, recuerda a Clewiston, junto al lago Okeechobee, que se apoda el pueblo más dulce de Estados Unidos.'",
+    "escenas[4].texto: 'Port Gellhorn, en la costa del Golfo, se parece a los balnearios viejos del Panhandle, como Panama City, según mapas de fans citados por la prensa.' → 'Port Gellhorn, balneario venido a menos del Golfo, recuerda al Panhandle, como Panama City, según mapas de fans que cita la prensa.'",
+    "escenas[5].texto: 'Y la montaña no está en Florida. La prensa compara el monte Kalaga con las sierras de Georgia y las Carolinas, cientos de kilómetros al norte. Leonida mezcla lugares: no es una copia exacta.' → 'La montaña no está en Florida: la prensa compara el monte Kalaga con las sierras de Georgia y las Carolinas, cientos de kilómetros al norte. Leonida mezcla lugares: no es una copia exacta.'",
+    "Tras los cambios: re-correr validar-guion.mts; debe dar ≈ 205–210 palabras y ≤ 92 s. Si queda > 92 s, quitar 'junto al lago Okeechobee' de escenas[3] (la etiqueta LAGO OKEECHOBEE ya lo muestra).",
+    "descripcion: 'Recorremos con mapas satelitales los lugares reales que la prensa especializada identificó detrás de cada región' → 'Recorremos con mapas los lugares reales con los que la prensa compara cada región' (la descripción dice 'identificó', más firme que las fuentes)."
+  ],
+  "hechos_dudosos": [
+    "Port Gellhorn ≈ Panama City: solo mapeo de fans citado por GTA BOOM; Rockstar no nombra ciudad.",
+    "Mount Kalaga ≈ Georgia/Carolinas: una sola fuente de prensa (GTA BOOM); otras lo tratan como especulación.",
+    "Ambrosia ≈ Clewiston: comparación amplia de prensa, no confirmada por Rockstar.",
+    "Overseas Highway: algunas fuentes dan 127 millas (NPS) y la ceremonia oficial fue el 4-7-1938; 113 mi / 1938 es la cifra habitual. 'Unos 180 km' es seguro."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://www.igrandtheftauto.com/gta6/setting-and-story",
+    "https://www.gtaboom.com/real-world-regions-behind-gta-6-trailer-2-4844",
+    "https://gtaintel.com/news/gta-6-real-florida-inspirations",
+    "https://en.wikipedia.org/wiki/Miami_Beach_Architectural_District",
+    "https://en.wikipedia.org/wiki/Britton_Hill",
+    "https://www.jalopnik.com/2261592/overseas-highway-florida-keys-42-bridges/",
+    "https://en.wikipedia.org/wiki/The_Everglades:_River_of_Grass",
+    "https://www.nps.gov/ever/learn/historyculture/msdouglas.htm"
+  ]
+}

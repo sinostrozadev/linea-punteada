@@ -1,0 +1,44 @@
+{
+  "id": "frontera-esequibo-dos-tercios",
+  "canal": "linea-punteada",
+  "titulo": "Venezuela reclama dos tercios de Guyana: el Esequibo 🇻🇪🇬🇾",
+  "ranura": "2026-11-26T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {"B1": true, "B2": true, "B3": true, "B4": true, "B5": true, "B6": true, "B7": true},
+  "maquina": {
+    "validar_guion": "192 palabras, ~91,1 s estimados, título 57 caracteres, schema + fórmula + cámara OK",
+    "camara": "16 planos en 91,5 s, 5,72 s/plano, 1 corte, 0 errores, 0 avisos",
+    "descripcion": "1044 caracteres: supera el tope de 900"
+  },
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo": 4, "giro": 4, "variedad": 4, "cierre": 4, "referente": 3},
+  "promedio": 3.86,
+  "motivos": [
+    "Neutralidad correcta en lo esencial: cada tesis va atribuida (Venezuela sostiene / escribió; Guyana responde / pide a la Corte); la voz no toma partido y el remate es una pregunta abierta.",
+    "Estado del caso: la CIJ (icj-cij.org/case/171, último aviso 11-05-2026) solo registra audiencias de fondo del 4 al 11 de mayo de 2026; sin sentencia ni fecha de lectura. Prensa (La Patilla, jun-2026) cita al presidente Ali esperando fallo en enero de 2027. La frase 'oyó los alegatos de fondo en mayo de 2026' es exacta y no afirma ni niega sentencia. Riesgo solo si el fallo sale antes del 26-11: revisar la web de la CIJ el día de publicación.",
+    "Hechos comprobados: 159.542 km² y 'dos tercios de Guyana', laudo unánime 3-10-1899, memorando escrito en 1944 y entregado en 1949 por Schoenrich, Martens presidente ruso, 1962 Falcón Briceño en la ONU, Ginebra 17-02-1966, demanda 29-03-2018, orden 1-12-2023, audiencias mayo 2026.",
+    "Descripción de 1044 caracteres: rompe el tope de 900.",
+    "Referente L-AWMDJgLPY ('A quién le pertenece el ESEQUIBO?'): existe, pero ni el informe ni esta revisión pudieron ver sus vistas; no hay demanda probada.",
+    "La frase 'el memorando no aparece en los papeles de los árbitros' está en voz de Guyana, pero la fuente (Wikipedia) lo da como hecho de la investigación, no como argumento guyanés; así atribuida es una atribución no verificada."
+  ],
+  "cambios": [
+    "Descripción: recortar a ≤ 900 caracteres (hoy 1044). Por ejemplo, quitar la lista larga de la primera frase (resumir como 'laudo de 1899, memorando de 1944, Ginebra 1966, demanda de 2018, referéndum de 2023 y audiencias de mayo de 2026') y dejar las 4 fuentes con sus URL; la línea de 'Voz sintetizada…' se mantiene.",
+    "Referente: demostrar ≥ 100 K vistas abriendo L-AWMDJgLPY con el piloto (8777), o sustituirlo por otro Short sobre el Esequibo con demanda probada y actualizar `props.referente`. Si no se prueba, no aprobar.",
+    "Escena 3: reescribir la atribución para que sea fiel a la fuente: 'Guyana responde que el laudo fue unánime. Y no hay rastro del memorando en los papeles de los árbitros.' (o 'Guyana responde que fue unánime; los papeles de los árbitros no recogen el memorando'). Mantener que Venezuela lo impugna en la ONU en 1962 y la `clave` 'unánime'.",
+    "Opcional pero recomendado: en la escena 'hoy', añadir 'Aún sin sentencia' (tarjeta o texto) para blindar el estado del caso si el video envejece; y confirmar el día 26-11 que la CIJ no haya fijado lectura del fallo."
+  ],
+  "hechos_dudosos": [
+    "Polígono del Esequibo dibujado a mano (≈149.000 km² por cálculo vs 159.542 km² oficiales, ~7 % menos): aceptable como esquema, la voz dice 'unos 160 mil'; no presentarlo como cartografía oficial.",
+    "Mapas escolares venezolanos 'zona en reclamación': es.wikipedia confirma que los mapas antes de 2023 la rayaban así; el informe solo lo leyó en snippets de prensa.",
+    "Referéndum >95 % sí: cifra informada por el CNE venezolano; la voz dice 'informa', bien atribuido."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://www.icj-cij.org/case/171",
+    "https://es.wikipedia.org/wiki/Guayana_Esequiba",
+    "https://en.wikipedia.org/wiki/Mallet-Prevost_memorandum",
+    "https://lapatilla.com/2026/06/07/chavismo-dijo-que-no-reconocera-el-fallo-de-la-cij-sobre-el-esequibo-tras-declaraciones-de-guyana/",
+    "https://lapatilla.com/2026/05/22/guyana-confia-en-que-la-cij-pondra-fin-a-su-disputa-con-venezuela-por-el-esequibo/"
+  ]
+}

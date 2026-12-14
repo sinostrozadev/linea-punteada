@@ -1,0 +1,55 @@
+{
+ "id": "frontera-por-que-canada-y-dinamarca-se-pelearon",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué Canadá y Dinamarca se pelearon 49 años con botellas?",
+ "ranura": "backlog (sin ranura asignada)",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "19 planos en 133,7 s (8,5 planos/min) · 2 cortes · 0 errores · 0 avisos · exit 0",
+  "palabras_estimadas": "~317 (dentro de 300–480; conté a mano porque no me dejaron ejecutar el conteo automático)",
+  "escenas": 7,
+  "rotulos": "8 (≥ 4)",
+  "promesa": "'Y al final…' cerca de la palabra 59 (< 77)",
+  "verificacion": "existe un informe con 9 afirmaciones y 1 corrección aplicada ('según Canadá' en los 4.000 km)"
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "ritmo_camara": 5,
+  "giro": 4,
+  "variedad": 3,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4.29,
+ "motivos": [
+  "B3: comprobé en el comunicado de Global Affairs Canada que la firma fue el 14-06-2022 en Ottawa, entre Joly, Kofod y Múte B. Egede. El comunicado no da los km ni habla de una frontera terrestre; esos datos vienen de Joly en Nunatsiaq y de AP, y el guion ya los atribuye con 'según Canadá'. El episodio de 1984 (whisky canadiense; Høyem con la bandera, el licor y la nota) coincide con Wikipedia/Whisky War. No encontré errores factuales que bloqueen.",
+  "Gancho de nivel 5: pone el lugar en el cuadro 0 (el estrecho), plantea la contradicción (defender una roca con botellas) y cierra con una pregunta en unas 30 palabras.",
+  "Cámara impecable: 0 errores y 0 avisos. Los zooms son progresivos y siempre sobre el mismo punto, así que se cumple 'el zoom orienta'.",
+  "El giro es una inversión real: Canadá gana un segundo vecino por tierra, con la cifra de los 4.000 km.",
+  "Variedad en 3: repite el andamiaje estándar (Primero/Segundo/Tercero, 'La verdad es más rara', 'Y aquí está el giro'). Esas frases son justo las que Bolita Lab prohibió y siguen en decisión abierta.",
+  "Claridad en 4: el mito ('sin nada en juego') nunca se refuta de forma explícita. Lo que había en juego, el límite marítimo, solo aparece de pasada en el giro.",
+  "Detalle menor de exactitud: 'roca de hielo y piedra'. Hans es una roca caliza pelada, no de hielo."
+ ],
+ "cambios": [
+  "'Es una roca de hielo y piedra en medio del canal Kennedy' → 'Es una roca caliza pelada en medio del canal Kennedy'",
+  "'Dicen que fue una broma de diplomáticos aburridos, sin nada en juego. La verdad es más rara.' → 'Dicen que fue una broma de diplomáticos aburridos, sin nada en juego. Pero debajo de esa roca había un mar entero en disputa.' (refuta el mito y adelanta lo que estaba en juego; además saca la frase repetida)",
+  "'Según el Gobierno de Canadá, en junio de 2022 los cancilleres…' → 'En junio de 2022, según el Gobierno de Canadá, los cancilleres de los dos países y el premier de Groenlandia firman en Ottawa. Y, como en 1984, se intercambian botellas.' (la atribución queda solo en la firma, que es lo que dice el comunicado; el cambio de botellas lo informó la prensa)",
+  "'Y aquí está el giro: esa grieta es una frontera terrestre.' → 'Pero esa grieta no es una broma: es una frontera terrestre.' (opcional: conector propio para subir la variedad)"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:07:49.765Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

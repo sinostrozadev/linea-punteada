@@ -1,0 +1,56 @@
+{
+ "id": "frontera-por-que-finlandia-y-suecia-torcieron-su",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué Finlandia y Suecia torcieron su frontera por un faro?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "22 planos en 134,0 s · 6,09 s/plano · 7 cortes · 0 errores · 2 avisos R3 (diente de sierra de zoom en escenas[3]→[4] y en escenas[5])",
+  "palabras_estimadas": "≈325 (dentro de 300–480)",
+  "escenas": 7,
+  "promesa": "'Y al final, un trueque…' cerca de la palabra 62 (≈ s 22, antes del límite de 28 s)",
+  "fuenteEnVoz": "2 escenas ('Según su texto' del acuerdo de 1985; 'Según la Sociedad Finlandesa de Faros')",
+  "informe_verificacion": "NO existe en contenido/verificaciones/: hay que escribirlo antes del render"
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 3,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4.14,
+ "motivos": [
+  "Revisé los hechos centrales en en.wikipedia.org/wiki/Märket y todos cuadran. Tamaño: 3,3 ha, unas cinco canchas, que es aceptable porque una cancha mide unos 0,7 ha. 1809: el Tratado de Fredrikshamn trazó la línea 'through the middle of the island', así que 'mitad y mitad' es correcto. Faro: lo construyó en 1885 el Gran Ducado de Finlandia, en el punto más alto, que quedaba del lado sueco. Ajuste de 1985: sin traspaso neto de territorio y con la misma costa para cada país, que es lo que dice el guion. Desde 1979 funciona automático. La línea quedó como una S invertida. Las expediciones de radioaficionados son reales (prefijo OJ0).",
+  "B3 pasa por el contenido, pero falta el informe en contenido/verificaciones/. La descripción cita Wikipedia y la portada de la Sociedad de Faros, que no son fuentes primarias. Antes del render hay que dejar el informe y citar el acuerdo de 1985 o Lantmäteriet/Maanmittauslaitos. No pude confirmar en fuente primaria la frase 'Recién en 1985 entra en vigor' (el acuerdo se habría firmado antes). Si no se confirma, conviene suavizarla.",
+  "Gancho de nivel Ñerd: la roca aparece en el cuadro 0, sigue la contradicción (la frontera hace una S) y la pregunta, todo en 29 palabras.",
+  "El giro funciona: lo que parece un error resulta ser la corrección. Le falta una cifra que lo ancle, por ejemplo los ~480 m de frontera en la isla o las 3,3 ha que no cambian.",
+  "La variedad es baja: repite el andamiaje de la tanda ('La verdad es más rara', 'Y aquí está el giro', 'Primero/Segundo/Tercero'). Esto queda pendiente de la decisión abierta de Santiago.",
+  "Los 2 avisos R3 no bloquean, pero van contra la preferencia de Santiago ('el zoom orienta'). Conviene mantener el zoom en escenas[4].planos[0] y en escenas[5].planos[2]."
+ ],
+ "cambios": [
+  "escenas[4].texto 'Recién en 1985 entra en vigor un acuerdo de límites' → 'En 1985 se ajusta la frontera por acuerdo entre Finlandia y Suecia' (salvo que el informe confirme la fecha de entrada en vigor)",
+  "escenas[5].texto 'la línea tiene que rodearlo y devolverle a Suecia lo mismo en otra parte. Por eso dibuja una S.' → 'la línea tiene que rodearlo y devolverle a Suecia lo mismo en otra parte. Por eso, en 480 metros, dibuja una S.'",
+  "escenas[4].planos[0].zoom 15.4 → 16.0 (|Δ| < 0,5 respecto al plano anterior; elimina el diente de sierra R3)",
+  "escenas[5].planos[2].zoom 15.4 → 16.4 (o quitar ese plano; elimina el aviso R3)",
+  "descripcion/fuentes 'Wikipedia: Märket' → 'Acuerdo de límites Finlandia–Suecia (1985) / Maanmittauslaitos o Lantmäteriet' + mantener Suomen Majakkaseura",
+  "escenas[0].contexto.texto 'LA VERDAD ES MÁS RARA' → 'NO FUE UN ERROR' (y la voz 'La verdad es más rara.' → 'No fue un error.') para romper el andamiaje de la tanda"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:26:13.646Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

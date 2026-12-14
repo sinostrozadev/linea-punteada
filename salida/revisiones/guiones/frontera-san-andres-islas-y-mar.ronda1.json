@@ -1,0 +1,60 @@
+{
+  "id": "frontera-san-andres-islas-y-mar",
+  "canal": "linea-punteada",
+  "titulo": "San Andrés: Colombia conservó las islas, pero no el mar 🇨🇴🇳🇮",
+  "ranura": "2026-11-27T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "197 palabras, ~90,8 s estimados, título 60 caracteres, schema + fórmula directa + cámara OK",
+    "camara": "16 planos en 91,2 s, 5,70 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "B3 falla por dos cosas: (a) la voz del gancho afirma como hecho 'perdió 75 mil kilómetros cuadrados de mar', cifra de prensa que la CIJ no da (solo razones 1:8,2 costa y 1:3,44 área) y con verbo desde el lado colombiano; (b) el polígono amarillo '~75.000 KM²' mide ~85.000 km² con la fórmula esférica y encierra San Andrés (-81,72; 12,54), Providencia, Serrana y Quitasueño, o sea pinta como 'mar perdido' las islas que el mismo gancho dice que Colombia conservó, y la bandera de Colombia queda parada dentro.",
+    "Hechos verificados contra la CIJ: 13-12-2007 (Nicaragua trató el tratado como válido más de 50 años; no hizo una delimitación marítima 'general'); 19-11-2012 (siete formaciones, unánime; frontera única; límite a 200 M de la costa nicaragüense; Quitasueño y Serrana con envolvente de 12 M); 13-07-2023 (13 a 4, sin plataforma extendida dentro de 200 M de la costa continental colombiana); 'omisiones, errores, excesos e inconsistencias' de Santos y anuncio de retiro del Pacto de Bogotá (El Dínamo). 2022 (violación de derechos en la ZEE) consistente con el informe, no reabierto.",
+    "Distancias medidas por haversine: San Andrés a Cabo Tiburón 644 km ('unos 640', mínimo medido, aunque otras fuentes dan 700–775 km según el punto de referencia); a Gran Maíz/Big Corn 149 km ('150 de Nicaragua' vale solo hasta las islas Corn; a la costa continental son ~220 km). Cotas del mapa coinciden con los puntos usados.",
+    "Neutralidad: el cuerpo es equilibrado (escena 4 da 'recuperado' y 'omisiones, errores…'; escena 5 da 2022 contra Colombia y 2023 a favor; remate honesto), pero el gancho y el título abren con el marco colombiano ('perdió', 'pero no el mar').",
+    "Fortalezas: paradoja completa con lugar en 24 palabras, primer número en la 7.ª, giro real con cifra (13 a 4), cámara limpia, remate que divide."
+  ],
+  "cambios": [
+    "OBLIGATORIO 1 (polígono): rehacer areas[0] del gancho para que NO contenga San Andrés, Providencia ni Santa Catalina (dejar un recorte o enclave alrededor de ellas, de ~12 M, o limitar el polígono a la zona al oeste/norte del límite 2012 sin cubrir el archipiélago) y que su área sea ~75.000 km² o, si no se puede, quitar el número del dibujo; hoy mide ~85.000 km². Mantener la bandera de Colombia fuera de la zona amarilla.",
+    "OBLIGATORIO 2 (cifra): en gancho.texto no afirmar la cifra como hecho de la Corte ni con 'perdió'. Propuesta: \"Colombia conservó San Andrés, a unos 640 km de su costa y a 150 de Nicaragua, pero unos 75 mil kilómetros cuadrados de mar pasaron a Nicaragua.\" (23 palabras; el primer número sigue entre las primeras 22). Cambiar el cambio de plano 'en: perdió' por una palabra que exista en la nueva frase (p. ej. 'pasaron'). Mantener '~' en rotulo/etiqueta y agregar en la descripción 'cifra de prensa; la Corte no da km²' (ya dice 'que Colombia da por perdidos y Nicaragua por recuperados', conviene sumar la aclaración).",
+    "OBLIGATORIO 3 (precisión de 'a 150 de Nicaragua'): decir 'a 150 de las islas nicaragüenses del Maíz' o 'de Nicaragua' mantener solo si el rótulo de la cota dice 'ISLAS CORN ~150 KM' y la etiqueta marca Big Corn; hoy el punto destino (-83,04; 12,17) cae sin etiqueta y el espectador lo lee como costa de Nicaragua (a ~220 km).",
+    "RECOMENDADO (título): equilibrar el marco colombiano, p. ej. \"San Andrés es de Colombia, pero el mar se repartió en La Haya 🇨🇴🇳🇮\" (≤ 70).",
+    "RECOMENDADO (escena 3): 'les trazó un círculo de 12 millas' es una simplificación (la CIJ usa un arco/envolvente de 12 M); aceptable si el dibujo lo muestra como círculo, pero decir 'un contorno de 12 millas' es más exacto."
+  ],
+  "hechos_dudosos": [
+    "75.000 km²: cifra de prensa colombiana (El País Cali, Caracol, Vanguardia); Nicaragua y otras fuentes citan más de 90.000. Sin km² en la CIJ.",
+    "'Unos 640 km' de la costa continental: depende del punto (Cabo Tiburón 644 km medido; Cartagena 713; Wikipedia 775).",
+    "1980 nulidad por Nicaragua: fuente secundaria (Externado, Wikipedia); no abierta en primaria por este revisor.",
+    "Fecha del anuncio del Pacto de Bogotá: 27–28-11-2012 según fuentes; la voz solo dice 'anunció su retiro' (sin fecha), sin riesgo."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://icj-cij.org/node/102086",
+    "https://icj-cij.org/node/101775",
+    "https://icj-cij.org/node/202955",
+    "https://www.eldinamo.cl/mundo/2012/11/28/coletazos-del-fallo-de-la-haya-colombia-anuncia-retiro-del-pacto-de-bogota/",
+    "Cálculo propio: haversine y área esférica del polígono con las coordenadas del JSON"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "frontera-mendoza-fue-chilena",
+  "canal": "linea-punteada",
+  "titulo": "Mendoza fue chilena 215 años. ¿Por qué hoy es argentina? 🇨🇱🇦🇷",
+  "ranura": "2026-11-23T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "203 palabras, ~92,2 s estimados, schema + fórmula + cámara OK",
+    "camara": "20 planos en 92,6 s, 4,63 s/plano, 2 cortes, 0 errores, 2 avisos R3"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: cambios de la ronda 1 aplicados y comprobados en el JSON; hechos y cifras coherentes; planos largos partidos (peor plano ≤ 9,8 s).",
+    "Duración estimada bajo el tope de 95 s también aplicando el factor 0,9 de la voz real."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Real cédula: es.wikipedia dice 1-08-1776; la Academia Nacional de la Historia (Argentina) da 19-08-1776 para el fin de la pertenencia de Cuyo a Chile, y la creación formal del Virreinato es 27-10-1777. Se mantiene 1 AGO 1776 (fuente citada), pero conviene que la tarjeta diga solo \"1776\" si se quiere blindar.",
+    "Ejército de los Andes: 5.423 hombres y 9.281 mulas es de es.wikipedia; otras fuentes dan cifras distintas. \"más de 5.000\" y \"más de 9.000\"? ojo: 9.281 > 9.000 sí, pero dependen de la fuente.",
+    "Nombre \"Mendoza\" en honor al gobernador: fuente secundaria divulgativa (welcomeargentina); es consenso historiográfico."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Virreinato_del_R%C3%ADo_de_la_Plata",
+    "https://repositorio.anh.org.ar/bitstream/anh/56/1/BaANH44819_Historia_de_la_Nacion_Argentina_10_-_Academia_Nacional_de_la_Historia.pdf",
+    "https://es.wikipedia.org/wiki/Mendoza_(Argentina)",
+    "https://es.wikipedia.org/wiki/Ej%C3%A9rcito_de_los_Andes"
+  ]
+}

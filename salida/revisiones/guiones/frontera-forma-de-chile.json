@@ -1,0 +1,34 @@
+{
+  "id": "frontera-forma-de-chile",
+  "canal": "linea-punteada",
+  "titulo": "Chile mide 4.270 km de largo y solo 90 km en su parte más angosta 🇨🇱",
+  "ranura": "2026-11-25T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": { "B1": true, "B2": true, "B3": true, "B4": true, "B5": true, "B6": true, "B7": true },
+  "maquina": {
+    "validar_guion": "195 palabras, ~90,6 s estimados, título 68 chars, schema + fórmula + cámara OK",
+    "camara": "16 planos en 91,0 s, 5,69 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": { "gancho": 4, "claridad": 4, "ritmo": 4, "giro": 4, "variedad": 4, "cierre": 4, "referente": 4 },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: los cinco cambios de la ronda 1 están aplicados y comprobados en el JSON: 'volcán más alto del mundo' sin 'activo'; escena 1881 con fuenteEnVoz y 'según el Tratado de Límites de 1881'; título con unidad; descripción con 'estimaciones cartográficas' y variante de 94 km; giro con cifra (600 km = 14 %, 'los otros 3.600 ya estaban').",
+    "Cronología corregida (1843 → 1881 → 1879/1929) con conector '38 años después' (1881-1843 = 38). 600/4.270 = 14,05 %; 4.270 - 600 ≈ 3.670, 'unos 3.600' aceptable."
+  ],
+  "cambios": ["Ninguno obligatorio."],
+  "hechos_dudosos": [
+    "90 km de ancho mínimo: sigue siendo estimación cartográfica repetida (es.wikipedia, Biblioteca Virtual de Defensa, ODEPA); en.wikipedia/Illapel da 94 km. La voz dice 'unos 90' y la descripción lo matiza: aceptable.",
+    "Rótulo y gancho '90 KM' sin matiz en pantalla; cubierto por 'unos 90' dicho en voz."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Chile",
+    "https://es.wikipedia.org/wiki/Goleta_Ancud",
+    "https://en.wikipedia.org/wiki/Ojos_del_Salado",
+    "https://bibliotecavirtual.defensa.gob.es/BVMDefensa/es/consulta_aut/registro.do?id=147882",
+    "https://en.wikipedia.org/wiki/Illapel",
+    "https://www.odepa.gob.cl/panorama_2019/20/"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "frontera-tierra-del-fuego-regla",
+  "canal": "linea-punteada",
+  "titulo": "Tierra del Fuego cortada con regla: 61 % Chile, 39 % Argentina",
+  "ranura": "2026-11-24T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "201 palabras, ~93,0 s estimados, schema + fórmula + cámara OK",
+    "camara": "14 planos en 93,4 s, 6,67 s/plano, 2 cortes, 0 errores, 1 aviso (R3)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 3,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "B3 falla: dos cifras de la voz no se sostienen. (1) \"27.300 para Chile y 20.700 para Argentina\" equivale a 57 %/43 %, contradice el \"61 % / 39 %\" del gancho y del cierre; el 61,43 % corresponde a ~29.500 km² (Chile) y ~18.500 km² (Argentina) sobre 47.992 km². Wikipedia en inglés mezcla ambos pares; solo el 29.485/18.507 es coherente con el 61/39. (2) \"Chile ... menos de 7.000 habitantes\": 6.656 es dato de 2012; el censo chileno 2017 da ~8.400 en la provincia de Tierra del Fuego (Porvenir 6.801, Primavera ~1.100, Timaukel ~400), y Argentina es 2022: años mezclados.",
+    "Popper (permiso argentino, oro en bahía San Sebastián 1886, fuerza armada, monedas \"Tierra del Fuego Popper 1889\", sellos \"Tierra del Fuego\" 1891, muerte 5-06-1893 a los 35) verificado. Tratado 23-07-1881, art. 3 y meridiano 68°34' verificados.",
+    "Ritmo 3: seis planos de 8,9–13,0 s (escenas[0].p0 13,0; escenas[2].p1 12,3; escenas[5].p0 11,7; escenas[4].p0 9,7; gancho 9,6; escenas[1].p0 8,9). Con los cortes propuestos: 17 planos, 0 errores, 0 avisos (probado en copia).",
+    "Duración: 93,4 s estimado, bajo el tope 95 s, pero con poco margen. Los recortes de abajo (nombres de los firmantes) dejan ~91 s sin tocar la paradoja ni las anécdotas."
+  ],
+  "cambios": [
+    "escenas[3].texto: \"De casi 48.000 kilómetros cuadrados, 27.300 quedaron para Chile y 20.700 para Argentina.\" → \"De casi 48.000 kilómetros cuadrados, unos 29.500 quedaron para Chile y 18.500 para Argentina.\" (en escenas[3].tarjetas[0]: texto \"27.300 / 20.700\" → \"29.500 / 18.500\"; el rotulo \"27.300\"/aparecerEn \"27.300\" → \"29.500\")",
+    "escenas[3].texto (recorte de ~2 s): \"Firmaron Bernardo de Irigoyen por Argentina y Francisco de Borja Echeverría por Chile.\" → \"Firmaron Irigoyen por Argentina y Echeverría por Chile.\" (cambiar escenas[3].planos[1].en de \"Argentina\" a \"Argentina\" se mantiene; revisar que aparezca antes de \"Chile\")",
+    "escenas[6].texto: \"Chile tiene el 61 % de la isla y menos de 7.000 habitantes. Argentina, el 39 %, más de 190.000 y las ciudades de Río Grande y Ushuaia.\" → \"Chile tiene el 61 % de la isla y unos 8.000 habitantes. Argentina, el 39 %, más de 190.000 y las ciudades de Río Grande y Ushuaia.\"",
+    "props.escenas[0].planos: insertar entre los dos existentes {\"centro\":[-69.3,-49.8],\"zoom\":4.5,\"entrada\":\"zoom\",\"deriva\":0.3,\"en\":\"Patagonia\"} (antes: plano de 13,0 s → después: 9,8 + 3,2 s)",
+    "props.escenas[2].planos: añadir un 3.er plano {\"centro\":[-69.6,-54],\"zoom\":6.3,\"entrada\":\"zoom\",\"deriva\":0.3,\"en\":\"kilómetros\"} (antes: plano de 12,3 s → después: 5,1 + 7,2 s)",
+    "props.escenas[5].planos: insertar entre los dos existentes {\"centro\":[-68.3,-53.9],\"zoom\":6.7,\"entrada\":\"zoom\",\"deriva\":0.3,\"en\":\"menos\"} y cambiar su \"en\" a la palabra que corresponda tras el cambio de texto de arriba, p. ej. \"unos\" (antes: plano de 11,7 s → después: 4,5 + 7,2 s). Nota: las pruebas de cámara usaron \"menos\"; con \"unos\" la partición es equivalente.",
+    "fuentes: reemplazar la línea de Wikipedia de la isla por una que respalde 29.485 / 18.507 km² (61,43 % / 38,57 %) y añadir censo INE 2017 (provincia de Tierra del Fuego ≈ 8.364 hab.); y en contenido/verificaciones/tierra-del-fuego-regla.md corregir las dos filas de superficie y habitantes"
+  ],
+  "hechos_dudosos": [
+    "Superficie: Wikipedia (en) da 27.294/20.698 km² junto a 61,43/38,57 %, que son inconsistentes entre sí; otras fuentes dan 29.484,7 km² para el lado chileno. Redondear \"unos 29.500 / 18.500\" es lo que cuadra con 61/39.",
+    "Popper: la fecha de llegada y el permiso varían (1884–1890 según la fuente); Wikipedia dice permiso y expedición de 1886. Mantener \"1886\" con esa atribución implícita.",
+    "Inscripción de las monedas: en.wikipedia habla de \"El Paramo\"/\"Lavaderos de Oro del Sur\"; los catálogos numismáticos (Numisquare, CoinVarieties) leen \"TIERRA DEL FUEGO POPPER 1889\" en el anverso. El texto \"con su apellido\" es correcto.",
+    "Meridiano 68°34' O es de Greenwich según el tratado; posteriores correcciones de demarcación no se mencionan (bien)."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Isla_Grande_de_Tierra_del_Fuego",
+    "https://en.wikipedia.org/wiki/Julius_Popper",
+    "https://telencuestas.com/censos-de-poblacion/chile/2017/magallanes-y-de-la-antartica-chilena/tierra-del-fuego",
+    "https://www.numisquare.com/5-gramos-1889-5470493710.html",
+    "https://www.firstissues.org/countries/tdf.html"
+  ]
+}

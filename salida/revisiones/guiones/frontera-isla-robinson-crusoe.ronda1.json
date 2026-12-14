@@ -1,0 +1,44 @@
+{
+  "id": "frontera-isla-robinson-crusoe",
+  "canal": "linea-punteada",
+  "titulo": "Existe una isla Robinson Crusoe y está a 670 km de Chile 🇨🇱",
+  "ranura": "2026-11-28T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": { "B1": true, "B2": true, "B3": true, "B4": true, "B5": true, "B6": true, "B7": true },
+  "maquina": {
+    "validar_guion": "196 palabras, ~88,3 s estimados, schema + fórmula + cámara OK",
+    "camara": "18 planos en 88,7 s, 4,93 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": { "gancho": 4, "claridad": 4, "ritmo": 4, "giro": 4, "variedad": 4, "cierre": 3, "referente": 3 },
+  "promedio": 3.71,
+  "motivos": [
+    "Hechos, cifras y fechas verificados en fuentes (1704, 4 años 4 meses, 2-02-1709, 1719, 670 km, 1966, Dresden 14-03-1915); sin errores ni opinión en la voz.",
+    "Estructura: el giro (1966: Selkirk no pisó la isla que lleva su nombre) es lo mejor del guion, pero la escena del Dresden va DESPUÉS y lo deja sin fuerza; el remate sobre Selkirk queda desconectado del último hecho (cierre 3).",
+    "Referente es un largo de isla chilena (223 K), no un Short viral modelado; el parecido al arranque directo es razonable pero sin outlier de Short comparable (referente 3).",
+    "Título sin contradicción fuerte: 'Existe una isla Robinson Crusoe' es una rareza informativa; el gancho de la voz (el personaje nunca existió) es más fuerte."
+  ],
+  "cambios": [
+    "Reordenar escenas en orden cronológico: mover la escena 1915 (Dresden) ANTES de la escena del giro 1966 (orden: 1704, cabras, 1709/1719, 1915, giro 1966). El giro debe ser el último hecho y pegarse al remate.",
+    "Ajustar la apertura de la escena 1966: sustituir 'Casi 250 años después' por 'En 1966' ('Casi 250 años después' es ambiguo: 1719→1966 son 247, pero desde el rescate de 1709 son 257). Ejemplo: 'Y en 1966, Chile rebautizó Más a Tierra como Robinson Crusoe. A Más Afuera, la otra isla grande, la llamó Alejandro Selkirk, aunque nada indica que él la pisara.' Reubicar los planos/etiquetas: la escena del Dresden pasa a planos de bahía Cumberland sin el área verde de 1966.",
+    "Dar al Dresden un gancho propio o recortarlo a una frase con el dato pintoresco verificado (la tripulación estaba en un partido de fútbol en tierra según en.wikipedia Battle of Más a Tierra) en vez de 'Hoy el naufragio es un sitio de buceo', o eliminar la escena si empuja el guion sobre 90 s reales.",
+    "Remate: mantener la pregunta, pero que siga inmediatamente a la escena 1966; opcional reforzar con la cota 165 km no (no usar: fuentes discrepan 165 vs 183 km).",
+    "Título (opcional, recomendado): incluir la contradicción, p. ej. 'La isla Robinson Crusoe existe… pero Crusoe no 🇨🇱' (≤ 70 caracteres, con el lugar nombrado)."
+  ],
+  "hechos_dudosos": [
+    "Selkirk y Más Afuera: en.wikipedia dice 'probably never saw' esa isla (unos 180 km al oeste); es.wikipedia dice que fue dejado en la otra isla. La voz dice 'nada indica que él la pisara': correcto, mantener ese suavizado.",
+    "Motivo del cambio de 1966: en.wikipedia lo ve turístico/literario; es.wikipedia cita la campaña de Blanca Luz Brum a Frei. No se dice en la voz: bien. Fecha exacta: en.wikipedia 1-01-1966, otras fuentes enero 1966; solo se dice el año.",
+    "Dresden: no es seguro si la explosión final fue por fuego británico o cargas propias; la voz ('lo atacaron y su tripulación lo hundió') es compatible con las fuentes. La nota de 'aguas neutrales' se omite, correcto.",
+    "Selkirk 'dudaba de que su barco aguantara' es el relato estándar (nave con filtraciones, capitán Stradling); la descripción dice 'pidió que lo dejaran allí': ok.",
+    "'Les dieron un mosquete, un hacha, una olla y una Biblia': verificado (además cuchillo, ropa de cama)."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Alexander_Selkirk",
+    "https://en.wikipedia.org/wiki/Robinson_Crusoe_Island",
+    "https://en.wikipedia.org/wiki/Robinson_Crusoe",
+    "https://en.wikipedia.org/wiki/Battle_of_M%C3%A1s_a_Tierra",
+    "https://es.wikipedia.org/wiki/Isla_Alejandro_Selkirk"
+  ]
+}

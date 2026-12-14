@@ -1,0 +1,35 @@
+{
+  "id": "frontera-san-andres-islas-y-mar",
+  "canal": "linea-punteada",
+  "titulo": "San Andrés es de Colombia, pero La Haya repartió su mar 🇨🇴🇳🇮",
+  "ranura": "2026-11-27T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {"B1": true, "B2": true, "B3": true, "B4": true, "B5": true, "B6": true, "B7": true},
+  "maquina": {
+    "validar_guion": "199 palabras, ~91,5 s estimados, título 60 caracteres, schema + fórmula directa + cámara OK",
+    "camara": "16 planos en 91,9 s, 5,75 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo": 4, "giro": 4, "variedad": 4, "cierre": 4, "referente": 4},
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: los 3 cambios obligatorios aplicados y comprobados en el JSON. Polígono recortado: con point-in-polygon, San Andrés, Providencia, Serrana, Quitasueño y la bandera quedan fuera de la zona amarilla; área ~61.000 km², sin cifra dibujada (etiqueta 'MAR QUE PASÓ A NICARAGUA'), por lo que no contradice los 'unos 75 mil' de prensa de la voz.",
+    "Gancho neutral: 'pasaron a Nicaragua' en vez de 'perdió'; plano 'en: pasaron' existe en el texto; cota 'ISLAS CORN' dicha como '150 KM A CORN'; descripción aclara que la cifra es de prensa y que la Corte no da km². Título equilibrado (CIJ 2012, 2007, 2023 reverificados en ronda 1).",
+    "Pendiente menor, no bloqueante: 'unos 75 mil' sigue siendo cifra de prensa dicha en voz sin atribuir; la descripción y el '~' lo cubren. El polígono es esquemático (el área real no se dibuja a escala)."
+  ],
+  "cambios": ["Ninguno obligatorio."],
+  "hechos_dudosos": [
+    "75.000 km²: cifra de prensa colombiana; Nicaragua cita más de 90.000; la CIJ no da km².",
+    "'Unos 640 km' de la costa continental: 644 km medido a Cabo Tiburón; otras fuentes 700–775 según punto.",
+    "Nulidad de 1980 por Nicaragua: fuente secundaria."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://icj-cij.org/node/102086",
+    "https://icj-cij.org/node/101775",
+    "https://icj-cij.org/node/202955",
+    "https://www.eldinamo.cl/mundo/2012/11/28/coletazos-del-fallo-de-la-haya-colombia-anuncia-retiro-del-pacto-de-bogota/",
+    "Cálculo propio: área esférica y point-in-polygon con las coordenadas del JSON"
+  ]
+}

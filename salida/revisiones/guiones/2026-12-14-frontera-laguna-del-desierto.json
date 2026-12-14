@@ -1,0 +1,25 @@
+{
+ "canal": "linea-punteada",
+ "id": "2026-12-14-frontera-laguna-del-desierto",
+ "titulo": "Argentina devolvió la bandera chilena, no Laguna del Desierto",
+ "ranura": "vie 2026-12-18 12:00",
+ "ronda": 2,
+ "aprobado": true,
+ "bloqueantes": [],
+ "maquina": {
+  "validar-guion": "OK; 198 palabras, ~88,6 s estimados (sin cierre)",
+  "camara": "17 planos en 89,0 s, 5,24 s/plano, 4 cortes, 0 errores, 0 avisos"
+ },
+ "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4},
+ "promedio": 4.0,
+ "motivos": [
+  "Cumplido lo pedido en ronda 1: 198 palabras (antes 214), 37 km 'de la laguna', remate anclado en la bandera, pie 'LA BANDERA · HOY EN CHILE', cámara sin errores. La estimación de la máquina (~89 s) está en el borde alto de 70–90; con voz +18 % el autor calcula ~75 s: aceptable.",
+  "Hechos: Diario de Cuyo 2017 (6-11-1965, bandera al Edificio Centinela, ~51 años, Bullrich a Bachelet, versiones opuestas de Merino) confirmado en web. Composición del tribunal (Nieto, Galindo Pohl, Nikken, Barberis, Benadava chileno) y voto de minoría de Galindo confirmados por búsqueda; Benadava en contra en 1995 confirmado. El PDF primario del laudo es escaneado y no pude leer el '3 votos a 2' literal: queda apoyado en la tabla del autor y en la composición. Riesgo bajo.",
+  "Variedad: sin bloqueo; ángulo distinto al Short del 05-11. Atención a no repetir el encuadre con el Short de la Bandera de los Andes (dom 20).",
+  "Promedio exacto en el mínimo (4,0): ritmo y gancho sin margen; no hay puntaje bajo 3."
+ ],
+ "cambios": [
+  "Opcional: si en el render con voz real pasa de 90 s, quitar 'para autos' o la frase del laudo de 1902.",
+  "Opcional: verificar el '3 votos a 2' en el texto del laudo ya impreso antes de publicar (la tabla lo cita)."
+ ]
+}

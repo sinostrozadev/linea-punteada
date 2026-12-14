@@ -1,0 +1,54 @@
+{
+  "id": "frontera-primer-bebe-antartico",
+  "canal": "linea-punteada",
+  "titulo": "El primer bebé de la Antártida nació en 1978. ¿Para qué? 🇦🇷🇨🇱🇦🇶",
+  "ranura": "2026-12-04T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "205 palabras, ~89,2 s estimados, schema + fórmula + cámara OK",
+    "camara": "19 planos en 89,6 s, 4,72 s/plano, 5 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: cambios obligatorios de la ronda 1 aplicados y comprobados en el JSON; validar-guion y camara sin errores.",
+    "Sin afirmaciones de una sola fuente en la voz tras los cambios."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Tratado Antártico art. IV.2: la voz dice 'servirá de base para reclamar soberanía'; el texto oficial dice 'constituirá fundamento para hacer valer, apoyar o negar' una reclamación: simplificación aceptable.",
+    "Camacho nació el 21-11-1984 a las 06:30 en Villa Las Estrellas / Base Frei, padre Germán Camacho cirujano y oficial de la FACh: confirmado en 24 Horas y en.wikipedia (Juan Pablo Camacho).",
+    "Palma: 7-01-1978 (Guinness, en.wikipedia, Explorersweb; es.wikipedia usaba 6-01 según la tabla). Padre: capitán Jorge Emilio Palma, jefe del destacamento del Ejército (en.wikipedia); madre 7 meses de embarazo (otras fuentes 6), no se dice en la voz.",
+    "Villa Las Estrellas inaugurada el 9-04-1984: 24 Horas y en.wikipedia coinciden."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Emilio_Palma",
+    "https://es.wikipedia.org/wiki/Emilio_Marcos_Palma",
+    "https://explorersweb.com/born-in-antarctica-the-white-continent-has-11-citizens/",
+    "https://en.wikipedia.org/wiki/List_of_people_born_at_Esperanza_Base",
+    "https://en.wikipedia.org/wiki/Juan_Pablo_Camacho",
+    "https://www.24horas.cl/tendencias/espectaculosycultura/chile-en-la-antartica-a-treinta-anos-del-primer-chileno-nacido-en-el-fin-del-mundo---1506774"
+  ]
+}

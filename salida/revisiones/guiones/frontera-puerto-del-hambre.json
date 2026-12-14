@@ -1,0 +1,57 @@
+{
+  "id": "frontera-puerto-del-hambre",
+  "canal": "linea-punteada",
+  "titulo": "Puerto del Hambre: la fundó España, la bautizó un inglés 🇨🇱🇬🇧",
+  "ranura": "2026-12-03T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "201 palabras, ~90,6 s estimados, título 61 chars, schema + fórmula + cámara OK",
+    "camara": "21 planos en 91,0 s, 4,33 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: los 4 cambios de la ronda 1 aplicados y comprobados en el JSON (título 61 chars; 'Y el socorro nunca llegó'; sin canelo; 'vacía y casi sin sobrevivientes').",
+    "Quedan solo hechos con 2+ fuentes; la descripción coincide con la voz."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "'Interrogó en latín': es el testimonio del propio Sarmiento (Carta a Burghley); aceptable porque dice 'la reina Isabel lo interrogó en latín' pero podria suavizarse a 'habló con él en latín' (opcional).",
+    "'Invierno tras invierno': la colonia duro ~2-3 inviernos; aceptable.",
+    "Mes de llegada de Cavendish: enero vs febrero de 1587; la voz dice solo 1587 (OK)."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Ataques_de_piratas_en_Valpara%C3%ADso",
+    "https://www.mgar.net/exp/gamboa.htm",
+    "https://www.eldebate.com/historia/20250621/sarmiento-gamboa-cronista-incas-cazapiratas-experto-marino-estrecho-magallanes_309439.html",
+    "https://www.redalyc.org/journal/5175/517554417002/html/",
+    "https://www.revistahipogrifo.com/index.php/hipogrifo/article/download/164/222/1639",
+    "https://www.thehistoryblog.com/archives/75800",
+    "https://laprensaaustral.cl/2026/03/21/moneda-enterrada-hace-440-anos-confirma-ubicacion-exacta-de-la-fundacion-de-ciudad-rey-don-felipe-frente-al-estrecho/",
+    "https://diario.uach.cl/localizan-sitio-exacto-de-la-fundacion-de-puerto-del-hambre/",
+    "https://www.scielo.cl/scielo.php?pid=S0034-98872010001200017&script=sci_arttext",
+    "https://en.wikipedia.org/wiki/Puerto_del_Hambre"
+  ]
+}

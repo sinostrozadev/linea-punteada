@@ -1,0 +1,58 @@
+{
+  "id": "frontera-mendoza-fue-chilena",
+  "canal": "linea-punteada",
+  "titulo": "Mendoza fue chilena 215 años. ¿Por qué hoy es argentina? 🇨🇱🇦🇷",
+  "ranura": "2026-11-23T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "203 palabras, ~92,1 s estimados, schema + fórmula + cámara OK",
+    "camara": "15 planos en 92,5 s, 6,16 s/plano, 2 cortes, 0 errores, 3 avisos (R3)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 3,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Hechos verificados (fundación 2-03-1561, Castillo, San Juan 1562, San Luis 1594, real cédula 1776, Ejército de los Andes, Chacabuco 12-02-1817, área metropolitana >1 M); sin disputa de fondo y sin opinión en la voz.",
+    "Único punto bajo: ritmo 3. Seis planos duran 8,5–11,7 s (gancho 11,7; escenas[2].p0 11,3; escenas[4].p0 11,0; escenas[3].p0 9,9; escenas[0].p0 9,3; escenas[1].p1 8,5). Con los cortes de plano propuestos el promedio sube a 4,0 y no hay errores de cámara (probado en copia: 20 planos, 0 errores, 2 avisos R3 ya existentes).",
+    "Veredicto: rechazado en ronda 1 SOLO por el promedio 3,86 < 4; aplicar los cambios de abajo (todos mecánicos, sin tocar el texto salvo 200→190) lo deja en aprobado."
+  ],
+  "cambios": [
+    "props.gancho.planos: añadir un 2.º plano {\"centro\":[-69.6,-33.6],\"zoom\":5.7,\"entrada\":\"zoom\",\"deriva\":0.3,\"en\":\"Cómo\"} (antes: un solo plano de 11,7 s → después: 9,2 s + 2,5 s)",
+    "props.escenas[1].planos: insertar entre los dos planos existentes {\"centro\":[-68.0,-32.8],\"zoom\":7.7,\"entrada\":\"zoom\",\"deriva\":0.3,\"en\":\"apellido\"} (antes: planos de 7,9 s y 8,5 s → después: 5,5 + 2,5 + 8,5 s)",
+    "props.escenas[2].planos: insertar entre los dos existentes {\"centro\":[-69.2,-33.1],\"zoom\":6.9,\"entrada\":\"zoom\",\"deriva\":0.3,\"en\":\"queda\"} (antes: plano de 11,3 s → después: 5,7 + 5,6 s)",
+    "props.escenas[3].planos: insertar entre los dos existentes {\"centro\":[-60.5,-34.3],\"zoom\":5.2,\"entrada\":\"zoom\",\"deriva\":0.3,\"en\":\"capital\"} (antes: plano de 9,9 s → después: 5,4 + 4,5 s)",
+    "props.escenas[4].planos: insertar entre los dos existentes {\"centro\":[-69.2,-32.9],\"zoom\":8.2,\"entrada\":\"zoom\",\"deriva\":0.3,\"en\":\"Ejército\"} (antes: plano de 11,0 s → después: 5,9 + 5,1 s)",
+    "escenas[2].texto: \"Mendoza queda a unos 200 kilómetros de Santiago, en línea recta\" → \"Mendoza queda a unos 190 kilómetros de Santiago, en línea recta\"; y en escenas[2].cotas[0].texto y rotulo.texto/dice: \"~200 KM\"/\"200 KM\"/\"200\" → \"~190 KM\"/\"190 KM\"/\"190\" (el cálculo propio da 180–190 km; 200 es redondeo flojo)",
+    "descripcion: \"Con mapas satelitales recorremos\" → \"Con mapas recorremos\" (solo si el render no usa satélite; menor)"
+  ],
+  "hechos_dudosos": [
+    "Real cédula: es.wikipedia dice 1-08-1776; la Academia Nacional de la Historia (Argentina) da 19-08-1776 para el fin de la pertenencia de Cuyo a Chile, y la creación formal del Virreinato es 27-10-1777. Se mantiene 1 AGO 1776 (fuente citada), pero conviene que la tarjeta diga solo \"1776\" si se quiere blindar.",
+    "Ejército de los Andes: 5.423 hombres y 9.281 mulas es de es.wikipedia; otras fuentes dan cifras distintas. \"más de 5.000\" y \"más de 9.000\"? ojo: 9.281 > 9.000 sí, pero dependen de la fuente.",
+    "Nombre \"Mendoza\" en honor al gobernador: fuente secundaria divulgativa (welcomeargentina); es consenso historiográfico."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Virreinato_del_R%C3%ADo_de_la_Plata",
+    "https://repositorio.anh.org.ar/bitstream/anh/56/1/BaANH44819_Historia_de_la_Nacion_Argentina_10_-_Academia_Nacional_de_la_Historia.pdf",
+    "https://es.wikipedia.org/wiki/Mendoza_(Argentina)",
+    "https://es.wikipedia.org/wiki/Ej%C3%A9rcito_de_los_Andes"
+  ]
+}

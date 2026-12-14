@@ -1,0 +1,70 @@
+{
+  "id": "frontera-julius-popper-tierra-del-fuego",
+  "canal": "linea-punteada",
+  "titulo": "Tierra del Fuego: un rumano acuñó su propia moneda de oro 🇨🇱🇦🇷",
+  "ranura": "2026-12-05T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "201 palabras, ~91,2 s estimados, título 62 chars, schema + fórmula + cámara OK",
+    "camara": "20 planos en 91,6 s, 4,58 s/plano, 6 cortes, 0 errores, 0 avisos (planos largos: 9,4 s en escenas[0][0], 9,7 s en escenas[5][0]; 1,4 s en escenas[6][0])"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "ritmo": 3,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 3,
+    "referente": 3
+  },
+  "promedio": 3.29,
+  "motivos": [
+    "B3: la estampilla de 1891 no era 'para llevar cartas hasta Punta Arenas': es.wikipedia la describe como sobretasa de 10 centavos (= 10 centigramos de oro) para pagar a los mensajeros que llevaban cartas desde sus establecimientos hasta una oficina postal oficial, argentina o chilena (como Punta Arenas); firstissues dice 'Ushuaia o Punta Arenas'. Dicho así en la voz sobreafirma.",
+    "B3/claridad: el gancho dice que Popper 'acuñó' la moneda 'en una isla', y la escena 4 dice que la mandó acuñar 'en Buenos Aires'. La voz se contradice (es.wikipedia: las de 5 g salieron primero de sus talleres y luego de la Casa de Moneda; patfotos: la de 1 g, Buenos Aires).",
+    "Sobriedad con los selk'nam: la frase 'quedó ligado a la violencia contra los selk'nam' es sobria pero vaga, y minimiza lo que dicen las fuentes (es.wikipedia: 'cazador de indios', álbum fotográfico de 1887 con selk'nam abatidos; en.wikipedia citando a Odone y Palma 2003 y Ray 2007: 'principal perpetrador'; BioBioChile y Ushuaia24 coinciden). Además, en esa escena las banderas de Chile y Argentina aparecen con expresión 'sorpresa' y 'enojo' (aparecerEn 'gobernadores', quedarse 0 = hasta el fin de la escena), o sea con caritas reaccionando mientras la voz habla de la violencia contra un pueblo: tono inadecuado.",
+    "Claridad: 'La chica dice El Páramo' no se entiende sin ver la moneda; la escena 4 mezcla compañía, acuñación y leyenda en tres frases sueltas.",
+    "Ritmo: tres planos de 9,4 a 9,7 s (escenas[0][0], escenas[5][0], gancho 7,4 s) y uno de 1,4 s (escenas[6][0]). Giro débil: 'guardia propia' no es una inversión, la tensión real (violencia + gobernadores) queda sin hechos.",
+    "Referente: el outlier (Más Allá del Mapa, 365 K en 83 s) cuenta una disputa con causa y consecuencia; este guion es una lista de hitos de Popper con un 'pionero o usurpador' cuya premisa de 'usurpador' la voz nunca da (no dice que lo fuera ante nadie), así que el remate no es del todo honesto.",
+    "Verificado sin problema: nació en Bucarest en 1857; llegó a Buenos Aires en 1885; expedición de septiembre de 1886; El Páramo en la bahía San Sebastián, ≈22 km al este del meridiano 68°34' (cálculo propio, coincide); compañía Lavaderos de Oro del Sur; monedas de 1 y 5 g, 1889, la de 1 g con 'El Páramo - Un Gramo'; guardia uniformada; conflicto con los gobernadores Paz y Cornero (es.wikipedia en las páginas de ambos: Paz renunció en 1890 tras choques con Popper, Cornero fue suspendido en 1893 por presión de Popper); muerte repentina en Buenos Aires en junio de 1893; empresa deshecha. Coordenadas (El Páramo -68.23,-53.09; Punta Arenas; Buenos Aires; cabo Espíritu Santo; meridiano -68.567) dentro de tolerancia."
+  ],
+  "cambios": [
+    "gancho.texto: \"un ingeniero rumano acuñó su propia moneda de oro en una isla repartida entre Chile y Argentina\" → \"un ingeniero rumano mandó acuñar su propia moneda de oro en una isla repartida entre Chile y Argentina\" (24 palabras, número dentro de las 22 primeras; así coincide con la escena 4). Actualizar también el título: \"Tierra del Fuego: un rumano acuñó su propia moneda de oro\" → \"Tierra del Fuego: un rumano tuvo su propia moneda de oro\" (<70, lugar nombrado), y la descripción donde diga 'acuñó'.",
+    "escenas[4].texto (estampilla): \"En 1891 emitió su propia estampilla: diez centavos de oro, para llevar cartas hasta Punta Arenas, en Chile.\" → \"En 1891 emitió su propia estampilla de diez centavos, para pagar el reparto de sus cartas hasta el correo oficial, como el de Punta Arenas, en Chile.\" (mantener rotulo.dice 'centavos'; la tarjeta '1891 · LA ESTAMPILLA DE POPPER' queda).",
+    "escenas[3].texto: \"En Buenos Aires mandó acuñar piezas de oro de 1 y 5 gramos. La chica dice El Páramo.\" → \"En Buenos Aires mandó acuñar piezas de oro de 1 y 5 gramos. La de un gramo lleva grabado El Páramo.\" y cambiar el plano escenas[3].planos[1].en de \"chica\" a \"grabado\" (clave 'Páramo' se mantiene).",
+    "escenas[5].texto (giro): \"Su nombre quedó ligado también a la violencia contra los selk'nam.\" → \"Sus hombres participaron además en las matanzas de los selk'nam, el pueblo originario de la isla.\" (sobrio, sin detalle gráfico, respaldado por es.wikipedia, en.wikipedia/Odone-Palma, BioBioChile). Ajustar planos[1].en de \"violencia\" a \"matanzas\" y clave 'selk'nam' se mantiene. Añadir a fuentes[] Odone y Palma, 'La muerte exhibida' (http://www.rchav.cl/2004_4_ame12_odone_&_palma.html) y Memoria Chilena (https://www.memoriachilena.gob.cl/602/w3-article-93345.html).",
+    "escenas[5].banderas: quitar las dos banderas (CL 'sorpresa', AR 'enojo') o ponerlas en expresion 'normal'; con caritas animadas no se puede hablar de una matanza. Si se quiere conservar la tensión con los gobernadores, que aparezcan solo hasta la palabra 'enemigos' (aparecerEn 'gobernadores' y quitar del plano de 'matanzas').",
+    "escenas[5].etiquetas: la etiqueta 'TERRITORIO SELK'NAM' en [-68.7,-54.2] queda al sur de donde ocurrió todo (estepa del norte, bahía San Sebastián); moverla a [-68.9,-53.5] o similar (zona norte-centro), sin pin de fondo.",
+    "remate: \"¿Popper fue un pionero o un usurpador?\" → \"¿Fue Popper un empresario audaz o un invasor de tierras ajenas?\" (honesto con lo dicho: concesión del gobierno argentino, guardia propia, matanzas, choque con los gobernadores); remateEtiquetas '¿PIONERO?' → '¿EMPRESARIO?' y '¿USURPADOR?' → '¿INVASOR?'.",
+    "Ritmo: partir escenas[0].planos[0] (9,4 s) en dos planos (p.ej. nuevo plano a mitad con en 'Bucarest' y centro [-68.3,-53.4] zoom 8.5 entrada zoom); partir escenas[5].planos[0] (9,7 s) con un plano con en 'armada'; alargar escenas[6].planos[0] (1,4 s) cambiando planos[1].en de \"Buenos\" a \"Aires\" y la etiqueta BUENOS AIRES aparecerEn \"Aires\".",
+    "escenas[6].tarjetas: \"5 DE JUNIO, BUENOS AIRES\" → \"BUENOS AIRES\" (es.wikipedia da 5 o 6 de junio; la voz solo dice 1893)."
+  ],
+  "hechos_dudosos": [
+    "Estampilla: valor en 'centavos de oro' / destino hasta Punta Arenas: ver B3. Era una sobretasa de 10 centavos (10 centigramos de oro), circuló de enero a agosto de 1891 (es.wikipedia) y Popper fue juzgado por emitirla y absuelto.",
+    "Lugar de acuñación: es.wikipedia (5 g en sus talleres, luego Casa de Moneda, 200 de 5 g y 1.000 de 1 g) vs patfotos (1 g, Buenos Aires). Con 'mandó acuñar... en Buenos Aires' la voz queda en lo respaldado por ambas.",
+    "Muerte: 5 o 6 de junio de 1893 (es.wikipedia da las dos); causa no establecida (infarto oficial, sospecha de veneno). La voz solo dice 'de repente' y 1893: correcto.",
+    "Violencia selk'nam: las fuentes son sólidas pero hay un caso concreto citado (matanza de San Sebastián de noviembre de 1886) que es.wikipedia atribuye a Ramón Lista y NO a Popper; la voz no debe asignarle esa matanza ni un número. La frase propuesta no lo hace.",
+    "Gobernadores: respaldado en es.wikipedia (Julio Popper, Félix Mariano Paz, Mario Cornero) y en Hahr/Duke (abstract); en.wikipedia no lo menciona. Suficiente para 'lo contaron entre sus enemigos'; si se quiere más firmeza: 'chocó con los dos primeros gobernadores'."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Julio_Popper",
+    "https://en.wikipedia.org/wiki/Julius_Popper",
+    "https://es.wikipedia.org/wiki/Genocidio_selknam",
+    "https://www.biobiochile.cl/noticias/2015/06/07/popper-y-mclennan-los-responsables-del-exterminio-selk-nam-en-tierra-del-fuego.shtml",
+    "http://www.rchav.cl/2004_4_ame12_odone_&_palma.html",
+    "https://es.wikipedia.org/wiki/F%C3%A9lix_Mariano_Paz",
+    "https://es.wikipedia.org/wiki/Mario_Cornero",
+    "https://www.firstissues.org/countries/tdf.html"
+  ]
+}

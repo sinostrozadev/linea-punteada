@@ -1,0 +1,27 @@
+{
+ "canal": "linea-punteada",
+ "id": "2026-12-14-frontera-ohiggins-lima",
+ "titulo": "El padre de la patria chilena vivió 19 años y murió en Lima",
+ "ranura": "sáb 2026-12-19 18:00",
+ "ronda": 2,
+ "aprobado": true,
+ "bloqueantes": [],
+ "maquina": {
+  "validar-guion": "OK; 334 palabras, ~139,7 s estimados (sin cierre): en el borde del tope 140 s",
+  "camara": "23 planos en 139,2 s, 6,05 s/plano, 10 cortes, 0 errores, 0 avisos"
+ },
+ "puntajes": {"gancho": 5, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4},
+ "promedio": 4.14,
+ "motivos": [
+  "Cumplido lo pedido en ronda 1: la paradoja completa ('gobernó seis años, vivió diecinueve en Perú y murió en Lima') está en la 1.ª frase; sillón atribuido ('según el relato tradicional'); haciendas con 'gobierno de San Martín' y 'habían sido de un realista'; vapores como 'intentó volver varias veces'; 'Suena a un destierro' eliminado; remate 'Chile tardó 26 años en traerlo; Perú lo hizo Gran Mariscal… ¿Quién lo trató mejor?' divide de verdad.",
+  "Verificado en web: 26 años (oct. 1842 → ene. 1869, BCN: 11-01-1869); Casa O'Higgins en Jirón de la Unión 554, centro cultural de la PUCP desde 2008 (en.wikipedia); sillón y hora (12:30 del 24-10) en La Tercera 2024, de modo que 'murió ese mediodía' es correcto; Bulnes 1842 según BCN.",
+  "Matiz (no bloqueante): 'Perú le guarda su casa' simplifica: la casa la administra la PUCP, pero la restauración de 2008 la financió primero el Ejército de Chile y luego fondos de Cancillería (en.wikipedia/El Mostrador). Atribuir todo a Perú sesga un poco el remate.",
+  "'En Chile casi no se cuenta esta parte' es una opinión sin fuente; suave, pero mejor quitarla.",
+  "Duración al borde (139,7 s estimados con voz +8 %): si el TTS real pasa de 140 s, hay que recortar."
+ ],
+ "cambios": [
+  "Recomendado: en 'hoy' o en el remate decir que la casa fue restaurada con apoyo chileno (p. ej. 'Perú le guarda su casa, restaurada con ayuda de Chile') o cambiar a 'en Lima le guardan su casa'.",
+  "Opcional: quitar 'En Chile casi no se cuenta esta parte' (sin fuente) y con ello ~10 palabras de margen de duración.",
+  "Si el render con voz real pasa de 140 s, recortar la línea de Vicuña Mackenna o 'azúcar y aguardiente'."
+ ]
+}

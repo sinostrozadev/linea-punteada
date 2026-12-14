@@ -1,0 +1,60 @@
+{
+  "id": "frontera-malvinas-500-km",
+  "canal": "linea-punteada",
+  "titulo": "Malvinas: a 500 km de Argentina y 12.700 de Londres 🇦🇷🇬🇧",
+  "ranura": "2026-11-23T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": false,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "212 palabras, ~103,8 s estimados (fuera de 62-95 s), schema + fórmula + cámara OK",
+    "camara": "13 planos en 104,2 s, 8,01 s/plano, 2 cortes, 0 errores, 1 aviso R3"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 3,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Hechos verificados (649/255/3, 74 días, 1.513 a 3, res. 2065 94-0-14, ~500 km, Clio 1833, Constitución 1994, feriado 2 abril). Las dos versiones están presentes.",
+    "B6: el gancho dice 'pero son británicas', afirmación de soberanía en tema disputado; la voz debe decir 'administra', no 'son'.",
+    "Duración estimada 103,8 s: el render se rechaza sobre 95 s; hay que recortar ~15-20 palabras.",
+    "La cota '~500 KM' va de Río Gallegos a Stanley (~725 km medidos en el mapa); los ~500 km son la distancia mínima a la costa patagónica.",
+    "Ritmo 8 s/plano (>8 s baja el puntaje); no hay giro real, el cierre de 1994 es el desenlace previsible."
+  ],
+  "cambios": [
+    "gancho.texto: 'a unos doce mil setecientos de Londres, pero son británicas. Argentina las reclama. El Reino Unido las administra desde 1833.' → 'a doce mil setecientos de Londres. Argentina las reclama; el Reino Unido las administra desde 1833.'",
+    "escenas[0].texto: 'El comandante José María Pinedo se va con unos veinticinco soldados.' → 'El comandante Pinedo se va con unos veinticinco soldados.'",
+    "escenas[2].texto: 'La guerra dura 74 días, Mueren 649 militares' → 'La guerra dura 74 días y mueren 649 militares'",
+    "escenas[3].texto: 'los isleños votaron si seguir siendo territorio británico:' → 'los isleños votaron seguir siendo británicos:'",
+    "escenas[1].texto: 'atendiendo a los intereses de los isleños' → 'atendiendo a los isleños'",
+    "gancho.cotas[0]: desde [-68.9,-51.62] hasta [-58.4,-51.7] → desde [-68.35,-52.3] (Cabo Vírgenes) hasta [-60.65,-52.2] (oeste de Gran Malvina), texto '~500 KM'; o cambiar el texto a '~725 KM' si se deja Río Gallegos-Stanley.",
+    "Tras recortar, re-correr validar-guion: meta ≤ 95 s (≈ 195 palabras) y planos de ≤ 7 s (agregar un plano en las escenas 1 y 3 o subir 'deriva' no basta)."
+  ],
+  "hechos_dudosos": [
+    "Distancia Londres: 12.700 km es cálculo propio (Stanley-Londres 12.686 km), correcto.",
+    "'Reclamaba desde 1765': es la tesis británica (Byron en Saunders); dicho como posición del Reino Unido, aceptable.",
+    "Pinedo salió con ~25 soldados (fuentes dan 25 o 26)."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Falkland_Islands",
+    "https://en.wikipedia.org/wiki/Falklands_War",
+    "https://en.wikipedia.org/wiki/2013_Falkland_Islands_sovereignty_referendum",
+    "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto"
+  ]
+}

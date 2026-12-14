@@ -1,0 +1,63 @@
+{
+  "id": "frontera-isla-de-aves",
+  "canal": "linea-punteada",
+  "titulo": "Isla de Aves: 4 hectáreas y 200 millas de mar. ¿Isla o roca? 🇻🇪🇩🇲",
+  "ranura": "2026-11-30T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true,
+    "B-duracion": false
+  },
+  "maquina": {
+    "validar_guion": "205 palabras, ~95,9 s estimados (sin cierre), título 65 chars, schema + fórmula + cámara OK",
+    "camara": "23 planos en 96,3 s, 4,19 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 5,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 3
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos clave confirmados: voto 130-4-17 con Venezuela entre los 4 en contra (FRUS 1981-88 vol. XLI doc. 157, memo de Haig 30-04-1982); Venezuela no figura en el estado de la Convención (nunca firmó). El giro es fuerte y neutral.",
+    "Disputa con dos versiones y sin opinión; sin personas vivas en imagen; coordenadas plausibles (Aves 15,67N 63,62O; Saba 17,63N; San Juan; Caracas; Dominica; cotas 550/200/220 km y radio de 200 mn = 3,33° coherentes). Nota visual: el círculo de 200 mn cubre tierra de Dominica, Guadalupe y Montserrat; va en rayas en la escena 5 pero en 'plena' en el gancho: conviene que el rótulo diga que es lo que reclama Venezuela (ya dice '200 MILLAS').",
+    "Rechazo solo por duración: 95,9 s estimados con tope duro de 95 s en render real; el estimador sobrestima ~10 % pero no hay margen de seguridad. Se pide recortar ~3 s.",
+    "Referente 3: no se pudo comprobar que iguale al outlier de props.referente; la estructura (paradoja numérica + giro del voto) es sólida pero el cuerpo central (1854, 1865, 1968, 1980, 2008) es una lista cronológica algo densa."
+  ],
+  "cambios": [
+    "Escena 2: \"En 1865 decidió una reina: Isabel Segunda de España, árbitro aceptada por los dos, falló a favor de Venezuela.\" → \"En 1865 la reina Isabel Segunda de España, árbitro aceptada por los dos, falló a favor de Venezuela.\" (-3 palabras; conserva el disparador 'reina' y 'Venezuela')",
+    "Escena 4: \"Su tamaño importa: según la Convención del Mar, las rocas donde no puede vivir gente no tienen zona económica.\" → \"Según la Convención del Mar, las rocas donde no puede vivir gente no tienen zona económica.\" (-3 palabras)",
+    "Escena 4: \"la Armada venezolana tiene ahí\" → \"la Armada tiene ahí\" (-1; mantiene 'Armada')",
+    "Escena 5: \"firmaron límites tomando Aves como base\" → \"firmaron límites con Aves como base\" (-1). Si aún sobrara: quitar \"Venezuela dice que es una isla.\" NO (es la mitad de la disputa); mejor quitar \", árbitro aceptada por los dos,\" de la escena 2 (-5 palabras, ~1,8 s) solo si el estimador sigue > 93,5 s. Objetivo total: ~92,5 s estimados.",
+    "Escena 5 (redacción de la disputa, B3/B6): \"Dominica y otros vecinos del Caribe han respondido que es una roca.\" → \"Dominica y otros vecinos del Caribe han planteado que es una roca.\" (mismo largo; ver hechos_dudosos: no hay respuesta oficial citable de Dominica, sí la postura de vecinos/CARICOM). Replicar 'han sostenido' ya usado en la descripción.",
+    "Escena 3: \"un estudio predijo que hacia el año 2000 desaparecería\" → \"un estudio predijo que hacia el año 2000 podría desaparecer\" (una sola fuente; el condicional es más honesto y no cambia la duración)",
+    "Título (opcional, no bloqueante): \"4 hectáreas\" redondea 3,6–3,7 ha; si se quiere blindar: \"Isla de Aves: ~4 hectáreas y 200 millas de mar. ¿Isla o roca? 🇻🇪🇩🇲\" (66 chars). La voz y la descripción ya dicen 'menos de cuatro'."
+  ],
+  "hechos_dudosos": [
+    "\"Dominica ha respondido que es una roca\": la única fuente encontrada es prensa dominiqueña (The Dominican, 2016: 'Dominica and other Caribbean countries however argue that Aves Island is really not an island under the UN convention'), sin cita oficial; las declaraciones oficiales documentadas de Dominica son de 2006 (Skerrit: 'es un hecho'; luego un funcionario aclaró que no reconocía soberanía) y casi nada después. La postura de CARICOM/vecinos (2001) y la académica sí están. Por eso se pide 'han planteado' y se mantiene el disparador 'Dominica' (plano y etiqueta). No es falso, pero atribuirle a Dominica una respuesta formal sería pasarse de lo comprobable.",
+    "Estudio de 1968 (Maloney y Schubert, 'La Isla de Aves: ¿una isla que desaparecerá?'): una sola fuente (Lazo 2015) citándolo; no pude abrir el PDF de scielo (binario) para ver la cita textual. Coherente con la tabla; se pide condicional.",
+    "Superficie: 3,6–3,72 ha en fuentes académicas, 4,5 ha en es.wikipedia: 'menos de cuatro hectáreas' es defendible; el '4 hectáreas' del título es redondeo (NASA da 0,5 x 0,2 km = hasta ~10 ha de caja rectangular, no contradictorio).",
+    "Base de 1978: Vera y Buitrago 2012 + wikipedias dan 1978; la tabla ya descartó 2004. Aceptable. Ojo de claridad: la escena 5 menciona otros 1978 (tratados de límites) tras la base naval de 1978 en la escena 4; el oyente puede confundir los dos 1978. Se acepta porque la etiqueta 'BASE NAVAL 1978' y la voz los separan, pero es el punto más enredado del Short.",
+    "'Holanda dijo que el islote era de Saba' en 1854: la disputa neerlandesa documentada arranca ~1860 (es.wikipedia); la voz lo encadena a 1854 sin fecharlo, aceptable."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://history.state.gov/historicaldocuments/frus1981-88v41/d157",
+    "https://thedominican.net/2016/08/claim-to-bird-island.html",
+    "https://ve.scielo.org/pdf/te/v25n64/art26.pdf",
+    "https://legal.un.org/avl/ha/uncls/uncls.html",
+    "https://earthobservatory.nasa.gov/images/6667/aves-island"
+  ]
+}

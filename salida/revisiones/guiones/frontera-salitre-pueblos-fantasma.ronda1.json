@@ -1,0 +1,60 @@
+{
+  "id": "frontera-salitre-pueblos-fantasma",
+  "titulo": "El salitre pagaba la mitad de Chile. ¿Por qué hoy son ruinas? 🇨🇱",
+  "ranura": "2026-12-06T12:00",
+  "canal": "linea-punteada",
+  "ronda": 1,
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "210 palabras, ~95,6 s estimados (sobrestima ~10 %: real ~86 s), schema + fórmula + cámara OK",
+    "camara": "20 planos en 96,0 s, 4,80 s/plano, 5 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "B3: 'durante 40 años' en el gancho sobreafirma: LoC y encyclopedia.com dicen 'about half' 1880-1920, pero la propia tabla halló 4,7 % en 1880; Cariola-Sunkel: >40 % promedio hasta 1910 y >50 % en 1900. Suavizar al hito que sí está respaldado.",
+    "B3: 'una nació en 1872 como La Palma, dirigida por Humberstone': las fuentes discrepan (fundador vs. quien llegó a dirigir la compañía después). Reformular sin asignar rol de dirección en 1872.",
+    "Resto verificado: Haber-Bosch en Oppau 9-09-1913 (BASF), bloqueo y sintético, cierre 1960, UNESCO 2005, teatro 1934-35, fichas de pulpería ('solía', bien).",
+    "Pines: Humberstone (-69,7955/-20,2086), Santa Laura (-69,812/-20,202), Iquique, Tarapacá/Antofagasta dentro de tolerancia (Humberstone y La Palma son el mismo sitio)."
+  ],
+  "cambios": [
+    "Gancho: 'El salitre aportó cerca de la mitad de los ingresos de Chile durante 40 años, y hoy casi todas sus oficinas son ruinas.' → 'En 1900 el salitre aportó cerca de la mitad de los ingresos de Chile, y hoy casi todas sus oficinas son ruinas.' (conserva un número en las primeras 22 palabras)",
+    "Título (coherencia): 'El salitre pagaba la mitad de Chile. ¿Por qué hoy son ruinas? 🇨🇱' → 'El salitre pagó casi la mitad de Chile. ¿Por qué hoy son ruinas? 🇨🇱'",
+    "Escena 3: 'Una nació en 1872 como La Palma, dirigida por el inglés James Thomas Humberstone. En 1934 tomó su apellido.' → 'Una nació en 1872 como La Palma y en 1934 tomó el apellido del ingeniero inglés James Thomas Humberstone.' (−1 palabra; la etiqueta 'LA PALMA 1872' y aparecerEn 'Palma' siguen válidos)",
+    "Recorte recomendado de duración (~−2 s estimados): escena 5 borrar 'El método se llamó Haber-Bosch.' y cambiar su clave 'Haber-Bosch' → 'nitrógeno' (no hay `dice` que dependa de esa frase). Si se prefiere conservar el nombre, borrar en la escena hoy 'Su teatro de 1935 sigue en pie.' y cambiar la clave 'teatro' → 'UNESCO'/'1960'.",
+    "Con ese recorte la estimación queda ~93,5 s; el render real (~85 s) cae dentro de 62-95 s de todos modos."
+  ],
+  "hechos_dudosos": [
+    "Cuota del salitre en ingresos: varía por año (4,7 % en 1880, >50 % en 1900; promedio >40 % hasta 1910).",
+    "Humberstone: fundador vs dirigente posterior; el renombre de 1934 se atribuye a distintas empresas.",
+    "'Bloqueo británico': técnicamente aliado, encabezado por la Royal Navy; aceptable.",
+    "Fichas: bien documentadas pero no universales; 'solía' es correcto."
+  ],
+  "fuentes_revisor": [
+    "https://countrystudies.us/chile/57.htm",
+    "https://en.wikipedia.org/wiki/Humberstone_and_Santa_Laura_Saltpeter_Works",
+    "https://en.wikipedia.org/wiki/James_Thomas_Humberstone",
+    "https://www.worldheritagesite.org/list/id/1178",
+    "https://www.memoriachilena.gob.cl/602/w3-article-3309.html",
+    "https://www.basf.com/global/en/who-we-are/history/chronology/1902-1924/1913"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "frontera-virreinato-del-peru",
+  "canal": "linea-punteada",
+  "titulo": "Todo esto era el Virreinato del Perú. ¿Cómo se partió? 🇵🇪",
+  "ranura": "2026-11-27T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "205 palabras, ~89,4 s estimados, título 57 chars, schema + fórmula + cámara OK",
+    "camara": "21 planos en 89,8 s, 4,28 s/plano, 1 corte, 0 errores, 5 avisos R3 (dientes de sierra de zoom, no bloqueantes)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: los 4 cambios de la ronda 1 aplicados y comprobados en el JSON. Colombia/Ecuador (quedarse 1), Bolivia/Argentina (2), Chile (3) y Paraguay/Uruguay (1) dejan de apilarse: cada país cambia de color al salir del virreinato.",
+    "Panamá: amarillo hasta '1739' y azul desde '1739' (ya no hay anacronismo con 1717). 1798 dice 'separó a Chile del virreinato'.",
+    "'Nueve países' cuadra: Perú + 8 pintados (Colombia, Ecuador, Panamá, Bolivia, Argentina, Paraguay, Uruguay, Chile) = 'ocho países más' en la escena hoy."
+  ],
+  "cambios": [
+    "Ninguno obligatorio. Opcional: en el cuadro 0 solo se ven 6 países amarillos (Panamá, Paraguay, Uruguay entran en la escena Potosí), así que 'nueve' se completa en la 2.ª escena; si se quiere blindar, pintar los tres desde el gancho."
+  ],
+  "hechos_dudosos": [
+    "Nueva Granada: es.wikipedia: cédula 27-05-1717, suprimida 5-11-1723, restablecida 20-08-1739 (coincide con el guion). Matiz: Quito volvió al Perú en 1720 y Panamá solo entró en 1739; la voz dice 'Bogotá y Quito' en 1717, que es cierto pero omite que Quito salió en 1720.",
+    "Río de la Plata: provisional 1-08-1776, definitivo 27-10-1777 (el guion usa 1776, bien). Banda Oriental (Uruguay) no figura en la lista del decreto aunque era parte de la campaña de Cevallos; Uruguay pintado amarillo (bajo Perú) y violeta es una aproximación; ya está avisado en la descripción.",
+    "Potosí: 120.000 hab. (1573), ~114.000 (1611) o ~150.000 según la parte del artículo; '+100.000 hacia 1600' se sostiene. La cita a 'mayor mina de plata del mundo' vale para mediados s. XVI–XVII.",
+    "Capitanía de Chile: orden del 15-03-1798 (es.wikipedia); en.wikipedia/otras dan 1789 para la capitanía general borbónica. El guion usa bien 1798.",
+    "Argentina completa en violeta y Chile completo en amarillo desde 1542 son aproximaciones con países actuales; advertido en la descripción."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Virreinato_de_Nueva_Granada",
+    "https://es.wikipedia.org/wiki/Virreinato_del_Río_de_la_Plata",
+    "https://es.wikipedia.org/wiki/Capitanía_General_de_Chile",
+    "https://es.wikipedia.org/wiki/Potosí",
+    "src/plantillas/frontera/Mapa.tsx (apilado de áreas, fillOpacity 0,8)",
+    "src/plantillas/comun/direccion.ts (semántica de quedarse)"
+  ]
+}

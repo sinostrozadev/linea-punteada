@@ -1,0 +1,56 @@
+{
+ "id": "2026-11-13-frontera-por-que-canada-y-dinamarca-se-pelearon",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué Canadá y Dinamarca se pelearon 49 años con botellas?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": false,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": false,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "19 planos en 131,7 s (6,93 s/plano, ≈8,7 cambios/min), 2 cortes, 0 errores, 0 avisos, exit 0",
+  "palabras_estimadas": "≈315 (rango 300–480)",
+  "escenas": 7,
+  "rotulos": 7,
+  "promesa": "'Y al final…' cerca de la palabra 62 (< 77)",
+  "titulo_caracteres": 61
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "ritmo_camara": 5,
+  "giro": 4,
+  "variedad": 3,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4.14,
+ "motivos": [
+  "B3 falla por un error de atribución. La escena 4 dice 'Según el Gobierno de Canadá, el acuerdo parte la isla en dos siguiendo una grieta natural', pero el comunicado de Global Affairs Canada del 14-06-2022 no dice cómo se reparte la isla. Lo revisé con WebFetch: solo dice 'continued access to and freedom of movement on the entirety of the island'. El propio informe de verificación lo admite. El hecho es cierto: la línea sigue un barranco natural que cruza la isla de norte a sur (LoC Law Blog, UNRIC, Wikipedia). Lo que es falso es que esa fuente lo diga, y una fuente en voz no puede atribuir algo que la fuente no dice.",
+  "Lo demás está verificado: lo firmaron en Ottawa Joly, Kofod y el premier de Groenlandia Egede (comunicado oficial). 'Casi 4.000 km' corresponde al total de 3.962 km que citan varias fuentes; la cancillería danesa da casi 3.000 km dentro de las 200 millas, así que el 'según Canadá' está bien. Canadá queda al oeste y Groenlandia al este. Del tratado de 1973 a 2022 pasan 49 años.",
+  "Detalle: Høyem plantó una bandera danesa. Decir que 'cambia' la bandera da por hecho que sacó la canadiense, y las fuentes principales no lo afirman.",
+  "Detalle: además de los dos cancilleres firmó el premier de Groenlandia. Decir 'los cancilleres de los dos países' borra a Groenlandia, que fue parte firmante.",
+  "Variedad 3: repite las fórmulas fijas 'La verdad es más rara' y 'Y aquí está el giro', más el andamiaje 'Primero/Segundo/Tercero'. Los actos sí llevan el nombre de la pieza (tratado, bandera, botella), lo que compensa en parte.",
+  "Gancho 4: muestra el lugar en el cuadro 0, tiene contradicción y pregunta, pero son 32 palabras (el 5 pide ≤ 30). Cierre 5: la escena 'hoy' deja la huella oeste/este a la vista y el remate espejo tiene 67 caracteres.",
+  "No hay disputa con dos versiones que contrastar (el acuerdo es mutuo) y las acciones de ambos países se cuentan en tono neutral. No aparece ninguna persona viva en imagen.",
+  "Corrigiendo la atribución, el guion cumple el umbral (promedio 4,14 y ningún puntaje < 3): es una sola reescritura menor."
+ ],
+ "cambios": [
+  "escenas[4].texto: 'En junio de 2022 los cancilleres de los dos países firman en Ottawa y se intercambian botellas. Según el Gobierno de Canadá, el acuerdo parte la isla en dos siguiendo una grieta natural que la cruza de lado a lado.' → 'Según el Gobierno de Canadá, en junio de 2022 los cancilleres de los dos países y el premier de Groenlandia firman en Ottawa, y se intercambian botellas. El acuerdo parte la isla en dos siguiendo una grieta natural que la cruza de norte a sur.' (ajustar fuente.dice y los aparecerEn/desaparecerEn que usan 'Según')",
+  "escenas[3].texto: 'cambia la bandera y deja licor danés' → 'planta la bandera danesa y deja licor danés' (cambiar aparecerEn/desaparecerEn 'cambia' por 'planta')",
+  "escenas[0].texto (opcional, variedad): 'La verdad es más rara.' → 'Pero detrás había un hueco en un mapa.'",
+  "gancho.texto (opcional, ≤ 30 palabras): 'En el medio hay una roca pelada de poco más de un kilómetro, y dos países la defendieron con botellas de alcohol.' → 'En el medio, una roca pelada de un kilómetro que dos países defendieron con botellas de alcohol.'"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:04:50.456Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "frontera-ayacucho-1824",
+  "canal": "linea-punteada",
+  "titulo": "Ayacucho: España perdió en horas y tardó 55 años en admitirlo 🇵🇪🇪🇸",
+  "ranura": "2026-12-05T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "198 palabras, ~89,3 s estimados, título 66 chars, schema + fórmula + cámara OK",
+    "camara": "16 planos en 89,7 s, 5,60 s/plano, 5 cortes, 0 errores, 0 avisos (plano de 10,0 s en escenas[4][0]; de 1,2 s en escenas[2][1])"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 3,
+    "giro": 4,
+    "variedad": 3,
+    "cierre": 4,
+    "referente": 3
+  },
+  "promedio": 3.57,
+  "motivos": [
+    "B3: el título y el gancho afirman que España 'tardó 55 años en admitirlo / reconocer su independencia'. Lo verificable: tratado de paz y amistad de París, 14-08-1879 (Goyeneche y marqués de Molíns; ratificado por el Congreso peruano el 1-10-1879; fuente primaria FRUS 1880 d538 confirma fecha, lugar y firmantes). Pero FRUS lo describe solo como 'peace and friendship', el art. 1 es 'el olvido de lo pasado' y un resumen de búsqueda de un artículo de ResearchGate sobre diplomacia peruana (no pude abrirlo, 403) dice que el tratado NO incluyó cláusula expresa de reconocimiento; que fue 'el reconocimiento' lo afirman es.wikipedia (Tratado de París y Relaciones España-Perú), sin citar el texto. Es la caracterización habitual, pero dicha en la voz y en el título como hecho firme y con una sola línea de fuentes, no se puede aprobar: se suaviza a lo comprobado (se firmó la paz).",
+    "Verificado y correcto: batalla del 9-12-1824 en la pampa de la Quinua (≈3.400 m; 'sobre los 3.000' ok); parte de Sucre ≈ 6.000 vs 9.000 (carta a Bolívar según El Peruano; es.wikipedia: 5.780 patriotas y 9.310 realistas, esta última cifra de una lista capturada que, según el artículo, Sucre sobreestimó; los registros de estado mayor dan 6.783 vs 6.906). Está bien atribuido 'según el parte de Sucre'; virrey La Serna herido y preso hacia la 1 pm; Córdova (n. 8-09-1799, 25 años, general de brigada) con 'armas a discreción, paso de vencedores' (la orden completa es 'División, armas a discreción, de frente, paso de vencedores'); capitulación firmada por Canterac y Sucre 'en el campo de Ayacucho, el 9 de diciembre de 1824' (Wikisource, primaria); Perú costea el regreso (art. 2 y El Peruano; ojo: la respuesta de Sucre limita el pago a medias pagas mientras haya transporte); Callao a entregar 'dentro de veinte días'; Rodil resiste hasta el 22-23 de enero de 1826; Chiloé (tratado de Tantauco, enero de 1826).",
+    "Ritmo: 5,6 s/plano promedio, un plano de 10,0 s (escenas[4][0], Callao) y varios de 7,5 a 7,7 s con el mismo encuadre; uno de 1,2 s (escenas[2][1] 'oficiales'). Variedad: 11 de 16 planos son el mismo valle a zoom 9–11 con 1–2 iconos; falta contraste de escala dentro de la batalla.",
+    "Referente (GeoFronteras 801 K en 63 s): el nuestro dura 89 s y arranca bien, pero el primer tercio es dato duro (cifras, altura, cita) sin la imagen sorpresa del referente; queda en 3."
+  ],
+  "cambios": [
+    "titulo: \"Ayacucho: España perdió en horas y tardó 55 años en admitirlo 🇵🇪🇪🇸\" → \"Ayacucho: España perdió en horas y tardó 55 años en firmar la paz 🇵🇪🇪🇸\" (70 caracteres con emoji; si el validador lo cuenta mayor a 70, cambiar 'en horas' por 'en un día').",
+    "gancho.texto: \"...pero tardó 55 años en reconocer su independencia.\" → \"...pero tardó 55 años en firmar la paz.\" (23 palabras; el '1824' sigue dentro de las 22 primeras).",
+    "escenas[5].texto: \"España recién reconoció la independencia del Perú en 1879, con un tratado firmado en París, en plena Guerra del Pacífico.\" → \"España recién firmó la paz con el Perú en 1879, en un tratado firmado en París, en plena Guerra del Pacífico. Con él se suele fechar su reconocimiento de la independencia.\" (+10 palabras; total ≈208 y ≈94 s con factor 0,9 la voz real queda bajo 95 s; si el validador pasa de 92 s, quitar 'Chiloé, en el sur, cayó ese mismo mes.' de escenas[4], que no es necesaria).",
+    "descripcion: \"y España recién reconoció la independencia del Perú con el tratado de París de 1879\" → \"y España recién firmó la paz con el Perú en el tratado de París de 1879, que se cita como su reconocimiento de la independencia\"; añadir a fuentes[] https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(14_de_agosto_de_1879) y mantener FRUS 1880 d538 como primaria de fecha y firmantes.",
+    "remate: queda igual (\"¿Cuándo terminó de verdad el imperio: en 1824, en 1826 o en 1879?\").",
+    "Ritmo: escenas[2].planos[1].en de \"oficiales\" → \"cayeron\" (el plano de 1,2 s pasa a ≈3 s); partir escenas[4].planos[0] (10,0 s) con un plano intermedio en 'resistió' (centro [-77.149,-12.071], zoom 10.6, entrada zoom); partir escenas[2].planos[0] (7,7 s) con en 'herido'.",
+    "Etiqueta del gancho: \"AYACUCHO\" pin en [-74.131,-13.043] → \"PAMPA DE LA QUINUA\" (la ciudad de Ayacucho está a ≈17 km, en [-74.22,-13.16]; el pin marca el campo de batalla, no la ciudad).",
+    "Recomendado, no obligatorio: escenas[0].texto \"Según el parte de Sucre, unos 6.000 patriotas vencieron a unos 9.000 realistas.\" → \"...vencieron a unos 9.000 realistas, aunque los registros de cada ejército los dan casi parejos.\" (+9 palabras; solo si cabe en el tope de duración).",
+    "Recomendado, no obligatorio: la cita de Córdova → \"Armas a discreción, de frente, paso de vencedores\" (forma completa de la orden en es/en.wikipedia)."
+  ],
+  "hechos_dudosos": [
+    "Reconocimiento español en 1879: es.wikipedia (Tratado de París 1879, Relaciones España-Perú) dice que el tratado 'reconocía la independencia peruana', sin citar el texto; ResearchGate (diplomacia peruana) afirma que no hay cláusula expresa; FRUS 1880 no lo menciona. Por eso se pide 'firmó la paz' y se atribuye con 'se suele fechar'.",
+    "Cifras: 6.000 vs 9.000 es la versión de Sucre; otras cuentas dan ejércitos casi parejos (6.783 patriotas vs 6.906 realistas) y es.wikipedia dice que la cifra de 9.310 realistas viene de una lista capturada, sobreestimada. La atribución 'según el parte' salva el hecho.",
+    "Cita de Córdova: documentada en es/en.wikipedia y repetida en divulgación, no se abrió fuente primaria; es la tradición universal sobre la orden.",
+    "Pasaje de regreso: art. 2 pide libre regreso; Sucre concede pero limita el pago a medias pagas mientras haya transportes; El Peruano y el texto citado en la tabla dicen que Perú costearía el pasaje. La voz ('Perú pagaría el pasaje a España de los soldados que quisieran volver') es aceptable como resumen.",
+    "Fecha exacta de rendición de Rodil: 22 o 23 de enero de 1826 según la fuente; la voz solo dice 'enero de 1826': correcto."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://es.wikisource.org/wiki/Capitulaci%C3%B3n_de_Ayacucho",
+    "https://es.wikipedia.org/wiki/Batalla_de_Ayacucho",
+    "https://elperuano.pe/noticia/259458-que-establece-la-capitulacion-de-ayacucho-el-documento-que-puso-fin-al-poder-de-espana-en-el-peru",
+    "https://history.state.gov/historicaldocuments/frus1880/d538",
+    "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(14_de_agosto_de_1879)",
+    "https://es.wikipedia.org/wiki/Relaciones_Espa%C3%B1a-Per%C3%BA",
+    "https://www.researchgate.net/publication/373684048_El_rol_de_la_diplomacia_peruana_en_el_reconocimiento_de_la_independencia_del_Peru_por_Espana",
+    "https://enciclopedia.banrepcultural.org/index.php/Jos%C3%A9_Maria_C%C3%B3rdova"
+  ]
+}

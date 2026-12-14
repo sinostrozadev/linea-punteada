@@ -1,0 +1,51 @@
+{
+  "id": "frontera-confederacion-peru-boliviana",
+  "canal": "linea-punteada",
+  "titulo": "Perú y Bolivia fueron un solo país. ¿Quién lo deshizo? 🇵🇪🇧🇴🇨🇱",
+  "ranura": "2026-12-04T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "205 palabras, ~92,2 s estimados, schema + fórmula + cámara OK",
+    "camara": "21 planos en 92,6 s, 4,41 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: cambios obligatorios de la ronda 1 aplicados y comprobados en el JSON; validar-guion y camara sin errores.",
+    "Sin afirmaciones de una sola fuente en la voz tras los cambios."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "'Portales la vio como una amenaza para el comercio de Chile en el Pacífico': Memoria Chilena dice que la unión peruano-boliviana amenazaba la 'primacía comercial' de Chile; en.wikipedia dice que Chile 'wanted to maintain its hegemony over trade in the South Pacific' y habla de guerra arancelaria Callao-Valparaíso. La frase de Portales sobre dominar el Pacífico solo la encontré en un libro sin verificar contra la carta original; la voz atribuye la visión a Portales sin citarlo: defendible y ya prudente, pero no es una cita.",
+    "Fecha de la declaración de guerra de Chile: 26-12 (ley, es.wikipedia) vs 28-12-1836 (en.wikipedia); la voz dice 'diciembre', correcto. Argentina 9-05 vs 19-05-1837; la voz dice 'mayo', correcto. Paucarpata 16/17-11-1837: la tarjeta dice 'NOV 1837', correcto.",
+    "'Un solo país' es la forma popular; técnicamente es una confederación de tres estados. La escena 1 lo aclara; algún espectador peruano o boliviano podría objetar, pero no es un error factual cuando se dice 'tres estados' dos frases después."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Per%C3%BA-Boliviana",
+    "https://en.wikipedia.org/wiki/Peru%E2%80%93Bolivian_Confederation",
+    "https://www.memoriachilena.gob.cl/602/w3-article-639.html",
+    "https://en.wikipedia.org/wiki/War_of_the_Confederation"
+  ]
+}

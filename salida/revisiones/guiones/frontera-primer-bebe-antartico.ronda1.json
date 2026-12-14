@@ -1,0 +1,60 @@
+{
+  "id": "frontera-primer-bebe-antartico",
+  "canal": "linea-punteada",
+  "titulo": "El primer bebé de la Antártida nació en 1978. ¿Para qué? 🇦🇷🇨🇱🇦🇶",
+  "ranura": "2026-12-04T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "205 palabras, ~89,0 s estimados, schema + fórmula + cámara OK (título 63 caracteres)",
+    "camara": "19 planos en 89,4 s, 4,70 s/plano, 5 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Personas vivas (Palma, Camacho): solo mapa, pines e iconos; no hay medios[] ni fotos. Correcto.",
+    "'Y no fue por casualidad' (intención del Estado argentino): respaldada por dos fuentes independientes de la tabla (es.wikipedia: traslado 'por indicación de la dictadura militar argentina'; Explorersweb: 'Argentine initiative to strengthen its territorial presence') más el enfoque de Atlas Obscura ('How a Baby Staked Argentina's Claim on Antarctica'). Se acepta; la voz no dice 'para reclamar' ni acusa a nadie.",
+    "Tres afirmaciones de la voz no se sostienen con dos fuentes o son una inferencia propia: (1) 'Por eso los británicos le reconocían derecho a su ciudadanía' (el 'por eso' causal es inferencia; en.wikipedia dice que la tuvo al nacer, es.wikipedia que podía pedirla); (2) 'con seis' familias en Villa Las Estrellas, solo 24 Horas (otra fuente habla de 14 viviendas); (3) 'Hoy se cuentan once... ocho... tres' es la cifra habitual (Explorersweb 8+3, es.wikipedia 11) pero en.wikipedia 'List of people born at Esperanza Base' dice 'al menos diez otros' solo en Esperanza, y Explorersweb advierte que es difícil de fijar.",
+    "Mapa: el pin USHUAIA ligado a la escena del avión sugiere que el vuelo partió de Ushuaia; ninguna fuente que pude abrir (en/es.wikipedia, Explorersweb, Lonely Planet, Ejército Argentino) nombra el punto de partida. Hecho no verificable mostrado en pantalla (B3). Esperanza (-56.99,-63.4) y Villa Las Estrellas (-58.96,-62.2) están bien; la cota 167 km es correcta; 53° O y 74° O son los límites de las reclamaciones de Chile y Argentina."
+  ],
+  "cambios": [
+    "OBLIGATORIO (escena 3): \"Por eso los británicos le reconocían derecho a su ciudadanía. Nunca la pidió.\" → \"El Reino Unido decía que podía pedir su ciudadanía. Nunca la pidió.\" (quita el 'por eso' causal; el plano 'en':\"británicos\" cambia a \"Reino\" o \"ciudadanía\", palabra que quede en el texto).",
+    "OBLIGATORIO (escena 4): \"...inauguró Villa Las Estrellas, en la isla Rey Jorge, con seis.\" → \"...inauguró Villa Las Estrellas, en la isla Rey Jorge, con las primeras.\" y plano 'en':\"seis\" → 'en':\"primeras\"; tarjeta {\"texto\":\"6 FAMILIAS\",\"sub\":\"VILLA LAS ESTRELLAS · 1984\"} → {\"texto\":\"1984\",\"sub\":\"VILLA LAS ESTRELLAS · PRIMERAS FAMILIAS\"} (o quitar el número en tarjeta y voz; el '6' es de una sola fuente). Ajustar a las ~205 palabras (no cambia el conteo).",
+    "OBLIGATORIO (escena 'hoy'): \"Hoy se cuentan once nacidos en la Antártida: ocho en la base argentina y tres en la chilena.\" → \"Suelen contarse once nacidos en la Antártida: ocho en la base argentina y tres en la chilena.\" (marca que la cifra es la habitual; etiquetas 'ESPERANZA · 8' y 'LAS ESTRELLAS · 3' se mantienen; 'dice':\"once\" del rótulo sigue en el texto).",
+    "OBLIGATORIO (mapa, escena 1): quitar la etiqueta {\"lon\":-68.3,\"lat\":-54.8,\"texto\":\"USHUAIA\",\"tipo\":\"pin\",\"aparecerEn\":\"avión\"}; dejar el icono ✈️ en [-63.0,-59.5] sin pin de origen (el punto de partida del vuelo no está en ninguna fuente).",
+    "OPCIONAL: gancho \"y no fue por casualidad\" → \"y no fue por casualidad: Argentina quería presencia en la zona\" no se pide (sumaría palabras y atribuiría intención); se deja como está."
+  ],
+  "hechos_dudosos": [
+    "Tratado Antártico art. IV.2: la voz dice 'servirá de base para reclamar soberanía'; el texto oficial dice 'constituirá fundamento para hacer valer, apoyar o negar' una reclamación: simplificación aceptable.",
+    "Camacho nació el 21-11-1984 a las 06:30 en Villa Las Estrellas / Base Frei, padre Germán Camacho cirujano y oficial de la FACh: confirmado en 24 Horas y en.wikipedia (Juan Pablo Camacho).",
+    "Palma: 7-01-1978 (Guinness, en.wikipedia, Explorersweb; es.wikipedia usaba 6-01 según la tabla). Padre: capitán Jorge Emilio Palma, jefe del destacamento del Ejército (en.wikipedia); madre 7 meses de embarazo (otras fuentes 6), no se dice en la voz.",
+    "Villa Las Estrellas inaugurada el 9-04-1984: 24 Horas y en.wikipedia coinciden."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Emilio_Palma",
+    "https://es.wikipedia.org/wiki/Emilio_Marcos_Palma",
+    "https://explorersweb.com/born-in-antarctica-the-white-continent-has-11-citizens/",
+    "https://en.wikipedia.org/wiki/List_of_people_born_at_Esperanza_Base",
+    "https://en.wikipedia.org/wiki/Juan_Pablo_Camacho",
+    "https://www.24horas.cl/tendencias/espectaculosycultura/chile-en-la-antartica-a-treinta-anos-del-primer-chileno-nacido-en-el-fin-del-mundo---1506774"
+  ]
+}

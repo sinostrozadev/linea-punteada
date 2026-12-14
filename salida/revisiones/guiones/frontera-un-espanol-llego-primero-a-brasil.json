@@ -1,0 +1,57 @@
+{
+ "id": "frontera-un-espanol-llego-primero-a-brasil",
+ "canal": "linea-punteada",
+ "titulo": "Un español llegó primero a Brasil. ¿Por qué Brasil habla portugués?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "23 planos en 144 s (6,26 s/plano, unos 9,6 cambios por minuto), 0 errores, 6 avisos R3 de diente de sierra de zoom (escenas[1]→[3] y escenas[5]→[6])",
+  "palabras_estimadas": "≈345, dentro de 300–480",
+  "escenas": 7,
+  "promesa": "'Y al final…' está en la escena 2, cerca de la palabra 65 (antes de las 77), así que llega antes del segundo 28",
+  "titulo_caracteres": 67,
+  "remate_caracteres": 64,
+  "verificacion_propia": "Comprobé tres datos con búsqueda web y los tres son correctos. (1) Pinzón llegó a la costa el 26-1-1500, unos tres meses antes que Cabral. El lugar está en disputa (cabo de Santo Agostinho o Mucuripe), pero los dos quedan en el nordeste y al este de la raya, y el guion dice solo 'la costa del nordeste'. (2) Cabral salió de Lisboa el 9-3-1500 con 13 naves y vio el Monte Pascoal el 22-4. (3) Tordesillas se firmó el 7-6-1494, con la raya a 370 leguas al oeste de Cabo Verde. La bula de 1493 y el Tratado de Madrid ('en lo esencial') coinciden con el informe existente."
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "ritmo_camara": 3,
+  "giro": 5,
+  "variedad": 3,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4,
+ "motivos": [
+  "Todos los bloqueantes pasan. Los hechos centrales coinciden con las fuentes. La disputa sobre dónde desembarcó Pinzón se esquiva bien diciendo solo 'costa del nordeste'. El matiz del Tratado de Madrid ('en lo esencial') ya está aplicado.",
+  "Giro fuerte y real: el español sí llegó primero, pero a una tierra que el tratado ya le daba a Portugal. Tiene fecha y la cifra de 'tres meses'. El remate espejo costa/papel es muy bueno.",
+  "El ritmo y la cámara son el punto débil: 6 avisos de diente de sierra de zoom (±1–2 niveles en planos seguidos). Es justo el patrón que desorientó a Santiago en Laguna. No bloquea, pero deja el puntaje en 3.",
+  "La variedad es baja: usa las muletillas 'La verdad es más rara' y 'Y aquí está el giro', que la decisión abierta de GUION.md marca como repetitivas.",
+  "El gancho tiene unas 34 palabras, sobre el tope de 30 que pide el 5.",
+  "Aprobado justo en el umbral (promedio 4,0). Se recomienda aplicar los cambios de zoom antes del render."
+ ],
+ "cambios": [
+  "gancho.texto 'Mira la costa de Sudamérica. Casi todo el continente habla español, pero esta mitad habla portugués. Y un español pisó esta costa antes que los portugueses. ¿Por qué no es de España?' → 'Casi toda Sudamérica habla español, pero esta mitad habla portugués. Y un español pisó esta costa antes que los portugueses. ¿Por qué no es de España?' (unas 27 palabras; cambiar aparecerEn de la etiqueta SUDAMÉRICA a 'Sudamérica')",
+  "escenas[2].planos[1].zoom 5.2 → 4.0 y escenas[2].planos[2].zoom 3.6 → 4.0 (quita el sube-baja en el acto de la bula; Cabo Verde se sigue viendo)",
+  "escenas[3].planos[0].zoom 6 → 4.4 (Tordesillas) y escenas[3].planos[1].zoom 3.6 → 4.0 (la raya entra con un acercamiento suave en vez de un salto de -2,4)",
+  "escenas[5].planos[2].zoom 4.6 → 6.0 con centro [-38,-7] (mantener la escala del nordeste al nombrar la raya) y escenas[6].planos[0].zoom 6 → 6.0 sin cambio, porque así el tramo 6,4 → 6,0 → 6,0 queda plano. Para la caída a 3,8 en 'oeste' basta un solo cambio de escala claro",
+  "escenas[0].texto 'La verdad es más rara.' → 'Pero la historia empezó antes, en un papel.' y contexto 'LA VERDAD ES MÁS RARA' → 'ANTES HUBO UN PAPEL' (dice: 'papel')",
+  "escenas[5].texto 'Y aquí está el giro: Cabral no fue el primero.' → 'Cabral no fue el primero.' (contexto 'EL GIRO' → 'NO FUE EL PRIMERO', dice: 'primero')"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:01:34.508Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

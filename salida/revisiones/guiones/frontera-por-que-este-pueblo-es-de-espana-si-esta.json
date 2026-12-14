@@ -1,0 +1,56 @@
+{
+ "id": "frontera-por-que-este-pueblo-es-de-espana-si-esta",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué este pueblo es de España si está rodeado de Francia?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": false,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": false,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": false
+ },
+ "maquina": {
+  "camara": "22 planos en 126,3 s (5,74 s/plano, ~10,4 cambios/min), 7 cortes, 0 errores, 0 avisos, exit 0",
+  "palabras_aprox": 330,
+  "escenas": 7,
+  "promesa_palabra": "~58 (antes del s 28)",
+  "fuenteEnVoz": "escena 4: 'Según el texto del Tratado de Llívia'"
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 3,
+  "ritmo_camara": 5,
+  "giro": 3,
+  "variedad": 3,
+  "cierre": 4,
+  "parecido_nerd": 2
+ },
+ "promedio": 3.43,
+ "motivos": [
+  "B7 falla: REFERENTES §6 (línea 97) pone Llívia en la lista de temas que Ñerd YA hizo, con la regla 'no repetir sin un ángulo nuevo'. Este guion cuenta la versión clásica (villa ≠ pueblo, Carlos V), que es justo la que circula en todos lados (Xataka, Billiken, Que.es). El único ángulo propio, 'la capital romana', es débil y además tiene un error (ver B3).",
+  "B3 falla, hay un error de hecho en el giro: 'era el más viejo y el más importante del valle… fue capital de la Cerdaña durante siglos' presenta a Llívia como la capital en 1660. Llívia fue cabeza del pagus romano (Iulia Libyca, Britannica), pero la capital de la Cerdaña pasó a Puigcerdà desde el siglo XII (1177), y en 1660 Puigcerdà era la capital y quedó española. El informe de verificación lo marcó como 'ok (matiz)', pero en el texto que se narra el matiz desaparece.",
+  "Sobregeneralización que choca con el propio guion: 'Francia se queda con los pueblos del valle', 'Sus aldeas se fueron a Francia' y el remate 'Francia se llevó los pueblos'. En realidad fueron 33 pueblos de la Alta Cerdaña (valle del Querol y zona limítrofe con Capcir/Conflent, según Hispanopedia y Querol/raco.cat). La Baja Cerdaña, con Puigcerdà, siguió siendo española, y la escena 'hoy' la muestra como española. El espectador queda confundido (claridad 3).",
+  "Lo verificado por mi cuenta está bien: Tratado de Llívia del 12-11-1660 (alguna fuente dice el 22), 33 pueblos, título de villa por privilegio de Carlos V, nombre romano Julia Libyca, ~13 km².",
+  "Variedad 3: usa literalmente el andamiaje 'La verdad es más rara' y 'Y aquí está el giro', que el canal tiene en discusión por repetitivo. El giro no tiene cifra.",
+  "Cámara y ritmo excelentes: 0 errores, 0 avisos. El 'hoy' con la carretera y el remate espejo de 58 caracteres funcionan."
+ ],
+ "cambios": [
+  "'Francia se queda con los pueblos del valle' → 'Francia se queda con los pueblos de la Alta Cerdaña, la mitad de arriba del valle'",
+  "'el pueblo que se salvó por una palabra era el más viejo y el más importante del valle. Los romanos la llamaban Iulia Libyca, y fue capital de la Cerdaña durante siglos. La capital se quedó como isla. Sus aldeas se fueron a Francia.' → 'el pueblo que se salvó por una palabra es el más viejo del valle. Los romanos lo llamaban Iulia Libyca y desde ahí gobernaban toda la Cerdaña, mil años antes de que existiera la frontera. La antigua capital quedó como isla, y 33 de sus vecinos pasaron a Francia.'",
+  "remate 'Francia se llevó los pueblos. España se quedó con la villa.' → 'Francia se llevó 33 pueblos. España se quedó con una villa.'",
+  "remateEtiquetas 'FRANCIA: LOS PUEBLOS' → 'FRANCIA: 33 PUEBLOS'",
+  "Ángulo nuevo frente a Ñerd (requerido por B7) → reenfocar en lo que la versión clásica no cuenta: la carretera 'neutral' N-154, con su disputa por los cruces y su estatus (verificar con fuente primaria), o la mesa de comisarios del 31-05-1660 que eligió los 33 pueblos. Título sugerido: '¿Por qué España necesita cruzar Francia para llegar a su propio pueblo?'",
+  "'Dicen que fue un error de dibujo… La verdad es más rara.' → cerrar el mito sin la muletilla, p. ej. 'Dicen que fue un error de dibujo. No: fue un error de vocabulario.'",
+  "'Y aquí está el giro:' → quitar la muletilla y entrar directo: 'Lo curioso: el pueblo que se salvó…'"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:01:32.060Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

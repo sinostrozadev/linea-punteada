@@ -3,43 +3,36 @@
  "canal": "linea-punteada",
  "titulo": "Tacna iba a votar si era chilena o peruana. Nunca votó 🇨🇱🇵🇪",
  "ranura": "2026-12-20T18:00",
- "ronda": 2,
- "aprobado": false,
+ "ronda": 3,
+ "aprobado": true,
  "bloqueantes": {"B1_hechos": true, "B2_licencias_medios": true, "B3_equilibrio": true, "B4_duracion": true},
  "maquina": {
-  "validar_guion": "207 palabras, ~88,0 s estimados (sin cierre), titulo 59 chars, schema + formula + camara OK",
-  "camara": "15 planos en 88,4 s, 5,89 s/plano, 6 cortes, 0 errores, 0 avisos"
+  "validar_guion": "205 palabras, ~88,3 s estimados (sin cierre), titulo 59 chars, schema + formula + camara OK",
+  "camara": "15 planos en 88,7 s, 5,91 s/plano, 6 cortes, 0 errores, 0 avisos"
  },
- "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 3},
- "promedio": 3.86,
+ "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4},
+ "promedio": 4.0,
  "motivos": [
-  "Promedio 3,86 (<4), ningun puntaje <3 y sin bloqueantes de hecho: NO aprobado por 0,14; falta una sola palanca (parecido_viral 3 -> 4) y es un arreglo de una frase.",
-  "Hechos verificados en web: Pershing renuncia por enfermedad y sale de Arica el 27-01-1926, Lassiter lo reemplaza (FRUS 1926 d150); la comision declara 'impracticable' un plebiscito libre y justo el 14-06-1926 (FRUS 1926 d288 y FRUS 1929 d663; la identidad de Lassiter como presidente en esa fecha no figura en d288 pero si en la sucesion de d150/d151); Empson sube a la torre izquierda de la catedral y cuelga la bandera el 28-08-1929 (Andina; la plaza no tenia asta; otras fuentes dicen asta danada: la voz no da el motivo, bien); 1883 a 1929 = 46 anios; Ancon art. 3 (10 anios, 10 millones de pesos).",
-  "Pies: 'CALLE SAN MARTIN, TACNA 1929' coincide con la descripcion de Commons (publicacion marzo-abril 1929); 'ARICA HACIA 1900' coincide con Commons (1900, Garreaud); los demas pies (HOY, general Pershing, diario del 28-08-1929) son honestos. Menor: la foto de la calle San Martin sale durante 'cierran escuelas / curas / cruces negras' (hechos de 1900-1925): es ambientacion, no ilustra el hecho; el pie dice 1929 asi que no engania.",
-  "Equilibrio: dice la posicion de Peru (solo nacidos) y la de Chile (tambien llegados despues); sin burla. El segmento de chilenizacion solo muestra la parte chilena (escuelas, curas, Ligas) y no menciona las denuncias chilenas ni la reconocida falta de garantias de ambos lados; aceptable en 88 s, pero bordea el desequilibrio.",
-  "Duracion: 88 s estimados antes del +18 % de ritmo: queda en la banda 70-90 s sin riesgo (con +18 % la voz quedaria bajo los 80 s). Esta bien.",
-  "Gancho 4: paradoja completa en la 1.a frase, Tacna nombrada, 'cuarenta y seis anios' temprano, escena humana en la 2.a (torre, bandera). Pero no es una paradoja practica Chile-vecino que se entienda en una frase como Ushuaia; es mas historica.",
-  "parecido_viral 3: abre con escena humana pero el cuerpo es cronologia diplomatica (Ancon, Pershing, Lassiter, comisiones) mas densa que Huascar/Ushuaia; el remate-dilema es bueno pero la paradoja practica de hoy (60 km, dos paises, un cruce) esta ausente.",
-  "Giro 4: 'impracticable... no se conto ni un voto' funciona. Cierre 4: dilema honesto que divide ('se podia hacer o estaba perdido desde el principio'), aunque la 2.a mitad es retorica.",
-  "'En 1929 parten el mapa en una mesa' es figurado (se firmo en Lima, con Hoover de mediador): aceptable como metafora, no es error de hecho."
+  "Ronda 3: se cumplio el unico cambio pedido. La escena 'hoy' agrega 'Hoy estan a unos sesenta kilometros, una en cada pais.' con cota '~60 KM' entre Tacna y Arica (aparece en 'sesenta'). La distancia se verifico: ~59 km por carretera via Chacalluta (distanciasentre), 55,5 km (Rome2Rio), 52 km en linea recta; 'unos sesenta' es una redondeo aceptable y la cota '~' lo marca como aproximado.",
+  "No se rompio nada: validador y camara pasan (205 palabras, 88,3 s, 15 planos, 0 errores, 0 avisos); las demas escenas, medios y pies quedan como en la ronda 2 (hechos de Pershing, Lassiter, 'impracticable' y Empson ya verificados en FRUS y Andina).",
+  "parecido_viral 4 (justo): la paradoja practica Chile-vecino ya existe y se entiende en una frase, pero queda al final de la escena 1929 y no en el gancho; el cuerpo sigue siendo cronologia diplomatica densa. Por eso es un 4 apretado, no un 5.",
+  "Duracion: 88 s antes del +18 % de ritmo, dentro de 70-90 s."
  ],
  "cambios": [
-  "OBLIGATORIO para aprobar (ronda 3): subir parecido_viral a 4 sembrando en el gancho o en el remate la paradoja practica de hoy (dos ciudades a ~60 km, una en cada pais, y el voto que decidia cual iba donde) en una frase.",
-  "Opcional: al final de la escena 'CRUCES NEGRAS' anadir 'ambos gobiernos se acusaron de presionar a los votantes' (FRUS 1926 d181, d199) para equilibrar.",
-  "Opcional: la foto de calle San Martin 1929 podria moverse a la escena 1929 (diario) para que la imagen coincida con el hecho narrado."
+  "Ninguno obligatorio.",
+  "Opcional: anadir 'ambos gobiernos se acusaron de presionar a los votantes' (FRUS 1926 d181, d199) en la escena de las cruces negras para equilibrar.",
+  "Opcional: mover la foto de calle San Martin 1929 a la escena 1929."
  ],
  "hechos_dudosos": [
-  "Empson: la tabla y la web discrepan en el motivo (sin asta vs asta danada) y en la ortografia (Edgar/Edgard); la voz no lo afirma. Fuentes solo peruanas y de conmemoracion, sin fuente de epoca: atribuir si el largo lo desarrolla.",
-  "Pershing 'se va enfermo': su telegrama del 18-01-1926 lo dice ('on account of illness'); la historiografia discute si hubo otras razones; la voz sigue la fuente primaria, aceptable."
+  "Empson: las fuentes difieren en el motivo (sin asta vs asta danada) y en la ortografia (Edgar/Edgard); la voz no lo afirma.",
+  "Distancia: 52 km aereos, 55-59 km por carretera; 'unos sesenta' es redondeo hacia arriba, tolerable con '~'."
  ],
  "revisor": "sonnet",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "fuentes_revisor": [
+  "https://www.distanciasentre.com/pe/tacna-a-arica-ruta-via-chacalluta/RutaHistoria/4203215.aspx",
+  "https://rome2rio.com/s/Arica/Tacna",
   "https://history.state.gov/historicaldocuments/frus1926v01/d150",
-  "https://history.state.gov/historicaldocuments/frus1926v01/d288",
-  "https://history.state.gov/historicaldocuments/frus1929v01/d663",
-  "https://andina.pe/agencia/noticia-tacna-asi-celebrara-este-viernes-los-91-anos-su-retorno-al-peru-811412.aspx",
-  "https://commons.wikimedia.org/wiki/File:(CCC_No._44,_1929)_-_Ciudad_y_Campo,_Album_de_Tacna_(2).png",
-  "https://commons.wikimedia.org/wiki/File:N°_376._Arica,_Vista_generál_de_la_playa.png"
+  "https://history.state.gov/historicaldocuments/frus1926v01/d288"
  ]
 }

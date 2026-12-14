@@ -1,0 +1,57 @@
+{
+  "id": "frontera-iquique-1879-trailer",
+  "canal": "linea-punteada",
+  "titulo": "Iquique 1879: Perú ganó el combate, ¿y Chile lo celebra? 🇨🇱🇵🇪",
+  "ranura": "2026-11-29T18:00",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "203 palabras, ~90,4 s estimados, schema + fórmula directa + cámara OK",
+    "camara": "18 planos en 90,8 s, 5,04 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Gancho de 23 palabras con lugar, fecha y paradoja completa (Perú hundió la corbeta / Chile lo celebra como feriado); cuadro 0 con área roja plena y banderas PE/CL.",
+    "Giro real con cifra y hecho verificado: el mismo día Perú pierde la Independencia en Punta Gruesa (encalló con una roca y Grau ordenó incendiarla).",
+    "Hechos clave comprobados en es.wikipedia y Wikisource (1.745 t, Esmeralda 1855, tres espolonazos, 12:10, 143 de 201 muertos, 1 muerto peruano, Serrano con 12 hombres, carta del 2-06-1879 con espada y anillo, feriado desde 1915, Angamos 8-10-1879). Dos versiones sin opinión; remate-pregunta honesto.",
+    "Cámara limpia (0 errores, 0 avisos), peor ritmo aceptable; dentro del tope de 95 s."
+  ],
+  "cambios": [
+    "Ninguno obligatorio.",
+    "Recomendado (no bloquea): escena 4, decir \"la fragata peruana Independencia\" para que quien no sabe nada entienda de qué lado está (suma 1 palabra; mantiene ≤ 95 s).",
+    "Recomendado: escena 3, cambiar \"Perú, uno.\" por \"Perú, un muerto.\" (hoy es ambiguo en voz).",
+    "Recomendado: escena 7, \"Cinco meses después\" → \"Casi cinco meses después\" (21-05 a 08-10 son 4 meses y 17 días)."
+  ],
+  "hechos_dudosos": [
+    "Dotación de la Esmeralda: 201 según el cuerpo del artículo y 200 en el epílogo; 143 muertos. \"Unos 140 de sus 200\" es redondeo aceptable.",
+    "Distancia a Punta Gruesa: la fuente dice \"unas diez millas\" (~18,5 km); la cota usa ~20 km (haversine desde Iquique ≈ 21 km). Aceptable con \"unos 20\", sin cifra exacta en la voz.",
+    "Quién mató a Prat está discutido; la voz solo dice que murió en la cubierta, correcto.",
+    "Hora 12:10 viene de es.wikipedia; otras fuentes dan variaciones de minutos."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Combate_naval_de_Iquique",
+    "https://es.wikipedia.org/wiki/Combate_naval_de_Punta_Gruesa",
+    "https://es.wikisource.org/wiki/Carta_de_condolencias_de_Miguel_Grau_Seminario_a_Carmela_Carvajal_vda._de_Prat",
+    "https://es.wikipedia.org/wiki/Combate_naval_de_Angamos"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "frontera-salitre-pueblos-fantasma",
+  "titulo": "El salitre pagaba la mitad de Chile. ¿Por qué hoy son ruinas? 🇨🇱",
+  "ranura": "2026-12-06T12:00",
+  "canal": "linea-punteada",
+  "ronda": 2,
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "204 palabras, ~92,9 s estimados, schema + fórmula + cámara OK",
+    "camara": "20 planos en 93,3 s, 4,66 s/plano, 5 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: los 3 cambios de la ronda 1 aplicados (gancho 'En 1900… cerca de la mitad', Humberstone sin 'dirigida', título 'casi la mitad'; Haber-Bosch recortado). Duración estimada 92,9 s (real ~84 s).",
+    "'Cerca de la mitad': fuente abierta (countrystudies.us/chile/57, Library of Congress) dice textualmente 'Taxes on nitrate exports accounted for about half of the government's ordinary budget revenues from 1880 to 1920'; búsqueda adicional da 47,7 % promedio de los ingresos públicos 1900-1909 (revistas.udec.cl, no pude abrir el PDF: solo fragmento). Con 'cerca de' es defendible."
+  ],
+  "cambios": [
+    "Opcional: 'En 1900 el salitre aportó…' → 'Hacia 1900 el salitre aportó…' (los datos son promedios de década, no de un año)."
+  ],
+  "hechos_dudosos": [
+    "Porcentaje de 1900 exacto no confirmado en fuente abierta: solo el promedio 1880-1920 (LoC, abierta) y 1900-09 ≈ 47,7 % (snippet)."
+  ],
+  "fuentes_revisor": [
+    "https://countrystudies.us/chile/57.htm",
+    "https://en.wikipedia.org/wiki/Humberstone_and_Santa_Laura_Saltpeter_Works",
+    "https://en.wikipedia.org/wiki/James_Thomas_Humberstone",
+    "https://www.worldheritagesite.org/list/id/1178",
+    "https://www.memoriachilena.gob.cl/602/w3-article-3309.html",
+    "https://www.basf.com/global/en/who-we-are/history/chronology/1902-1924/1913"
+  ]
+}

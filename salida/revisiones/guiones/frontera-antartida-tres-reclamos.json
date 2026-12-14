@@ -1,0 +1,49 @@
+{
+  "id": "frontera-antartida-tres-reclamos",
+  "canal": "linea-punteada",
+  "titulo": "Tres países reclaman la misma Antártida hasta el Polo Sur 🇨🇱🇦🇷🇬🇧",
+  "ranura": "2026-11-24T18:00",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "195 palabras, ~91,0 s estimados (~82 s reales a 0,9x), schema + fórmula + cámara OK",
+    "camara": "14 planos en 91,4 s, 6,53 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Paradoja completa con lugar y cifra en la primera frase; sectores, fechas, superposición 53-74 O y Tratado coinciden con las fuentes; dos anécdotas (Palma, Villa Las Estrellas); sin opinión de la voz; remate honesto.",
+    "Giro (las dos bases dentro de los tres reclamos) es consecuencia y no inversión fuerte: por eso 4 y no 5."
+  ],
+  "cambios": [
+    "Opcional: 'el primer ser humano nacido en la Antártida' → 'el primer bebé nacido en la Antártida' (Guinness lo da a Palma, pero otras fuentes discuten el primero absoluto)."
+  ],
+  "hechos_dudosos": [
+    "Argentina: la voz dice 'oficializó en 1946' (decreto 8944); su reclamo se declaró desde 1943. Correcto como está.",
+    "Camacho/Las Estrellas: fuente única (Wikipedia)."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Territorial_claims_in_Antarctica",
+    "https://en.wikipedia.org/wiki/Emilio_Palma",
+    "https://www.ats.aq/e/antarctictreaty.html"
+  ]
+}

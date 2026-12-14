@@ -1,0 +1,64 @@
+{
+  "id": "frontera-estrecho-de-magallanes-1881",
+  "canal": "linea-punteada",
+  "titulo": "Estrecho de Magallanes para Chile, Patagonia para Argentina 🇨🇱🇦🇷",
+  "ranura": "2026-11-26T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": false
+  },
+  "maquina": {
+    "validar_guion": "188 palabras, ~89,9 s estimados, schema + fórmula + cámara OK",
+    "camara": "21 planos en 90,3 s, 4,30 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 3,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 3,
+    "variedad": 3,
+    "cierre": 4,
+    "referente": 3
+  },
+  "promedio": 3.43,
+  "motivos": [
+    "B7 falla: el título es un enunciado simétrico (Estrecho/Chile, Patagonia/Argentina) sin contradicción ni pregunta, y comparte esquema con el Short de Tierra del Fuego del 24-11 ('¿Por qué ... cortada con regla?').",
+    "Solapamiento con el Short de Tierra del Fuego (martes 24-11, dos días antes): ambos cuentan el tratado de julio de 1881 y casi con la misma frase ('Argentina se quedó con la Patagonia oriental; Chile, con el estrecho de Magallanes' vs. 'La Patagonia oriental, hasta el Atlántico, quedó para Argentina. El Estrecho completo... quedó en Chile'). El espectador que vio el del martes escucha lo mismo.",
+    "Gancho: es una rareza (dos Osborn, telégrafo) pero no hay contradicción ni pregunta; la promesa no dice qué se va a descubrir. Giro: el único giro real es la coincidencia Osborn, que queda enterrada en la escena 3; el 'hoy' (2026) es vigencia, no inversión.",
+    "Neutralidad Chile/Argentina: bien resuelta en la escena de 'dos lecturas' (ambas tesis atribuidas a su historiografía, sin opinión) y en el remate abierto. Hay un único punto de sesgo, ver cambios (el Estrecho 'completo').",
+    "Los dos Osborn: verificado en FRUS. d4 está firmado 'THOS. O. OSBORN' desde la legación en Buenos Aires (1-07-1881) y cita a su 'colleague, Mr. Thomas A. Osborn, our minister to Chili'. Correcto, y la voz no afirma parentesco. Aviso: en d4 el telégrafo lo ofrece Irigoyen (el hilo nacional argentino) al ministro estadounidense; la voz 'pasaron los mensajes por telégrafo' es compatible.",
+    "Escena final: Emol 25-08-2026 confirma que la Cancillería argentina afirmó que los tratados 'rigen plenamente y son considerados definitivos por la República Argentina' (tras dichos de un jefe militar). El guion dice 'el tratado' en singular y atribuye a 'Argentina'; la declaración fue de la Cancillería y sobre los tratados de 1881 y 1984."
+  ],
+  "cambios": [
+    "TÍTULO (B7): reemplazar por uno con contradicción/pregunta y que no calque el de Tierra del Fuego, p. ej. 'Dos hombres llamados Osborn le dieron el Estrecho a Chile. ¿Cómo? 🇨🇱🇦🇷' (<= 70 chars) o '¿Quién decidió el Estrecho de Magallanes? Dos Thomas Osborn, por telégrafo'. Actualizar también el campo 'titulo' y la descripción.",
+    "GANCHO: pasar de enunciado a promesa con contradicción: p. ej. 'El Estrecho de Magallanes se repartió en 1881 por telégrafo, entre dos diplomáticos con el mismo nombre: Thomas Osborn. ¿Y quién lo reclamó primero?' (<= 30 palabras, mantener 'Patagonia', 'telégrafo', 'Osborn' en `clave`/`en`).",
+    "ANTI-REPETICIÓN con el Short de TdF del 24-11: en la escena 4 ('El tratado se firmó en julio...') eliminar la frase gemela. Dejar solo lo propio del Estrecho (ej. 'En julio, el tratado cerró la disputa. La soberanía del Estrecho quedó en Chile, con una condición.') y no repetir la fórmula 'Patagonia oriental ... Atlántico'. No citar 'Irigoyen/Echeverría' ni coordenadas (eso ya lo dijo TdF). Opcional: abrir la escena 'hoy' con una referencia distinta al tratado.",
+    "GIRO: subir la coincidencia de los dos Osborn y el telégrafo (la parte única del Short) al clímax y poner la carrera del Ancud vs. el barco francés (1843) como el momento fuerte con el número '24 horas / un día o dos'. Una sola cifra que sorprenda por escena; hoy el giro es el art. 5, que es de procedimiento.",
+    "NEUTRALIDAD: cambiar 'El Estrecho completo ... quedó en Chile' por 'La soberanía del Estrecho quedó en Chile' (art. 3: Cabo Vírgenes, en la boca oriental, es argentino y la línea parte de Punta Dungeness; 'completo' es una lectura chilena). Mantener la tarjeta/cota sin esa palabra.",
+    "ESCENA FINAL: texto 'En agosto de 2026, la Cancillería argentina declaró que los tratados de 1881 y 1984 rigen plenamente.' y tarjeta 'AGO 2026 · CANCILLERÍA ARGENTINA: LOS TRATADOS RIGEN PLENAMENTE'. Nombrar a la institución cumple B4.",
+    "VERIFICACIÓN: en el informe, anotar que 'un día o dos tarde' vino de Memoria Chilena (24 h) y Emol (dos días); la ficha de Memoria Chilena /w3-article-714 que se cita NO menciona al barco francés (la cifra de 23 tripulantes tampoco: allí hay capitán + 2 pasajeros + 18 tripulantes + 2 mujeres). Mover la cita del francés a es/en.wikipedia o Museo de Ancud y decir 'unos 20 tripulantes' o 'unas dos docenas a bordo'."
+  ],
+  "hechos_dudosos": [
+    "Tripulación del Ancud: Memoria Chilena (art. 714) cuenta capitán Williams, Mabon, Philippi, 18 tripulantes y dos mujeres (23 personas); Wikipedia dice 23 tripulantes. Es mejor 'una goleta con 23 a bordo'.",
+    "Llegada francesa: 24 h (Memoria Chilena/El Ciudadano) o dos días (Emol); el guion ya suaviza a 'un día o dos'.",
+    "Art. 5: 'sin fortalezas en sus costas' confirmado en fuentes secundarias (la parte 'no podrán construirse fortificaciones' no se vio en el texto oficial); es la redacción estándar del tratado.",
+    "Fecha de firma: 23-07-1881 según en.wikipedia, otras fuentes dan 28/29-07; la voz dice solo 'julio'."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://history.state.gov/historicaldocuments/frus1881/d4",
+    "https://www.memoriachilena.gob.cl/602/w3-article-714.html",
+    "https://www.emol.com/noticias/Nacional/2026/08/25/1209512/tratados-chileargentina-y-estrechomagallanes.html",
+    "https://www.diarioconstitucional.cl/2026/08/25/argentina-ratifica-tratados-que-reconocen-soberania-chilena-sobre-el-estrecho-de-magallanes-tras-polemica-por-dichos-de-jefe-militar/",
+    "https://www.conicet.gov.ar/wp-content/uploads/Ley-N%C2%BA-1116-Tratado.pdf",
+    "contenido/guiones/2026-11-19-frontera-tierra-del-fuego-regla.json"
+  ]
+}

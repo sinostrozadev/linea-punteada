@@ -1,0 +1,76 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-14-frontera-aconcagua",
+  "titulo": "Fotografió el Aconcagua desde Valparaíso y nadie le creyó 🇨🇱🇦🇷",
+  "ranura": "vie 2026-12-18 12:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": [],
+  "maquina": {
+    "validar-guion": "OK (schema + fórmula + cámara); 199 palabras, ~88,7 s estimados sin aplicar +18 % (≈ 76–80 s reales a ~2,6 pal/s con remate), título 62 chars",
+    "camara": "13 planos en 89,1 s, 6,85 s/plano, 3 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": {
+    "gancho": "Mejora fuerte vs ronda 1: abre con una persona (Antezana), fecha, lugar (Valparaíso), cifra (150 km) y 'casi nadie le creyó'. Descuento: la paradoja (ver desde Chile un cerro argentino) se entiende pero no cuesta nada a nadie; 'casi nadie' exagera un poco (La Tercera: 'muchos', 60 comentarios de incredulidad).",
+    "claridad": "Una sola historia, ordenada: foto, acusación, dato de geografía, 'sí se ve', Darwin lo confirma, dibujo, secreto. Se sigue sin esfuerzo.",
+    "ritmo_camara": "0 errores, 6,85 s/plano, un lugar por bloque, fotos de 4 s. Sin crítica. Duración real con +18 % queda dentro de 70–90 s (el estimador no aplica el ritmo: 199 pal / 2,6 ≈ 76 s + remate).",
+    "giro": "'Lo acusaron de montaje' -> 'Según La Tercera no era montaje' -> 'No era nuevo, 1834' es un buen giro doble. No llega a 5: el giro es de dato, no cambia la lectura de la premisa.",
+    "variedad": "Sin andamiaje de plantilla; conectores propios ('Pero el cerro está entero', 'No era nuevo'). Las escenas Martens y 1997 son algo de relleno informativo pero aceptables.",
+    "cierre": "Honesto (no afirma nada falso, se apoya en la palabra 'secreto' de La Tercera) y práctico, pero de bajo costo: casi todos dirán 'turismo' o 'que siga secreto' sin tensión real, y no enfrenta a Chile con Argentina. Divide poco; es una pregunta de opinión blanda, no un dilema con perdedor.",
+    "parecido_viral": "Ushuaia/Huáscar tienen consecuencia práctica Chile-vecino (cruzar, te quitan la manzana). Aquí hay escena humana y rivalidad suave de incredulidad, pero sin nada que el espectador pierda o deba hacer: es dato curioso, no paradoja práctica de frontera."
+  },
+  "hechos": [
+    {
+      "afirmacion": "Antezana publicó en junio de 2014 foto del Aconcagua sobre la bahía, 'gigante dorado'; acusado de montaje; 'tuve que retirar la foto'",
+      "veredicto": "correcto, verificado en La Tercera (Paula, 18-12-2014). Matiz: 'casi nadie le creyó' es énfasis; la fuente dice 60 comentarios de incredulidad y 'muchos'. El artículo no dice dónde estaba parado, solo que es foto de la bahía de Valparaíso: 'fotografió desde Valparaíso' es inferencia razonable",
+      "fuente": "https://www.latercera.com/paula/el-fotografo-de-lo-imposible/"
+    },
+    {
+      "afirmacion": "Se ve desde caleta El Membrillo y Paseo Altamirano (también Marina Mercante) los días más diáfanos del año; atribuido a La Tercera",
+      "veredicto": "correcto y bien atribuido (usa 'más claros' por 'diáfanos')",
+      "fuente": "La Tercera"
+    },
+    {
+      "afirmacion": "1997 y 'regalo para los porteños'",
+      "veredicto": "correcto en La Tercera: 'un regalo para los porteños que ignoran ese secreto que él descubrió en 1997'. Matiz: lo descubierto en 1997 es el 'secreto' (que se ve), no 'ese mirador'; el guion dice 'descubrió ese mirador'. Fuente única, pero atribuida como 'dice' (Antezana), aceptable",
+      "fuente": "La Tercera"
+    },
+    {
+      "afirmacion": "Entero en Argentina, Mendoza, ~15 km de la frontera, casi 7.000 m",
+      "veredicto": "correcto (tabla de hechos: UIAA, es/en.wikipedia; 6.960,8 m)",
+      "fuente": "https://www.theuiaa.org/aconcagua"
+    },
+    {
+      "afirmacion": "unos 150 km de Valparaíso",
+      "veredicto": "correcto: haversine de la tabla da 156 km Valparaíso-cumbre, 150 km Viña; UIAA dice 150 km. 'Unos' cubre",
+      "fuente": "tabla de hechos"
+    },
+    {
+      "afirmacion": "Darwin 1834: desde los cerros vecinos a Valparaíso la cordillera más imponente; Aconcagua 'particularmente magnífico'",
+      "veredicto": "correcto según la cita que verificó la ronda 1 (cap. XII: 'these mountains appear much grander when viewed from the neighbouring hills... The volcano of Aconcagua is particularly magnificent'); la redacción ya no dice 'desde el puerto'. Gutenberg no abrió desde este entorno (conexión rechazada), así que no re-leí el texto en esta ronda",
+      "fuente": "https://www.gutenberg.org/files/944/944-h/944-h.htm"
+    },
+    {
+      "afirmacion": "Martens dibujó 'Aconcagua, Valparaiso Bay'",
+      "veredicto": "correcto (Commons/Cambridge, según tabla)",
+      "fuente": "Commons"
+    }
+  ],
+  "cambios": [
+    "Cierre: sustituir el dilema blando por uno con costo y bando, p. ej. oponer 'que Valparaíso lo anuncie y se llene de gente' contra 'que siga siendo de los porteños que lo saben', o ligarlo a Chile-Argentina ('¿es más de Chile por verlo o de Argentina por tenerlo?' ya se descartó en ronda 1: buscar un dilema práctico con perdedor).",
+    "Gancho: cambiar 'Casi nadie le creyó' por algo exacto ('Lo acusaron de montaje') o dejarlo; es énfasis, no error grave.",
+    "Escena 1997: decir 'descubrió ese secreto en 1997' en vez de 'ese mirador' para ajustarse a La Tercera.",
+    "Parecido viral: añadir una consecuencia práctica que el espectador sienta (p. ej. ¿desde qué punto exacto mirar y qué día?) en la escena del mirador, para que el Short termine en algo accionable y no solo en un dato curioso.",
+    "Duración: confirmar en el render real que +18 % da 70–90 s (estimado ≈ 76–80 s; el estimador local no aplica el ritmo)."
+  ]
+}

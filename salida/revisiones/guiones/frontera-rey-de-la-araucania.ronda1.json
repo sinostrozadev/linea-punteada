@@ -1,0 +1,63 @@
+{
+  "id": "frontera-rey-de-la-araucania",
+  "canal": "linea-punteada",
+  "titulo": "Un francés se proclamó rey de la Araucanía. Chile lo declaró loco 🇨🇱",
+  "ranura": "2026-12-01T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": false
+  },
+  "maquina": {
+    "validar_guion": "202 palabras, ~93,2 s estimados (sin cierre), título 68 chars, schema + fórmula + cámara OK",
+    "camara": "19 planos en 93,6 s, 4,93 s/plano, 5 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 3.9,
+  "motivos": [
+    "Escena 5 dice en la voz hechos sobre personas vivas (coronación del 'noveno príncipe' en Montecarlo, nov. 2025; 'otro pretendiente le discute la corona') con fuentes solo del propio 'reino' (mapuche-nation.org), nota pagada (abnewswire) y vikidia: sin prensa independiente. No se sostienen en voz.",
+    "'el cabo Juan Bautista Rosales': el grado 'cabo' (cabo segundo del regimiento de Nacimiento) solo está en es.wikipedia; en.wikipedia y BioBioChile lo llaman 'sirviente'. Una sola fuente dicha en la voz.",
+    "'junto al río Malleco': solo es.wikipedia; otras fuentes divulgativas dicen cerca de Temuco. Una sola fuente y discrepante.",
+    "Título 'Chile lo declaró loco': SÍ se sostiene. Un tribunal de Santiago lo declaró demente el 2-09-1862 (en.wikipedia; Memoria Chilena 'declarado demente', Casa de Orates). La voz dice 'la justicia lo declaró demente', coherente. (Una web chilena divulgativa dice 'Corte Suprema'; por eso la voz no debe precisar la instancia.)",
+    "Resto verificado: 17-11-1860 decreto, anexión de la Patagonia 3 días después (20-11), Montt, 5-01-1862 captura, 10 años de cárcel, demente, cónsul francés, expulsión 28-10-1862 por Valparaíso, regresos 1869/1874/1876, muerte 1878, 'más grande que Francia' (≈0,9 M km² vs 0,55 M).",
+    "Estructura sólida y giro del remate (¿rey o loco?) bueno; baja el giro porque el golpe final de la escena 5 queda en una nota débil."
+  ],
+  "cambios": [
+    "Escena 5 voz: \"El reino no murió con él. En noviembre de 2025, en Montecarlo, coronaron a su noveno príncipe. Y otro pretendiente le discute la corona.\" → \"El reino no murió con él. Su 'casa real' sigue existiendo en Francia, como título simbólico, sin territorio ni reconocimiento de ningún Estado.\" (fuentes: Le Petit Journal Santiago y BBC Mundo, ya en la tabla). Quitar de props.fuentes la entrada de mapuche-nation.org y de la descripción lo que dependa de ella.",
+    "Escena 5 plano 2: etiqueta \"pretendiente\" → \"símbolo\" (mantener el mismo centro [-69.4,-44.6]); la etiqueta debe estar en la nueva frase de voz.",
+    "Escena 2 voz: \"uno de sus propios hombres, el cabo Juan Bautista Rosales, lo entregó a la policía\" → \"uno de sus propios hombres, Juan Bautista Rosales, lo entregó a las autoridades\" (sin 'cabo'; el nombre está en 2 fuentes). Plano \"Rosales\": mantener la etiqueta.",
+    "Escena 2 voz: \"El 5 de enero de 1862, junto al río Malleco, uno de sus propios hombres\" → \"El 5 de enero de 1862, en la Araucanía, uno de sus propios hombres\"; el plano 1 puede quedarse en [-72.3,-37.9] (zona Malleco/Nacimiento, dentro de la región).",
+    "Opcional (más claro en el mapa): escena 1, plano \"avisó\" [-70.9,-34.2] → [-70.65,-33.45] (Santiago, donde estaba Montt; el actual cae unos 80 km al sur).",
+    "Opcional: gancho \"Chile se enteró por el diario\" → \"Chile se enteró por los diarios\" (el decreto se envió a los periódicos y El Mercurio publicó la constitución el 29-12-1860)."
+  ],
+  "hechos_dudosos": [
+    "Rosales: 'cabo segundo' (es.wikipedia) vs 'sirviente' (en.wikipedia, BioBioChile). Quitado el grado de la voz.",
+    "Lugar de la captura: río Malleco (es.wikipedia) vs cerca de Temuco (divulgativas). Quitado de la voz.",
+    "Instancia que lo declaró demente: tribunal de Santiago (en.wikipedia) vs Corte Suprema (web divulgativa); la voz no precisa la instancia, bien.",
+    "Nacimiento y 'abogado' vs 'procurador': la voz dice 'estudiado leyes' / 'abogado', aceptable (se graduó en leyes en 1852; ejerció como procurador).",
+    "Coronación 2025 y pretendiente rival: sin prensa independiente; personas vivas. Fuera de la voz."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Or%C3%A9lie-Antoine_de_Tounens",
+    "https://www.wikiwand.com/es/articles/Or%C3%A9lie_Antoine_de_Tounens",
+    "https://www.memoriachilena.gob.cl/602/w3-article-96468.html",
+    "https://www.kingsleycollection.org/monarchies/adventurers/orelie-antoine-de-tounens-king-of-araucania-and-patagonia/",
+    "contenido/verificaciones/rey-de-la-araucania.md"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "frontera-cristo-redentor-andes",
+  "titulo": "El Cristo de los Andes celebra una guerra que nunca ocurrió 🇨🇱🇦🇷",
+  "ranura": "2026-11-30T12:00",
+  "canal": "linea-punteada",
+  "ronda": 1,
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "213 palabras, ~91,7 s estimados, schema + fórmula + cámara OK",
+    "camara": "18 planos en 92,1 s, 5,12 s/plano, 11 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Título y gancho se sostienen: el monumento se inauguró (13-03-1904) como símbolo de paz tras la crisis limítrofe; 'guerra que no ocurrió' es figura retórica, y la escena 4 ('Para sellar la paz') la aclara. Nunca hubo guerra Chile-Argentina.",
+    "Causalidad prudente: los Pactos de Mayo (28-05-1902) prohibieron adquirir nuevos buques sin aviso con 18 meses por 5 años; los barcos en construcción se vendieron (Chile a Gran Bretaña, Swiftsure; Argentina a Japón, Kasuga/Nisshin, dic-1903; ambos cruceros en Tsushima 1905). La voz solo dice 'sobraron', sin afirmar causa única. Aceptable.",
+    "Cita de Jara: fecha y frase respaldadas (Diario de Cuyo, ACI Prensa); el cargo exacto (Ancud vs La Serena) varía, la voz dice solo 'obispo chileno': correcto. No se dice que está grabada en placa: correcto.",
+    "Pines: Mendoza, Las Cuevas, Tsushima, Cristo (-70,0708 / -32,8253) dentro de 5 km."
+  ],
+  "cambios": [
+    "Ninguno obligatorio.",
+    "Opcional (precisión): 'ninguno sumaría barcos de guerra durante cinco años' → 'ninguno sumaría barcos de guerra durante cinco años sin avisar' (el pacto exigía aviso de 18 meses; +2 palabras).",
+    "Opcional (título, evita 'nunca' absoluto): 'El Cristo de los Andes celebra una guerra que se evitó 🇨🇱🇦🇷'."
+  ],
+  "hechos_dudosos": [
+    "Causalidad venta de barcos ↔ Pactos: clara para Chile (Swiftsure) y por la cláusula de no adquirir naves; para Argentina las fuentes dicen que dejaron de necesitarlos. La voz 'Los barcos sobraron' no afirma más.",
+    "Cargo de Jara (Ancud/La Serena) en disputa: no está en la voz.",
+    "Nisshin: cadena de propiedad (Italia→Argentina→Japón) con detalles discrepantes; la voz solo dice 'compró' y 'vendió'."
+  ],
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Argentine-Chilean_naval_arms_race",
+    "https://en.wikipedia.org/wiki/Japanese_cruiser_Nisshin",
+    "https://diariodecuyo.com.ar/columnasdeopinion/El-Cristo-Redentor-de-los-Andes-como-simbolo-de-paz-20190313-0143.html",
+    "https://www.aciprensa.com/noticias/8216/argentinos-y-chilenos-conmemoran-centenario-del-cristo-de-los-andes",
+    "https://en.wikipedia.org/wiki/Christ_the_Redeemer_of_the_Andes"
+  ]
+}

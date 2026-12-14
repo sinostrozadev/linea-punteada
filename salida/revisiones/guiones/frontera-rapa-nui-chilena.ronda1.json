@@ -1,0 +1,56 @@
+{
+  "id": "frontera-rapa-nui-chilena",
+  "canal": "linea-punteada",
+  "titulo": "Rapa Nui está a 3.500 km de Chile. ¿Por qué es chilena? 🇨🇱",
+  "ranura": "2026-11-22T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "221 palabras, ~96,2 s estimados (>95 s), schema + fórmula + cámara OK",
+    "camara": "13 planos en 96,6 s, 7,43 s/plano, 2 cortes, 0 errores, 5 avisos R3 (diente de sierra de zoom)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 3,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Hechos coherentes con Memoria Chilena, El Desconcierto y búsqueda web (9-9-1888, Toro, Atamu Tekena y 11 jefes, dos versiones). Disputa con ambas lecturas y sin opinión de la voz.",
+    "Duración estimada 96,2 s: sobre el tope de 95 s; ritmo 7,4 s/plano y 5 avisos R3.",
+    "'Alexander Salmon' como traductor viene de una sola fuente (El Desconcierto); no lo pude confirmar en otra y el nombre no aporta a la voz."
+  ],
+  "cambios": [
+    "escenas[1].texto: 'Alexander Salmon tradujo del rapanui al inglés, y otra persona, del inglés al español.' → 'Se tradujo del rapanui al inglés y del inglés al español.' (y escenas[1].clave 'Salmon' → 'inglés')",
+    "escenas[3].texto: 'la Armada pasó a administrar la isla. Los rapanui recién obtuvieron ciudadanía chilena con la Ley Pascua de 1966, que además creó el departamento de Isla de Pascua.' → 'la Armada pasó a administrar la isla. Los rapanui recién obtuvieron ciudadanía chilena con la Ley Pascua de 1966.'",
+    "escenas[4].texto: eliminar 'Las dos versiones siguen en debate.' (el remate ya lo dice)",
+    "Opcional: quitar los zooms alternados de escenas[1..3] (mantener |Δ| < 0,5 entre planos seguidos) para bajar los 5 avisos R3 y ganar ritmo.",
+    "Re-correr validar-guion: meta 85-92 s."
+  ],
+  "hechos_dudosos": [
+    "Salmon como traductor: una sola fuente.",
+    "'Ariki' para Atamu Tekena: no verificado en la ceremonia (la fuente dice 'ari'i'/rey); la voz no lo usa, solo la descripción.",
+    "Ciudadanía por Ley Pascua 1966: lectura habitual; el texto de la ley crea el departamento."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://es.hispanopedia.com/wiki/Acuerdo_de_Voluntades_de_1888",
+    "https://www.memoriachilena.gob.cl/602/w3-article-94620.html",
+    "https://eldesconcierto.cl/2015/09/19/rapa-nui-y-chile-127-anos",
+    "https://en.wikipedia.org/wiki/Atamu_Tekena"
+  ]
+}

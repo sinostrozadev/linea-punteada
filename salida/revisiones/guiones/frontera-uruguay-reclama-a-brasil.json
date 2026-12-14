@@ -1,0 +1,52 @@
+{
+  "id": "frontera-uruguay-reclama-a-brasil",
+  "canal": "linea-punteada",
+  "titulo": "Uruguay todavía reclama dos pedazos que administra Brasil 🇺🇾🇧🇷",
+  "ranura": "2026-12-01T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "202 palabras, ~91,8 s estimados, título 62 chars, schema + fórmula + cámara OK",
+    "camara": "16 planos en 92,2 s, 5,76 s/plano, 7 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: aplicados \"concluyó que uno estaba…\", \"Brasil mantuvo su posición\" y \"Brasil construye un parque eólico en el Rincón\"; fuentes uruguayas (El Observador, Infobae) añadidas a props.fuentes y descripción.",
+    "Duración 91,8 s estimados (~83 s reales), bajo el tope de 95 s.",
+    "Dos versiones, sin opinión; remate abierto."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Superficie 237 vs 273 km²: la voz dice \"más de 200\".",
+    "Inicio de obras del parque no fechado en la voz."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://www.elobservador.com.uy/nacional/uruguay-envio-nota-brasil-la-construccion-un-parque-eolico-un-territorio-que-reclama-como-propio-n6003781",
+    "https://www.carasycaretas.com.uy/politica/uruguay-envio-nota-brasil-construccion-parque-eolico-el-llamado-rincon-artigas-n85158",
+    "https://www.infobae.com/america/america-latina/2025/06/16/empresa-estatal-de-brasil-construye-un-parque-eolico-en-territorio-que-uruguay-reclama-como-propio-hace-95-anos/",
+    "https://www.teledoce.com/telemundo/nacionales/una-empresa-estatal-brasilena-construye-un-parque-eolico-en-un-territorio-de-frontera-que-uruguay-reclama-como-propio-desde-1930/",
+    "contenido/verificaciones/uruguay-reclama-a-brasil.md"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "frontera-esequibo-dos-tercios",
+  "canal": "linea-punteada",
+  "titulo": "Venezuela reclama dos tercios de Guyana: el Esequibo 🇻🇪🇬🇾",
+  "ranura": "2026-11-26T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "192 palabras, ~91,9 s, schema + fórmula + cámara OK",
+    "camara": "16 planos en 92,3 s, 5,77 s/plano, 0 errores, 0 avisos",
+    "descripcion": "882 caracteres (tope 900)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: descripción 882 caracteres, escena 3 reescrita sin atribuir a Guyana lo que no es suyo, 'aún sin sentencia' agregado.",
+    "CIJ (icj-cij.org/case/171) consultada el 19-11-2026: sin sentencia de fondo ni fecha de lectura; último aviso 2026/13 del 11-05-2026 (cierre de audiencias). 'aún sin sentencia' es verdadero a hoy; reconfirmar el 26-11.",
+    "Referente yhyz06uBbw0 con 878 K vistas: medido por API por el autor; no reverificado por el revisor."
+  ],
+  "cambios": [
+    "Ninguno obligatorio. Reconfirmar en la web de la CIJ el 26-11 que no haya salido el fallo."
+  ],
+  "hechos_dudosos": [
+    "Polígono del Esequibo dibujado a mano (≈149.000 km² por cálculo vs 159.542 km² oficiales, ~7 % menos): aceptable como esquema, la voz dice 'unos 160 mil'; no presentarlo como cartografía oficial.",
+    "Mapas escolares venezolanos 'zona en reclamación': es.wikipedia confirma que los mapas antes de 2023 la rayaban así; el informe solo lo leyó en snippets de prensa.",
+    "Referéndum >95 % sí: cifra informada por el CNE venezolano; la voz dice 'informa', bien atribuido."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://www.icj-cij.org/case/171",
+    "https://es.wikipedia.org/wiki/Guayana_Esequiba",
+    "https://en.wikipedia.org/wiki/Mallet-Prevost_memorandum",
+    "https://lapatilla.com/2026/06/07/chavismo-dijo-que-no-reconocera-el-fallo-de-la-cij-sobre-el-esequibo-tras-declaraciones-de-guyana/",
+    "https://lapatilla.com/2026/05/22/guyana-confia-en-que-la-cij-pondra-fin-a-su-disputa-con-venezuela-por-el-esequibo/"
+  ]
+}

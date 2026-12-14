@@ -1,0 +1,55 @@
+{
+  "id": "frontera-peru-1975-trailer",
+  "canal": "linea-punteada",
+  "titulo": "Chile contó 400 tanques peruanos contra 40. ¿Y la guerra? 🇵🇪🇨🇱",
+  "ranura": "2026-12-06T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "199 palabras, ~92,7 s estimados, título 62 chars (66 con banderas a 4), schema + fórmula + cámara OK",
+    "camara": "19 planos en 93,1 s, 4,90 s/plano, 6 cortes, 0 errores, 1 aviso R3 (escenas[0]→[1]; no bloquea)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: título atribuye la cifra a Chile (FRUS 194) y conserva la rivalidad; cabecera 'TACNA — LA GUERRA QUE NO FUE'; pedido de 250 tanques ahora 'por medio de su jefe de inteligencia, pidió a Estados Unidos' (FRUS 181); los 50 tanques van enteros como testimonio de Mena ('Según el coronel chileno de Arica…').",
+    "Escena 0 ahora sin la cita de Morales B. ('Compró tanques soviéticos y los llevó al sur del Perú'): hecho respaldado por FRUS 303/322 y Urrutia Bravo.",
+    "Referente nuevo: Short hYzFaRO0_C8 'El día que Argentina y Chile estuvieron a punto de ir a la guerra' (Más Allá del Mapa), existe según oEmbed; es el outlier del mismo formato (guerra que casi ocurre) → referente 4. Las 241 K vistas son dato del escritor (oEmbed no da vistas).",
+    "Todos los bloqueantes en true; promedio 4,0, ninguno bajo 3 → aprobado."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Vistas del referente (241 K) no comprobadas por el revisor.",
+    "'Morales Bermúdez lo negó: según él, las armas solo equilibraban el sur': lectura de Urrutia Bravo, atribuida; aceptable."
+  ],
+  "revisor": "opus",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d181",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d194",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d303",
+    "https://www.academiahistoriamilitar.cl/academia/wp-content/uploads/2024/09/LA-CRISIS-MILITAR-ENTRE-CHILE-Y-PERU-1974-1975-UNA-VISION-DESDE-LA-IDEOLOGIA-PERUANA.pdf",
+    "https://es.wikipedia.org/wiki/Tacnazo",
+    "https://www.apminebanconvention.org/fileadmin/_APMBC_SITE/News/2020-Comunicado-Chile-finaliza-desminado.pdf",
+    "https://www.youtube.com/oembed?url=https://www.youtube.com/shorts/hYzFaRO0_C8&format=json"
+  ]
+}

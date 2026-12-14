@@ -1,0 +1,59 @@
+{
+ "id": "frontera-por-que-este-pueblo-fue-de-dos-paises",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué este pueblo fue de dos países y de ninguno durante 104 años?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "28 planos en 136,4 s, 4,87 s/plano, 6 cortes, 0 errores, 1 aviso R3 (diente de sierra en escenas[5].planos[1..3])",
+  "palabras_estimadas": "~315 (se contaron a mano porque el conteo por script no se pudo ejecutar; está dentro de 300–480)",
+  "escenas": 7,
+  "promesa": "'Y al final…' cae cerca de la palabra 68, antes del límite de 77 (≈ s 25)",
+  "titulo_caracteres": "~69 (≤ 70, justo en el límite)",
+  "verificacion_propia": "Revisé en Wikipedia (Neutral Moresnet) 6 puntos: la mina se agota en 1885; Molly era el médico jefe de la mina y propuso en 1908 el primer Estado de esperanto; acuerdo del 26-06-1816; impuestos bajos y exención militar parcial (Bélgica recluta desde 1854, Prusia desde 1874); cuatripunto en el Vaalserberg después de 1830. La superficie es 3,5 km² y no 3,4. La población de 1914 aparece con dos cifras distintas (3.501 en el infobox y 4.668 en el texto), así que la frase 'más de 4.000' tiene un apoyo débil. No hay ningún error factual que haga fallar B3: 'unos 3,4' es una aproximación aceptable, pero conviene corregirla."
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 3,
+  "ritmo_camara": 4,
+  "giro": 4,
+  "variedad": 3,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4,
+ "motivos": [
+  "Aprobado justo en el umbral: promedio 4,0 y ningún puntaje bajo 3. Si la claridad o el gancho bajaran un punto, quedaría bajo el umbral, así que conviene aplicar los cambios de claridad antes del render.",
+  "Gancho fuerte: el triángulo se señala en el cuadro 0, la contradicción ('alcalde y vecinos, pero ningún dueño') es clara y la pregunta llega en 31 palabras.",
+  "Claridad 3: el guion dice que el territorio lo gobiernan Países Bajos y Prusia, pero después lo entrega a Bélgica sin explicar que Bélgica reemplazó a Países Bajos en 1830. Quien no sepa nada de historia se pierde. Lo mismo pasa con el cuatripunto del Vaalserberg, que solo existe desde 1830.",
+  "Población 'más de 4.000': la fuente se contradice a sí misma (3.501 contra 4.668). Hay que usar una cifra que ambas versiones respalden.",
+  "Superficie: la fuente primaria y el infobox dicen 3,5 km².",
+  "Variedad 3: repite el andamiaje fijo ('La verdad es más rara', 'Y aquí está el giro'). Tiene a favor que los actos llevan nombre (mina, tratado, pueblo).",
+  "Ritmo 4: queda 1 aviso R3 en el giro; se corrige ajustando un zoom.",
+  "Cierre 5: la huella de hoy se ve (mojones y Vaalserberg) y el remate espejo tiene 61 caracteres.",
+  "B6 OK: no hay ninguna disputa abierta y no aparece ninguna persona viva (Molly murió en 1920)."
+ ],
+ "cambios": [
+  "'Y los dos quieren la mina.' → 'Y los dos quieren la mina. Desde 1830, el lugar de Países Bajos lo toma la nueva Bélgica.' (va en el acto del tratado o del pueblo; también se puede poner como tarjeta '1830 · BÉLGICA REEMPLAZA A PAÍSES BAJOS')",
+  "'de unos 3,4 kilómetros cuadrados' → 'de unos 3,5 kilómetros cuadrados' (y la tarjeta '3,4 KM²' → '3,5 KM²', y la descripción '3,4 km²' → '3,5 km²')",
+  "'pasan a más de 4.000 antes de la Primera Guerra Mundial' → 'pasan a varios miles antes de la Primera Guerra Mundial' (o 'más de 3.500'; tarjeta '250 → 4.000' → '250 → +3.500')",
+  "escenas[5].planos[1] zoom 13.2 → 14.0 (para quitar el diente de sierra R3 entre 14.2 → 13.2 → 14.0 → 13.0; o fundir los planos [1] y [2])",
+  "'En el Vaalserberg, al norte, se tocaban cuatro territorios. Hoy son tres.' → 'En el Vaalserberg, al norte, llegaron a tocarse cuatro territorios. Hoy son tres.'",
+  "'La verdad es más rara.' → variar el conector (p. ej. 'Pero fue al revés: era lo más valioso de la zona.'), según lo que Santiago decida sobre el andamiaje fijo"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:01:48.612Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

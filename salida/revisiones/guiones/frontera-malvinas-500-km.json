@@ -1,0 +1,50 @@
+{
+  "id": "frontera-malvinas-500-km",
+  "canal": "linea-punteada",
+  "titulo": "Malvinas: a 500 km de Argentina y 12.700 de Londres 🇦🇷🇬🇧",
+  "ranura": "2026-11-23T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "198 palabras, ~97,9 s estimados (~88 s reales), schema + fórmula + cámara OK",
+    "camara": "20 planos en 98,3 s, 4,92 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: cambios de la ronda 1 aplicados; sin 'son británicas' (B6 ok), cota Cabo Vírgenes→Gran Malvina (~525 km, coherente con ~500), 198 palabras y 20 planos de ~4,9 s.",
+    "Duración 97,9 s estimados ≈ 88 s reales (voz ≈ 0,9×), dentro del tope de 95 s.",
+    "Giro: el contraste entre la Constitución de 1994 y la postura británica cierra con dos lecturas simétricas."
+  ],
+  "cambios": [],
+  "hechos_dudosos": [
+    "Distancia Londres: 12.700 km es cálculo propio (Stanley-Londres 12.686 km), correcto.",
+    "'Reclamaba desde 1765': es la tesis británica (Byron en Saunders); dicho como posición del Reino Unido, aceptable.",
+    "Pinedo salió con ~25 soldados (fuentes dan 25 o 26)."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Falkland_Islands",
+    "https://en.wikipedia.org/wiki/Falklands_War",
+    "https://en.wikipedia.org/wiki/2013_Falkland_Islands_sovereignty_referendum",
+    "https://www.argentina.gob.ar/normativa/nacional/ley-24430-804/texto"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "frontera-ayacucho-1824",
+  "canal": "linea-punteada",
+  "titulo": "Ayacucho: España cayó en horas, pero la paz tardó 55 años 🇵🇪🇪🇸",
+  "ranura": "2026-12-05T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "211 palabras, ~93,2 s estimados, título 62 chars, schema + fórmula + cámara OK",
+    "camara": "18 planos en 93,6 s, 5,20 s/plano, 6 cortes, 0 errores, 0 avisos (plano máx. 8,8 s; mín. 2,0 s)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Ronda 2: título, gancho, escena 6 y descripción pasan a 'firmar la paz' con 'se suele fechar su reconocimiento' (comprobado en el JSON); cifras de tropas con la salvedad de los registros casi parejos; pin 'PAMPA DE LA QUINUA'; plano de 1,2 s resuelto y el de 10 s partido.",
+    "Duración estimada 93,6 s: cabe bajo el tope de 95 s (con el factor 0,9 de la voz real queda ≈ 84 s). Chiloé ya no está en la voz."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Reconocimiento de 1879: ahora atribuido con 'se suele fechar'; sin cláusula expresa confirmada. Cita de Córdova abreviada (sin 'de frente'), aceptable. Pasaje de regreso: Sucre limita a medias pagas mientras haya transportes; resumen aceptable. Opcional: escena 6 repite 'firmó/firmado' (cambiar 'con un tratado firmado en París' por 'en un tratado de París')."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://es.wikisource.org/wiki/Capitulaci%C3%B3n_de_Ayacucho",
+    "https://es.wikipedia.org/wiki/Batalla_de_Ayacucho",
+    "https://elperuano.pe/noticia/259458-que-establece-la-capitulacion-de-ayacucho-el-documento-que-puso-fin-al-poder-de-espana-en-el-peru",
+    "https://history.state.gov/historicaldocuments/frus1880/d538",
+    "https://es.wikipedia.org/wiki/Tratado_de_Par%C3%ADs_(14_de_agosto_de_1879)"
+  ]
+}

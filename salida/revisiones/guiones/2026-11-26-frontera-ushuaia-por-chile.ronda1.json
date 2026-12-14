@@ -1,0 +1,59 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-11-26-frontera-ushuaia-por-chile",
+  "ronda": 1,
+  "nota_rubrica": "Rúbrica de CRITERIOS-GUION.md adaptada a la fórmula DIRECTA (GUION.md §2). Giro = escalada de anécdotas + inversión final con cifra (aquí la simetría Chile/Argentina). Cierre = remate espejo + pregunta que divide (no se exige huella 'hoy' ni 'Y al final…'). Variedad = sin andamiaje ('La verdad es más rara', 'Y aquí está el giro') y conectores propios frente a la tanda. Ritmo/cámara se puntúa de forma provisional: el guion llegó sin planos y falta pasar camara.mts (B2).",
+  "puntajes": {
+    "gancho": 5,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 5,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_nerd": 4
+  },
+  "motivos": {
+    "gancho": "Paradoja completa con el lugar en la primera frase; el '200' cae en la palabra 19 (tope 22).",
+    "claridad": "Se sigue sin saber nada del tema. Dos tropiezos: la cita del gobernador no tiene año ni contexto, y 'se le acaba el país' es inexacto.",
+    "ritmo_camara": "Provisional: frases cortas y un lugar por bloque, fáciles de dirigir. Falta camara.mts cuando haya planos.",
+    "giro": "Escala viento → paro → bloqueo → ley que nunca se ejecutó, e invierte al final con la simetría chilena.",
+    "variedad": "Sin andamiaje. Conectores propios ('Y a veces no es el viento', 'Y lo mejor'). 'Y lo mejor' roza el tic.",
+    "cierre": "El espejo 'cada uno necesita al otro' funciona. La pregunta divide, pero solo interpela a Argentina.",
+    "parecido_nerd": "Humor seco (la manzana, 'si el viento deja') y anécdotas con cifra; está a la altura del arranque del Beagle."
+  },
+  "promedio": 4.29,
+  "aprobado": true,
+  "condicion": "Aprobado con los cambios 1, 2 y 6 como obligatorios (son de exactitud). Los demás son recomendados. B2 (camara.mts) queda pendiente.",
+  "hechos": [
+    {"afirmacion": "Para ir en auto a Ushuaia hay que cruzar Chile y subirse a un barco; 'no hay otro camino'", "veredicto": "correcto (por tierra)", "fuente": "https://www.argentina.gob.ar/tierradelfuego/llegar"},
+    {"afirmacion": "Unos 200 km de Chile", "veredicto": "correcto como aproximación (las fuentes dan 200–250 km; no hay cifra oficial)", "fuente": "https://www.mundomaritimo.cl/noticias/argentina-crea-fideicomiso-para-vincular-via-maritima-con-tierra-del-fuego ; https://billiken.lat/interesante/ruta-mas-austral-argentina/"},
+    {"afirmacion": "Pasado Río Gallegos se le acaba el país", "veredicto": "impreciso: la RN3 sigue unos 65–70 km en Argentina hasta Monte Aymond, y Argentina continúa hasta Cabo Vírgenes. La ruta choca con Chile, el país no 'se acaba'.", "fuente": "https://www.argentina.gob.ar/tierradelfuego/llegar"},
+    {"afirmacion": "Un funcionario chileno pregunta si llevas una manzana", "veredicto": "correcto como imagen: el SAG exige declarar todo producto vegetal en cada ingreso (declaración jurada, revisión con rayos X o perro) y la fruta fresca sin permiso no puede entrar. No encontré una regla propia de Monte Aymond.", "fuente": "https://www.chileatiende.gob.cl/fichas/76954-declaracion-jurada-sag-para-ingreso-de-productos-de-origen-vegetal-o-animal-a-chile ; https://www.sag.gob.cl/temas-procedimientos-instructivos-y-formularios/frutas-y-hortalizas-frescas"},
+    {"afirmacion": "Primera Angostura mide menos de 4 km en su parte más angosta", "veredicto": "correcto (≈3,7 km = 2 millas náuticas; una nota de prensa da 4,5 km en el punto del cruce, pero el mínimo es 3,7)", "fuente": "https://es.hispanopedia.com/wiki/Primera_Angostura ; https://en.wikipedia.org/wiki/Primera_Angostura"},
+    {"afirmacion": "Las dos orillas son chilenas desde 1881", "veredicto": "correcto: el Tratado de 1881 deja el Estrecho bajo soberanía chilena, neutralizado. La línea de la boca se precisó en 1984, pero eso no toca la Primera Angostura.", "fuente": "Tratado de Límites de 1881, art. 5 (dossier §3; texto en DIFROL)"},
+    {"afirmacion": "Se cruza en barcaza, unos veinte minutos; si el viento deja", "veredicto": "correcto pero con fuente débil (agregador). Que el viento suspende el cruce sí está respaldado por prensa.", "fuente": "https://www.rome2rio.com/s/Punta-Arenas/Punta-Delgada ; https://www.rionegro.com.ar/?p=4548022"},
+    {"afirmacion": "En 2015 un paro de aduaneros chilenos dejó a Tierra del Fuego nueve días sin camino", "veredicto": "correcto ('incomunicación por vía terrestre que se extendió por nueve días', paro indefinido de aduaneros, mayo de 2015)", "fuente": "https://mundomaritimo.cl/noticias/dirigentes-y-empresarios-argentinos-de-tierra-del-fuego-piden-evitar-paso-por-chile"},
+    {"afirmacion": "En 2021 camioneros chilenos cortaron la ruta: 614 camiones varados", "veredicto": "correcto (abril de 2021, cerca de Punta Delgada, conteo del Sindicato Camionero de Tierra del Fuego; era represalia por los cortes en Neuquén)", "fuente": "https://www.lanacion.com.ar/economia/efecto-vaca-muerta-tierra-del-fuego-esta-incomunicada-por-un-bloqueo-de-camioneros-chilenos-nid27042021/"},
+    {"afirmacion": "Cita del gobernador Melella", "veredicto": "fiel: el texto real es «lo que es más grave es que un argentino no pueda llegar a su propia tierra por una decisión ajena a su territorio». El guion lo recorta sin cambiar el sentido.", "fuente": "La Nación, 27-04-2021 (misma URL)"},
+    {"afirmacion": "Desde 2012 una ley para hacer su propio ferry, sin pisar Chile", "veredicto": "impreciso: la Ley 26.776 declara 'política de Estado' la integración física, establece una 'conexión marítima' entre Santa Cruz y Tierra del Fuego 'mediante buques portarrodantes' y ordena estudios. No dice 'ferry' ni 'aguas argentinas'; 'sin pisar Chile' se sigue del trazado Santa Cruz–isla, no de la letra de la ley.", "fuente": "https://www.boletinoficial.gob.ar/detalleAviso/primera/79494/20121123"},
+    {"afirmacion": "Serían 245 km de mar abierto", "veredicto": "impreciso: 245 km es el trazado de 2015 (Punta Loyola → Caleta La Misión). El trazado oficial vigente (2021) es Punta Loyola → Bahía San Sebastián Sur, sin distancia publicada.", "fuente": "https://www.mundomaritimo.cl/noticias/argentina-crea-fideicomiso-para-vincular-via-maritima-con-tierra-del-fuego ; https://www.argentina.gob.ar/node/274104 ; https://viapais.com.ar/ushuaia/anunciaron-la-ubicacion-tecnica-de-los-embarcaderos/"},
+    {"afirmacion": "Nunca se construyó", "veredicto": "correcto a nov-2026: no aparecen obra, licitación de obra ni servicio, y la página oficial solo describe la etapa de estudios. Ojo: 'nunca se construyó' es cierto; 'se abandonó' no se puede afirmar.", "fuente": "https://www.argentina.gob.ar/node/274104 ; https://www.legistdf.gob.ar/lp/novedadesip/Asuntos%20Entrados%202016/As.%20N%BA%20462-16.pdf"},
+    {"afirmacion": "Para ir por tierra de Punta Arenas a Santiago hay que pasar por Argentina", "veredicto": "correcto: ninguna carretera chilena une Magallanes con el resto del país (la Carretera Austral termina en Villa O'Higgins). Los ferris Puerto Natales–Puerto Montt y el avión lo evitan, pero no son 'por tierra', así que esa palabra lo salva. Hay que mantenerla.", "fuente": "https://www.ruta0.com/ruta/chile/coyhaique-a-punta-arenas/ (media) + geografía vial MOP conocida"}
+  ],
+  "cambios": [
+    {"antes": "La Ruta 3 baja desde Buenos Aires y, pasado Río Gallegos, se le acaba el país.", "despues": "La Ruta 3 baja desde Buenos Aires y, poco después de Río Gallegos, choca con Chile.", "motivo": "OBLIGATORIO. Argentina no se acaba pasado Río Gallegos (sigue hasta Monte Aymond y Cabo Vírgenes); se acaba el camino propio."},
+    {"antes": "Argentina tiene desde 2012 una ley para hacer su propio ferry, sin pisar Chile. Serían 245 kilómetros de mar abierto, contra 4 de estrecho.", "despues": "Argentina tiene desde 2012 una ley que ordena unir Santa Cruz con la isla en barco, sin pisar Chile. El plan de 2015: 245 kilómetros de mar abierto, contra 4 de estrecho.", "motivo": "OBLIGATORIO. Fiel a la letra de la Ley 26.776 ('conexión marítima', 'buques portarrodantes'), y fecha la cifra de 245 km, que es del trazado de 2015 y no del vigente. Suma unas 4 palabras."},
+    {"antes": "El gobernador fueguino lo dijo así:", "despues": "Ese año, el gobernador fueguino lo dijo así:", "motivo": "Recomendado. Da contexto a la cita (es de 2021). En pantalla, usar la cita textual entre comillas con 'La Nación, 2021'."},
+    {"antes": "En 2021, camioneros chilenos cortaron la ruta: 614 camiones varados.", "despues": "En 2021, camioneros chilenos cortaron el paso al ferry: 614 camiones varados.", "motivo": "Recomendado. Es más exacto (el bloqueo fue en Punta Delgada, camino obligado al ferry) y amarra la anécdota al estrecho."},
+    {"antes": "Y lo mejor: a Chile le pasa lo mismo.", "despues": "Y a Chile le pasa lo mismo.", "motivo": "Recomendado. 'Lo mejor' puede leerse como regodeo con el problema ajeno y es un conector que se repite; además ahorra palabras para el cambio 2."},
+    {"antes": "Título: Para ir de Argentina a Ushuaia hay que salir de Argentina 🇦🇷🇨🇱", "despues": "Título: Para llegar en auto a Ushuaia hay que salir de Argentina 🇦🇷🇨🇱", "motivo": "OBLIGATORIO. 'De Argentina a Ushuaia' suena a error (Ushuaia ES Argentina), y sin 'en auto' la promesa es falsa (hay avión). El video cumple lo que el título nuevo promete."}
+  ],
+  "riesgos": [
+    "Trato parejo: hoy el guion se inclina a 'Chile corta el paso' (manzana, paro, bloqueo). La simetría final lo equilibra. Si se aplica el cambio 4, conviene que el rótulo diga que el bloqueo de 2021 fue represalia por cortes en Neuquén (dato del dossier), para que no quede como abuso unilateral. No hay burla a ningún país; la manzana es humor sobre trámites, no sobre chilenos.",
+    "Solapamiento con '¿Por qué Tierra del Fuego está cortada con regla?' y con el Short de los Osborn/1881 (ambos del 19-11): este guion no repite la línea del meridiano ni la mediación. El riesgo está en la dirección visual: el 1881 debe ser un rótulo de paso y no un plano del meridiano 68°34'.",
+    "B2 pendiente: el guion vino sin planos. Hay que pasar camara.mts cuando esté dirigido.",
+    "La cifra de 20 minutos y el ancho de 3,7 km tienen fuentes débiles (agregador, espejo de Wikipedia). En voz van redondeadas y son seguras; no ponerlas en pantalla con decimales.",
+    "La pregunta del remate solo interpela a Argentina. Si se quiere dividir también al público chileno: '¿Argentina debería hacer su ferry, o es mejor seguir cruzando juntos?' (cambio opcional; suma palabras).",
+    "Límite de palabras: con los cambios 1, 2, 3 y 5 queda en unas 218, dentro del rango 180–230."
+  ]
+}

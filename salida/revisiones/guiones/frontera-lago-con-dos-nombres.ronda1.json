@@ -1,0 +1,42 @@
+{
+  "id": "frontera-lago-con-dos-nombres",
+  "canal": "linea-punteada",
+  "titulo": "El lago más grande de Chile se llama distinto en Argentina 🇨🇱🇦🇷",
+  "ranura": "2026-12-02T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": { "B1": true, "B2": true, "B3": false, "B6": true, "B7": true, "B-mapa": true, "B-legal": true },
+  "maquina": {
+    "validar_guion": "217 palabras, ~93,0 s estimados, título 63 chars, schema + fórmula + cámara OK",
+    "camara": "20 planos en 93,4 s, 4,67 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": { "gancho": 4, "claridad": 4, "ritmo": 4, "giro": 4, "variedad": 4, "cierre": 4, "referente": 4 },
+  "promedio": 4,
+  "motivos": [
+    "B3 falla por UNA frase dicha en la voz: \"Argentina pedía las altas cumbres, y con ellas gran parte del lago\". Ninguna fuente abierta (en/es.wikipedia del laudo, Cordillera of the Andes Boundary Case, dipublico, búsquedas) dice qué parte del lago le daba a Argentina la línea de altas cumbres; la propia tabla lo admite (\"no se encontró el trazado exacto de la tesis argentina en ese sector, confianza media\"). Dicho en la voz es un hecho no verificable.",
+    "\"El lago más grande de Chile\" SÍ se sostiene: en.wikipedia lo dice textual (\"the biggest lake in Chile\"); solo la porción chilena (970–978 km²) supera a Llanquihue (~860 km², lago íntegramente chileno, que algunas fuentes aún citan como el mayor). Se cuenta la parte chilena, no toda la superficie. Es defendible y la voz ya dice \"un poco más de la mitad es chilena\"; no exige cambio, solo anotarlo en hechos_dudosos.",
+    "Verificado: 1.850 km² (970/880 en.wiki; 978/872 es.wiki), ~586–590 m, Aysén / Santa Cruz, Chelenko (aonikenk), deriva al Atlántico por el Deseado en la última glaciación, Baker hoy, laudo 1902 de Eduardo VII con línea que cruza el lago Buenos Aires (texto del laudo vía búsqueda), Ley 13.375 de 1959 (primaria BCN, verificada por el escritor).",
+    "Mapa plausible: polígonos de las dos mitades cubren lon -72,82 a -71,14 y lat -46,90 a -46,30, que coincide con el lago real; partición y superficies (953/860 km²) coherentes con las cifras publicadas.",
+    "Opinión: el remate \"¿Cómo debería llamarse: General Carrera, Buenos Aires o Chelenko?\" es honesto y no toma partido; el cuerpo expone las dos tesis sin decir cuál era correcta. B6 OK."
+  ],
+  "cambios": [
+    "Escena 3: \"Chile pedía la divisoria de aguas, y con ella el lago entero. Argentina pedía las altas cumbres, y con ellas gran parte del lago. En 1902 decidió el rey británico Eduardo VII.\" → \"Chile pedía la divisoria de aguas, y con ella el lago entero. Argentina pedía las altas cumbres, otra línea. En 1902 decidió el rey británico Eduardo VII, y su línea cruzó el lago.\" (quita la porción no verificable y usa un hecho sí verificado; palabras: 33 → 33)",
+    "Escena 3, área rotulada \"SEGÚN ARGENTINA\": si pinta solo parte del lago, repintarla coherente con el cambio (mejor quitar la trama que sugiere una porción exacta; dejar solo el rótulo sobre la línea de las altas cumbres o eliminar el área) para que el mapa no afirme lo que la voz ya no dice."
+  ],
+  "hechos_dudosos": [
+    "Tesis argentina de 1902 sobre el lago: sin fuente abierta que fije qué parte del lago caía en su línea (ver cambios).",
+    "\"Más grande de Chile\": depende de contar solo la porción chilena (970–978 km²) frente a Llanquihue (~860 km²); Billiken/Andesgear y en.wikipedia lo afirman, pero es una convención.",
+    "\"Chile pedía la divisoria de aguas, y con ella el lago entero\": lógico (el lago drena al Pacífico por el Baker) pero no hallé cita textual de la pretensión chilena sobre el lago; fuente académica citada por el escritor es indirecta.",
+    "Cifra de superficie: dos Wikipedia distintas dan 970/880 y 978/872; la voz usa \"unos 1.850\" y \"un poco más de la mitad\", seguro."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/General_Carrera_Lake",
+    "https://es.wikipedia.org/wiki/Lago_Buenos_Aires",
+    "https://billiken.lat/interesante/sabes-cual-es-el-lago-mas-grande-de-chile/",
+    "https://en.wikipedia.org/wiki/Cordillera_of_the_Andes_Boundary_Case",
+    "https://es.wikipedia.org/wiki/Laudo_lim%C3%ADtrofe_entre_Argentina_y_Chile_de_1902",
+    "https://www.dipublico.org/3767/laudo-arbitral-de-su-majestad-britanica-eduardo-vii-1902/"
+  ]
+}

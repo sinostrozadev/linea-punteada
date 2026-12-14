@@ -1,0 +1,68 @@
+{
+  "id": "frontera-puerto-del-hambre",
+  "canal": "linea-punteada",
+  "titulo": "Puerto del Hambre: fundada contra los ingleses, bautizada por uno 🇨🇱🇬🇧",
+  "ranura": "2026-12-03T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": false,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": false,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "208 palabras, ~93,5 s estimados. FALLA: titulo debe tener como maximo 70 caracteres (tiene 74 UTF-16 con las dos banderas).",
+    "camara": "21 planos en 93,9 s, 4,47 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Rechazo por B1: el titulo mide 74 caracteres (las banderas cuentan 4 c/u) y el validador lo rechaza.",
+    "Rechazo por B3: tres afirmaciones dichas en la voz no se sostienen con segunda fuente seria o son enganosas: 'Felipe Segundo no mandó rescate' (una sola fuente, y ambigua: Felipe II sí pagó despues el rescate de Sarmiento ante los hugonotes franceses, y ningun socorro a la colonia esta documentado como 'negado'); 'corteza de canelo' (solo en.wikipedia; la declaracion de Tome Hernandez habla de mejillones, lapas y erizos); 'un puñado de sobrevivientes' (las fuentes dan 1, 2, 3 o 18: 'un puñado' no es neutral).",
+    "Lo demas verifica con 2+ fuentes: Drake/Valparaiso 1578 con vino (es.wikipedia Ataques de piratas en Valparaiso, efemerides), cinco naves desde Rio (mgar.net, El Debate), 25-03-1584, Sarmiento preso 1586 y conversacion con Isabel I en latin (relato del propio Sarmiento; redalyc, Hipogrifo, CUNY), Cavendish 1587/Port Famine/Tome Hernandez, moneda hallada en el sitio descrito por Sarmiento (UBO/UACh/MNHN: laprensaaustral, diario.uach, Cooperativa).",
+    "Mapa: pines Rey Don Felipe [-70.934,-53.608], Punta Arenas [-70.917,-53.163], Valparaiso [-71.62,-33.05] y entrada atlantica [-68.45,-52.33] dentro de 5 km del lugar real."
+  ],
+  "cambios": [
+    "titulo: \"Puerto del Hambre: fundada contra los ingleses, bautizada por uno 🇨🇱🇬🇧\" → \"Puerto del Hambre: la fundó España, la bautizó un inglés 🇨🇱🇬🇧\"",
+    "escena 3: \"Felipe Segundo no mandó rescate.\" → \"Y el socorro nunca llegó.\" (y en la tarjeta/rotulo nada cambia)",
+    "escena 4: \"Comieron mariscos y corteza de canelo, y murieron de hambre y de frío, invierno tras invierno.\" → \"Comieron mariscos y murieron de hambre y de frío, invierno tras invierno.\"",
+    "escena 5: \"Halló la ciudad llena de cuerpos y un puñado de sobrevivientes. Se llevó a uno, Tomé Hernández, y bautizó...\" → \"Halló la ciudad vacía y casi sin sobrevivientes. Se llevó a uno, Tomé Hernández, y bautizó...\"",
+    "remate: \"¿La culpa fue de Sarmiento o de Felipe Segundo?\" se mantiene (pregunta historica honesta); si se prefiere blindar tras quitar 'no mandó rescate', alternativa: \"¿La culpa fue de Sarmiento, del rey o del invierno?\" (opcional; ajustar remateEtiquetas)",
+    "descripcion: no menciona canelo ni rescate; sin cambios, pero revisar que 'murieron de hambre y frío' siga alineado."
+  ],
+  "hechos_dudosos": [
+    "Felipe II y rescate: solo es.wikipedia dice que 'decidió abandonar el problema'; thehistoryblog señala que Felipe II si pagó el rescate de Sarmiento de los hugonotes (1590): la frase original induce a error.",
+    "Corteza de canelo: solo en.wikipedia; sin confirmacion en la declaracion de Tome Hernandez ni en fuentes chilenas.",
+    "Numero de sobrevivientes en 1587: 1 (estudios), 2 (en.wikipedia), 3 (Museo de Magallanes), 18 (es.wikipedia, medicos): discrepa.",
+    "'Cuerpos sin enterrar': solo relato de Cavendish via Memoria Chilena/es.wikipedia; se evita con 'ciudad vacía'.",
+    "'Interrogó en latín': es el testimonio del propio Sarmiento (Carta a Burghley); aceptable porque dice 'la reina Isabel lo interrogó en latín' pero podria suavizarse a 'habló con él en latín' (opcional).",
+    "'Invierno tras invierno': la colonia duro ~2-3 inviernos; aceptable.",
+    "Mes de llegada de Cavendish: enero vs febrero de 1587; la voz dice solo 1587 (OK)."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Ataques_de_piratas_en_Valpara%C3%ADso",
+    "https://www.mgar.net/exp/gamboa.htm",
+    "https://www.eldebate.com/historia/20250621/sarmiento-gamboa-cronista-incas-cazapiratas-experto-marino-estrecho-magallanes_309439.html",
+    "https://www.redalyc.org/journal/5175/517554417002/html/",
+    "https://www.revistahipogrifo.com/index.php/hipogrifo/article/download/164/222/1639",
+    "https://www.thehistoryblog.com/archives/75800",
+    "https://laprensaaustral.cl/2026/03/21/moneda-enterrada-hace-440-anos-confirma-ubicacion-exacta-de-la-fundacion-de-ciudad-rey-don-felipe-frente-al-estrecho/",
+    "https://diario.uach.cl/localizan-sitio-exacto-de-la-fundacion-de-puerto-del-hambre/",
+    "https://www.scielo.cl/scielo.php?pid=S0034-98872010001200017&script=sci_arttext",
+    "https://en.wikipedia.org/wiki/Puerto_del_Hambre"
+  ]
+}

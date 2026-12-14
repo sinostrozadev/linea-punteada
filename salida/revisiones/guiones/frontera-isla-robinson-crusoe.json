@@ -1,0 +1,37 @@
+{
+  "id": "frontera-isla-robinson-crusoe",
+  "canal": "linea-punteada",
+  "titulo": "Robinson Crusoe no existió, pero su isla está a 670 km de Chile 🇨🇱",
+  "ranura": "2026-11-28T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": { "B1": true, "B2": true, "B3": true, "B4": true, "B5": true, "B6": true, "B7": true },
+  "maquina": {
+    "validar_guion": "197 palabras, ~87,5 s estimados, schema + fórmula + cámara OK",
+    "camara": "19 planos en 87,9 s, 4,63 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": { "gancho": 4, "claridad": 4, "ritmo": 4, "giro": 4, "variedad": 4, "cierre": 4, "referente": 4 },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: Dresden movido antes del giro, 'En 1966' sin ambigüedad, título con contradicción y remate pegado al giro; cambios de la ronda 1 aplicados.",
+    "Anécdota de Canaris verificada (oficial a bordo del Dresden, internado, escapó en agosto de 1915, jefe del Abwehr 1935-44).",
+    "Referente es un largo (no un Short viral): sube a 4 solo porque el arranque directo cumple (22 palabras, 670 km en la primera frase)."
+  ],
+  "cambios": [
+    "Ninguno obligatorio. Recomendado: la voz dice 'a bordo iba Wilhelm Canaris'; la fuente lo da como oficial de inteligencia del Dresden, ok; 'jefe del espionaje alemán' = Abwehr, aceptable."
+  ],
+  "hechos_dudosos": [
+    "Canaris: en.wikipedia dice que servía en el Dresden y que escapó del internamiento en agosto de 1915 (con nombre falso 'Reed Rosas'); no describe la ruta, que la voz no menciona. Que estuviera a bordo el 14-03-1915 se infiere (la fuente de la batalla lo da como superviviente internado); consenso historiográfico.",
+    "Selkirk y Más Afuera: la voz 'nada indica que él la pisara' es correcta (en.wikipedia: 'probably never saw').",
+    "Causa final de la explosión del Dresden incierta; la voz no la fija."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Wilhelm_Canaris",
+    "https://en.wikipedia.org/wiki/Battle_of_M%C3%A1s_a_Tierra",
+    "https://en.wikipedia.org/wiki/Alexander_Selkirk",
+    "https://en.wikipedia.org/wiki/Robinson_Crusoe_Island",
+    "https://es.wikipedia.org/wiki/Isla_Alejandro_Selkirk"
+  ]
+}

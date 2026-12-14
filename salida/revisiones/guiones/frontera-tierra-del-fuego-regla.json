@@ -1,0 +1,53 @@
+{
+  "id": "frontera-tierra-del-fuego-regla",
+  "canal": "linea-punteada",
+  "titulo": "Tierra del Fuego cortada con regla: 61 % Chile, 39 % Argentina",
+  "ranura": "2026-11-24T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "196 palabras, ~91,0 s estimados, schema + fórmula + cámara OK",
+    "camara": "17 planos en 91,4 s, 5,38 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: cambios de la ronda 1 aplicados y comprobados en el JSON; hechos y cifras coherentes; planos largos partidos (peor plano ≤ 9,8 s).",
+    "Duración estimada bajo el tope de 95 s también aplicando el factor 0,9 de la voz real."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Superficie: Wikipedia (en) da 27.294/20.698 km² junto a 61,43/38,57 %, que son inconsistentes entre sí; otras fuentes dan 29.484,7 km² para el lado chileno. Redondear \"unos 29.500 / 18.500\" es lo que cuadra con 61/39.",
+    "Popper: la fecha de llegada y el permiso varían (1884–1890 según la fuente); Wikipedia dice permiso y expedición de 1886. Mantener \"1886\" con esa atribución implícita.",
+    "Inscripción de las monedas: en.wikipedia habla de \"El Paramo\"/\"Lavaderos de Oro del Sur\"; los catálogos numismáticos (Numisquare, CoinVarieties) leen \"TIERRA DEL FUEGO POPPER 1889\" en el anverso. El texto \"con su apellido\" es correcto.",
+    "Meridiano 68°34' O es de Greenwich según el tratado; posteriores correcciones de demarcación no se mencionan (bien)."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-18",
+  "fuentes_revisor": [
+    "https://en.wikipedia.org/wiki/Isla_Grande_de_Tierra_del_Fuego",
+    "https://en.wikipedia.org/wiki/Julius_Popper",
+    "https://telencuestas.com/censos-de-poblacion/chile/2017/magallanes-y-de-la-antartica-chilena/tierra-del-fuego",
+    "https://www.numisquare.com/5-gramos-1889-5470493710.html",
+    "https://www.firstissues.org/countries/tdf.html"
+  ]
+}

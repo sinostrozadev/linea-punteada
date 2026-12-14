@@ -1,0 +1,53 @@
+{
+  "canal": "linea-punteada",
+  "ronda": 2,
+  "aprobado": true,
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "id": "frontera-ecuador-perdio-su-amazonia",
+  "titulo": "Ecuador se dice amazónico. ¿Por qué no llega al Amazonas? 🇪🇨🇵🇪",
+  "ranura": "2026-12-02T18:00",
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "181 palabras, ~90,7 s estimados, título 62 chars, schema + fórmula + cámara OK",
+    "camara": "22 planos en 91,1 s, 4,14 s/plano, 7 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Ronda 2: \"la región de Iquitos\" elimina el anacronismo; \"lanzó paracaidistas sobre Puerto Bolívar\" (sin 'primeros en América') quita la afirmación de fuente única y la disputa sobre quién tomó el puerto. Ambos cambios comprobados en el JSON.",
+    "Foto Velasco Ibarra (Commons, CC BY-SA 3.0 nl, autor desconocido, 1973): licencia permitida por GUION §4c (CC BY-SA); la persona falleció en 1979, no es persona viva; el pie dice 'presidente de Ecuador' en 1960, correcto (presidente 1960–61). Condición no bloqueante: el pipeline debe agregar la atribución CC BY-SA en la descripción.",
+    "180 palabras justo en el mínimo; ~90,7 s estimados ≈ 82 s reales: dentro de 62–95 s.",
+    "Cero opinión; dos versiones atribuidas; remate honesto."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Orellana 'salió de Quito' con la expedición de Gonzalo Pizarro: simplificación aceptable.",
+    "'Para Ecuador, el Amazonas se descubrió desde Quito': versión ecuatoriana dicha como tal.",
+    "78 km sin hitos: Wikipedia y nativeweb; es.wikipedia no da cifra única."
+  ],
+  "fuentes_revisor": [
+    "https://commons.wikimedia.org/wiki/File:José_María_Velasco_Ibarra.jpg",
+    "https://en.wikipedia.org/wiki/Paratrooper_Company",
+    "http://ecuador.nativeweb.org/border/border1.html",
+    "https://acig.org/artman/publish/article_164.shtml"
+  ]
+}

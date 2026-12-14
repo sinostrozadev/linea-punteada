@@ -1,0 +1,56 @@
+{
+  "id": "largo-iquique-1879",
+  "canal": "linea-punteada",
+  "titulo": "Iquique 1879: el combate que Perú ganó y Chile celebra",
+  "ranura": "2026-11-29T19:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "B8": true,
+    "B9": true,
+    "B10": true,
+    "B11": true
+  },
+  "maquina": {
+    "camara": "111 planos en 552,2 s, 0 errores, 7 avisos de zoom (no bloqueantes); preparar-largo sin rechazos (531 s de voz)",
+    "duracion_real": "8:48 (props preparados), 1.327 palabras, capítulos de 93/108/94/95/119 s"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 5,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.14,
+  "motivos": [
+    "Ronda 2: la fecha sin fuente del canje se eliminó (5.4 ahora 'fines de ese año', compatible con las fuentes); 'desayuno' suavizado a 'reforzar la comida'. Neutralidad intacta."
+  ],
+  "cambios": [
+    "Ninguno obligatorio."
+  ],
+  "hechos_dudosos": [
+    "Edad de Prat (31) y de Grau (45): no confirmadas en las páginas de combate; sí en las biografías (Prat n. 3-4-1848; Grau n. 27-7-1834), consistentes.",
+    "Dotación de la Esmeralda: 200/201 (143 muertos + 57 sobrevivientes); el guion usa 'alrededor de 140' con cita a la fuente, correcto.",
+    "Covadonga con 2 cañones: la fuente anota que se añadieron más tras el 21-5; el guion lo dice del día del combate, correcto.",
+    "Sin acceso a armada.cl ni Marina de Guerra del Perú (ya declarado en el informe)."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-19",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Combate_naval_de_Iquique",
+    "https://es.wikipedia.org/wiki/Combate_naval_de_Punta_Gruesa",
+    "https://es.wikipedia.org/wiki/Combate_naval_de_Angamos",
+    "https://www.latercera.com/culto/noticia/muchachos-la-contienda-es-desigual-historia-de-la-famosa-arenga-de-arturo-prat-el-21-de-mayo/",
+    "https://www.calendariochile.com/fechas/que-se-celebra-el-21-de-mayo-en-chile-historia-del-combate-naval-de-iquique-y-las-glorias-navales"
+  ]
+}

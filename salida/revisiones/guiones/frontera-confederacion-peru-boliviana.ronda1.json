@@ -1,0 +1,55 @@
+{
+  "id": "frontera-confederacion-peru-boliviana",
+  "canal": "linea-punteada",
+  "titulo": "Perú y Bolivia fueron un solo país. ¿Quién lo deshizo? 🇵🇪🇧🇴🇨🇱",
+  "ranura": "2026-12-04T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "209 palabras, ~94,4 s estimados, schema + fórmula + cámara OK (título 61 caracteres)",
+    "camara": "21 planos en 94,8 s, 4,51 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Un solo cambio obligatorio en la primera frase: 'hasta que Chile y Argentina le declararon la guerra' sugiere que la Confederación terminó al declararse la guerra. Chile declaró en dic. 1836 (semanas después del decreto fundacional del 28-10-1836) y la disolución llegó tras Yungay (20-01-1839) y el decreto de Gamarra (25-08-1839). La propia voz lo cuenta bien después, pero el gancho lo comprime mal (B3).",
+    "Neutralidad: buena. Las dos versiones están (Arequipa/Cusco apoyan, el norte desconfía; amenaza comercial vista desde Chile; Bulnes 'con peruanos enemigos de Santa Cruz'); sin adjetivos, sin personas vivas, sin fotos; el remate 'unión o conquista' es honesto. Escena 1 aclara 'tres estados', lo que matiza 'un solo país' del gancho.",
+    "Hechos clave comprobados con fuente: Supremo Protector 10 años reelegible (es.wikipedia Confederación; en.wikipedia 'term of 10 years and the possibility of being re-elected'); Lima capital del Nor-Peruano y Tacna del Sud-Peruano; apoyo del sur (Arequipa, Cusco) y secesión del norte en 1838 (Orbegoso); Chile declara guerra dic. 1836 (en.wikipedia 28-12; es.wikipedia ley 26-12: la voz dice solo 'diciembre', correcto); Argentina mayo 1837 (es.wikipedia 19-05); Portales muerto 6-06-1837 en cerro Barón (Memoria Chilena); Paucarpata con Blanco Encalada, rechazado por el pueblo y el gobierno (Memoria Chilena); Yungay 20-01-1839; restos de Santa Cruz en la Catedral de La Paz (es.wikipedia, repatriados desde Francia, guardia de honor desde 1965).",
+    "Mapa: pines de Lima, Arequipa, Cusco, Trujillo, Santiago, cerro Barón, Paucarpata, Yungay y La Paz caen dentro de 5 km de su lugar real; la línea Nor/Sud va punteada y rotulada 'LÍMITE APROX.' (honesta). Tucumán es el frente norte argentino de la guerra, no la sede de Rosas (Buenos Aires): aceptable como pin, ver cambio opcional."
+  ],
+  "cambios": [
+    "OBLIGATORIO (gancho.texto y primera frase de la voz): \"Perú y Bolivia fueron un solo país entre 1836 y 1839, hasta que Chile y Argentina le declararon la guerra.\" → \"Perú y Bolivia fueron un solo país entre 1836 y 1839, hasta que Chile y Argentina le hicieron la guerra.\" (19 palabras; la clave 'guerra' sigue presente).",
+    "OPCIONAL (neutralidad Perú): escena 'hoy', \"Hoy, en Chile, el 20 de enero es el Día del Roto Chileno, por Yungay.\" ya está equilibrada por los restos de Santa Cruz en Bolivia; no se exige cambio.",
+    "OPCIONAL (precisión): pin TUCUMÁN texto \"TUCUMÁN\" → \"NORTE ARGENTINO\" con las mismas coordenadas [-65.2,-26.82] (Rosas gobernaba desde Buenos Aires; la guerra en el norte se libró desde Tucumán/Salta). Si se cambia, el ancla 'Rosas' del texto se mantiene."
+  ],
+  "hechos_dudosos": [
+    "'Portales la vio como una amenaza para el comercio de Chile en el Pacífico': Memoria Chilena dice que la unión peruano-boliviana amenazaba la 'primacía comercial' de Chile; en.wikipedia dice que Chile 'wanted to maintain its hegemony over trade in the South Pacific' y habla de guerra arancelaria Callao-Valparaíso. La frase de Portales sobre dominar el Pacífico solo la encontré en un libro sin verificar contra la carta original; la voz atribuye la visión a Portales sin citarlo: defendible y ya prudente, pero no es una cita.",
+    "Fecha de la declaración de guerra de Chile: 26-12 (ley, es.wikipedia) vs 28-12-1836 (en.wikipedia); la voz dice 'diciembre', correcto. Argentina 9-05 vs 19-05-1837; la voz dice 'mayo', correcto. Paucarpata 16/17-11-1837: la tarjeta dice 'NOV 1837', correcto.",
+    "'Un solo país' es la forma popular; técnicamente es una confederación de tres estados. La escena 1 lo aclara; algún espectador peruano o boliviano podría objetar, pero no es un error factual cuando se dice 'tres estados' dos frases después."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://es.wikipedia.org/wiki/Confederaci%C3%B3n_Per%C3%BA-Boliviana",
+    "https://en.wikipedia.org/wiki/Peru%E2%80%93Bolivian_Confederation",
+    "https://www.memoriachilena.gob.cl/602/w3-article-639.html",
+    "https://en.wikipedia.org/wiki/War_of_the_Confederation"
+  ]
+}

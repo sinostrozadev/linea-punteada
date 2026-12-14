@@ -1,0 +1,86 @@
+{
+  "id": "largo-peru-1975",
+  "canal": "linea-punteada",
+  "titulo": "Perú era superior: ¿por qué no hubo guerra con Chile en 1975?",
+  "ranura": "2026-12-06T19:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B6": false,
+    "B7": false,
+    "B-mapa": false,
+    "B-legal": true,
+    "B8": true,
+    "B9": true,
+    "B10": true,
+    "B11": true
+  },
+  "maquina": {
+    "preparar_largo": "9:04, 1.370 palabras, sin rechazos (dato del escritor; no se re-corrió por orden del brief)",
+    "camara": "105 planos en 574,4 s, 5,47 s/plano, 35 cortes, 0 errores, 1 aviso R3 (escenas[12].planos[2], diente de sierra -1,6→+0,8→-1,0)"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Estructura de largo correcta: apertura con escena (fecha, hora, lugar, pregunta) en 20 s, 5 capítulos de 91–124 s con giro cada uno, mid-rolls en 3:47 y 7:00 con re-enganche (B8, B9 OK). Texto nuevo (B11).",
+    "Cifras y citas de FRUS comprobadas en la fuente primaria: doc. 181 (7-1-1975, 137 tanques en el sur sin tripulaciones, pedido de 250 tanques), 194 (memo del 9-7-1975, reunión del 5-7: >400 contra 40, visión chilena), 293 (solo Cuba con armas soviéticas significativas), 299 ('yes you are both feeding and arming Chile', reunión del 23-9-1974), 303 (11-12-1974: '200 or more Soviet tanks'; guerra por error de cálculo 'because of the increased Peruvian and Chilean military presence in the border area'), 307 (derrame del 28-2, Morales B. 'strongest candidate'), 322 (10-9-1976, 18 SU-22 según Chile, 'however inadvertently'). Citas de Morales Bermúdez, Velasco (28-3-1974), Villacrez, Zimmermann (1982), Ruiz Eldridge (1985), Fermandois y Mena comprobadas en el texto de Urrutia Bravo 2024; todas van atribuidas en voz.",
+    "B3 FALLA por un hecho contradicho por la propia fuente: el gancho 4→5 dice que Mena 'había abrazado' a Morales Bermúdez en la frontera. Urrutia Bravo 2024 dice que la foto del abrazo que 'recorrió el mundo' es 'del coronel Mena con el general García'; las delegaciones las presidían Morales Bermúdez y el jefe del Estado Mayor chileno. Además, 5.6 (2002): Emol dice que las 76.388 minas estaban 'diseminadas en la frontera', pero La Tercera (titulares recogidos por GEDES-UNESP: 'Ejército destruirá stock de más de 70 mil minas', 'Crítican destrucción de stock') las da como STOCK de arsenales; el desminado humanitario de Chile empezó después. Hecho no verificable con seguridad dicho en voz → sale.",
+    "B6 FALLA por dos frases que dan por hecho la visión de un lado: 1.3 'Al sur, la frontera con Chile está poco defendida' (es la tesis de Morales Bermúdez, que la frase siguiente ya atribuye) y 2.5 'Chile se prepara para defenderse' (afirma la intención chilena como hecho, cuando el capítulo 3 presenta la versión de Ruiz Eldridge de un ataque de Chile y EE. UU.).",
+    "B7 FALLA: 'Perú era superior' no se sostiene como afirmación de la voz del canal. La superioridad es una evaluación (la embajada de EE. UU. habla de 'matériel superiority' y la inteligencia chilena da 400 contra 40), no un hecho; 'superior' sin calificar se lee como superioridad militar total y roza el pronóstico ('habría ganado'), justo lo que el brief prohíbe en un tema Chile–Perú. 'Tenía más tanques' sí lo dicen todas las fuentes (embajada, Chile, Urrutia) y mantiene la paradoja.",
+    "B-mapa FALLA: el punto 'ÚLTIMAS MINAS' de mapa.puntos está en la ciudad de Arica [-70.31,-18.49]; la Quebrada Escritos está a ~800 m del complejo fronterizo de Chacalluta, unos 16–17 km al norte. El resto está bien: Lima, Piura, Tacna, Arica, Santiago, Charaña [-69.45,-17.59] y La Concordia [-70.375,-18.35] caen en el lugar real.",
+    "Fotos OK (B-legal): Velasco 1971 CC0 (Anefo/Nationaal Archief); Pinochet c. 1974 CC BY 2.0 cl (Ministerio de RR. EE., requiere crédito; murió en 2006); Morales Bermúdez 1975 PD-Peru-photo (Biblioteca Militar de Lima; murió en 2022); Morro de Arica 2008 CC BY-SA 3.0 (Verónica Oliva Conejero, paisaje, requiere crédito). Ninguna persona viva.",
+    "Puntajes: gancho 4 (escena sólida, sin detalle humano fuerte en los primeros 10 s); claridad 4 (muchos nombres en el cap. 3, pero cada uno con su rol); ritmo 4 (0 errores, 1 aviso); giro 4 (Tacnazo y 50 contra 2); variedad 4; cierre 4 (espejo 'más tanques / más minas' + pregunta honesta); referente 4 (misma apertura con fecha que Factor Bélico). Promedio 4,0: tras los cambios (todos menores, sin reescritura) debería aprobar en ronda 2."
+  ],
+  "cambios": [
+    "TÍTULO: \"Perú era superior: ¿por qué no hubo guerra con Chile en 1975?\" → \"Perú tenía más tanques: ¿por qué no hubo guerra con Chile en 1975?\" (66 caracteres). Alternativa: \"1975: Perú tenía más tanques. ¿Por qué no hubo guerra con Chile?\" (64). Actualizar también el título en largo-peru-1975.texto.md y, si la carátula GPT ya lleva 'SUPERIOR', rehacerla.",
+    "Gancho del cap. 4 (capitulos[3].siguiente.texto): \"Pero en Arica, un oficial chileno conocía bien al hombre que ahora mandaba en Lima. Lo había abrazado en la frontera.\" → \"Pero en Arica, un coronel chileno ya había tratado con el hombre que ahora mandaba en Lima. Fue en una ceremonia en la frontera.\" Cambiar contexto {\"texto\":\"UN ABRAZO EN LA FRONTERA\",\"dice\":\"abrazado\"} → {\"texto\":\"UNA CEREMONIA EN LA FRONTERA\",\"dice\":\"ceremonia\"} y el plano con \"en\":\"abrazado\" → \"en\":\"ceremonia\".",
+    "5.6: borrar el bloque completo (\"En dos mil dos, cerca de Arica, el ejército chileno destruyó más de setenta y seis mil minas antipersonales que llevaban más de veinticinco años en la frontera con el Perú.\") y su tarjeta \"76.388\". El polígono 'CAMPOS MINADOS' puede pasar a 5.5 (aparecerEn \"minas\"). Quedan ~1.345 palabras y ~8:54: sigue dentro de B8. Quitar también '76.388' de la descripción si aparece (hoy no aparece).",
+    "1.3: \"Y empieza a comprar armas. Al sur, la frontera con Chile está poco defendida. Años después, el general Francisco Morales Bermúdez lo explicaría así: el sur estaba desmantelado y el equilibrio estratégico se había roto.\" → \"Y empieza a comprar armas. Años después, el general Francisco Morales Bermúdez lo explicaría así: comparado con el norte, el sur del Perú estaba desmantelado y el equilibrio estratégico se había roto.\" (revisar que el 'aparecerEn' \"frontera\" de la etiqueta region pase a \"sur\" o \"norte\").",
+    "2.5: \"Chile se prepara para defenderse. Llama a reservistas, manda regimientos al norte y, alrededor de Arica, levanta fosas antitanques, obstáculos de concreto y campos minados.\" → \"Chile refuerza el norte. Llama a reservistas, manda regimientos a Arica y, alrededor de la ciudad, levanta fosas antitanques, obstáculos de concreto y campos minados.\" (comprobar que 'Arica' siga siendo palabra de la voz para el pin con aparecerEn \"Arica\").",
+    "Pin mapa.puntos[6] 'ÚLTIMAS MINAS': [-70.31,-18.49] → [-70.33,-18.33] (Quebrada Escritos, junto a Chacalluta). Si 5.7 lleva un plano 'en':'Quebrada', centrarlo en [-70.33,-18.33] zoom ≥ 9.",
+    "1.1: \"Velasco había nacido en Piura, en el extremo norte del Perú.\" → \"Velasco había nacido en Piura, en el norte del Perú.\" (el extremo norte es Tumbes).",
+    "Recomendado (no bloquea): 3.6 \"veía poco probable una guerra buscada\" → \"veía poco probable que el Perú empezara una guerra a propósito\" (es lo que dice el telegrama 10425: 'discounts the likelihood of warfare deliberately begun by Peru'). 1.2 \"En mil novecientos sesenta y nueve hace una reforma agraria, expropia empresas extranjeras…\" → \"Expropia empresas extranjeras, en mil novecientos sesenta y nueve hace una reforma agraria y se acerca a Cuba y a la Unión Soviética.\" (la IPC se expropió en octubre de 1968)."
+  ],
+  "hechos_dudosos": [
+    "2002, 76.388 minas: Emol (27-8-2002) dice 'diseminadas en la frontera con Perú desde hace más de 25 años'; La Tercera (vía GEDES) habla de destrucción de 'stock'. Contradicción entre fuentes → fuera de la voz.",
+    "Abrazo de la Concordia: según Urrutia Bravo 2024 fue entre el coronel Mena y el 'general García' (peruano); Mena sí trató a Morales Bermúdez ('estaba el general Morales Bermúdez en mi casa', texto truncado en el PDF).",
+    "'Morales Bermúdez lo negó' (3.5): la negación es la lectura de Urrutia Bravo ('desmiente que el plan… fuera a ponerse en ejecución') de la cita de Morales B. en Rodríguez Elizondo 2022; aceptable porque la voz lo atribuye a Morales Bermúdez, pero no es una cita literal.",
+    "La frase de Velasco del 28-3-1974 ('no se resignará jamás a la desmembración territorial que sufrió por la guerra de 1879') está en un contexto sobre Bolivia ('lamentaría tener que recobrar de Bolivia…'); la voz la resume bien. 'Un año antes' de Charaña son ~10 meses: aceptable.",
+    "Detalle del Tacnazo (2:00, cuartel Tarapacá, cerro Arunta, Radio Bicolor, 5 regiones, discurso en Tacna): solo es.wikipedia/en.wikipedia (citan a Zapata 2018). Coherente; confianza media-alta.",
+    "Morales Bermúdez 'comandante del ejército' en 1975: lo dice él mismo (Urrutia) y Andina; FRUS 307 solo lo llama primer ministro. Correcto (en el Perú de entonces el premier era también ministro de Guerra y comandante general).",
+    "'Uno de izquierda en Lima y otro de derecha en Santiago' (2.1): clasificación historiográfica estándar (en.wikipedia 'Chile–Peru relations'); se acepta aunque §3 pide evitar adjetivos políticos."
+  ],
+  "revisor": "opus",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d181",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d194",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d293",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d299",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d303",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d307",
+    "https://history.state.gov/historicaldocuments/frus1969-76ve11p2/d322",
+    "https://www.academiahistoriamilitar.cl/academia/wp-content/uploads/2024/09/LA-CRISIS-MILITAR-ENTRE-CHILE-Y-PERU-1974-1975-UNA-VISION-DESDE-LA-IDEOLOGIA-PERUANA.pdf",
+    "https://es.wikipedia.org/wiki/Tacnazo",
+    "https://www.apminebanconvention.org/fileadmin/_APMBC_SITE/News/2020-Comunicado-Chile-finaliza-desminado.pdf",
+    "https://www.emol.com/noticias/nacional/2002/08/27/93388/chile-destruyo--totalidad-de-minas-antipersonales-en-primera-region.html",
+    "https://gedes-unesp.org/wp-content/uploads/2018/06/Informe-Semanal-Chile-57.pdf",
+    "https://cooperativa.cl/frontera-entre-chile-y-peru-fue-cerrada-por-minas-antipersonales/prontus_nots/2012-02-20/104631.html",
+    "https://commons.wikimedia.org/wiki/File:Generaal_Juan_Velasco_Alvarado_,_president_Peru,_Bestanddeelnr_924-6976.jpg",
+    "https://commons.wikimedia.org/wiki/File:Augusto_Pinochet_foto_oficial.jpg",
+    "https://commons.wikimedia.org/wiki/File:F._Morales_Berm%C3%BAdez.jpg",
+    "https://commons.wikimedia.org/wiki/Template:PD-Peru-photo",
+    "https://commons.wikimedia.org/wiki/File:Morro_de_Arica_2.JPG"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "frontera-bolivia-dos-capitales",
+  "canal": "linea-punteada",
+  "titulo": "Bolivia: capital en Sucre, gobierno en La Paz. ¿Por qué? 🇧🇴",
+  "ranura": "2026-12-03T18:00",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B6": true,
+    "B7": true,
+    "B-mapa": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "205 palabras, ~90,2 s estimados, titulo 59 chars, schema + formula + camara OK",
+    "camara": "17 planos en 90,6 s, 5,33 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "referente": 4
+  },
+  "promedio": 4,
+  "motivos": [
+    "Gancho con paradoja completa y lugar en la primera frase, cifra (1899, 400 km) dentro de las primeras 22 palabras; cadena cronologica limpia hasta el giro (el federalismo por el que pelearon nunca se aplicó).",
+    "Hechos verificados con 2+ fuentes: Charcas/La Plata/Chuquisaca/Sucre y ley 12-07-1839 (es.wikipedia, Billiken, lineas del tiempo); Ley de Radicatoria nov. 1898 y salida de los diputados paceños (en.wikipedia, historias-bolivia, Encyclopedia.com); Junta Federal 12-12-1898; Segundo Crucero 10-04-1899, ~4 horas (es.wikipedia, hispanopedia, La Patria); Fernández Alonso huye a Chile; art. 6.I de la Constitucion 2009 (6 palabras, texto oficial).",
+    "Disputa regional tratada sin opinion: se dan los hechos y la Constitucion; ninguna persona viva en imagen. Nota menor: el remate '¿La capital de Bolivia es Sucre o La Paz?' ya tiene respuesta en el propio video (Constitucion = Sucre); funciona como pregunta de comentarios, aceptable.",
+    "Mapa: Sucre [-65.26,-19.05], La Paz [-68.15,-16.5] y pin Segundo Crucero cerca de Paria [-66.99,-17.86] coinciden con la zona real (sitio exacto no geolocalizado, dentro de la tolerancia de la zona de Paria); poligono altiplano sobre La Paz-Oruro correcto."
+  ],
+  "cambios": [
+    "Ninguno obligatorio.",
+    "Opcional (precision): escena 0 \"Sucre tuvo cuatro nombres: Charcas, La Plata, Chuquisaca y, desde 1839, Sucre\" → \"Sucre tuvo cuatro nombres: Charcas, La Plata, Chuquisaca y, desde 1839, Sucre\" se mantiene; si se quiere blindar Charcas (nombre de la comarca), alternativa \"Sucre tuvo varios nombres: La Plata, Chuquisaca y, desde 1839, Sucre\" (cambiar rotulo '4 NOMBRES' a '3 NOMBRES')."
+  ],
+  "hechos_dudosos": [
+    "Charcas como 'nombre' de la ciudad: otras fuentes lo dan como nombre de la comarca/Audiencia o del sitio previo a 1538; Billiken y es.wikipedia sostienen 'cuatro nombres', asi que es defendible.",
+    "Fecha de la Ley de Radicatoria: 15, 17 o 29 de noviembre segun la fuente; la voz dice solo 'En noviembre' (correcto).",
+    "La ley de 1839: segun fuentes declara capital definitiva a Chuquisaca y manda llamarla Sucre; la voz 'una ley de ese año la confirmó como capital' es consistente."
+  ],
+  "revisor": "sonnet",
+  "fecha": "2026-11-26",
+  "fuentes_revisor": [
+    "https://billiken.lat/el-mundo/sucre-conoce-la-historia-de-por-que-la-ciudad-tuvo-cuatro-cambios-de-nombres/",
+    "https://es.wikipedia.org/wiki/Historia_de_la_ciudad_de_Sucre",
+    "https://en.wikipedia.org/wiki/Bolivian_Civil_War",
+    "https://es.wikipedia.org/wiki/Guerra_civil_boliviana",
+    "https://es.wikipedia.org/wiki/Batalla_del_Segundo_Crucero",
+    "https://es.hispanopedia.com/wiki/Batalla_del_Segundo_Crucero",
+    "https://impresa.lapatria.bo/?nota=348400",
+    "https://pdba.georgetown.edu/Constitutions/Bolivia/bolivia09.html"
+  ]
+}

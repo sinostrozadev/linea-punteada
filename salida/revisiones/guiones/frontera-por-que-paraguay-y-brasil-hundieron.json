@@ -1,0 +1,53 @@
+{
+ "id": "frontera-por-que-paraguay-y-brasil-hundieron",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué Paraguay y Brasil hundieron la frontera que se disputaban?",
+ "ranura": "x",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "26 planos en 131,7 s (5,07 s/plano), 11 cortes, 0 errores, 0 avisos, exit 0",
+  "palabras_estimadas": "≈315 (gancho 30, mito 18, ruta 21, actos 55/47/48, giro 43, hoy 40, remate 15): dentro de 300–480 pero cerca del mínimo",
+  "promesa": "'Y al final' en la palabra ≈60, antes del límite de 77",
+  "titulo_caracteres": 66,
+  "remate_caracteres": 76
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "ritmo_camara": 5,
+  "giro": 4,
+  "variedad": 3,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4.29,
+ "motivos": [
+  "Verifiqué el artículo central del giro. Las copias oficiales del Tratado de Itaipú (Itaipu Binacional, MOPC Paraguay, Decreto 72.707/1973 de Brasil) dicen: 'ARTICULO VII: Las instalaciones destinadas a la producción de energía eléctrica y las obras auxiliares no producirán variación alguna en los límites entre los dos países, establecidos en los Tratados vigentes'. El artículo VI trata de los anexos que forman parte del tratado. El guion dice 'siete'/VII y está bien.",
+  "El informe de verificación está MAL: dice que se corrigió VII → VI. El archivo actual sigue en VII, así que esa corrección no está aplicada o se revirtió, y eso es lo correcto. Hay que arreglar el informe para que nadie vuelva a meter el error.",
+  "Las fechas que dependen de otras coinciden: el Acta de Foz de Iguazú es del 22-06-1966 y la firman los cancilleres; el reparto 'desde los saltos hasta el Iguazú' es lo que dice el Acta ('desde e inclusive el Salto de Sete Quedas hasta la boca del río Iguazú'). Los saltos quedaron bajo el agua en octubre de 1982, unos 14 días después de cerrar la represa. 'Nadie menor de cuarenta años los vio' cuadra: fue hace 44 años.",
+  "B6 OK: la disputa muestra las dos lecturas ('Paraguay dice… Brasil dice que no') sin tomar partido. Las únicas personas nombradas son Stroessner y Médici, que murieron, y solo aparecen en la voz.",
+  "Gancho fuerte: el lugar aparece en el cuadro 0, hay contradicción ('Hoy no queda ninguna de las dos cosas') y pregunta, todo en ≈30 palabras. Los actos tienen nombre propio (tratado, acta, represa) y el remate espejo tierra/agua cierra bien.",
+  "Variedad en 3: repite al pie de la letra 'La verdad es más rara' y 'Y aquí está el giro', igual que el resto de la tanda (es la decisión abierta de §6). Sin bloqueante, pero baja la nota."
+ ],
+ "cambios": [
+  "contenido/verificaciones/VERIFICACION-frontera-por-que-paraguay-y-brasil-hundieron.md, fila de la cláusula de límites: 'corregido: es el artículo VI, no el VII (el VII trata de impuestos)' → 'ok: artículo VII (el VI enumera los anexos); verificado con el texto oficial'; y en 'Cambios hechos': 'artículo siete/VII → seis/VI' → 'ninguno: el VII es correcto'",
+  "escenas[0].texto: 'Dicen que Brasil, el vecino gigante, se quedó con los saltos a la fuerza. La verdad es más rara.' → 'Dicen que Brasil, el vecino gigante, se quedó con los saltos a la fuerza. Pasó algo más raro.' (opcional, para variar el andamiaje)",
+  "escenas[5].texto: 'Y aquí está el giro: según el artículo siete…' → 'Pero el giro está en una línea del tratado: según el artículo siete…' (opcional, misma razón)",
+  "gancho.texto: 'Hoy no queda ninguna de las dos cosas.' → 'Hoy no se ve ninguna de las dos cosas.' (opcional: la línea de 1872 sigue vigente en derecho y solo quedó bajo el agua; así concuerda con el giro)"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:05:57.094Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}

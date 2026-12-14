@@ -1,0 +1,58 @@
+{
+ "id": "2026-11-13-frontera-por-que-brasil-le-regalo-a-uruguay",
+ "canal": "linea-punteada",
+ "titulo": "¿Por qué Brasil le regaló a Uruguay la mitad de una laguna?",
+ "ranura": "2026-11-13",
+ "ronda": 1,
+ "aprobado": true,
+ "bloqueantes": {
+  "B1": true,
+  "B2": true,
+  "B3": true,
+  "B4": true,
+  "B5": true,
+  "B6": true,
+  "B7": true
+ },
+ "maquina": {
+  "camara": "22 planos en 120,6 s (5,48 s/plano), 3 cortes, 0 errores, 1 aviso (R3 en escenas[5].planos[3]), exit 0",
+  "palabras": "≈307 contadas a mano (no me dejaron correr el script de conteo); dentro de 300–480 pero justo en el límite",
+  "escenas": 6,
+  "rotulos": 7,
+  "promesa": "'Y al final…' cae en la palabra ≈59 (≈21 s), antes del segundo 28",
+  "verificacion": "el informe existente da ok a 8 afirmaciones; las revisé por mi cuenta: Río Branco (Uruguay) frente a Jaguarão, con el nombre puesto en honor al barón, y el puente Barón de Mauá sobre el Yaguarón (Wikipedia EN Río Branco, Uruguay; Encyclopedia.com Barão do Rio Branco). Que lo hicieran barón en 1889 no entra en conflicto con el guion. Lo que sé de antes cuadra con el tratado del 30-10-1909, con Petrópolis 1903 (£2 M) y con que fue canciller desde 1902. La búsqueda NO confirmó la fecha de la ley de 1915 del cambio de nombre, pero el guion no la dice"
+ },
+ "puntajes": {
+  "gancho": 5,
+  "claridad": 4,
+  "ritmo_camara": 4,
+  "giro": 5,
+  "variedad": 3,
+  "cierre": 5,
+  "parecido_nerd": 4
+ },
+ "promedio": 4.29,
+ "motivos": [
+  "Gancho de 29 palabras: el lugar aparece en el cuadro 0, hay contradicción (60 años de agua brasileña y después la regala) y termina en pregunta.",
+  "El giro es real y tiene cifra: en Acre pagó £2 millones por tierra, en la Merín regaló agua. El remate espejo mide 64 caracteres y cierra bien.",
+  "La huella 'hoy' se ve: la ciudad uruguaya Río Branco frente a Jaguarão y el puente de 1930.",
+  "La variedad baja a 3: usa tal cual las muletillas 'La verdad es más rara' y 'Y aquí está el giro', más el andamiaje 'Primero… Segundo…'. Ninguno de los actos lleva el nombre de la pieza.",
+  "Hechos centrales verificados, sin errores. Una simplificación: la compra de Acre no fue solo dinero, también hubo canje de territorio y el compromiso del ferrocarril Madeira-Mamoré.",
+  "B4 pasa al límite: la fuente dicha en la voz es 'el texto del tratado'. Es un documento primario, pero no nombra a ninguna institución.",
+  "Las palabras (≈307) están cerca del mínimo de 300: si se recorta algo, B1 se cae.",
+  "La escena 'mito' le atribuye un mito a 'dicen' sin respaldo. Pasa B6 porque no hay una disputa real con dos versiones, pero raya en hombre de paja."
+ ],
+ "cambios": [
+  "Allá Brasil le pagó a Bolivia dos millones de libras por un pedazo de selva. → Allá Brasil le pagó a Bolivia dos millones de libras, más tierras y un ferrocarril, por un pedazo de selva.",
+  "Según el texto del tratado firmado el 30 de octubre de 1909 → Según el tratado que firmaron en Río de Janeiro las cancillerías de Brasil y Uruguay el 30 de octubre de 1909",
+  "La verdad es más rara. → Pero nadie disparó un tiro.",
+  "Y aquí está el giro: seis años antes, → Seis años antes,",
+  "escenas[5].planos[2] {zoom 12.8, entrada 'corte'} → {zoom 12.0, entrada 'zoom'}, para suavizar la ida y vuelta R3 hacia 10.4",
+  "Y la capital de Acre lleva su nombre: Rio Branco. → Y la capital de Acre lleva su nombre: Río Branco (dejarlo igual que la etiqueta y la escena 'hoy', o fijar a propósito 'Rio' para Brasil y 'Río' para Uruguay)"
+ ],
+ "revisor": "opus",
+ "fecha": "2026-11-15T03:04:33.185Z",
+ "santiago": {
+  "estado": "delegado al agente de producción (2026-11-14)"
+ }
+}
