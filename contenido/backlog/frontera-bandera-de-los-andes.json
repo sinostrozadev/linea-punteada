@@ -1,0 +1,562 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-bandera-de-los-andes",
+  "titulo": "La bandera que liberó Chile la custodian soldados argentinos 🇨🇱🇦🇷",
+  "descripcion": "La bandera del Ejército de los Andes, ante la que juraron los soldados que cruzaron a liberar Chile en 1817, hoy la custodian soldados argentinos en Mendoza, y su diseño es desde 1992 la bandera oficial de esa provincia.\nSe quedó en Santiago cuando San Martín zarpó al Perú y Mendoza tuvo que reclamarla. En 1866 rebeldes derrotados se la llevaron otra vez a Chile, y años después volvió a Mendoza. Hoy la custodia el Regimiento de Infantería de Montaña 11 en el Memorial de la Bandera. Chile, en tanto, guarda en el Museo Histórico Nacional la bandera de la proclamación de su independencia: el MIR la robó en 1980 y volvió en 2003. ¿Tú qué dices?\n\nFuentes:\n- Gobierno de Mendoza: Memorial de la Bandera y su confección\n- Gobierno de Mendoza: rescate de las banderas en Chile en manos de un particular\n- Diario Mendoza Sur y Wikipedia: Molina la reclama a Chile; 1866\n- Billiken (2023): custodia del RIM 11 en el Memorial\n- Servicio Nacional del Patrimonio Cultural: bandera de la jura de la Independencia (robo en 1980, devolución en 2003)\n\nImágenes de Wikimedia Commons: «El juramento de las banderas», ilustración atribuida a Edward Loevy (CC0); «Cruce de los Andes montado 01», Lucaskinder (CC BY-SA 4.0); «Memorial de la Bandera del Ejército de los Andes», Silvanamisiones (CC BY-SA 4.0); «Bandera declaración independencia de Chile», AHN (CC BY-SA 4.0).\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#mendoza"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-bandera-de-los-andes",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "MENDOZA — LA BANDERA DE LOS ANDES",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "La bandera con que se liberó Chile hace más de 200 años la custodian hoy soldados argentinos, en Mendoza. En enero de 1817, San Martín hizo jurar ante ella a su ejército.",
+      "rotulo": "MENDOZA",
+      "planos": [
+        {
+          "centro": [
+            -69.75,
+            -33.1
+          ],
+          "zoom": 7.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.84,
+            -32.89
+          ],
+          "zoom": 8.4,
+          "entrada": "zoom",
+          "en": "bandera",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -68.3,
+          "lat": -33.6,
+          "mirar": [
+            -68.84,
+            -32.89
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -71.0,
+          "lat": -33.9,
+          "mirar": [
+            -68.84,
+            -32.89
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -68.84,
+          "lat": -32.89,
+          "texto": "MENDOZA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Juramento de la bandera del Ejército de los Andes.jpg",
+          "buscar": "Juramento de la bandera del Ejército de los Andes",
+          "pie": "EL JURAMENTO · ILUSTRACIÓN",
+          "aparecerEn": "jurar",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "Chile",
+        "200 años",
+        "soldados argentinos",
+        "Mendoza"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "La bordaron mujeres mendocinas, con joyas que ellas donaron, y cruzó la cordillera con más de cinco mil hombres.",
+        "rotulo": {
+          "texto": "BORDADA",
+          "dice": "bordaron"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.75,
+              -33.0
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "en": "cordillera",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.0,
+            "lat": -32.6,
+            "texto": "LOS ANDES",
+            "tipo": "region",
+            "aparecerEn": "cordillera"
+          },
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "hombres"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Cruce de los Andes montado 01.jpg",
+            "buscar": "Cruce de los Andes montado",
+            "pie": "RECREACIÓN DEL CRUCE",
+            "aparecerEn": "Cruzó",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "mujeres mendocinas",
+          "joyas",
+          "cinco mil"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Cuando San Martín zarpó hacia el Perú, no se la llevó. Se quedó en Santiago, y el gobernador de Mendoza, Pedro Molina, tuvo que reclamarla a Chile.",
+        "rotulo": {
+          "texto": "SE QUEDÓ",
+          "dice": "quedó"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.0,
+              -33.3
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.4,
+            "entrada": "paneo",
+            "en": "Santiago",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.75,
+              -33.1
+            ],
+            "zoom": 8.0,
+            "entrada": "paneo",
+            "en": "Molina",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.62,
+            "lat": -33.05,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "zarpó"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -71.9,
+            "lat": -33.2,
+            "icono": "⛵",
+            "escala": 1,
+            "aparecerEn": "zarpó"
+          },
+          {
+            "lon": -70.65,
+            "lat": -33.6,
+            "icono": "🚩",
+            "escala": 1,
+            "aparecerEn": "Santiago"
+          },
+          {
+            "lon": -68.84,
+            "lat": -33.05,
+            "icono": "✉️",
+            "escala": 0.9,
+            "aparecerEn": "reclamarla"
+          }
+        ],
+        "clave": [
+          "Perú",
+          "Santiago",
+          "Pedro Molina"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Volvió a una iglesia mendocina. En 1866, rebeldes derrotados en un alzamiento contra el gobierno de Mitre huyeron a Chile y se la llevaron.",
+        "rotulo": {
+          "texto": "1866",
+          "dice": "1866"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 8.4,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.75,
+              -33.1
+            ],
+            "zoom": 8.0,
+            "entrada": "paneo",
+            "en": "huyeron",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1866",
+            "sub": "SE LA LLEVAN A CHILE",
+            "tipo": "cifra",
+            "icono": "🏳️",
+            "aparecerEn": "1866",
+            "duracionSeg": 3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -68.3,
+            "lat": -33.5,
+            "mirar": [
+              -70.65,
+              -33.45
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "huyeron"
+          },
+          {
+            "pais": "CL",
+            "lon": -71.0,
+            "lat": -33.8,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "huyeron"
+          }
+        ],
+        "clave": [
+          "iglesia",
+          "1866",
+          "Mitre",
+          "Chile"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Años después, el mendocino Elías Godoy Palma la ubicó en Chile, en manos de un particular. Mendoza juntó el dinero y la rescató.",
+        "rotulo": {
+          "texto": "RESCATE",
+          "dice": "rescató"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.2,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 8.4,
+            "entrada": "paneo",
+            "en": "Mendoza",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.6,
+            "icono": "🔍",
+            "escala": 1,
+            "aparecerEn": "ubicó"
+          },
+          {
+            "lon": -68.84,
+            "lat": -33.05,
+            "icono": "💰",
+            "escala": 1,
+            "aparecerEn": "dinero"
+          }
+        ],
+        "clave": [
+          "Elías Godoy Palma",
+          "particular",
+          "rescató"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy la vigila una guardia de honor en un memorial, y su diseño es la bandera oficial de Mendoza.",
+        "rotulo": {
+          "texto": "GUARDIA",
+          "dice": "guardia"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 10.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Memorial de la Bandera del Ejercito de los andes.JPG",
+            "buscar": "Memorial de la Bandera del Ejercito de los andes",
+            "pie": "MEMORIAL · MENDOZA HOY",
+            "aparecerEn": "vigila",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "guardia de honor",
+          "memorial",
+          "bandera oficial"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile guarda la de la proclamación de su independencia. En 1980, el MIR la robó del Museo Histórico Nacional, en protesta contra la dictadura. Volvió en 2003.",
+        "rotulo": {
+          "texto": "LA DE CHILE",
+          "dice": "Chile"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "en": "Museo",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Bandera declaración independencia de Chile.jpg",
+            "buscar": "Bandera declaración independencia de Chile",
+            "pie": "PROCLAMACIÓN · CHILE",
+            "aparecerEn": "proclamación",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2003",
+            "sub": "VUELVE AL MUSEO",
+            "tipo": "cifra",
+            "icono": "🏛️",
+            "aparecerEn": "2003",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "proclamación",
+          "1980",
+          "MIR",
+          "2003"
+        ]
+      }
+    ],
+    "remate": "¿Chile debería pedir que la bandera vuelva a cruzar la cordillera, o su lugar es Mendoza?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.75,
+          -33.1
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -68.5,
+        "lat": -32.6,
+        "texto": "¿SE QUEDA EN MENDOZA?"
+      },
+      {
+        "lon": -71.0,
+        "lat": -33.9,
+        "texto": "¿O CRUZA A CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Gobierno de Mendoza: Memorial de la Bandera; confección por religiosas y damas patricias que donaron perlas, topacios y diamantes",
+        "url": "https://www.mendoza.gov.ar/prensa/memorial-de-la-bandera-una-porcion-de-nuestra-historia-en-el-corazon-de-la-ciudad/"
+      },
+      {
+        "texto": "Gobierno de Mendoza (2012): cronología de las banderas; en 1872 estaban en Chile en manos de un particular y fueron rescatadas",
+        "url": "https://www.mendoza.gov.ar/prensa/los-estandartes-realistas-volveran-a-mendoza/"
+      },
+      {
+        "texto": "Diario Mendoza Sur: la bandera quedó en Santiago; Pedro Molina la reclama (1823); San Francisco; 1866 los federales huyen con ella a Chile; custodia del RIM 11",
+        "url": "https://www.diariomendozasur.com/cultura/una-gran-desconocida-la-bandera-del-ejercito-de-los-andes"
+      },
+      {
+        "texto": "Wikipedia: Flag of the Andes (juramento del 5-01-1817, Molina 1823, rebeldes de 1866, bandera provincial desde 1992)",
+        "url": "https://en.wikipedia.org/wiki/Flag_of_the_Andes"
+      },
+      {
+        "texto": "Billiken (2023): el RIM 11 «General Las Heras» custodia la bandera en el Memorial desde 2012",
+        "url": "https://billiken.lat/interesante/sabias-que-el-regimiento-de-infanteria-de-general-las-heras-custodia-la-bandera-del-ejercito-de-los-andes/"
+      },
+      {
+        "texto": "Servicio Nacional del Patrimonio Cultural: bandera de la proclamación de la Independencia; el MIR la sustrajo en 1980 y fue devuelta en 2003",
+        "url": "https://patrimoniocultural.gob.cl/en/santiago-museums/national-history-museum/flag-proclamation-chiles-independence"
+      },
+      {
+        "texto": "Radio Universidad de Chile (2009): bandera de 1818 robada el 30-03-1980, restaurada y presentada",
+        "url": "https://radio.uchile.cl/2009/09/16/bachelet-presenta-restaurada-bandera-de-independencia-de-1818/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -69.75,
+        -33.1
+      ],
+      "zoomInicial": 7.2,
+      "zoomFinal": 8.4,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "cruce",
+          "puntos": [
+            [
+              -68.84,
+              -32.89
+            ],
+            [
+              -69.3,
+              -32.75
+            ],
+            [
+              -69.9,
+              -32.85
+            ],
+            [
+              -70.4,
+              -33.1
+            ],
+            [
+              -70.65,
+              -33.45
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "Cruzó",
+          "etiqueta": "EL CRUCE"
+        }
+      ]
+    }
+  }
+}
