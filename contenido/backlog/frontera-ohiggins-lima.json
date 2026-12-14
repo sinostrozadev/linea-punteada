@@ -1,0 +1,695 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-ohiggins-lima",
+  "titulo": "El padre de la patria chilena vivió 19 años y murió en Lima 🇨🇱🇵🇪",
+  "descripcion": "Bernardo O'Higgins, padre de la patria chilena, gobernó Chile seis años y vivió diecinueve en el Perú. Llegó al Callao en 1823; el gobierno de San Martín le había entregado en 1822 las haciendas de Montalván y Cuiba, que habían sido de un realista,, en el valle de Cañete, en reconocimiento por organizar la Expedición Libertadora. Perú le dio el grado de Gran Mariscal. Intentó volver a Chile varias veces, pero el corazón ya le fallaba; murió en Lima el 24 de octubre de 1842. Chile aprobó en 1844 una ley para repatriarlo, pero recién en enero de 1869 la corbeta O'Higgins llevó su ataúd del Callao a Valparaíso. En Lima siguen la Casa O'Higgins del jirón de la Unión y una estatua en la avenida Javier Prado. Chile tardó 26 años en traerlo; Perú lo hizo Gran Mariscal. ¿Quién lo trató mejor?\n\nFuentes:\n- BCN, reseña biográfica de Bernardo O'Higgins Riquelme (Gran Mariscal del Perú; autorización de Bulnes en 1842; muerte en Lima; repatriación del 11-01-1869 en la corbeta O'Higgins): https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Bernardo_O%27Higgins_Riquelme\n- Gutiérrez Espinoza, Á. (2025). El inquieto descanso del libertador. Espacio Regional 22 (ley de 1844, exhumación en Lima del 28-12-1868, discurso de Vicuña Mackenna): https://revistaespacioregional.ulagos.cl/index.php/espacioregional/article/download/4093/4439\n- Dargent Chamot, E. Historia del valle de Cañete (Universidad Ricardo Palma): haciendas Montalván y Cuiba, decreto de 1822: https://www.urp.edu.pe/pdf/id/20927/n/historia-del-valle-canete.pdf\n- La Tercera, 24-10-2024: el ostracismo y la muerte de Bernardo O'Higgins: https://www.latercera.com/culto/2024/10/24/el-ostracismo-y-la-muerte-de-bernardo-ohiggins-y-cuales-fueron-sus-ultimas-palabras/\n- El Mostrador, 17-06-2008: la PUCP recibe restaurada la casa de O'Higgins en Lima: https://www.elmostrador.cl/cultura/2008/06/17/universidad-peruana-recibe-restaurada-casa-de-ohiggins-en-lima/\n- Wikipedia: Casa O'Higgins (Lima) y Chilean corvette O'Higgins (1866): https://en.wikipedia.org/wiki/Casa_O%27Higgins\n\nFotos: «Bernardo O'Higgins», litografía de Narcisse Desmadryl, Galería nacional, 1854 (dominio público); «(CCC No. 22, 1926) Canal principal… Valle de Cañete», The West Coast Leader (dominio público); «Casa O'Higgins», de Qwertymith (CC BY-SA 3.0); «Ohigginslima», de Valo3 (dominio público). Vía Wikimedia Commons. La foto con licencia CC BY-SA conserva esa licencia.\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#peru",
+    "#ohiggins"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-ohiggins-lima",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "LIMA — EL EXILIO DE O'HIGGINS",
+    "acento": "coral",
+    "gancho": {
+      "texto": "El padre de la patria chilena gobernó Chile seis años, vivió diecinueve en Perú y murió en Lima. Según el relato tradicional, el 24 de octubre de 1842, con 64 años, Bernardo O'Higgins pidió que lo sentaran en un sillón. No lo aguantó, lo volvieron a acostar y murió ese mediodía.",
+      "rotulo": "MURIÓ EN LIMA",
+      "planos": [
+        {
+          "centro": [
+            -74.5,
+            -21
+          ],
+          "zoom": 4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -77.03,
+            -12.05
+          ],
+          "zoom": 5.6,
+          "entrada": "zoom",
+          "en": "sillón",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -77.03,
+            -12.05
+          ],
+          "zoom": 6.2,
+          "entrada": "corte",
+          "en": "aguantó",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -73.5,
+          "lat": -9.5,
+          "mirar": [
+            -77.03,
+            -12.05
+          ],
+          "expresion": "triste",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -76.5,
+          "lat": -31,
+          "mirar": [
+            -77.03,
+            -12.05
+          ],
+          "expresion": "triste",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -77.03,
+          "lat": -12.05,
+          "texto": "LIMA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Bernardo O´higgins Galería nacional.jpg",
+          "buscar": "Bernardo O'Higgins Galería nacional",
+          "pie": "BERNARDO O'HIGGINS",
+          "aparecerEn": "Bernardo",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "seis años",
+        "diecinueve",
+        "1842",
+        "64 años"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Perú no lo recibió como a un refugiado: lo recibió como a alguien a quien le debía algo.",
+        "rotulo": {
+          "texto": "UNA DEUDA",
+          "dice": "debía"
+        },
+        "planos": [
+          {
+            "centro": [
+              -76.6,
+              -12.6
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -76.6,
+              -12.6
+            ],
+            "zoom": 7.0,
+            "entrada": "corte",
+            "en": "alguien",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -75.2,
+            "lat": -11.4,
+            "mirar": [
+              -77.03,
+              -12.05
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Perú"
+          },
+          {
+            "pais": "CL",
+            "lon": -78.6,
+            "lat": -13.6,
+            "mirar": [
+              -77.03,
+              -12.05
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "Perú"
+          }
+        ],
+        "clave": [
+          "Chile",
+          "refugiado",
+          "debía"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Las haciendas. En 1822, el gobierno de San Martín le entregó dos haciendas del valle de Cañete, a unos 150 kilómetros al sur. Habían sido de un realista. Eran la recompensa por organizar la Expedición Libertadora, que salió de Chile hacia el Perú.",
+        "rotulo": {
+          "texto": "DOS HACIENDAS",
+          "dice": "haciendas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -76.7,
+              -12.6
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -76.42,
+              -13.05
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "Cañete",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -76.42,
+              -13.05
+            ],
+            "zoom": 9,
+            "entrada": "corte",
+            "en": "Expedición",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Martín"
+          },
+          {
+            "lon": -76.42,
+            "lat": -13.05,
+            "texto": "CAÑETE",
+            "tipo": "pin",
+            "aparecerEn": "Cañete"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "150 KM",
+            "sub": "AL SUR DE LIMA · VALLE DE CAÑETE",
+            "tipo": "cifra",
+            "icono": "📏",
+            "aparecerEn": "150",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "1822",
+          "Cañete",
+          "150 kilómetros",
+          "Expedición Libertadora"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El campo. Llegó al Callao en 1823 y se volvió hacendado. En Montalván molía caña y hacía azúcar y aguardiente. Perú le dio el grado de Gran Mariscal.",
+        "rotulo": {
+          "texto": "MONTALVÁN",
+          "dice": "Montalván"
+        },
+        "planos": [
+          {
+            "centro": [
+              -76.42,
+              -13.05
+            ],
+            "zoom": 9.2,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -76.42,
+              -13.05
+            ],
+            "zoom": 9.8,
+            "entrada": "corte",
+            "en": "caña",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:(CCC No. 22. 1926) - Canal principal de la gran obra de irrigación de las Pampas del Imperial en el Valle de Cañete. (...).png",
+            "buscar": "Canal Pampas del Imperial Valle de Cañete",
+            "pie": "VALLE DE CAÑETE · 1926",
+            "aparecerEn": "caña",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1823",
+          "Montalván",
+          "azúcar",
+          "Gran Mariscal"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El regreso. Intentó volver a Chile varias veces, en vapor desde el Callao, pero el corazón ya le fallaba. Según la Biblioteca del Congreso Nacional de Chile, el presidente Manuel Bulnes lo autorizó a volver el mismo año de su muerte. No alcanzó a viajar.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "SIN VIAJAR",
+          "dice": "viajar"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.15,
+              -12.05
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.15,
+              -12.05
+            ],
+            "zoom": 9,
+            "entrada": "corte",
+            "en": "corazón",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -74.5,
+              -21
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "en": "Bulnes",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.15,
+            "lat": -12.05,
+            "texto": "EL CALLAO",
+            "tipo": "pin",
+            "aparecerEn": "Callao"
+          }
+        ],
+        "fuente": {
+          "texto": "BCN · Reseña biográfica de O'Higgins",
+          "dice": "Biblioteca"
+        },
+        "clave": [
+          "varias veces",
+          "vapor",
+          "corazón",
+          "Bulnes"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La espera. Lo enterraron en Lima. Dos años después, Chile aprobó una ley para traerlo, pero no hubo plata. Veinte años más tarde, el diputado Benjamín Vicuña Mackenna reclamaba que seguía en un nicho de ladrillo, en extraña tierra.",
+        "rotulo": {
+          "texto": "EXTRAÑA TIERRA",
+          "dice": "extraña"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 8,
+            "entrada": "corte",
+            "en": "ley",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 8.6,
+            "entrada": "corte",
+            "en": "Vicuña",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -75.4,
+            "lat": -12.9,
+            "mirar": [
+              -77.03,
+              -12.05
+            ],
+            "expresion": "triste",
+            "escala": 0.8,
+            "aparecerEn": "ley"
+          }
+        ],
+        "clave": [
+          "Lima",
+          "una ley",
+          "Vicuña Mackenna",
+          "extraña tierra"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: lo vino a buscar un barco con su propio nombre. En enero de 1869, la corbeta chilena O'Higgins embarcó su ataúd en el Callao y lo llevó a Valparaíso. Habían pasado veintiséis años.",
+        "rotulo": {
+          "texto": "CORBETA O'HIGGINS",
+          "dice": "corbeta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -74.5,
+              -21
+            ],
+            "zoom": 4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -74.5,
+              -22
+            ],
+            "zoom": 4.4,
+            "entrada": "corte",
+            "en": "Callao",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.05
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "en": "Valparaíso",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -77.15,
+            "lat": -12.05,
+            "icono": "🚢",
+            "ruta": [
+              [
+                -77.15,
+                -12.05
+              ],
+              [
+                -76.8,
+                -16
+              ],
+              [
+                -73.2,
+                -20
+              ],
+              [
+                -71.8,
+                -26
+              ],
+              [
+                -71.62,
+                -33.05
+              ]
+            ],
+            "duracionSeg": 4,
+            "escala": 0.9,
+            "aparecerEn": "Callao"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.62,
+            "lat": -33.05,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Valparaíso"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "26 AÑOS",
+            "sub": "DE LIMA A VALPARAÍSO · 1842 → 1869",
+            "tipo": "cifra",
+            "icono": "⏳",
+            "aparecerEn": "veintiséis",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "su propio nombre",
+          "1869",
+          "corbeta",
+          "veintiséis"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy descansa en una cripta frente a La Moneda. Pero en Lima sigue su casa del jirón de la Unión, convertida en centro cultural de una universidad peruana. Y en la avenida Javier Prado, su estatua dice: Gran Mariscal del Perú, Libertador de Chile.",
+        "rotulo": {
+          "texto": "SU CASA EN LIMA",
+          "dice": "casa"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -74.5,
+              -22
+            ],
+            "zoom": 4.2,
+            "entrada": "zoom",
+            "en": "Lima",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "jirón",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.44,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Moneda"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Casa O'Higgins.jpg",
+            "buscar": "Casa O'Higgins Lima",
+            "pie": "CASA O'HIGGINS · LIMA",
+            "aparecerEn": "jirón",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Ohigginslima.JPG",
+            "buscar": "O'Higgins Javier Prado Lima",
+            "pie": "ESTATUA · AV. JAVIER PRADO",
+            "aparecerEn": "estatua",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "La Moneda",
+          "jirón de la Unión",
+          "Gran Mariscal",
+          "Libertador"
+        ]
+      }
+    ],
+    "remate": "Chile tardó 26 años en traerlo; Perú lo hizo Gran Mariscal y su casa sigue en pie en Lima. ¿Quién lo trató mejor?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -74.5,
+          -22
+        ],
+        "zoom": 4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -80.5,
+        "lat": -12.05,
+        "texto": "¿PERÚ?"
+      },
+      {
+        "lon": -76.5,
+        "lat": -33.4,
+        "texto": "¿O CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "BCN: reseña biográfica de Bernardo O'Higgins Riquelme (Gran Mariscal del Perú, autorización de Bulnes en 1842, repatriación del 11-01-1869)",
+        "url": "https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Bernardo_O%27Higgins_Riquelme"
+      },
+      {
+        "texto": "Gutiérrez Espinoza (2025), Espacio Regional 22: ley de 1844, falta de fondos, Vicuña Mackenna, exhumación en Lima",
+        "url": "https://revistaespacioregional.ulagos.cl/index.php/espacioregional/article/download/4093/4439"
+      },
+      {
+        "texto": "Dargent Chamot, Historia del valle de Cañete (URP): Montalván y Cuiba, decreto de 1822",
+        "url": "https://www.urp.edu.pe/pdf/id/20927/n/historia-del-valle-canete.pdf"
+      },
+      {
+        "texto": "Wikipedia: Bernardo O'Higgins (Fly, Callao 28-07-1823; vapores frustrados; Presbítero Maestro; estatua de Javier Prado)",
+        "url": "https://es.wikipedia.org/wiki/Bernardo_O%27Higgins"
+      },
+      {
+        "texto": "La Tercera, 24-10-2024: el ostracismo y la muerte de O'Higgins (sillón, hipertrofia, 1869)",
+        "url": "https://www.latercera.com/culto/2024/10/24/el-ostracismo-y-la-muerte-de-bernardo-ohiggins-y-cuales-fueron-sus-ultimas-palabras/"
+      },
+      {
+        "texto": "El Mostrador, 17-06-2008: la PUCP recibe restaurada la casa de O'Higgins en Lima",
+        "url": "https://www.elmostrador.cl/cultura/2008/06/17/universidad-peruana-recibe-restaurada-casa-de-ohiggins-en-lima/"
+      },
+      {
+        "texto": "Wikipedia: Casa O'Higgins (Jirón de la Unión 554, centro cultural PUCP desde 2008)",
+        "url": "https://en.wikipedia.org/wiki/Casa_O%27Higgins"
+      },
+      {
+        "texto": "Wikipedia: Chilean corvette O'Higgins (1866), traslado de los restos en 1869",
+        "url": "https://en.wikipedia.org/wiki/Chilean_corvette_O%27Higgins_(1866)"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 10,
+      "centro": [
+        -74.5,
+        -21
+      ],
+      "zoomInicial": 4,
+      "zoomFinal": 4.2,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "regreso-1869",
+          "puntos": [
+            [
+              -77.15,
+              -12.05
+            ],
+            [
+              -76.8,
+              -16
+            ],
+            [
+              -73.2,
+              -20
+            ],
+            [
+              -71.8,
+              -26
+            ],
+            [
+              -71.62,
+              -33.05
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 5,
+          "dice": "Callao",
+          "etiqueta": "CALLAO → VALPARAÍSO"
+        }
+      ]
+    }
+  }
+}
