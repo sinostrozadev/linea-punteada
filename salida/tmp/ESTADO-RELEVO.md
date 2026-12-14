@@ -4,7 +4,7 @@
 | Ranura | Guion (borrador en contenido/borradores/semana-1214/) | Ronda · nota revisor | Estado exacto |
 |---|---|---|---|
 | lun 14 12:00 | grau-prat | r2 · 4,0 | SUBIDO `CY28-6RNBlE`, publishAt 2026-12-14T15:00Z verificado, processing succeeded |
-| lun 14 18:00 | libros-lima | r3 · 4,0 | SUBIENDO por Studio (PID 72355 subir.sh, log salida/tmp/subida-libros.log). Falta verificar publishAt 2026-12-14T21:00Z + cat fix. Si quedó "private sin fecha": `npx tsx scripts/reprogramar.mts <vid> 2026-12-14T18:00:00-03:00` |
+| lun 14 18:00 | libros-lima | r3 · 4,0 | SUBIDO `IXH2dtVCeZM`, publishAt 2026-12-14T21:00Z verificado, succeeded |
 | mar 15 12:00 | gracias-a-la-vida | r3 · 4,0 | SUBIDO `i5XhbhB_nCY`, publishAt 2026-12-15T15:00Z verificado, succeeded |
 | mar 15 18:00 | — | — | VACÍA (titicaca premisa falsa; chilenos reserva) |
 | mié 16 12:00 | copa-america-penales | r3 · 4,0 | RENDER nube run 49191704394 → auto-cola.sh lo baja y sube |
