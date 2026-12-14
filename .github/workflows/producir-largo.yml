@@ -259,7 +259,7 @@ jobs:
           MINIATURA: ${{ inputs.miniatura }}
         run: |
           clave=$(basename "$GUION" .json)
-          a=(subir --meta "salida/bandeja/$ID.json" --mp4 "salida/bandeja/$ID.mp4" --clave "$clave" --tipo largo)
+          a=(subir --meta "salida/bandeja/$ID.json" --mp4 "salida/bandeja/$ID.mp4" --clave "$clave" --tipo largo --hoja "salida/revisiones/hojas/$ID.jpg")
           if [ -n "$PUBLICAR_EN" ]; then a+=(--publicar-en "$PUBLICAR_EN"); else a+=(--ranura-de "$GUION"); fi
           [ -n "$MINIATURA" ] && a+=(--miniatura "$MINIATURA")
           npx tsx scripts/subir-nube.mts "${a[@]}"
