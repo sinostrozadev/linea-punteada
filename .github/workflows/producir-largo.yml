@@ -8,6 +8,7 @@
 #                       pega → mp4 + json de bandeja + hoja; artifact "largo-<id>-<run>" (14 días).
 # Bajarlo a la bandeja local: npx tsx scripts/bajar-largo.mts <run>
 name: Producir largo
+run-name: ${{ format('Producir largo · {0}', inputs.guion) }}
 
 on:
   workflow_dispatch:
@@ -28,6 +29,18 @@ on:
         description: 'Commitear el json de bandeja y la hoja como bot (por defecto NO: solo artifact)'
         default: false
         type: boolean
+      subir:
+        description: 'Subir a YouTube por API (privado + publishAt + carátula) y commitear salida/subidas/'
+        default: false
+        type: boolean
+      publicar_en:
+        description: 'Opcional: ranura "AAAA-MM-DD HH:MM" (Chile) o ISO. Vacío = del nombre del guion (AAAA-MM-DD-HHMM-…)'
+        default: ''
+        type: string
+      miniatura:
+        description: 'Opcional: carátula (ruta en el repo). Vacío = contenido/caratulas/<nombre del guion>.png. Sin carátula NO se sube'
+        default: ''
+        type: string
 
 permissions:
   contents: write
@@ -167,6 +180,9 @@ jobs:
     needs: [preparar, tramo]
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    concurrency:
+      group: subir-${{ inputs.guion }}
+      cancel-in-progress: false
     env:
       ID: ${{ needs.preparar.outputs.id }}
     steps:
@@ -229,6 +245,31 @@ jobs:
           retention-days: 14
           compression-level: 0
           if-no-files-found: warn
+
+      - name: Subir a YouTube (API, privado con publishAt + carátula) y verificar
+        id: subida
+        if: success() && inputs.subir
+        env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          YOUTUBE_CLIENT_JSON: ${{ secrets.YOUTUBE_CLIENT_JSON }}
+          YT_CANAL_ID: UCp05AZK18-TL8pp74ntbdUw
+          YT_CATEGORIA_LARGO: '27'
+          YT_ESPERAR_MIN: '30'
+          PUBLICAR_EN: ${{ inputs.publicar_en }}
+          MINIATURA: ${{ inputs.miniatura }}
+        run: |
+          clave=$(basename "$GUION" .json)
+          a=(subir --meta "salida/bandeja/$ID.json" --mp4 "salida/bandeja/$ID.mp4" --clave "$clave" --tipo largo)
+          if [ -n "$PUBLICAR_EN" ]; then a+=(--publicar-en "$PUBLICAR_EN"); else a+=(--ranura-de "$GUION"); fi
+          [ -n "$MINIATURA" ] && a+=(--miniatura "$MINIATURA")
+          npx tsx scripts/subir-nube.mts "${a[@]}"
+
+      - name: Commit del registro de subida
+        if: always() && inputs.subir && steps.subida.outcome != 'skipped'
+        env:
+          RAMA: ${{ github.ref_name }}
+        run: |
+          .github/scripts/commit-bot.sh "bot: subida $(basename "$GUION" .json)" salida/subidas
 
       - name: Commit del estado
         if: success() && inputs.commit

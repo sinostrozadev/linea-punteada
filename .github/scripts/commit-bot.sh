@@ -7,6 +7,8 @@
 # Si solo fue una carrera de push (sin conflicto), reintenta hasta 3 veces.
 set -euo pipefail
 mensaje="$1"; shift
+# Rama destino: main por defecto; RAMA=<rama> cuando el workflow corre desde otra rama (pruebas con --ref).
+rama="${RAMA:-main}"
 
 git config user.name "linea-bot"
 git config user.email "linea-bot@users.noreply.github.com"
@@ -25,17 +27,17 @@ git diff --cached --stat
 git commit -q -m "$mensaje"
 
 for intento in 1 2 3; do
-  if ! git pull --rebase origin main; then
+  if ! git pull --rebase origin "$rama"; then
     conflictos=$(git diff --name-only --diff-filter=U || true)
     git rebase --abort 2>/dev/null || true
     if [ -n "$conflictos" ]; then
-      echo "::error::Conflicto al rebasar el estado del bot sobre main (¿la sesión local o el cron tomaron el mismo guion?). No se fuerza nada. Archivos: $(echo $conflictos)"
+      echo "::error::Conflicto al rebasar el estado del bot sobre $rama (¿la sesión local o el cron tomaron el mismo guion?). No se fuerza nada. Archivos: $(echo $conflictos)"
       exit 1
     fi
     echo "⚠ pull falló sin conflicto (intento $intento de 3); reintento en $((intento * 15)) s"
     sleep $((intento * 15)); continue
   fi
-  if git push origin HEAD:main; then
+  if git push origin "HEAD:$rama"; then
     echo "✓ push hecho (intento $intento)"
     exit 0
   fi

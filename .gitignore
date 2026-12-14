@@ -32,3 +32,5 @@ salida/revisiones/hojas/*
 !salida/metricas/
 salida/metricas/**/fallo-*.png
 public/videos/
+# Registro de subidas por API desde Actions (scripts/subir-nube.mts): idempotencia, se commitea.
+!salida/subidas/
