@@ -6,23 +6,23 @@
 | lun 14 12:00 | grau-prat | r2 · 4,0 | SUBIDO `CY28-6RNBlE`, publishAt 2026-12-14T15:00Z verificado, processing succeeded |
 | lun 14 18:00 | libros-lima | r3 · 4,0 | SUBIDO `IXH2dtVCeZM`, publishAt 2026-12-14T21:00Z verificado, succeeded |
 | mar 15 12:00 | gracias-a-la-vida | r3 · 4,0 | SUBIDO `i5XhbhB_nCY`, publishAt 2026-12-15T15:00Z verificado, succeeded |
-| mar 15 18:00 | — | — | VACÍA (titicaca premisa falsa; chilenos reserva) |
-| mié 16 12:00 | copa-america-penales | r3 · 4,0 | RENDER nube run 49191704394 → auto-cola.sh lo baja y sube |
-| mié 16 18:00 | — | — | VACÍA (gas reserva; puna repetido) |
-| jue 17 12:00 | covadonga | r2 · 4,0 | RENDER nube run 49193243692 → auto-cola.sh |
-| jue 17 18:00 | antofagasta | r1 3,57 → r2 ESCRITA | falta revisor r2 (Sonnet, REVISOR.md). Si ≥4 → encolar.sh |
-| vie 18 12:00 | aconcagua | — | writer Opus escribiendo (a5d132caa46cf90b9) |
-| vie 18 18:00 | futaleufu | — | writer Opus escribiendo (a1724d703a26b9f02) |
-| sáb 19 12:00 | neruda-cruce-andes | r2 · 4,0 | RENDER nube run 49193004519 → auto-cola.sh |
-| sáb 19 18:00 | — | — | VACÍA (chilenos-en-argentina 3,71 r2 → reserva) |
-| dom 20 12:00 | — | — | VACÍA (abrazo 3,71 r2 → reserva) |
-| dom 20 18:00 | tacna-arica-trailer | r2 3,86 sin bloq → r3 PEDIDA al writer a5907d031766f6fe9 | falta escritura r3 + revisor r3 |
-| dom 20 19:00 | largo-tacna-arica (contenido/borradores/largo-tacna-arica.json) | r1 3,71 (bloq: 49 vs 46 años, equilibrio, hechos de 1 fuente) → r2 PEDIDA al mismo writer | falta r2 + revisor; luego carátula GPT (caratulas-con-gpt), producir-largo.yml, bajar-largo.mts, subir-largo.sh, metadatos/miniatura/cat, verificar processing≠P0D |
+| mar 15 18:00 | eiffel-arica | r3 · 4,0 | APROBADO; run nube 49224344114 → auto-cola (salida/tmp/auto-cola-3.log) sube a 2026-12-15 18:00 |
+| mié 16 12:00 | copa-america-penales | r3 · 4,0 | SUBIDO `L0ju6PKWHSE`, publishAt 2026-12-16T15:00Z, succeeded, hoja OK |
+| mié 16 18:00 | peru-en-arica | r2 · 4,0 | SUBIDO `PiEilSxhUA8` (rescatado: descripción >5000 bytes → meta.mts + reprogramar), publishAt 2026-12-16T21:00Z, succeeded, hojas OK |
+| jue 17 12:00 | covadonga | r2 · 4,0 | SUBIDO `SJdfVwuofMQ`, publishAt 2026-12-17T15:00Z, succeeded, hoja OK |
+| jue 17 18:00 | — | — | VACÍA (Silala ya salió 11-11; sarmiento r2 3,71 → reserva; ángulo agotado para esta ranura) |
+| vie 18 12:00 | laguna-del-desierto (D, ángulo bandera devuelta) | r2 · 4,0 | APROBADO; auto-cola-6.log sube a 2026-12-18 12:00 |
+| vie 18 18:00 | futaleufu | r3 · 4,0 | SUBIDO `xaWyiQNUJCs`, publishAt 2026-12-18T21:00Z, succeeded, 113 s, hoja OK |
+| sáb 19 12:00 | neruda-cruce-andes | r2 · 4,0 | SUBIDO `cDGv9O4T6XM`, publishAt 2026-12-19T15:00Z, succeeded, hoja OK |
+| sáb 19 18:00 | ohiggins-lima | r2 · 4,14 | APROBADO (+2 ajustes de precisión de Claude); auto-cola-7.log sube a 2026-12-19 18:00 |
+| dom 20 12:00 | bandera-de-los-andes (D) | r2 · 4,0 | APROBADO; auto-cola-5.log sube a 2026-12-20 12:00 |
+| dom 20 18:00 | tacna-arica-trailer | r3 · 4,0 | APROBADO; render RETENIDO hasta que se apruebe el largo |
+| dom 20 19:00 | largo-tacna-arica | r2 en revisión (aa2cee4224cd58af2); preparar-largo corriendo (scratchpad/tacna/prep5.log) | carátula GPT pedida 03:17 (salida/tmp/caratula-tacna.log) |
 
 Reserva esta semana (contenido/reserva/): tren-arica-la-paz, sag-manzana, tren-trasandino, gas-argentina-chile, abrazo-del-estrecho, morro-de-arica, bariloche-chileno, chilenos-en-argentina, titicaca-PREMISA-FALSA, puna-de-atacama-REPETIDO. Veredictos en salida/revisiones/guiones/2026-12-14-frontera-<slug>.json.
 
 ## 2. Procesos de fondo vivos
-- `salida/tmp/auto-cola.sh` (setsid, PID ~79418, log `salida/tmp/auto-cola.log`): espera runs 49191704394 → mié 16 12:00, 49193243692 → jue 17 12:00, 49193004519 → sáb 19 12:00; procesar + hoja + subir.sh + cat fix + VERIF. Las hojas de contacto quedan en salida/revisiones/hojas/ SIN mirar: revisarlas al despertar.
+- (TERMINADO 23:08) `salida/tmp/auto-cola.sh` (setsid, PID ~79418, log `salida/tmp/auto-cola.log`): espera runs 49191704394 → mié 16 12:00, 49193243692 → jue 17 12:00, 49193004519 → sáb 19 12:00; procesar + hoja + subir.sh + cat fix + VERIF. Las hojas de contacto quedan en salida/revisiones/hojas/ SIN mirar: revisarlas al despertar.
 - Subida libros-lima (PID 72355, log salida/tmp/subida-libros.log).
 - Otros agentes usan el piloto (retencion-studio, related-video): el flock serializa.
 
@@ -41,3 +41,6 @@ Reserva esta semana (contenido/reserva/): tren-arica-la-paz, sag-manzana, tren-t
 - No subir nada rechazado para tapar ranuras; vacía antes que mala.
 - Gotchas: imagenes.mts salta EN SILENCIO imágenes < 1200 px; title ≤ 70 UTF-16; nube necesita ≥ 110 s voz real en C; Studio a veces deja "private sin fecha" → reprogramar.mts; encolar.sh solo tras validar-guion OK.
 - Piloto solo con flock -w 1800 /tmp/piloto.lock; no tocar crontab; no borrar videos; no --force.
+
+- 14-12 03:05: auto-cola.sh ahora lee COLA del entorno o de salida/tmp/auto-cola.txt; lanzar con `COLA="<run> <fecha> <hora>" setsid nohup bash salida/tmp/auto-cola.sh > salida/tmp/auto-cola-N.log 2>&1 < /dev/null &`.
+- 14-12 03:35: subir.sh recorta la descripción si pasa de 4900 bytes (YouTube rechaza >5000). Rescate de subida a medias: `npx tsx salida/tmp/meta.mts <vid> <bandejaId>` + reprogramar.mts.

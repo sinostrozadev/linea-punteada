@@ -1,0 +1,620 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-laguna-del-desierto",
+  "titulo": "Argentina devolvió la bandera chilena, no Laguna del Desierto 🇨🇱🇦🇷",
+  "descripcion": "En 1965, tras el enfrentamiento de Laguna del Desierto, Gendarmería argentina se llevó una bandera chilena. En 2017 la devolvió a Chile. La laguna quedó en Argentina.\nEn noviembre de 1965 murió el teniente de Carabineros Hernán Merino: Chile lo llama un asesinato; en Argentina se sostiene que Merino disparó primero. En 1985 Argentina fundó El Chaltén, a unos 37 km de la laguna. En 1994 un tribunal de cinco juristas latinoamericanos, en Río de Janeiro, falló por tres votos contra dos a favor de Argentina; votaron en contra el juez nombrado por Chile y uno de los nombrados de común acuerdo. Chile pidió revisión, la perdió en 1995 y acató. ¿Tú qué dices?\n\nFuentes:\n- Laudo del 21-10-1994 y decisión del 13-10-1995 (Naciones Unidas, RIAA vol. XXII, vía italaw)\n- Emol (2005): Laguna del Desierto, a 10 años\n- Diario de Cuyo y Notife (2017): la restitución de la bandera\n- Gobierno de Argentina: fundación de El Chaltén (1985)\n\nFotos con licencia libre (Wikimedia Commons):\n- Bandera de Laguna del Desierto, busto de Hernán Merino en Putre y Laguna del Desierto: Janitoalevic, CC BY-SA 4.0\n- Vista de El Chaltén: Mauro Travieso, CC BY-SA 4.0\n- Puente del sendero a Lago del Desierto: Jason Hollinger, CC BY 2.0\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#patagonia"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-laguna-del-desierto",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "LAGUNA DEL DESIERTO — LA BANDERA",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Noviembre de 1965, junto a Laguna del Desierto: gendarmes argentinos arrían una bandera chilena y se la llevan. En 2017, la bandera volvió a Chile. La laguna, no.",
+      "rotulo": "LA BANDERA",
+      "planos": [
+        {
+          "centro": [
+            -71.5,
+            -48.6
+          ],
+          "zoom": 5.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -72.92,
+            -49.02
+          ],
+          "zoom": 8.6,
+          "entrada": "zoom",
+          "en": "bandera",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -70.2,
+          "lat": -48.2,
+          "mirar": [
+            -72.92,
+            -49.02
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -73.9,
+          "lat": -47.6,
+          "mirar": [
+            -72.92,
+            -49.02
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -72.92,
+          "lat": -49.02,
+          "texto": "LAGUNA DEL DESIERTO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Bandera de Chile usada en Laguna del Desierto 3.jpg",
+          "buscar": "Bandera de Chile usada en Laguna del Desierto",
+          "pie": "LA BANDERA · HOY EN CHILE",
+          "aparecerEn": "arrían",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "1965",
+        "Laguna del Desierto",
+        "2017",
+        "La laguna, no"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "El 6 de noviembre, una patrulla de Carabineros se cruza con gendarmes argentinos. Hay disparos. Muere el teniente Hernán Merino, de 29 años. Chile lo llama un asesinato. En Argentina se sostiene que Merino disparó primero.",
+        "rotulo": {
+          "texto": "TENIENTE MERINO",
+          "dice": "Merino"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.92,
+              -49.08
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.92,
+              -49.08
+            ],
+            "zoom": 10.2,
+            "entrada": "corte",
+            "en": "disparos",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.97,
+              -49.05
+            ],
+            "zoom": 10.4,
+            "entrada": "paneo",
+            "en": "sostiene",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -73.25,
+            "lat": -48.95,
+            "mirar": [
+              -72.92,
+              -49.08
+            ],
+            "expresion": "triste",
+            "escala": 0.8,
+            "aparecerEn": "asesinato"
+          },
+          {
+            "pais": "AR",
+            "lon": -72.6,
+            "lat": -49.2,
+            "mirar": [
+              -72.92,
+              -49.08
+            ],
+            "expresion": "triste",
+            "escala": 0.8,
+            "aparecerEn": "Argentina"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Hernán Merino - busto en Putre, Chile.jpg",
+            "buscar": "Hernán Merino busto Putre",
+            "pie": "BUSTO DE MERINO · PUTRE",
+            "aparecerEn": "teniente",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Carabineros",
+          "Hernán Merino",
+          "asesinato",
+          "disparó primero"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En Chile, su nombre queda en bustos de Putre a Ancud. La bandera, en cambio, pasa más de cincuenta años guardada en un museo de Gendarmería, en Buenos Aires.",
+        "rotulo": {
+          "texto": "+50 AÑOS",
+          "dice": "cincuenta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.0,
+              -42.0
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -62.0,
+              -38.5
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "en": "bandera",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -58.38,
+              -34.6
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "en": "Gendarmería",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "+50 AÑOS",
+            "sub": "LA BANDERA EN UN MUSEO DE GENDARMERÍA",
+            "tipo": "cifra",
+            "icono": "🇨🇱",
+            "aparecerEn": "cincuenta",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Putre",
+          "Ancud",
+          "cincuenta años",
+          "Buenos Aires"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La frontera venía de un laudo británico de 1902 que dejó este rincón en duda. Veinte años después de los disparos, Argentina fundó El Chaltén, a unos 37 kilómetros de la laguna.",
+        "rotulo": {
+          "texto": "EL CHALTÉN",
+          "dice": "Chaltén"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.92,
+              -49.05
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.9,
+              -49.2
+            ],
+            "zoom": 8.8,
+            "entrada": "paneo",
+            "en": "Veinte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.9,
+              -49.17
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "en": "Chaltén",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.886,
+            "lat": -49.331,
+            "texto": "EL CHALTÉN",
+            "tipo": "pin",
+            "aparecerEn": "Chaltén"
+          }
+        ],
+        "cotas": [
+          {
+            "desde": [
+              -72.92,
+              -49.0
+            ],
+            "hasta": [
+              -72.886,
+              -49.331
+            ],
+            "texto": "37 KM",
+            "aparecerEn": "kilómetros"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Vista de El Chalten, provincia de Santa Cruz, Argentina.jpg",
+            "buscar": "Vista de El Chalten",
+            "pie": "EL CHALTÉN · HOY",
+            "aparecerEn": "Veinte",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1902",
+          "en duda",
+          "El Chaltén",
+          "37 kilómetros"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "En 1994, cinco juristas latinoamericanos fallan: tres votos contra dos. La laguna es argentina. Uno de los votos en contra es el del juez nombrado por Chile. Chile pide revisión, la pierde y acata.",
+        "rotulo": {
+          "texto": "3 CONTRA 2",
+          "dice": "tres"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.92,
+              -49.0
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.92,
+              -49.0
+            ],
+            "zoom": 9.8,
+            "entrada": "corte",
+            "en": "laguna",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.92,
+              -49.0
+            ],
+            "zoom": 10.4,
+            "entrada": "corte",
+            "en": "juez",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "3 – 2",
+            "sub": "TRIBUNAL ARBITRAL · 1994",
+            "tipo": "cifra",
+            "icono": "⚖️",
+            "aparecerEn": "tres",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Laguna del Desierto (1).jpg",
+            "buscar": "Laguna del Desierto",
+            "pie": "LAGUNA DEL DESIERTO",
+            "aparecerEn": "laguna",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1994",
+          "tres votos contra dos",
+          "juez nombrado por Chile",
+          "acata"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Desde Chile, a la laguna no llega ningún camino para autos. Y en 2017, una ministra argentina le entrega la bandera a la presidenta Bachelet.",
+        "rotulo": {
+          "texto": "SIN CAMINO",
+          "dice": "camino"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.85,
+              -48.95
+            ],
+            "zoom": 9.9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.84,
+              -48.93
+            ],
+            "zoom": 10.3,
+            "entrada": "paneo",
+            "en": "ministra",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.73,
+            "lat": -48.87,
+            "texto": "CANDELARIO MANCILLA",
+            "tipo": "pin",
+            "aparecerEn": "Chile"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Foot Bridge on Pass to Lago Desierto (3259950019).jpg",
+            "buscar": "Foot Bridge on Pass to Lago Desierto",
+            "pie": "SENDERO A LA LAGUNA",
+            "aparecerEn": "laguna",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "ningún camino",
+          "2017",
+          "Bachelet"
+        ],
+        "tarjetas": [
+          {
+            "texto": "2017",
+            "sub": "ARGENTINA DEVUELVE LA BANDERA",
+            "tipo": "cifra",
+            "icono": "🇨🇱",
+            "aparecerEn": "2017",
+            "duracionSeg": 4
+          }
+        ]
+      }
+    ],
+    "remate": "Volvió la bandera, no la laguna: ¿eso cierra la historia o la deja abierta?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -72.4,
+          -48.9
+        ],
+        "zoom": 7.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.9,
+        "lat": -49.3,
+        "texto": "¿CERRADA?"
+      },
+      {
+        "lon": -73.6,
+        "lat": -48.6,
+        "texto": "¿O ABIERTA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Laudo arbitral Argentina-Chile, hito 62 al monte Fitz Roy (Río de Janeiro, 21-10-1994): «by three votes to two»; a favor Nieto Navia, Barberis y Nikken; en contra Galindo Pohl y Benadava (Naciones Unidas, RIAA vol. XXII)",
+        "url": "https://www.italaw.com/sites/default/files/case-documents/riaa/RIAA-XXII-3/italaw19501249%20-%20Case%20concerning%20the%20frontier%20line%20between%20boundary%20post%2062%20a%20-%20Decision%2C%20October%2021%2C%201994.pdf"
+      },
+      {
+        "texto": "Decisión del tribunal sobre la solicitud de revisión de Chile (13-10-1995), RIAA vol. XXII",
+        "url": "https://www.italaw.com/sites/default/files/case-documents/riaa/RIAA-XXII-3/italaw19501252%20-%20Case%20concerning%20the%20frontier%20line%20between%20boundary%20post%2062%20a%20-%20Decision%20on%20the%20Application%20for%20Revision%20and%20Subsidiary%20Interpretation%2C%20October%2013%2C%201995.pdf"
+      },
+      {
+        "texto": "Emol, 13-10-2005: «Laguna del Desierto, a 10 años de una dolorosa pérdida total» (tribunal, laudo de 1902, muerte de Merino)",
+        "url": "https://www.emol.com/noticias/nacional/2005/10/13/198139/laguna-del-desierto-a-10-anos-de-una-dolorosa-perdida-total.html"
+      },
+      {
+        "texto": "Diario de Cuyo, 26-04-2017: Argentina le devuelve a Chile una histórica bandera (versiones chilena y argentina del enfrentamiento)",
+        "url": "https://www.diariodecuyo.com.ar/noticias/argentina-le-devuelve-a-chile-una-historica-bandera-395254.html"
+      },
+      {
+        "texto": "Notife, 27-04-2017: Argentina restituyó a Chile la histórica bandera de Laguna del Desierto",
+        "url": "https://www.notife.com/argentina-restituyo-a-chile-la-historica-bandera-de-laguna-del-desierto"
+      },
+      {
+        "texto": "Gobierno de Argentina: El Chaltén, fundado el 12-10-1985 como decisión geopolítica por la demarcación en la zona del lago del Desierto",
+        "url": "https://www.argentina.gob.ar/node/141390"
+      },
+      {
+        "texto": "Foto de la bandera de 1965, del busto de Merino en Putre y de Laguna del Desierto: Janitoalevic, CC BY-SA 4.0, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Bandera_de_Chile_usada_en_Laguna_del_Desierto_3.jpg"
+      },
+      {
+        "texto": "Vista de El Chaltén: Mauro Travieso, CC BY-SA 4.0, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Vista_de_El_Chalten,_provincia_de_Santa_Cruz,_Argentina.jpg"
+      },
+      {
+        "texto": "Puente del sendero a Lago del Desierto: Jason Hollinger, CC BY 2.0, Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Foot_Bridge_on_Pass_to_Lago_Desierto_(3259950019).jpg"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -71.5,
+        -48.6
+      ],
+      "zoomInicial": 5.6,
+      "zoomFinal": 7.2,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "limite-1994",
+          "puntos": [
+            [
+              -72.7,
+              -48.88
+            ],
+            [
+              -72.744,
+              -48.914
+            ],
+            [
+              -72.921,
+              -48.953
+            ],
+            [
+              -73.018,
+              -48.999
+            ],
+            [
+              -73.093,
+              -49.097
+            ],
+            [
+              -73.108,
+              -49.135
+            ],
+            [
+              -73.183,
+              -49.238
+            ],
+            [
+              -73.043,
+              -49.271
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 3,
+          "dice": "argentina",
+          "etiqueta": "LÍMITE DESDE 1994"
+        },
+        {
+          "id": "segun-chile",
+          "puntos": [
+            [
+              -72.7,
+              -48.88
+            ],
+            [
+              -72.72,
+              -48.95
+            ],
+            [
+              -72.76,
+              -49.06
+            ],
+            [
+              -72.8,
+              -49.16
+            ],
+            [
+              -73.043,
+              -49.271
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "duda",
+          "etiqueta": "LO QUE PEDÍA CHILE"
+        }
+      ]
+    }
+  }
+}

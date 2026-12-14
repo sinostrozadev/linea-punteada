@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-13-frontera-copa-america-penales",
+  "generado": "2026-12-14T01:27:01.423Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "5-1": {
+      "clave": "[\"Satellite View Snowcapped Andes\",\"File:Satellite View of the Snowcapped Andes Mountains (CIRA 2026-09-15 - nolabels).webm\",\"\",0.5,4.4,\"centro\",\"vertical\"]",
+      "pedido": {
+        "buscar": "Satellite View Snowcapped Andes",
+        "archivo": "File:Satellite View of the Snowcapped Andes Mountains (CIRA 2026-09-15 - nolabels).webm",
+        "pie": "LOS ANDES · VISTA SATELITAL",
+        "aparecerEn": "cordillera",
+        "duracionSeg": 4,
+        "desdeSeg": 0.5,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/2026-12-13-frontera-copa-america-penales/5-1.mp4",
+        "ancho": 720,
+        "alto": 1280,
+        "duracion": 4.4,
+        "titulo": "Satellite View of the Snowcapped Andes Mountains (CIRA 2026-09-15 - nolabels)",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Satellite_View_of_the_Snowcapped_Andes_Mountains_(CIRA_2026-09-15_-_nolabels).webm",
+        "autor": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
+        "licencia": "Public domain",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Satellite View of the Snowcapped Andes Mountains (CIRA 2026-09-15 - nolabels).webm",
+        "titulo": "Satellite View of the Snowcapped Andes Mountains (CIRA 2026-09-15 - nolabels)",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Satellite_View_of_the_Snowcapped_Andes_Mountains_(CIRA_2026-09-15_-_nolabels).webm",
+        "autor": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
+        "licencia": "Public domain",
+        "clase": "libre",
+        "ancho": 864,
+        "alto": 1080,
+        "duracion": 5.33,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7b/Satellite_View_of_the_Snowcapped_Andes_Mountains_%28CIRA_2026-09-15_-_nolabels%29.webm/Satellite_View_of_the_Snowcapped_Andes_Mountains_%28CIRA_2026-09-15_-_nolabels%29.webm.1080p.vp9.webm",
+        "anchoDescarga": 864,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3ASatellite+View+of+the+Snowcapped+Andes+Mountains+%28CIRA+2026-09-15+-+nolabels%29.webm",
+        "consultado": "2026-12-14T01:27:00.162Z",
+        "extmetadata": {
+          "DateTime": "2026-09-17 00:16:22",
+          "ObjectName": "Satellite View of the Snowcapped Andes Mountains (CIRA 2026-09-15 - nolabels)",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "PD US NOAA|Uploaded with video2commons|Video display resolution 1080 x 1350|Animations of satellite pictures|Videos without audio|Satellite pictures of the Andes|Photos by VIIRS (NOAA-20)|CIRA files uploaded by OptimusPrimeBot|2026 satellite pictures from CIRA|Videos taken on 2026-09-15",
+          "Assessments": "",
+          "ImageDescription": "NOAA-20 captures the Andes of South America and the snow that populates the mountain range.",
+          "DateTimeOriginal": "Taken on 15 September 2026, 18:46:00",
+          "Credit": "Satellite View of the Snowcapped Andes Mountains",
+          "Artist": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
+          "LicenseShortName": "Public domain",
+          "UsageTerms": "Public domain",
+          "AttributionRequired": "false",
+          "Copyrighted": "False",
+          "Restrictions": "",
+          "License": "pd"
+        },
+        "categorias": [
+          "Category:2026 satellite pictures from CIRA",
+          "Category:Animations of satellite pictures",
+          "Category:CIRA files uploaded by OptimusPrimeBot",
+          "Category:PD US NOAA",
+          "Category:Photos by VIIRS (NOAA-20)",
+          "Category:Satellite pictures of the Andes",
+          "Category:Uploaded with video2commons",
+          "Category:Video display resolution 1080 x 1350",
+          "Category:Videos taken on 2026-09-15",
+          "Category:Videos without audio"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7b/Satellite_View_of_the_Snowcapped_Andes_Mountains_%28CIRA_2026-09-15_-_nolabels%29.webm/Satellite_View_of_the_Snowcapped_Andes_Mountains_%28CIRA_2026-09-15_-_nolabels%29.webm.1080p.vp9.webm",
+        "bytes": 621792,
+        "sha256": "867100e7ee0b1fe6bc40b239c43d2a8de4f23c14d8904a466938ccec36d90597"
+      },
+      "extracto": {
+        "desdeSeg": 0.5,
+        "duracionSeg": 4.4,
+        "formato": "vertical"
+      }
+    }
+  }
+}

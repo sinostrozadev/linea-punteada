@@ -218,7 +218,7 @@
         "titulo": "DIEZ AÑOS Y UNA VOTACIÓN",
         "bloques": [
           {
-            "texto": "Para entender por qué nunca votó, hay que volver a octubre de 1883, a Ancón, una playa al norte de Lima.",
+            "texto": "Para entender por qué nunca votó, y por qué hoy Tacna es peruana y Arica, a unos sesenta kilómetros, es chilena, hay que volver a octubre de 1883, a Ancón, una playa al norte de Lima.",
             "tramo": [
               0,
               0
@@ -937,7 +937,7 @@
             }
           },
           {
-            "texto": "Esa procesión se sigue haciendo hasta hoy, cada 28 de agosto, el día en que Tacna volvió al Perú.",
+            "texto": "Desde 1929 esa procesión se hace cada 28 de agosto, el día en que Tacna volvió al Perú.",
             "tramo": [
               4,
               4
@@ -1065,7 +1065,7 @@
           }
         ],
         "siguiente": {
-          "texto": "Y al año siguiente aparece algo que no estaba en ningún tratado.",
+          "texto": "Y al año siguiente aparece algo que no estaba en ningún tratado: grupos que no son el gobierno, pero deciden quién se queda y quién se va.",
           "tramo": [
             4,
             4
@@ -1079,8 +1079,22 @@
               "zoom": 7.0,
               "entrada": "zoom",
               "deriva": 0.3
+            },
+            {
+              "centro": [
+                -70.2,
+                -19.2
+              ],
+              "zoom": 7.5,
+              "entrada": "corte",
+              "deriva": 0.2,
+              "en": "gobierno"
             }
-          ]
+          ],
+          "contexto": {
+            "texto": "FUERA DE LOS TRATADOS",
+            "dice": "tratado"
+          }
         }
       },
       {
@@ -1314,7 +1328,7 @@
             }
           },
           {
-            "texto": "Para el Perú, fue una expulsión para ganar la votación antes de hacerla.",
+            "texto": "Para el Perú, fue una expulsión para ganar la votación antes de hacerla. Pero la campaña tenía dos lados: en 1925 la revista limeña Mundial publica para Tacna y Arica: «Tened confianza, seréis peruanos».",
             "tramo": [
               4,
               4
@@ -1336,10 +1350,14 @@
                 "buscar": "Tened confianza seréis peruanos",
                 "archivo": "File:(Mundial No. 274. 1925) - Tened Confianza, Seréis Peruanos.png",
                 "pie": "AFICHE PERUANO PARA TACNA Y ARICA · 1925",
-                "aparecerEn": "Perú",
+                "aparecerEn": "Mundial",
                 "duracionSeg": 4
               }
-            ]
+            ],
+            "contexto": {
+              "texto": "PERÚ: UNA EXPULSIÓN",
+              "dice": "expulsión"
+            }
           },
           {
             "texto": "Tampoco en Chile las apoyaron todos. Al líder obrero Luis Emilio Recabarren, que se les opuso en Iquique, las Ligas lo acusaron de estar vendido al oro peruano.",
@@ -1383,7 +1401,7 @@
             }
           },
           {
-            "texto": "El historiador chileno Sergio González Miranda, Premio Nacional de Historia, distingue dos etapas: hasta 1910, una convivencia tolerada; después, una chilenización violenta. Y sobre las Ligas lo pone así: los gobiernos no las promovieron, pero tampoco hicieron mucho por contenerlas.",
+            "texto": "El historiador chileno Sergio González Miranda, sobre las Ligas, lo pone así: los gobiernos no las promovieron, pero tampoco hicieron mucho por contenerlas.",
             "tramo": [
               4,
               4
@@ -1413,15 +1431,6 @@
               "texto": "Sergio González Miranda, en La Tercera (2021)",
               "dice": "González"
             },
-            "tarjetas": [
-              {
-                "texto": "1911",
-                "sub": "DE LA CONVIVENCIA A LA VIOLENCIA",
-                "tipo": "cifra",
-                "aparecerEn": "después",
-                "duracionSeg": 3.4
-              }
-            ],
             "contexto": {
               "texto": "NI PROMOVIDAS NI CONTENIDAS",
               "dice": "promovieron"
@@ -1707,7 +1716,7 @@
             ]
           },
           {
-            "texto": "Para organizar la votación llega a Arica, en agosto de 1925, el general John Pershing. El que había mandado al ejército de Estados Unidos en Francia, en la Primera Guerra Mundial.",
+            "texto": "Para organizar la votación llega a Arica, en agosto de 1925, el general John Pershing. Había mandado al ejército de Estados Unidos en la Primera Guerra Mundial.",
             "tramo": [
               5,
               6
@@ -1827,7 +1836,7 @@
         "titulo": "IMPRACTICABLE",
         "bloques": [
           {
-            "texto": "Desde el primer mes llegan denuncias a la comisión, de los dos lados, y la tensión sube en Tacna y en Arica.",
+            "texto": "Desde el primer mes llegan denuncias de los dos lados, y la tensión sube en Tacna y Arica.",
             "tramo": [
               6,
               7
@@ -1855,7 +1864,7 @@
             ]
           },
           {
-            "texto": "El Perú denuncia ataques a sus votantes y a sus delegados. Según sus biógrafos, a un estudiante de veintitrés años, Jorge Basadre, nacido en Tacna bajo administración chilena, le parten la frente de una pedrada. Con los años sería uno de los grandes historiadores del Perú.",
+            "texto": "El Perú denuncia ataques a sus votantes y a sus delegados. Según la prensa peruana, a un estudiante de veintitrés años, Jorge Basadre, nacido en Tacna bajo administración chilena, le parten la frente de una pedrada. Con los años sería uno de los grandes historiadores del Perú.",
             "tramo": [
               7,
               7
@@ -1897,7 +1906,7 @@
             ]
           },
           {
-            "texto": "Chile sostiene que la votación sí se puede hacer, y que la comisión no tiene por qué suspenderla. Una publicación chilena de junio de 1926 dice no tener antecedentes serios de que el plebiscito esté viciado.",
+            "texto": "Chile sostiene que la votación sí se puede hacer, y que la comisión no tiene por qué suspenderla.",
             "tramo": [
               7,
               7
@@ -1911,31 +1920,12 @@
                 "zoom": 10.2,
                 "entrada": "zoom",
                 "deriva": 0.2
-              },
-              {
-                "centro": [
-                  -70.313,
-                  -18.478
-                ],
-                "zoom": 10.7,
-                "entrada": "corte",
-                "deriva": 0.2,
-                "en": "publicación"
               }
             ],
             "contexto": {
               "texto": "CHILE: SÍ SE PUEDE VOTAR",
               "dice": "sostiene"
-            },
-            "tarjetas": [
-              {
-                "texto": "JUNIO 1926",
-                "sub": "«SIN ANTECEDENTES DE VICIO»",
-                "tipo": "cifra",
-                "aparecerEn": "antecedentes",
-                "duracionSeg": 3.4
-              }
-            ]
+            }
           },
           {
             "texto": "En enero de 1926 Pershing deja Arica, enfermo. Lo reemplaza otro general, William Lassiter. En marzo se abren las inscripciones.",
@@ -2132,7 +2122,7 @@
           }
         ],
         "siguiente": {
-          "texto": "Así que, casi medio siglo después de Ancón, hacen lo que la votación tenía que evitar: partir el mapa en una mesa.",
+          "texto": "Así que, casi medio siglo después de Ancón, hacen lo que la votación tenía que evitar: partir el mapa en una mesa. Y la línea que trazan va a depender de un tren.",
           "tramo": [
             7,
             7
@@ -2146,6 +2136,16 @@
               "zoom": 7.4,
               "entrada": "zoom",
               "deriva": 0.3
+            },
+            {
+              "centro": [
+                -70.1,
+                -18.3
+              ],
+              "zoom": 7.9,
+              "entrada": "corte",
+              "deriva": 0.2,
+              "en": "tren"
             }
           ],
           "contexto": {
@@ -2204,7 +2204,7 @@
             ]
           },
           {
-            "texto": "El artículo segundo lo resuelve en una frase: Tacna para el Perú y Arica para Chile.",
+            "texto": "El artículo segundo lo resuelve en una frase: Tacna para el Perú y Arica para Chile. La Biblioteca Nacional de Chile lo resume así: Arica quedó definitivamente en territorio chileno.",
             "tramo": [
               8,
               8
@@ -2401,10 +2401,14 @@
                 "aparecerEn": "artículo",
                 "duracionSeg": 4
               }
-            ]
+            ],
+            "fuente": {
+              "texto": "Memoria Chilena, Biblioteca Nacional de Chile",
+              "dice": "Biblioteca"
+            }
           },
           {
-            "texto": "La línea sale de la costa, diez kilómetros al norte del puente del río Lluta, y sube a la cordillera a diez kilómetros del tren de Arica a La Paz, el que Chile le construyó a Bolivia y que corre desde 1913. Por eso la frontera tiene esta forma.",
+            "texto": "La línea sale de la costa, diez kilómetros al norte del puente del río Lluta, y sube a la cordillera a diez kilómetros del tren de Arica a La Paz, el que Chile le construyó a Bolivia. Por eso la frontera tiene esta forma.",
             "tramo": [
               8,
               22
@@ -2781,7 +2785,7 @@
       }
     ],
     "cierre": {
-      "texto": "Cuarenta y seis años esperando una votación. Al final no votó nadie: lo decidieron dos gobiernos y un mediador. ¿Tú qué crees: ese plebiscito se podía hacer, o estaba perdido desde 1883?",
+      "texto": "Cuarenta y seis años esperando una votación. La bandera de la torre subió sin un voto: lo decidieron dos gobiernos y un mediador. ¿Tú qué crees: ese plebiscito se podía hacer, o estaba perdido desde 1883?",
       "planos": [
         {
           "centro": [

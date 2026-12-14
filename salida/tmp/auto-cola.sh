@@ -3,9 +3,7 @@
 # uso: setsid nohup bash salida/tmp/auto-cola.sh > salida/tmp/auto-cola.log 2>&1 &
 # Cada línea de COLA: <run id> <fecha> <hora>. Los runs se procesan en orden; las subidas van en serie (flock del piloto dentro de subir.sh).
 cd /home/santiago/projects/yt/linea-punteada
-COLA="49191704394 2026-12-16 12:00
-49193243692 2026-12-17 12:00
-49193004519 2026-12-19 12:00"
+COLA="${COLA:-$(cat salida/tmp/auto-cola.txt)}"
 echo "$COLA" | while read run fecha hora; do
   [ -z "$run" ] && continue
   echo "== $(date -Is) run $run → $fecha $hora"

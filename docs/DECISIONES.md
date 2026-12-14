@@ -156,3 +156,11 @@
   cambios concretos pedidos por el revisor. Lo revisa el mismo tipo de revisor independiente; si no llega a 4,0, va a reserva. El umbral NO baja.
   Dato que respalda el criterio: en 07→13, los únicos Shorts sobre 2× la mediana (1.456) fueron Huáscar 10.816, Bolivia/Arica 5.529 y
   Puerto Williams 4.387, todos con "objeto o territorio de un país en manos del otro". Los temas nuevos tienen que traer ese ángulo de origen.
+
+### 2026-12-14 · EXCEPCIÓN: ronda 3 del largo Tacna–Arica con bloqueantes (autorizada por el coordinador)
+- Motivo: la ronda 2 sacó 4,0 (todo en 4) con 2 bloqueantes de hecho que eran frases borrables (periodización atribuida a González
+  Miranda sin respaldo; "publicación chilena de junio de 1926" no identificable). La regla de la semana exige "sin bloqueantes" para la ronda 3.
+- Alcance: solo borrar esas 2 frases y atribuir R9; mismo revisor; el revisor repasa TODAS las afirmaciones de hecho contra sus fuentes
+  (dos sin respaldo sugieren que puede haber más); sin huecos de ritmo ni imágenes bajo el mínimo. Si no queda limpio con ≥ 4,0,
+  largo y tráiler a reserva y dom 20 19:00 vacío.
+- Lección: en los largos, el autor debe abrir la fuente de cada atribución a un historiador antes de escribirla (no parafrasear desde un resumen).

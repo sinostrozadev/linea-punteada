@@ -1,0 +1,516 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-13-frontera-neruda-cruce-andes",
+  "titulo": "Neruda huyó de Chile a caballo y con el pasaporte de otro 🇨🇱🇦🇷",
+  "descripcion": "En el verano de 1949, Pablo Neruda, senador chileno con orden de detención, cruzó a caballo la cordillera por el paso Lilpela, desde Futrono hasta San Martín de los Andes, en Argentina.\nEn enero de 1948, con una causa judicial ya abierta en su contra, pronunció en el Senado el discurso «Yo acuso» contra el presidente Gabriel González Videla; en febrero la Corte Suprema aprobó su desafuero y pasó más de un año en la clandestinidad. Según contó en su discurso del Nobel, los caballos cruzaron un río a nado. En Buenos Aires usó el pasaporte de su amigo Miguel Ángel Asturias para llegar a Europa. En 1971 recibió el Nobel de Literatura y en su discurso, «Hacia la ciudad espléndida», contó el cruce. ¿Hizo bien en huir o debió quedarse a defenderse?\n\nFuentes:\n- Memoria Chilena: Viviendo en la clandestinidad; Ley de Defensa Permanente de la Democracia\n- Ministerio de las Culturas: Ruta de Neruda (Futrono – San Martín de los Andes)\n- Discurso Nobel de Pablo Neruda, 1971 (NobelPrize.org)\n- LM Neuquén: tras los pasos de Neruda en San Martín de los Andes\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#chile",
+    "#argentina",
+    "#neruda",
+    "#mapas"
+  ],
+  "props": {
+    "id": "2026-12-13-frontera-neruda-cruce-andes",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "PASO LILPELA — LA FUGA DE NERUDA",
+    "acento": "coral",
+    "gancho": {
+      "texto": "En 1949, el futuro Nobel chileno Pablo Neruda huyó de Chile a caballo y salió de Argentina con pasaporte de un guatemalteco. Según contó en el Nobel, al cruzar un río de la cordillera, el agua casi tapó a su caballo.",
+      "rotulo": "NERUDA",
+      "planos": [
+        {
+          "centro": [
+            -71.9,
+            -40.1
+          ],
+          "zoom": 5,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -71.8,
+            -40.19
+          ],
+          "zoom": 8.4,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "agua"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -72.9,
+          "lat": -39.6,
+          "mirar": [
+            -71.8,
+            -40.19
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -70.6,
+          "lat": -39.6,
+          "mirar": [
+            -71.8,
+            -40.19
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -71.8,
+          "lat": -40.19,
+          "texto": "PASO LILPELA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Pablo Neruda - BCN.jpg",
+          "buscar": "Pablo Neruda retrato",
+          "pie": "PABLO NERUDA · 1956",
+          "aparecerEn": "Neruda",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "1949",
+        "Pablo Neruda",
+        "guatemalteco",
+        "río"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Ya tenía una causa judicial abierta cuando, en enero de 1948, el senador acusó en el Senado al presidente González Videla. En febrero, la Corte Suprema le quitó el fuero y se ordenó detenerlo. Su partido, el Comunista, quedó proscrito por ley.",
+        "rotulo": {
+          "texto": "SIN FUERO",
+          "dice": "fuero"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.2,
+              -35.6
+            ],
+            "zoom": 5,
+            "entrada": "zoom",
+            "deriva": 0.4
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Senado"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ex-Congreso Nacional, Santiago de Chile.JPG",
+            "buscar": "Ex Congreso Nacional Santiago",
+            "pie": "EX CONGRESO NACIONAL · HOY",
+            "aparecerEn": "Senado",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "causa judicial",
+          "González Videla",
+          "fuero",
+          "proscrito"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Pasa más de un año escondido, con barba. Sale desde Futrono, junto al lago Ranco, por una huella de cuatreros sin control. Sus papeles dicen Antonio Ruiz.",
+        "rotulo": {
+          "texto": "ANTONIO RUIZ",
+          "dice": "Ruiz"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.39,
+              -40.13
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.1,
+              -40.2
+            ],
+            "zoom": 8.8,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "cuatreros"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.39,
+            "lat": -40.13,
+            "texto": "FUTRONO",
+            "tipo": "pin",
+            "aparecerEn": "Futrono"
+          },
+          {
+            "lon": -72.45,
+            "lat": -40.3,
+            "texto": "LAGO RANCO",
+            "tipo": "region",
+            "aparecerEn": "Ranco"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Lago Ranco visto desde Plaza de Armas de Futrono. - panoramio.jpg",
+            "buscar": "Lago Ranco Futrono",
+            "pie": "FUTRONO · LAGO RANCO · HOY",
+            "aparecerEn": "Futrono",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "un año",
+          "Futrono",
+          "cuatreros",
+          "Antonio Ruiz"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Según su relato, los caballos pierden pie y cruzan nadando, y el suyo sangra por nariz y patas. Pasan el Lilpela y bajan a San Martín de los Andes, ya en Argentina.",
+        "rotulo": {
+          "texto": "A NADO",
+          "dice": "nadando"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.95,
+              -40.2
+            ],
+            "zoom": 9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.8,
+              -40.19
+            ],
+            "zoom": 9.2,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Lilpela"
+          },
+          {
+            "centro": [
+              -71.35,
+              -40.157
+            ],
+            "zoom": 9.4,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Martín"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.35,
+            "lat": -40.157,
+            "texto": "SAN MARTÍN DE LOS ANDES",
+            "tipo": "pin",
+            "aparecerEn": "Martín"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:SAN MARTIN DE LOS ANDES LACAR.JPG",
+            "buscar": "San Martin de los Andes Lacar",
+            "pie": "SAN MARTÍN DE LOS ANDES",
+            "aparecerEn": "bajan",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "nadando",
+          "sangra",
+          "Lilpela",
+          "Argentina"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "En Buenos Aires, el escritor guatemalteco Miguel Ángel Asturias, que se le parece, le presta su pasaporte. Con nombre ajeno, llega a Europa.",
+        "rotulo": {
+          "texto": "PASAPORTE PRESTADO",
+          "dice": "pasaporte"
+        },
+        "planos": [
+          {
+            "centro": [
+              -64.5,
+              -37
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -71.5,
+            "lat": -37.5,
+            "mirar": [
+              -58.4,
+              -34.6
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": 0
+          },
+          {
+            "pais": "AR",
+            "lon": -62,
+            "lat": -37,
+            "mirar": [
+              -58.4,
+              -34.6
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": 0
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.4,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Miguel Angel Asturias.jpg",
+            "buscar": "Miguel Angel Asturias",
+            "pie": "M. Á. ASTURIAS · 1968",
+            "aparecerEn": "guatemalteco",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Buenos Aires",
+          "Asturias",
+          "pasaporte",
+          "Europa"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En 1971 recibe el Nobel en Estocolmo y en su discurso, Hacia la ciudad espléndida, cuenta este cruce. Hoy su tramo chileno, de Futrono a Chabranco, es ruta de homenaje.",
+        "rotulo": {
+          "texto": "NOBEL",
+          "dice": "Nobel"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66,
+              -38.5
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.9,
+              -40.15
+            ],
+            "zoom": 9,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "tramo"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1971",
+            "sub": "NOBEL DE LITERATURA",
+            "tipo": "cifra",
+            "icono": "🏅",
+            "aparecerEn": "1971",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Pablo Neruda by Annemarie Heinrich, 1954.jpg",
+            "buscar": "Pablo Neruda Annemarie Heinrich",
+            "pie": "PABLO NERUDA · 1954",
+            "aparecerEn": "Estocolmo",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1971",
+          "Estocolmo",
+          "Chabranco"
+        ]
+      }
+    ],
+    "remate": "¿Neruda hizo bien en huir del país, o debió quedarse a defenderse en los tribunales chilenos?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -71.9,
+          -40.15
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72.9,
+        "lat": -39.4,
+        "texto": "¿QUEDARSE?"
+      },
+      {
+        "lon": -70.6,
+        "lat": -40.9,
+        "texto": "¿O ESCAPAR?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena (Biblioteca Nacional de Chile): Viviendo en la clandestinidad — desafuero, orden de detención y clandestinidad",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-96372.html"
+      },
+      {
+        "texto": "Memoria Chilena: Ley de Defensa Permanente de la Democracia",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-96368.html"
+      },
+      {
+        "texto": "Ministerio de las Culturas, 2025: Ruta de Neruda, de Futrono a San Martín de los Andes por el paso Lilpela",
+        "url": "https://www.cultura.gob.cl/actualidad/mas-de-170-personas-participaron-en-la-version-2025-de-la-historica-ruta-de-neruda/"
+      },
+      {
+        "texto": "NobelPrize.org: discurso Nobel de Pablo Neruda (1971), «Hacia la ciudad espléndida»",
+        "url": "https://www.nobelprize.org/prizes/literature/1971/neruda/25206-pablo-neruda-nobel-lecture-1971/"
+      },
+      {
+        "texto": "LM Neuquén: tras los pasos de Neruda en San Martín de los Andes (1949, Futrono, Antonio Ruiz, ruta sin controles)",
+        "url": "https://www.lmneuquen.com/tras-los-pasos-neruda-san-martin-n583422"
+      },
+      {
+        "texto": "Wikipedia: Pablo Neruda (clandestinidad, paso Lilpela, pasaporte de Asturias)",
+        "url": "https://en.wikipedia.org/wiki/Pablo_Neruda"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 2,
+      "centro": [
+        -71.9,
+        -40.1
+      ],
+      "zoomInicial": 5,
+      "zoomFinal": 6,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "fuga",
+          "puntos": [
+            [
+              -72.39,
+              -40.13
+            ],
+            [
+              -72.2,
+              -40.2
+            ],
+            [
+              -72,
+              -40.24
+            ],
+            [
+              -71.93,
+              -40.19
+            ],
+            [
+              -71.8,
+              -40.19
+            ],
+            [
+              -71.6,
+              -40.17
+            ],
+            [
+              -71.35,
+              -40.157
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "Futrono",
+          "etiqueta": "LA FUGA"
+        }
+      ]
+    }
+  }
+}

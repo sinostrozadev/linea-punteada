@@ -1,0 +1,774 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-futaleufu",
+  "titulo": "El Futaleufú nace en una represa argentina y Chile lo protege 🇨🇱🇦🇷",
+  "descripcion": "En Futaleufú, Chile, se vive del rafting en un río que nace del embalse de una represa argentina. El laudo de 1902, tras la visita del coronel Thomas Holdich y el voto de los colonos galeses del valle 16 de Octubre, dejó la parte alta del Futaleufú (y del Manso, el Puelo y el Palena) en Argentina y la baja en Chile. En 1978 empezó a operar la represa Futaleufú, construida para darle energía a Aluar, en Puerto Madryn. En 2025, la DGA declaró reservas de caudal ecosistémico en el Futaleufú y el Puelo.\n\nFuentes:\n- Laudo arbitral del rey Eduardo VII, 20-11-1902 (Naciones Unidas, RIAA vol. IX, pp. 29-49): cuencas altas del Manso, Puelo, Futaleufú y Palena a Argentina, bajas a Chile: https://legal.un.org/riaa/cases/vol_IX/29-49.pdf\n- Gobierno de Argentina: Aprovechamiento hidroeléctrico Futaleufú (presa de 120 m, operación desde 1978): https://www.argentina.gob.ar/node/148404\n- Dirección General de Aguas (MOP): Decreto N.º 108, 24-09-2025, reserva de caudales del río Futaleufú: https://dga.mop.gob.cl/uploads/sites/13/2025/11/Decreto-N°108_24.09.25_Rio-Futaleufu_ALL.pdf\n- Dirección General de Aguas (MOP): Decreto N.º 109, 24-09-2025, reserva de caudales del río Puelo: https://dga.mop.gob.cl/uploads/sites/13/2025/11/Decreto-N%C2%B0109_24.09.25_Rio-Puelo_ALL.pdf\n- El Desconcierto, 20-10-2025: por primera vez Chile resguarda caudales de ríos para fines ecológicos: https://eldesconcierto.cl/2025/10/20/por-primera-vez-chile-resguarda-caudales-de-rios-para-fines-ecologicos-futaleufu-y-puelo-hacen-historia\n- iAgua: así es el complejo hidroeléctrico Futaleufú (construido para abastecer a Aluar, Puerto Madryn): https://www.iagua.es/noticias/argentina/13/01/23/asi-es-el-complejo-hidroelectrico-futaleufu-26193\n- Canal 26: Chile introduce decretos para proteger los ríos Puelo y Futaleufú (nacen en Argentina; 105 km, 70 en Chile): https://www.canal26.com/planeta/patagonia-chile-introduce-decretos-para-proteger-los-rios-puelo-y-fataleufu--358843\n\nFotos (Wikimedia Commons): «Futaleufu» y «Lago Yelcho», Daniel P. Gauer, CC BY 2.0; «Paredón de la Presa de Futaleufú», rodoluca, CC BY-SA 3.0; «Planta Aluar, Madryn 1», Gastón Cuello, CC BY-SA 4.0; «Rio Futaleufú», Elvis Boaventura, CC BY 3.0; «Rio Puelo 20220225», Aeveraal, CC BY-SA 4.0.\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#patagonia"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-futaleufu",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/AQFGqi3t73o",
+    "cabecera": "FUTALEUFÚ — EL RÍO PARTIDO",
+    "acento": "cian",
+    "gancho": {
+      "texto": "En Futaleufú, Chile, los guías de rafting reman un río que sale de una represa argentina de 120 metros.",
+      "rotulo": "FUTALEUFÚ",
+      "planos": [
+        {
+          "centro": [
+            -71.865,
+            -43.185
+          ],
+          "zoom": 9.0,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -71.75,
+            -43.16
+          ],
+          "zoom": 9.0,
+          "entrada": "paneo",
+          "en": "represa",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -71.75,
+            -43.16
+          ],
+          "zoom": 8.0,
+          "entrada": "zoom",
+          "en": "metros",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -72.05,
+          "lat": -43.35,
+          "mirar": [
+            -71.63,
+            -43.13
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -71.5,
+          "lat": -43.0,
+          "mirar": [
+            -71.865,
+            -43.185
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -71.865,
+          "lat": -43.185,
+          "texto": "FUTALEUFÚ",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -71.63,
+          "lat": -43.13,
+          "texto": "REPRESA FUTALEUFÚ",
+          "tipo": "pin",
+          "aparecerEn": "represa"
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "120 M",
+          "sub": "ALTURA DE LA REPRESA",
+          "tipo": "cifra",
+          "icono": "montana",
+          "aparecerEn": "120",
+          "duracionSeg": 3.5
+        }
+      ],
+      "clave": [
+        "Futaleufú",
+        "rafting",
+        "represa argentina",
+        "120"
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Futaleufu (3583622972).jpg",
+          "buscar": "Futaleufu river",
+          "pie": "RÍO FUTALEUFÚ · CHILE",
+          "aparecerEn": "rafting",
+          "duracionSeg": 4
+        }
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "El río nace en Chubut, Argentina, dentro del Parque Nacional Los Alerces. Recorre unos 105 kilómetros: los primeros 35 en Argentina y el resto en Chile, hasta el lago Yelcho. Luego sigue como río Yelcho hasta el Pacífico.",
+        "rotulo": {
+          "texto": "105 KM",
+          "dice": "105"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.75,
+              -43.05
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.1,
+              -43.15
+            ],
+            "zoom": 7.0,
+            "entrada": "paneo",
+            "en": "resto",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.4,
+              -43.15
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "en": "Pacífico",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.65,
+            "lat": -42.85,
+            "texto": "PN LOS ALERCES",
+            "tipo": "pin",
+            "aparecerEn": "Alerces"
+          },
+          {
+            "lon": -72.33,
+            "lat": -43.28,
+            "texto": "LAGO YELCHO",
+            "tipo": "pin",
+            "aparecerEn": "Yelcho"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "35 KM",
+            "sub": "EN ARGENTINA · DE 105",
+            "tipo": "cifra",
+            "icono": "📏",
+            "aparecerEn": "35",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Lago Yelcho (3583636370).jpg",
+            "buscar": "Lago Yelcho",
+            "pie": "LAGO YELCHO · CHILE",
+            "aparecerEn": "resto",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Chubut",
+          "105",
+          "35",
+          "Pacífico"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La línea se trazó en 1902. Chile y Argentina se disputaban estos valles y pidieron un arbitraje británico. El coronel Thomas Holdich vino a recorrerlos. Según la historia local de Trevelin, en una escuela del valle los colonos galeses votaron por quedarse en Argentina.",
+        "rotulo": {
+          "texto": "1902",
+          "dice": "1902"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.6,
+              -43.1
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.46,
+              -43.09
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "en": "Holdich",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.46,
+              -43.09
+            ],
+            "zoom": 10.0,
+            "entrada": "corte",
+            "en": "escuela",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.46,
+            "lat": -43.09,
+            "texto": "TREVELIN",
+            "tipo": "pin",
+            "aparecerEn": "Holdich"
+          },
+          {
+            "lon": -71.43,
+            "lat": -43.12,
+            "texto": "ESCUELA N.º 18",
+            "tipo": "pin",
+            "aparecerEn": "escuela"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1902",
+            "sub": "VOTAN LOS COLONOS GALESES",
+            "tipo": "cifra",
+            "icono": "🗳️",
+            "aparecerEn": "galeses",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "1902",
+          "árbitro",
+          "Holdich",
+          "galeses"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: Chile pedía una frontera por la divisoria de aguas, con todos los ríos que van al Pacífico para Chile. Con esa regla, el Futaleufú entero, también donde hoy está la represa, habría sido chileno.",
+        "rotulo": {
+          "texto": "DIVISORIA",
+          "dice": "divisoria"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.6,
+              -43.1
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.75,
+              -43.12
+            ],
+            "zoom": 7.4,
+            "entrada": "paneo",
+            "en": "Pacífico",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.63,
+              -43.13
+            ],
+            "zoom": 7.6,
+            "entrada": "paneo",
+            "en": "represa",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -72.05,
+            "lat": -43.35,
+            "mirar": [
+              -71.63,
+              -43.13
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "Chile"
+          },
+          {
+            "pais": "AR",
+            "lon": -71.5,
+            "lat": -43.0,
+            "mirar": [
+              -71.865,
+              -43.185
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "Chile"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Rio Futaleufú - panoramio.jpg",
+            "buscar": "Rio Futaleufu Chile",
+            "pie": "FUTALEUFÚ · TRAMO CHILENO",
+            "aparecerEn": "ríos",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "divisoria de aguas",
+          "Pacífico",
+          "represa",
+          "chileno"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "fuenteEnVoz": true,
+        "texto": "El árbitro repartió la cuenca. Según el texto del laudo del rey Eduardo VII, Argentina se quedó con la parte alta del Futaleufú y Chile con la parte baja. Lo mismo pasó con el Manso, el Puelo y el Palena: la frontera cortó cuatro ríos en dos.",
+        "rotulo": {
+          "texto": "PARTE ALTA",
+          "dice": "alta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.6,
+              -43.1
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.75,
+              -43.15
+            ],
+            "zoom": 8.4,
+            "entrada": "paneo",
+            "en": "baja",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.9,
+              -42.6
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "en": "Manso",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.55,
+            "lat": -43.05,
+            "texto": "PARTE ALTA → ARGENTINA",
+            "tipo": "pin",
+            "aparecerEn": "alta"
+          },
+          {
+            "lon": -71.95,
+            "lat": -43.22,
+            "texto": "PARTE BAJA → CHILE",
+            "tipo": "pin",
+            "aparecerEn": "baja"
+          },
+          {
+            "lon": -71.85,
+            "lat": -41.55,
+            "texto": "MANSO",
+            "tipo": "pin",
+            "aparecerEn": "Manso"
+          },
+          {
+            "lon": -71.9,
+            "lat": -41.85,
+            "texto": "PUELO",
+            "tipo": "pin",
+            "aparecerEn": "Puelo"
+          },
+          {
+            "lon": -71.75,
+            "lat": -43.75,
+            "texto": "PALENA",
+            "tipo": "pin",
+            "aparecerEn": "Palena"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4 RÍOS",
+            "sub": "CORTADOS POR EL LAUDO",
+            "tipo": "cifra",
+            "icono": "🌊",
+            "aparecerEn": "cuatro",
+            "duracionSeg": 3.5
+          }
+        ],
+        "fuente": {
+          "texto": "Laudo arbitral de 1902 · ONU, RIAA vol. IX",
+          "dice": "laudo"
+        },
+        "clave": [
+          "laudo",
+          "parte alta",
+          "parte baja",
+          "cuatro ríos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1978, Argentina puso en marcha la represa Futaleufú en esa parte alta, cerca de Trevelin. Se construyó para darle energía a la planta de aluminio de Aluar, en Puerto Madryn. La energía de un río que termina en el Pacífico hace aluminio junto al Atlántico.",
+        "rotulo": {
+          "texto": "ALUMINIO",
+          "dice": "aluminio"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.63,
+              -43.13
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.63,
+              -43.13
+            ],
+            "zoom": 10.0,
+            "entrada": "corte",
+            "en": "energía",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.3,
+              -42.95
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "en": "Madryn",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.3,
+              -42.95
+            ],
+            "zoom": 5.6,
+            "entrada": "corte",
+            "en": "Atlántico",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -65.04,
+            "lat": -42.77,
+            "texto": "PUERTO MADRYN",
+            "tipo": "pin",
+            "aparecerEn": "Madryn"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1978",
+            "sub": "ENTRA EN OPERACIÓN",
+            "tipo": "cifra",
+            "icono": "⚡",
+            "aparecerEn": "1978",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Paredón de la Presa de Futaleufú, Chubut, Argentina - panoramio.jpg",
+            "buscar": "Presa de Futaleufú",
+            "pie": "PRESA FUTALEUFÚ · CHUBUT",
+            "aparecerEn": "marcha",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Planta Aluar, Madryn 1.JPG",
+            "buscar": "Planta Aluar Madryn",
+            "pie": "PLANTA ALUAR · MADRYN",
+            "aparecerEn": "aluminio",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1978",
+          "represa",
+          "Aluar",
+          "Atlántico"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "fuenteEnVoz": true,
+        "texto": "La parte chilena siguió sin represas: las empresas hidroeléctricas renunciaron a sus derechos de agua. En 2025, la Dirección General de Aguas de Chile declaró reservas de caudal en el Futaleufú y en el Puelo, otro río partido por el mismo laudo. Según el gobierno chileno, es la primera vez que el país reserva caudal para los ecosistemas.",
+        "rotulo": {
+          "texto": "RESERVA",
+          "dice": "reservas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.0,
+              -43.0
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.1,
+              -42.4
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "en": "Puelo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.1,
+              -42.4
+            ],
+            "zoom": 6.6,
+            "entrada": "corte",
+            "en": "primera",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.3,
+            "lat": -41.65,
+            "texto": "RÍO PUELO",
+            "tipo": "pin",
+            "aparecerEn": "Puelo"
+          },
+          {
+            "lon": -71.865,
+            "lat": -43.185,
+            "texto": "FUTALEUFÚ",
+            "tipo": "pin",
+            "aparecerEn": "Futaleufú"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2025",
+            "sub": "RESERVA DE CAUDAL · DGA",
+            "tipo": "cifra",
+            "icono": "💧",
+            "aparecerEn": "2025",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Rio Puelo 20220225.jpg",
+            "buscar": "Rio Puelo",
+            "pie": "RÍO PUELO · CHILE",
+            "aparecerEn": "Puelo",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "DGA · Decretos 108 y 109 de 2025",
+          "dice": "Dirección"
+        },
+        "clave": [
+          "2025",
+          "reservas",
+          "Puelo",
+          "primera vez"
+        ]
+      }
+    ],
+    "remate": "¿Chile hizo bien en dejar libre su tramo, o debió aprovecharlo como Argentina aprovechó el suyo?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -71.75,
+          -43.16
+        ],
+        "zoom": 7.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72.1,
+        "lat": -43.4,
+        "texto": "¿DEJARLO LIBRE?"
+      },
+      {
+        "lon": -71.4,
+        "lat": -42.95,
+        "texto": "¿APROVECHARLO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Laudo arbitral del rey Eduardo VII, 20-11-1902 (Naciones Unidas, RIAA vol. IX, pp. 29-49): cuencas altas del Manso, Puelo, Futaleufú y Palena a Argentina, bajas a Chile",
+        "url": "https://legal.un.org/riaa/cases/vol_IX/29-49.pdf"
+      },
+      {
+        "texto": "Gobierno de Argentina: Aprovechamiento hidroeléctrico Futaleufú (presa de 120 m, operación desde 1978)",
+        "url": "https://www.argentina.gob.ar/node/148404"
+      },
+      {
+        "texto": "Dirección General de Aguas (MOP): Decreto N.º 108, 24-09-2025, reserva de caudales del río Futaleufú",
+        "url": "https://dga.mop.gob.cl/uploads/sites/13/2025/11/Decreto-N°108_24.09.25_Rio-Futaleufu_ALL.pdf"
+      },
+      {
+        "texto": "Dirección General de Aguas (MOP): Decreto N.º 109, 24-09-2025, reserva de caudales del río Puelo",
+        "url": "https://dga.mop.gob.cl/uploads/sites/13/2025/11/Decreto-N%C2%B0109_24.09.25_Rio-Puelo_ALL.pdf"
+      },
+      {
+        "texto": "El Desconcierto, 20-10-2025: por primera vez Chile resguarda caudales de ríos para fines ecológicos",
+        "url": "https://eldesconcierto.cl/2025/10/20/por-primera-vez-chile-resguarda-caudales-de-rios-para-fines-ecologicos-futaleufu-y-puelo-hacen-historia"
+      },
+      {
+        "texto": "iAgua: así es el complejo hidroeléctrico Futaleufú (construido para abastecer a Aluar, Puerto Madryn)",
+        "url": "https://www.iagua.es/noticias/argentina/13/01/23/asi-es-el-complejo-hidroelectrico-futaleufu-26193"
+      },
+      {
+        "texto": "Canal 26: Chile introduce decretos para proteger los ríos Puelo y Futaleufú (nacen en Argentina; 105 km, 70 en Chile)",
+        "url": "https://www.canal26.com/planeta/patagonia-chile-introduce-decretos-para-proteger-los-rios-puelo-y-fataleufu--358843"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -71.9,
+        -43.15
+      ],
+      "zoomInicial": 9.0,
+      "zoomFinal": 7.6,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "rio-futaleufu",
+          "puntos": [
+            [
+              -71.63,
+              -43.13
+            ],
+            [
+              -71.69,
+              -43.15
+            ],
+            [
+              -71.74,
+              -43.16
+            ],
+            [
+              -71.865,
+              -43.185
+            ],
+            [
+              -72.0,
+              -43.22
+            ],
+            [
+              -72.18,
+              -43.27
+            ],
+            [
+              -72.33,
+              -43.28
+            ],
+            [
+              -72.43,
+              -43.13
+            ],
+            [
+              -72.6,
+              -43.05
+            ],
+            [
+              -72.8,
+              -42.98
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 1,
+          "dice": "nace",
+          "etiqueta": "RÍO FUTALEUFÚ"
+        }
+      ]
+    }
+  }
+}

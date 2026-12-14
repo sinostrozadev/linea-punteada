@@ -1,0 +1,553 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-13-frontera-copa-america-penales",
+  "titulo": "Chile ganó 2 finales a la Argentina de Messi sin hacerle gol 🇨🇱🇦🇷",
+  "descripcion": "Chile ganó la Copa América 2015 y la Copa América Centenario 2016 contra la Argentina de Messi, y en las dos finales no le hizo un solo gol: 240 minutos en cero, todo se decidió en los penales.\nEl 4 de julio de 2015, en el Estadio Nacional de Santiago, Alexis Sánchez picó el último penal (4-1). El 26 de junio de 2016, en el estadio MetLife de Nueva Jersey, Messi tiró el suyo por arriba, Bravo le atajó a Biglia y Francisco Silva cerró el 4-2. Esa noche Messi dijo que dejaba la selección; en agosto anunció que volvía. El trofeo del Centenario se hizo para quedarse con el campeón: hoy está en Chile. (En 2019 la CONMEBOL calificó la Centenario de edición conmemorativa y no la cuenta como título oficial; la ANFP sostiene que sí lo es.) ¿Chile las ganó o Argentina las perdió? Te leo.\n\nFuentes:\n- CONMEBOL (copaamerica.com): Chile bicampeón en Estados Unidos 2016, 0-0 y 4-2 en penales; fallaron Messi, Biglia y Vidal: https://copaamerica.com/en/novedades/chile-bicampeon-en-estados-unidos-2016\n- FIFA, 27-06-2016: Messi, «Se terminó para mí la selección» (Estadio MetLife, Nueva Jersey): https://inside.fifa.com/es/news/messi-se-termino-para-mi-la-seleccion-2803964\n- FIFA, 2016: Chile claim Copa America as Argentina pay the penalty (Bravo ataja a Biglia, Silva convierte): https://inside.fifa.com/en/news/chile-claim-copa-america-as-argentina-pay-the-penalty-2803933\n- Eurosport, 04-07-2015: primer título de Chile en 99 años de Copa América: https://www.eurosport.com/football/copa-america/2015/chile-beat-argentina-on-penalties-to-win-first-copa-america_sto4808447/story.shtml\n- ESPN, 04-07-2015: Chile campeón de América por primera vez (Estadio Nacional, 0-0, 4-1 en penales): https://espndeportes.espn.com/futbol/reporte/_/juegoId/424357\n- Sports Illustrated, 04-07-2015: el penal picado de Alexis Sánchez decide la final: https://www.si.com/soccer/2015/07/04/chile-argentina-copa-america-final-penalties-alexis-sanchez\n- Soccer America, 2016: 82.026 espectadores en la final del MetLife: https://www.socceramerica.com/publications/article/69348/crowd-count-copa-centenario-averages-more-than-46.html\n- ESPN / Télam, 2016: el trofeo de la Copa Centenario queda de manera definitiva en las vitrinas del campeón: https://espndeportes.espn.com/futbol/copa-america/nota/_/id/2713173/edicion-especial-del-trofeo-para-la-copa-centenario\n- CNN Chile, 2019: la Copa Centenario fue única y Chile se quedó con ella: https://www.cnnchile.com/deportes/se-abrio-la-polemica-chile-es-o-no-es-bicampeon-de-america_20190627/\n- ESPN: Messi revierte su renuncia a la selección argentina (agosto de 2016): https://espndeportes.espn.com/futbol/mundial/nota/_/id/2757725/lionel-messi-decidio-volver-a-la-seleccion-argentina\n\nFoto del trofeo de la Copa América: Hazaña17, CC BY-SA 3.0, Wikimedia Commons.\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#chile",
+    "#argentina",
+    "#copaamerica",
+    "#mapas",
+    "#historia"
+  ],
+  "props": {
+    "id": "2026-12-13-frontera-copa-america-penales",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/vma3IgqVpt0",
+    "cabecera": "SANTIAGO Y NUEVA JERSEY — 0 GOLES",
+    "acento": "coral",
+    "gancho": {
+      "texto": "Chile ganó dos finales a la Argentina de Messi sin hacerle un gol en 240 minutos de juego. Santiago, julio de 2015: Alexis Sánchez patea el último penal, picado, y Chile es campeón.",
+      "rotulo": "¿SIN UN GOL?",
+      "planos": [
+        {
+          "centro": [
+            -68.5,
+            -36
+          ],
+          "zoom": 4.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.65,
+            -33.45
+          ],
+          "zoom": 6.6,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "Santiago"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.6,
+          "lat": -38.5,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -65.5,
+          "lat": -35.5,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.6106,
+          "lat": -33.4646,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": "Santiago",
+          "quedarse": 1
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Copa america trofeo.jpg",
+          "buscar": "Copa America trophy",
+          "pie": "COPA AMÉRICA · EL TROFEO",
+          "aparecerEn": "campeón",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "240 minutos",
+        "picado",
+        "Messi"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Fue en el Estadio Nacional, en un torneo que Chile nunca había ganado en 99 años. Ciento veinte minutos, cero a cero. En los penales, Chile metió cuatro de cuatro: Higuaín la tiró afuera y Bravo le atajó a Banega.",
+        "rotulo": {
+          "texto": "0 A 0",
+          "dice": "cero"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.6106,
+              -33.4646
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.6106,
+              -33.4646
+            ],
+            "zoom": 11.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "penales"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.6106,
+            "lat": -33.4646,
+            "texto": "ESTADIO NACIONAL",
+            "tipo": "pin",
+            "aparecerEn": "Estadio"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Estadio Nacional - A741105.jpg",
+            "buscar": "Estadio Nacional Santiago",
+            "pie": "ESTADIO NACIONAL · SANTIAGO",
+            "aparecerEn": "Nacional",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4 DE 4",
+            "sub": "PENALES DE CHILE",
+            "tipo": "cifra",
+            "icono": "⚽",
+            "aparecerEn": "cuatro",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Estadio Nacional",
+          "Higuaín",
+          "Bravo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Al año siguiente, la revancha se juega en cancha neutral: Copa Centenario, estadio MetLife, Nueva Jersey, a más de ocho mil kilómetros de Santiago, ante unas 82 mil personas.",
+        "rotulo": {
+          "texto": "+8.000 KM",
+          "dice": "ocho"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.5,
+              3.5
+            ],
+            "zoom": 2.6,
+            "entrada": "zoom",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -74.0745,
+              40.8135
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "deriva": 0.3,
+            "en": "Jersey"
+          }
+        ],
+        "cotas": [
+          {
+            "desde": [
+              -70.6106,
+              -33.4646
+            ],
+            "hasta": [
+              -74.0745,
+              40.8135
+            ],
+            "texto": "+8.000 KM",
+            "aparecerEn": "ocho"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -74.0745,
+            "lat": 40.8135,
+            "texto": "NUEVA JERSEY",
+            "tipo": "pin",
+            "aparecerEn": "Jersey"
+          },
+          {
+            "lon": -74,
+            "lat": 2,
+            "texto": "CANCHA NEUTRAL",
+            "tipo": "contexto",
+            "aparecerEn": "neutral"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Metlife stadium (Aerial view).jpg",
+            "buscar": "MetLife Stadium aerial",
+            "pie": "ESTADIO METLIFE · NUEVA JERSEY",
+            "aparecerEn": "Copa",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "revancha",
+          "MetLife",
+          "ocho mil"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Otra final contra Argentina, y otra vez cero a cero en ciento veinte minutos. Vidal falla el primer penal de Chile. Y Messi manda el suyo por encima del travesaño.",
+        "rotulo": {
+          "texto": "OTRA VEZ",
+          "dice": "otra"
+        },
+        "planos": [
+          {
+            "centro": [
+              -74.0745,
+              40.8135
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -74.0745,
+              40.8135
+            ],
+            "zoom": 10.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Messi"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -74.0745,
+            "lat": 40.8135,
+            "texto": "METLIFE",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:New York City Skyline viewed from the New Jersey Meadowlands Marsh.png",
+            "buscar": "Meadowlands New Jersey",
+            "pie": "MEADOWLANDS · NUEVA JERSEY",
+            "aparecerEn": "Vidal",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "cero a cero",
+          "Vidal",
+          "Messi"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Bravo le ataja a Biglia, Francisco Silva convierte y Chile es bicampeón. Esa noche, Messi dice: «Se terminó para mí la selección». En agosto, anuncia que vuelve.",
+        "rotulo": {
+          "texto": "BICAMPEÓN",
+          "dice": "bicampeón"
+        },
+        "planos": [
+          {
+            "centro": [
+              -74.0745,
+              40.8135
+            ],
+            "zoom": 10.6,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -74.0745,
+              40.8135
+            ],
+            "zoom": 11.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Messi"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -74.2,
+            "lat": 40.74,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": 0
+          },
+          {
+            "pais": "AR",
+            "lon": -73.95,
+            "lat": 40.89,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "Messi"
+          }
+        ],
+        "fuente": {
+          "texto": "FIFA, 27-06-2016",
+          "dice": "dice"
+        },
+        "clave": [
+          "Silva",
+          "bicampeón",
+          "selección"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "La copa del Centenario se hizo una sola vez, para que el campeón se la quedara para siempre. Hoy está en Chile, del otro lado de la cordillera: doscientos cuarenta minutos sin un gol, y ocho de nueve penales adentro.",
+        "rotulo": {
+          "texto": "240 MINUTOS",
+          "dice": "minutos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71,
+              -12
+            ],
+            "zoom": 3,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.5,
+              -33.5
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "penales"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Copa America 100 Trophy.jpg",
+            "buscar": "Copa America Centenario Trophy",
+            "pie": "COPA CENTENARIO · EL TROFEO",
+            "aparecerEn": "copa",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "video",
+            "archivo": "File:Satellite View of the Snowcapped Andes Mountains (CIRA 2026-09-15 - nolabels).webm",
+            "buscar": "Satellite View Snowcapped Andes",
+            "pie": "LOS ANDES · VISTA SATELITAL",
+            "aparecerEn": "cordillera",
+            "duracionSeg": 4,
+            "desdeSeg": 0.5
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "240 MIN",
+            "sub": "DE FINAL SIN GOLES A ARG.",
+            "tipo": "cifra",
+            "icono": "⏱️",
+            "aparecerEn": "minutos",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "para siempre",
+          "Chile",
+          "ocho de nueve"
+        ]
+      }
+    ],
+    "remate": "¿Chile ganó las dos finales o Argentina las perdió?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70,
+          -28
+        ],
+        "zoom": 4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.2,
+        "lat": -27,
+        "texto": "¿CHILE?"
+      },
+      {
+        "lon": -65,
+        "lat": -33,
+        "texto": "¿ARGENTINA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "CONMEBOL (copaamerica.com): Chile bicampeón en Estados Unidos 2016, 0-0 y 4-2 en penales; fallaron Messi, Biglia y Vidal",
+        "url": "https://copaamerica.com/en/novedades/chile-bicampeon-en-estados-unidos-2016"
+      },
+      {
+        "texto": "FIFA, 27-06-2016: Messi, «Se terminó para mí la selección» (Estadio MetLife, Nueva Jersey)",
+        "url": "https://inside.fifa.com/es/news/messi-se-termino-para-mi-la-seleccion-2803964"
+      },
+      {
+        "texto": "FIFA, 2016: Chile claim Copa America as Argentina pay the penalty (Bravo ataja a Biglia, Silva convierte)",
+        "url": "https://inside.fifa.com/en/news/chile-claim-copa-america-as-argentina-pay-the-penalty-2803933"
+      },
+      {
+        "texto": "Eurosport, 04-07-2015: primer título de Chile en 99 años de Copa América",
+        "url": "https://www.eurosport.com/football/copa-america/2015/chile-beat-argentina-on-penalties-to-win-first-copa-america_sto4808447/story.shtml"
+      },
+      {
+        "texto": "ESPN, 04-07-2015: Chile campeón de América por primera vez (Estadio Nacional, 0-0, 4-1 en penales)",
+        "url": "https://espndeportes.espn.com/futbol/reporte/_/juegoId/424357"
+      },
+      {
+        "texto": "Sports Illustrated, 04-07-2015: el penal picado de Alexis Sánchez decide la final",
+        "url": "https://www.si.com/soccer/2015/07/04/chile-argentina-copa-america-final-penalties-alexis-sanchez"
+      },
+      {
+        "texto": "Soccer America, 2016: 82.026 espectadores en la final del MetLife",
+        "url": "https://www.socceramerica.com/publications/article/69348/crowd-count-copa-centenario-averages-more-than-46.html"
+      },
+      {
+        "texto": "ESPN / Télam, 2016: el trofeo de la Copa Centenario queda de manera definitiva en las vitrinas del campeón",
+        "url": "https://espndeportes.espn.com/futbol/copa-america/nota/_/id/2713173/edicion-especial-del-trofeo-para-la-copa-centenario"
+      },
+      {
+        "texto": "CNN Chile, 2019: la Copa Centenario fue única y Chile se quedó con ella",
+        "url": "https://www.cnnchile.com/deportes/se-abrio-la-polemica-chile-es-o-no-es-bicampeon-de-america_20190627/"
+      },
+      {
+        "texto": "ESPN: Messi revierte su renuncia a la selección argentina (agosto de 2016)",
+        "url": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/2757725/lionel-messi-decidio-volver-a-la-seleccion-argentina"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -68.5,
+        -36
+      ],
+      "zoomInicial": 4.2,
+      "zoomFinal": 4,
+      "paises": [
+        "Chile",
+        "Argentina",
+        "United States of America"
+      ],
+      "lineas": [
+        {
+          "id": "cordillera",
+          "fronteraEntre": [
+            "Chile",
+            "Argentina"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 4,
+          "dice": "cordillera",
+          "etiqueta": "FRONTERA"
+        },
+        {
+          "id": "revancha",
+          "puntos": [
+            [
+              -70.6106,
+              -33.4646
+            ],
+            [
+              -77,
+              -12
+            ],
+            [
+              -79.5,
+              9
+            ],
+            [
+              -77,
+              25
+            ],
+            [
+              -74.0745,
+              40.8135
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "revancha"
+        }
+      ]
+    }
+  }
+}

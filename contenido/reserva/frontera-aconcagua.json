@@ -1,0 +1,542 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-aconcagua",
+  "titulo": "Fotografió el Aconcagua desde Valparaíso y nadie le creyó 🇨🇱🇦🇷",
+  "descripcion": "En junio de 2014, el fotógrafo Roberto Antezana publicó una foto del Aconcagua sobre la bahía de Valparaíso y lo acusaron de montaje. La montaña más alta de América está entera en Argentina, en Mendoza, a unos 150 km de Valparaíso; según La Tercera, en los días más claros sí se ve desde miradores del puerto. En 1834 Darwin ya escribió, desde los cerros vecinos a Valparaíso, que el Aconcagua era particularmente magnífico. ¿Atracción turística o secreto porteño?\n\nFuentes:\n- Charles Darwin, Journal of Researches (Viaje del Beagle), cap. XII y XIV (Proyecto Gutenberg)\n- Wikipedia: Second voyage of HMS Beagle (llegada a Valparaíso, 23-07-1834)\n- UIAA: Aconcagua, 6.960,8 m, enteramente en Argentina\n- Wikipedia (es/en): Aconcagua, frontera a unos 14–15 km\n- La Tercera (Paula), 18-12-2014: «El fotógrafo de lo imposible»\n- Memo (Mendoza), 27-10-2024: ¿Se ve el Aconcagua desde Chile?\n\nImágenes de Wikimedia Commons: retrato de Charles Darwin por George Richmond (dominio público); «Vista de Valparaíso», Thomas Somerscales (dominio público); «Aconcagua, Valparaiso Bay», Conrad Martens, Cambridge Digital Library (dominio público); «AconcaguaSouthface1997», Albert Backer (CC BY-SA 3.0); «Vista del Cerro el Litre desde Avenida Alemania», Eclepsis (CC BY-SA 4.0); «Monte Aconcagua desde Ocoa», Kiko Benitez S. (CC BY-SA 4.0); «Panorámica del Monte Aconcagua sobre Viña del Mar», Kinosmosis (CC BY-SA 4.0).\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#aconcagua"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-aconcagua",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/9Y5bltTFVZI",
+    "cabecera": "ACONCAGUA — LA VISTA DESDE CHILE",
+    "acento": "cian",
+    "gancho": {
+      "texto": "En junio de 2014, Roberto Antezana fotografió desde Valparaíso la montaña más alta de América, que está en Argentina, a unos 150 kilómetros. Casi nadie le creyó.",
+      "rotulo": "ACONCAGUA",
+      "planos": [
+        {
+          "centro": [
+            -70.8,
+            -32.85
+          ],
+          "zoom": 6.8,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -71.3,
+            -33
+          ],
+          "zoom": 7.6,
+          "entrada": "zoom",
+          "en": "Valparaíso",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -69.6,
+          "lat": -32.3,
+          "mirar": [
+            -71.62,
+            -33.04
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -71.3,
+          "lat": -33.6,
+          "mirar": [
+            -70.01,
+            -32.65
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.01,
+          "lat": -32.65,
+          "texto": "ACONCAGUA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -71.62,
+          "lat": -33.04,
+          "texto": "VALPARAÍSO",
+          "tipo": "pin",
+          "aparecerEn": "Valparaíso",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Vista del Cerro el Litre desde Avenida Alemania. Valparaíso, Chile.png",
+          "buscar": "Cerro el Litre Valparaíso",
+          "pie": "CERROS DE VALPARAÍSO",
+          "aparecerEn": "fotografió",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "2014",
+        "Antezana",
+        "Valparaíso",
+        "Argentina",
+        "150"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "En su foto, el Aconcagua parece un gigante dorado sobre los cerros y los barcos del puerto. Lo acusaron de montaje y de Photoshop, y tuvo que retirarla.",
+        "rotulo": {
+          "texto": "¿MONTAJE?",
+          "dice": "montaje"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 10.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 11.0,
+            "entrada": "corte",
+            "en": "acusaron",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -71.55,
+            "lat": -33.0,
+            "icono": "📷",
+            "escala": 1,
+            "aparecerEn": "foto"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Somerscales, Thomas - Vista de Valparaiso.jpg",
+            "buscar": "Somerscales Vista de Valparaiso",
+            "pie": "BAHÍA DE VALPARAÍSO",
+            "aparecerEn": "cerros",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "gigante dorado",
+          "montaje",
+          "Photoshop"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero el cerro está entero en Argentina, en Mendoza, a unos quince kilómetros de la frontera. Mide casi siete mil metros, y lo separan unos 150 kilómetros de Valparaíso.",
+        "rotulo": {
+          "texto": "MENDOZA",
+          "dice": "Mendoza"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.1,
+              -32.65
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.8,
+              -32.85
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "en": "separan",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -69.6,
+            "lat": -32.3,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": 0
+          },
+          {
+            "pais": "CL",
+            "lon": -71.3,
+            "lat": -33.5,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "separan"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.01,
+            "lat": -32.65,
+            "texto": "ACONCAGUA",
+            "tipo": "pin",
+            "aparecerEn": 0
+          },
+          {
+            "lon": -69.4,
+            "lat": -32.9,
+            "texto": "MENDOZA",
+            "tipo": "region",
+            "aparecerEn": "Mendoza"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "UNOS 150 KM",
+            "sub": "DE VALPARAÍSO AL ACONCAGUA",
+            "tipo": "cifra",
+            "icono": "📏",
+            "aparecerEn": "150",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:AconcaguaSouthface1997.jpg",
+            "buscar": "Aconcagua south face",
+            "pie": "ACONCAGUA · MENDOZA",
+            "aparecerEn": "cerro",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Argentina",
+          "Mendoza",
+          "frontera",
+          "siete mil",
+          "150"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Según La Tercera, no era montaje: en los días más claros del año, el Aconcagua se ve desde la caleta El Membrillo y el Paseo Altamirano.",
+        "rotulo": {
+          "texto": "SE VE",
+          "dice": "se ve"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.4,
+              -33.0
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.8,
+              -32.85
+            ],
+            "zoom": 7.4,
+            "entrada": "paneo",
+            "en": "Membrillo",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Monte Aconcagua desde Ocoa.jpg",
+            "buscar": "Monte Aconcagua desde Ocoa",
+            "pie": "DESDE OCOA · CHILE",
+            "aparecerEn": "claros",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "La Tercera (Paula), 18-12-2014",
+          "dice": "Tercera"
+        },
+        "clave": [
+          "La Tercera",
+          "días más claros",
+          "El Membrillo",
+          "Paseo Altamirano"
+        ],
+        "fuenteEnVoz": true
+      },
+      {
+        "tipo": "acto",
+        "texto": "No era nuevo. En 1834, Darwin escribió que desde los cerros vecinos a Valparaíso la cordillera se veía más imponente, y que el Aconcagua era particularmente magnífico.",
+        "rotulo": {
+          "texto": "DARWIN · 1834",
+          "dice": "Darwin"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 10.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.4,
+              -33
+            ],
+            "zoom": 10.8,
+            "entrada": "zoom",
+            "en": "Aconcagua",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Charles Darwin by G. Richmond.jpg",
+            "buscar": "Charles Darwin Richmond",
+            "pie": "CHARLES DARWIN",
+            "aparecerEn": "Darwin",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Darwin, Journal of Researches, cap. XII",
+          "dice": "escribió"
+        },
+        "clave": [
+          "1834",
+          "Darwin",
+          "cerros vecinos",
+          "magnífico"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Conrad Martens, el dibujante del Beagle, también lo dibujó en su cuaderno, con un título corto: Aconcagua, bahía de Valparaíso.",
+        "rotulo": {
+          "texto": "EL DIBUJO",
+          "dice": "dibujó"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 10.8,
+            "entrada": "corte",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Martens, Aconcagua, -Valparaiso Bay- (image 50, page 34v).jpg",
+            "buscar": "Martens Aconcagua Valparaiso Bay",
+            "pie": "DIBUJO DE CONRAD MARTENS",
+            "aparecerEn": "Martens",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Conrad Martens",
+          "cuaderno",
+          "Valparaíso"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Antezana dice que descubrió ese mirador en 1997, y que su foto era un regalo para los porteños que no conocían el secreto.",
+        "rotulo": {
+          "texto": "EL SECRETO",
+          "dice": "secreto"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.8,
+              -32.9
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Panorámica del Monte Aconcagua sobre Viña del Mar.png",
+            "buscar": "Panorámica Monte Aconcagua Viña del Mar",
+            "pie": "ACONCAGUA · DESDE VIÑA",
+            "aparecerEn": "mirador",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1997",
+          "regalo",
+          "porteños",
+          "secreto"
+        ]
+      }
+    ],
+    "remate": "¿Valparaíso debería convertir sus miradores del Aconcagua en atracción turística, o es mejor que siga siendo un secreto porteño?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70.8,
+          -32.85
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.01,
+        "lat": -32.4,
+        "texto": "¿ATRACCIÓN?"
+      },
+      {
+        "lon": -71.62,
+        "lat": -33.3,
+        "texto": "¿O SECRETO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Charles Darwin, Journal of Researches (Voyage of the Beagle), cap. XII: desde los cerros vecinos a Valparaíso, «The volcano of Aconcagua is particularly magnificent»",
+        "url": "https://www.gutenberg.org/files/944/944-h/944-h.htm"
+      },
+      {
+        "texto": "Wikipedia: Second voyage of HMS Beagle (llegada a Valparaíso el 23 de julio de 1834)",
+        "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle"
+      },
+      {
+        "texto": "UIAA: Aconcagua, 6.960,8 m, enteramente en Argentina; el Pacífico a unos 150 km",
+        "url": "https://www.theuiaa.org/aconcagua"
+      },
+      {
+        "texto": "Wikipedia: Aconcagua (frontera a unos 14–15 km al oeste de la cumbre)",
+        "url": "https://es.wikipedia.org/wiki/Aconcagua"
+      },
+      {
+        "texto": "La Tercera (Paula), 18-12-2014: «El fotógrafo de lo imposible» (Roberto Antezana: foto de junio de 2014, acusaciones de montaje, miradores, secreto descubierto en 1997)",
+        "url": "https://www.latercera.com/paula/el-fotografo-de-lo-imposible/"
+      },
+      {
+        "texto": "Memo (Mendoza), 27-10-2024: ¿Se ve el monte Aconcagua desde las ciudades de Chile?",
+        "url": "https://www.memo.com.ar/cultura/aconcagua-vista-chile/"
+      },
+      {
+        "texto": "Wikimedia Commons: Conrad Martens, «Aconcagua, Valparaiso Bay», cuaderno del segundo viaje del HMS Beagle (Cambridge Digital Library)",
+        "url": "https://commons.wikimedia.org/wiki/File:Martens,_Aconcagua,_-Valparaiso_Bay-_(image_50,_page_34v).jpg"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -70.8,
+        -32.85
+      ],
+      "zoomInicial": 6.8,
+      "zoomFinal": 7.6,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "frontera",
+          "fronteraEntre": [
+            "Chile",
+            "Argentina"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": -1,
+          "dice": "frontera",
+          "etiqueta": "FRONTERA"
+        },
+        {
+          "id": "mirada",
+          "puntos": [
+            [
+              -71.62,
+              -33.04
+            ],
+            [
+              -70.01,
+              -32.65
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "separan",
+          "etiqueta": "UNOS 150 KM"
+        }
+      ]
+    }
+  }
+}

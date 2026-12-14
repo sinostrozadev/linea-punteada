@@ -62,3 +62,11 @@ Fechas dichas: 14 de febrero de 1879 (dos veces, mismo día), 1878, 2024 → 3 f
 | File:Ejercito chileno en Antofagasta (1879).jpg | Dominio público | 2270×1447 | guerra, sobre "base": "TROPAS EN ANTOFAGASTA · 1879" |
 | File:Antofagasta desde Avenida Grecia (9492184712).jpg | CC BY-SA 2.0 | 5184×3456 | hoy, "ANTOFAGASTA HOY" |
 Quitadas: Antofagasta-3.jpg (800), grabado del muelle 1876 (815), retrato de Sotomayor (429; no hay versión ≥ 1200 px en Commons).
+
+## Ronda 3 (13-12-2026)
+- Escena humana: el gancho y el desembarco giran ahora en torno al prefecto Severino Zapata (unos 40 hombres, su respuesta escrita, su salida por tierra a Cobija: es.wikipedia Ocupación de Antofagasta + La Tercera, que cita a Bulnes). Se quitaron Sotomayor y la cifra "unos doscientos" (cifra chilena; una fuente boliviana da ~2.000). Se intentó sumar a Genoveva Ríos (relato boliviano de la bandera) pero la búsqueda web quedó sin cupo: NO entra sin 2 fuentes.
+- Inmigrantes: en pantalla y en la descripción se cita al "Servicio Nacional de Migraciones (estimación)", sin "Censo 2024". Nota: el texto extraído del PDF de la minuta muestra un gráfico rotulado "Censo 2017 / Censo 2024" con Bolivia 40,2 % (49.813); el revisor solo pudo confirmar 38,2 % (estimación) + Emol. "Cerca de 4 de cada 10" vale para las dos cifras.
+- Pie del diario: "EL COMERCIO 1879 (REEDICIÓN)" (reedición de 1973).
+- "Antes de que la compañía cambiara de dueño" (giro): La Tercera, la ocupación buscaba impedir el remate.
+- "Buena parte del puerto las recibió con apoyo": es.wikipedia ("con el apoyo de la población que era mayoritariamente chilena") + en.wikipedia ("widespread support from the local population").
+- Se quitó la fuente BCN (ya no se dice la población de 2024).

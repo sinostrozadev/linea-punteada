@@ -2,7 +2,7 @@
   "plantilla": "frontera",
   "id": "2026-12-14-frontera-antofagasta",
   "titulo": "Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱",
-  "descripcion": "El 14 de febrero de 1879, tropas chilenas desembarcaron sin resistencia en Antofagasta, entonces un puerto de Bolivia donde, según un censo boliviano de 1878, unos 3 de cada 4 habitantes eran chilenos.\nLa ciudad creció con el salitre. En 1878, la Asamblea boliviana fijó un impuesto de 10 centavos por quintal exportado a la Compañía de Salitres y Ferrocarril de Antofagasta. Bolivia sostenía que era la condición para aprobar el contrato de la empresa y que el reclamo iba a sus tribunales; Chile, que un tratado prohibía nuevos impuestos a capitales chilenos por 25 años. El remate de la compañía estaba fijado para ese 14 de febrero. Semanas después empezó la Guerra del Pacífico. Hoy, según el Servicio Nacional de Migraciones (con datos del Censo 2024), Bolivia es el primer país de origen de los inmigrantes de la región de Antofagasta: cerca del 40 %. ¿Qué debería pesar más en una frontera: el mapa o la gente?\n\nFuentes:\n- La Tercera, 12-02-2022: la migración chilena que formó Antofagasta (censo boliviano de 1878, desembarco)\n- Memoria Chilena (Biblioteca Nacional de Chile): Antofagasta (1845-2006) y «Mayor importancia que Cobija»\n- Wikipedia: Guerra del Pacífico y Ocupación de Antofagasta\n- BCN, reporte comunal de Antofagasta (Censo 2024, INE)\n- Servicio Nacional de Migraciones: minuta regional de Antofagasta\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "descripcion": "El 14 de febrero de 1879, tropas chilenas desembarcaron sin resistencia en Antofagasta, entonces un puerto de Bolivia donde, según un censo boliviano de 1878, unos 3 de cada 4 habitantes eran chilenos.\nLa ciudad creció con el salitre. En 1878, la Asamblea boliviana fijó un impuesto de 10 centavos por quintal exportado a la Compañía de Salitres y Ferrocarril de Antofagasta. Bolivia sostenía que era la condición para aprobar el contrato de la empresa y que el reclamo iba a sus tribunales; Chile, que un tratado prohibía nuevos impuestos a capitales chilenos por 25 años. El remate de la compañía estaba fijado para ese 14 de febrero. Semanas después empezó la Guerra del Pacífico. Hoy, según el Servicio Nacional de Migraciones (estimación administrativa), Bolivia es el primer país de origen de los inmigrantes de la región de Antofagasta: cerca de 4 de cada 10. ¿Qué debería pesar más en una frontera: el mapa o la gente?\n\nFuentes:\n- La Tercera, 12-02-2022: la migración chilena que formó Antofagasta (censo boliviano de 1878, desembarco)\n- Memoria Chilena (Biblioteca Nacional de Chile): Antofagasta (1845-2006) y «Mayor importancia que Cobija»\n- Wikipedia: Guerra del Pacífico y Ocupación de Antofagasta\n- Servicio Nacional de Migraciones: minuta regional de Antofagasta (estimación)\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
   "hashtags": [
     "#shorts",
     "#historia",
@@ -19,7 +19,7 @@
     "cabecera": "ANTOFAGASTA — 1879",
     "acento": "cian",
     "gancho": {
-      "texto": "El 14 de febrero de 1879, Antofagasta era un puerto de Bolivia donde, según un censo boliviano del año anterior, 3 de cada 4 vecinos eran chilenos. Esa mañana, dos barcos de guerra chilenos se suman a otro que ya esperaba en la bahía. Las tropas bajan sin resistencia.",
+      "texto": "El 14 de febrero de 1879, el prefecto boliviano de Antofagasta, Severino Zapata, tiene frente a su puerto tres barcos de guerra chilenos y unos cuarenta hombres. Y según un censo boliviano del año anterior, 3 de cada 4 vecinos de su ciudad eran chilenos.",
       "rotulo": "ANTOFAGASTA",
       "planos": [
         {
@@ -101,16 +101,16 @@
           "tipo": "foto",
           "archivo": "File:Comercio 28-feb-1879.jpg",
           "buscar": "El Comercio La Paz 28 febrero 1879",
-          "pie": "EL COMERCIO · LA PAZ, 1879",
-          "aparecerEn": "bahía",
+          "pie": "EL COMERCIO 1879 (REEDICIÓN)",
+          "aparecerEn": "censo",
           "duracionSeg": 4
         }
       ],
       "clave": [
         "1879",
-        "Bolivia",
-        "3 de cada 4",
-        "chilenos"
+        "Zapata",
+        "cuarenta",
+        "3 de cada 4"
       ]
     },
     "escenas": [
@@ -151,7 +151,7 @@
       },
       {
         "tipo": "acto",
-        "texto": "La gran empresa era la Compañía de Salitres y Ferrocarril de Antofagasta, de capitales chilenos y británicos. En 1878, la Asamblea boliviana le fijó un impuesto: 10 centavos por quintal de salitre exportado. Bolivia decía que era la condición para aprobar el contrato de la empresa, y que el reclamo iba a sus tribunales. Chile respondía que un tratado prohibía nuevos impuestos a capitales chilenos por 25 años. La compañía no pagó.",
+        "texto": "La gran salitrera del puerto era una compañía de capitales chilenos y británicos. En 1878, la Asamblea boliviana le fijó un impuesto: 10 centavos por quintal exportado. Bolivia decía que era la condición para aprobar el contrato de la empresa, y que el reclamo iba a sus tribunales. Chile respondía que un tratado prohibía nuevos impuestos a capitales chilenos por 25 años. La compañía no pagó.",
         "rotulo": {
           "texto": "10 CENTAVOS",
           "dice": "centavos"
@@ -193,7 +193,7 @@
             "archivo": "File:Bruno Rodríguez Carapelle - Ficha de la CSFA.jpg",
             "buscar": "Ficha de la CSFA",
             "pie": "FICHA SALITRERA DE LA CSFA",
-            "aparecerEn": "Compañía",
+            "aparecerEn": "compañía",
             "duracionSeg": 4
           }
         ],
@@ -236,7 +236,7 @@
       },
       {
         "tipo": "giro",
-        "texto": "Y aquí está el giro: Bolivia ordenó rematar la compañía, y el remate estaba fijado justo para el 14 de febrero. Ese fue el día que Chile eligió para desembarcar.",
+        "texto": "Y aquí está el giro: Bolivia ordenó rematar la compañía, y el remate era justo ese 14 de febrero. Chile eligió ese mismo día para entrar, antes de que la compañía cambiara de dueño.",
         "rotulo": {
           "texto": "14 DE FEBRERO",
           "dice": "remate"
@@ -281,15 +281,15 @@
         "clave": [
           "remate",
           "14 de febrero",
-          "desembarcar"
+          "entrar"
         ]
       },
       {
         "tipo": "acto",
-        "texto": "Al mando venía el coronel Emilio Sotomayor, con unos doscientos soldados. El prefecto boliviano, Severino Zapata, tenía unos cuarenta. Escribió que no había fuerzas para enfrentar tres buques blindados, protestó en nombre de Bolivia y se retiró a Cobija.",
+        "texto": "Zapata le escribió al jefe chileno que no había fuerzas para enfrentar tres buques blindados. Protestó en nombre de Bolivia y salió por tierra hacia Cobija con sus hombres. Las tropas chilenas bajaron sin resistencia, y buena parte del puerto las recibió con apoyo.",
         "rotulo": {
           "texto": "SIN RESISTENCIA",
-          "dice": "Sotomayor"
+          "dice": "resistencia"
         },
         "planos": [
           {
@@ -332,10 +332,10 @@
           }
         ],
         "clave": [
-          "Sotomayor",
-          "doscientos",
           "Zapata",
-          "Cobija"
+          "buques blindados",
+          "Cobija",
+          "sin resistencia"
         ]
       },
       {
@@ -432,7 +432,7 @@
           }
         ],
         "fuente": {
-          "texto": "SERMIG · Censo 2024 (INE)",
+          "texto": "Servicio Nacional de Migraciones (estimación)",
           "dice": "Migraciones"
         },
         "clave": [
@@ -481,7 +481,7 @@
         "url": "https://www.memoriachilena.gob.cl/602/w3-article-92222.html"
       },
       {
-        "texto": "Wikipedia: Ocupación de Antofagasta (Sotomayor, Zapata, buques, retiro a Cobija)",
+        "texto": "Wikipedia: Ocupación de Antofagasta (Zapata, buques, retiro a Cobija, apoyo de la población)",
         "url": "https://es.wikipedia.org/wiki/Ocupaci%C3%B3n_de_Antofagasta"
       },
       {
@@ -489,11 +489,7 @@
         "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific"
       },
       {
-        "texto": "BCN, reporte comunal de Antofagasta: Censo 2024 (INE), 401.096 habitantes",
-        "url": "https://www.bcn.cl/siit/reportescomunales/comunas_v.html?anno=2026&idcom=2101"
-      },
-      {
-        "texto": "Servicio Nacional de Migraciones: minuta regional de Antofagasta (Bolivia, primer país de origen)",
+        "texto": "Servicio Nacional de Migraciones: minuta regional de Antofagasta (estimación; Bolivia, primer país de origen)",
         "url": "https://serviciomigraciones.cl/wp-content/uploads/estudios/Minutas-Region/Antofagasta.pdf"
       }
     ],

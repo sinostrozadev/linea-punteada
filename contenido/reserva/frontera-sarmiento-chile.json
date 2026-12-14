@@ -1,0 +1,636 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-sarmiento-chile",
+  "titulo": "Facundo, clásico argentino, se publicó en Santiago de Chile 🇦🇷🇨🇱",
+  "descripcion": "A fines de 1840, Domingo Faustino Sarmiento salió desterrado de San Juan y, al pasar por Zonda, escribió con carbón «On ne tue point les idées». En Chile, el gobierno de Manuel Bulnes lo puso a dirigir la primera Escuela Normal de Preceptores, que abrió en Santiago en 1842. En 1845 publicó Facundo en el folletín del diario santiaguino El Progreso y ese mismo año como libro en la Imprenta del Progreso. Argentina celebra el Día del Maestro el 11 de septiembre, día de su muerte. ¿De quién es Sarmiento?\n\nFuentes:\n- Sarmiento, Facundo (1845), Advertencia del autor: Zonda, fines de 1840, 'On ne tue point les idées' (ed. educ.ar): https://perio.unlp.edu.ar/catedras/wp-content/uploads/sites/197/2021/05/sarmiento-facundo1_0.pdf\n- Memoria Chilena: Escuelas Normales en Chile (1842-1974): https://www.memoriachilena.gob.cl/602/w3-article-100627.html\n- Memoria Chilena: Facundo (1845), folletín de El Progreso e Imprenta del Progreso: https://www.memoriachilena.gob.cl/602/w3-article-93845.html\n- Memoria Chilena: El folletín de El Progreso: https://www.memoriachilena.gob.cl/602/w3-article-95620.html\n- Memoria Chilena: Domingo Faustino Sarmiento (1811-1888): https://www.memoriachilena.gob.cl/602/w3-article-586.html\n- Perfil: Día del Maestro en Argentina, la historia detrás del 11 de septiembre: https://www.perfil.com/noticias/sociedad/dia-del-maestro-en-argentina-la-historia-detras-del-11-de-septiembre.phtml\n- La Nación: por qué se celebra el Día del Maestro en honor a Sarmiento: https://www.lanacion.com.ar/sociedad/que-hizo-domingo-faustino-sarmiento-y-por-que-se-celebra-el-dia-del-maestro-en-su-honor-nid10092025/\n- Presidencia de la Nación (Argentina): Museo Casa Natal de Sarmiento, San Juan: https://www.argentina.gob.ar/node/513090\n- El Cronista: Día del Maestro, sin clases en las escuelas: https://www.cronista.com/informacion-gral/dia-del-maestro-cuando-es-la-fecha-por-que-se-celebra-y-como-queda-el-calendario-de-feriados\n\nImágenes vía Wikimedia Commons: «Quebrada de Zonda (San Juan - Argentina)», de Enrique Guardia (CC BY-SA 3.0); «Casa Natal D.F.Sarmiento San Juan», de EagLau (CC BY-SA 4.0); «Sarmiento (1873)», de Christiano Junior (dominio público); «Domingo Faustino Sarmiento (c. 1884)», de Eugenia Belín Sarmiento (dominio público); «Escuela Normal Superior José Abelardo Núñez», Fotografía Espinoza (dominio público); «Una tertulia en 1840 (Santiago)», Atlas de Claudio Gay (dominio público). Las fotos con licencia CC BY-SA conservan esa licencia.\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#argentina",
+    "#chile",
+    "#sarmiento"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-sarmiento-chile",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "SANTIAGO — EL ARGENTINO DE LA ESCUELA",
+    "acento": "coral",
+    "gancho": {
+      "texto": "Argentina celebra el Día del Maestro el 11 de septiembre por un hombre cuya primera escuela de profesores estaba en Santiago de Chile. ¿Cómo pasó?",
+      "rotulo": "DÍA DEL MAESTRO",
+      "planos": [
+        {
+          "centro": [
+            -69.6,
+            -32.5
+          ],
+          "zoom": 5.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.3,
+            -33.2
+          ],
+          "zoom": 7.4,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Santiago"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -67.6,
+          "lat": -32.6,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -71.6,
+          "lat": -32.4,
+          "mirar": [
+            -68.5,
+            -32.5
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.65,
+          "lat": -33.45,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": "Santiago"
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "11 SEPT.",
+          "sub": "DÍA DEL MAESTRO EN ARGENTINA",
+          "tipo": "cifra",
+          "icono": "🍎",
+          "aparecerEn": "11",
+          "duracionSeg": 3.5
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Domingo Faustino Sarmiento (c. 1884) - Eugenia Belín Sarmiento - Google Arts & Culture.jpg",
+          "buscar": "Sarmiento Eugenia Belin",
+          "pie": "SARMIENTO · ÓLEO DE E. BELÍN",
+          "aparecerEn": "hombre",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "Día del Maestro",
+        "11 de septiembre",
+        "Santiago de Chile"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Empieza con un destierro. Según contó él mismo en Facundo, Domingo Faustino Sarmiento salió de San Juan golpeado el día anterior, y en los baños de Zonda escribió con carbón, en francés: las ideas no se matan. Iba a Chile. Su plan, escribió, era que la luz de la prensa chilena llegara al otro lado de los Andes.",
+        "rotulo": {
+          "texto": "LAS IDEAS",
+          "dice": "ideas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.7,
+              -31.55
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.7,
+              -31.55
+            ],
+            "zoom": 8.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "carbón,"
+          },
+          {
+            "centro": [
+              -69.9,
+              -32.9
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Chile."
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.7,
+            "lat": -31.55,
+            "texto": "ZONDA",
+            "tipo": "pin",
+            "aparecerEn": "Zonda"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Sarmiento (1873).jpg",
+            "buscar": "Sarmiento 1873",
+            "pie": "DOMINGO F. SARMIENTO · 1873",
+            "aparecerEn": "Sarmiento",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Quebrada de Zonda (San Juan - Argentina).JPG",
+            "buscar": "Quebrada de Zonda",
+            "pie": "QUEBRADA DE ZONDA · HOY",
+            "aparecerEn": "carbón,",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "destierro",
+          "Zonda",
+          "las ideas no se matan",
+          "Andes"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La escuela. En Santiago, el gobierno de Manuel Bulnes crea una escuela para formar profesores, y la pone en manos del desterrado. Abre en 1842, con Sarmiento de director. Según Memoria Chilena, de la Biblioteca Nacional, fue la primera Escuela Normal de Preceptores.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "ESCUELA NORMAL",
+          "dice": "escuela"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -33.2
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "1842"
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 10.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Memoria"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1842",
+            "sub": "PRIMERA ESCUELA NORMAL · SANTIAGO",
+            "tipo": "cifra",
+            "icono": "🏫",
+            "aparecerEn": "1842",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Escuela Normal Superior Jose Abelardo Nuñez.jpg",
+            "buscar": "Escuela Normal Jose Abelardo Nunez",
+            "pie": "ESCUELA NORMAL · SANTIAGO, C. 1900",
+            "aparecerEn": "Preceptores",
+            "duracionSeg": 4
+          }
+        ],
+        "fuente": {
+          "texto": "Memoria Chilena · Biblioteca Nacional",
+          "dice": "Memoria"
+        },
+        "clave": [
+          "Santiago",
+          "profesores",
+          "1842",
+          "Escuela Normal"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El libro. En 1845, el diario santiaguino El Progreso publica por entregas la vida del caudillo Facundo Quiroga. Sarmiento la escribe contra Juan Manuel de Rosas, que gobernaba Buenos Aires, y la apura una visita: un enviado de Rosas acababa de llegar a Chile. Ese mismo año sale como libro en Santiago, con una i en vez de y: Civilización i barbarie.",
+        "rotulo": {
+          "texto": "FACUNDO",
+          "dice": "Facundo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 10.2,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -58.4,
+              -34.6
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Buenos"
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Civilización"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -61.0,
+            "lat": -36.5,
+            "mirar": [
+              -70.65,
+              -33.45
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "enviado"
+          },
+          {
+            "pais": "CL",
+            "lon": -72.4,
+            "lat": -35.5,
+            "mirar": [
+              -58.4,
+              -34.6
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "enviado"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1845",
+            "sub": "FACUNDO · IMPRENTA DEL PROGRESO",
+            "tipo": "cifra",
+            "icono": "📖",
+            "aparecerEn": "1845",
+            "duracionSeg": 3.5
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Historia de Chile. No. 31. Una tertulia en 1840. (Santiago) LCCN2003670344.jpg",
+            "buscar": "Una tertulia en 1840 Santiago",
+            "pie": "SANTIAGO · LITOGRAFÍA DE C. GAY",
+            "aparecerEn": "santiaguino",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "1845",
+          "El Progreso",
+          "Rosas",
+          "Civilización i barbarie"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Facundo terminó siendo uno de los libros fundamentales de la literatura argentina, escrito desde la otra orilla de los Andes. Y su autor volvió a su país, gobernó su provincia natal y llegó a ser presidente de Argentina.",
+        "rotulo": {
+          "texto": "PRESIDENTE",
+          "dice": "presidente"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.0,
+              -33.6
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -63.5,
+              -34.2
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "presidente"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -63.0,
+            "lat": -36.0,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "presidente"
+          }
+        ],
+        "clave": [
+          "literatura argentina",
+          "Andes",
+          "presidente"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: Sarmiento no murió en Argentina ni en Chile. Murió lejos de los dos, en Asunción, Paraguay. Y el día de su muerte es el que Argentina eligió para homenajear a todos sus maestros.",
+        "rotulo": {
+          "texto": "ASUNCIÓN",
+          "dice": "Asunción"
+        },
+        "planos": [
+          {
+            "centro": [
+              -62.0,
+              -30.0
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -57.58,
+              -25.28
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Asunción"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -57.58,
+            "lat": -25.28,
+            "texto": "ASUNCIÓN",
+            "tipo": "pin",
+            "aparecerEn": "Asunción"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PY",
+            "lon": -58.5,
+            "lat": -23.0,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "Paraguay"
+          }
+        ],
+        "clave": [
+          "Asunción",
+          "Paraguay",
+          "maestros"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy, cada 11 de septiembre, las escuelas primarias argentinas suspenden las clases en su honor. En Santiago, la escuela que dirigió Sarmiento ya no existe: Chile cerró sus escuelas normales en los años setenta. En San Juan, su casa natal es museo.",
+        "rotulo": {
+          "texto": "SIN CLASES",
+          "dice": "clases"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Santiago,"
+          },
+          {
+            "centro": [
+              -68.54,
+              -31.54
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Juan,"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.54,
+            "lat": -31.54,
+            "texto": "SAN JUAN",
+            "tipo": "pin",
+            "aparecerEn": "Juan,"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Casa Natal D.F.Sarmiento San Juan (ciudad) Argentina (EagLau--2008).jpg",
+            "buscar": "Casa Natal Sarmiento San Juan",
+            "pie": "CASA NATAL · SAN JUAN",
+            "aparecerEn": "museo.",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "11 de septiembre",
+          "primarias",
+          "San Juan",
+          "museo"
+        ]
+      }
+    ],
+    "remate": "¿Sarmiento es más de Argentina, donde nació, o de Chile, donde abrió su escuela y escribió Facundo?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.6,
+          -32.5
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -67.4,
+        "lat": -31.4,
+        "texto": "¿SAN JUAN?"
+      },
+      {
+        "lon": -71.9,
+        "lat": -33.2,
+        "texto": "¿O SANTIAGO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Sarmiento, Facundo (1845), Advertencia del autor: Zonda, fines de 1840, 'On ne tue point les idées' (ed. educ.ar)",
+        "url": "https://perio.unlp.edu.ar/catedras/wp-content/uploads/sites/197/2021/05/sarmiento-facundo1_0.pdf"
+      },
+      {
+        "texto": "Memoria Chilena: Escuelas Normales en Chile (1842-1974)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-100627.html"
+      },
+      {
+        "texto": "Memoria Chilena: Facundo (1845), folletín de El Progreso e Imprenta del Progreso",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-93845.html"
+      },
+      {
+        "texto": "Memoria Chilena: El folletín de El Progreso",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-95620.html"
+      },
+      {
+        "texto": "Memoria Chilena: Domingo Faustino Sarmiento (1811-1888)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-586.html"
+      },
+      {
+        "texto": "Perfil: Día del Maestro en Argentina, la historia detrás del 11 de septiembre",
+        "url": "https://www.perfil.com/noticias/sociedad/dia-del-maestro-en-argentina-la-historia-detras-del-11-de-septiembre.phtml"
+      },
+      {
+        "texto": "La Nación: por qué se celebra el Día del Maestro en honor a Sarmiento",
+        "url": "https://www.lanacion.com.ar/sociedad/que-hizo-domingo-faustino-sarmiento-y-por-que-se-celebra-el-dia-del-maestro-en-su-honor-nid10092025/"
+      },
+      {
+        "texto": "Presidencia de la Nación (Argentina): Museo Casa Natal de Sarmiento, San Juan",
+        "url": "https://www.argentina.gob.ar/node/513090"
+      },
+      {
+        "texto": "El Cronista: Día del Maestro, sin clases en las escuelas",
+        "url": "https://www.cronista.com/informacion-gral/dia-del-maestro-cuando-es-la-fecha-por-que-se-celebra-y-como-queda-el-calendario-de-feriados"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 11,
+      "centro": [
+        -69.6,
+        -32.5
+      ],
+      "zoomInicial": 5.4,
+      "zoomFinal": 5.4,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "destierro",
+          "puntos": [
+            [
+              -68.7,
+              -31.55
+            ],
+            [
+              -69.4,
+              -32.2
+            ],
+            [
+              -70.1,
+              -32.85
+            ],
+            [
+              -70.65,
+              -33.45
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "Andes",
+          "etiqueta": "ZONDA → SANTIAGO"
+        }
+      ]
+    }
+  }
+}
