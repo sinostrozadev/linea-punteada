@@ -23,6 +23,7 @@ def armar(cc, n):
     return '\n\n'.join(final)
 s = armar(cc, 60)
 if len(s.encode()) > 4800: s = armar(cc, 36)
+open(p.replace('.json','.creditos-cc.txt'),'w').write('Créditos completos de las fotos y videos con licencia CC (Wikimedia Commons):\n' + '\n'.join(cc) + '\n')
 if len(s.encode()) > 4800:  # sin URL en los CC (queda título · autor · licencia)
     s = armar([re.sub(r' · https://\S+$', '', l) for l in cc], 36)
 d['descripcion'] = s; json.dump(d, open(p, 'w'), ensure_ascii=False, indent=2)

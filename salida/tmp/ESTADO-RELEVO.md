@@ -80,3 +80,6 @@ Reserva esta semana (contenido/reserva/): tren-arica-la-paz, sag-manzana, tren-t
 - FXzhfV9LT10 = "(versión anterior)", privado sin fecha.
 - Hoy 12:00 i5XhbhB_nCY y 18:00 vGxdSL8OpVw verificados con su publishAt.
 - Herramientas: salida/tmp/compactar-desc.py (descripción ≤ 4800 B sin perder créditos), titulo.mts, ya-comentado.mts (tras-estreno ya no duplica comentarios al reiniciar).
+- 09:20 Áreas del largo más fuertes (`areasFuertes` en CapasMapa, solo Largo.tsx; Shorts igual). Still probado (Lima 1881).
+- Créditos CC sin enlace → comentario NO fijado. Huáscar: lo hace tras-estreno.sh (lee salida/bandeja/largo-huascar.creditos-cc.txt). Si sale el PLAN B Tacna, cuando sea público:
+  `npx tsx scripts/comentar.mts vuF0hcjN88M "$(cat salida/bandeja/largo-tacna-arica.creditos-cc.txt)"`

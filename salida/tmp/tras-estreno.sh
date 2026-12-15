@@ -25,6 +25,9 @@ for S in $PUB; do
   CID[$S]=$(npx tsx salida/tmp/ya-comentado.mts $S "youtu.be/$L") || CID[$S]=$(npx tsx scripts/comentar.mts $S "${TXT[$S]}" 2>&1 | grep -o 'publicado: [^ ]*' | cut -d' ' -f2); echo "comentario $S ${CID[$S]}"
 done
 CL=$(npx tsx salida/tmp/ya-comentado.mts $L "Pregunta honesta") || CL=$(npx tsx scripts/comentar.mts $L "Pregunta honesta: ¿qué debería pasar con el Huáscar? ¿Seguir en Talcahuano, volver al Perú o ser un museo de los dos países? Te leo." 2>&1 | grep -o 'publicado: [^ ]*' | cut -d' ' -f2); echo "comentario largo $CL"
+# 3b) créditos CC completos en un comentario NO fijado (los que en la descripción quedaron sin enlace)
+CRED=salida/bandeja/${BANDEJA:-largo-huascar}.creditos-cc.txt
+if [ -s "$CRED" ]; then npx tsx salida/tmp/ya-comentado.mts $L "Créditos completos" >/dev/null || npx tsx scripts/comentar.mts $L "$(cat $CRED)" 2>&1 | grep -o 'publicado: [^ ]*'; fi
 # 4) piloto en tandas cortas: fijar, pantalla final, related video
 pil(){ timeout 900 flock -w 1800 /tmp/piloto.lock bash -c "node salida/tmp/canal-raiz.mjs && $1"; echo "  [$?] $1"; }
 [ -n "$CL" ] && pil "node herramientas/navegador/fijar-comentario.mjs $L $CL @lineapunteada"

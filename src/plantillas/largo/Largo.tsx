@@ -115,7 +115,7 @@ export const Largo: React.FC<PropsLargo> = (props) => {
         fantasma={fantasma} franjaRotulo={null} texturas={texturas} anchoRef={LARGO.ref} zonaEtiquetas={[120, H - LARGO.abajo - 140]} franjaSub={LARGO.franjaSub}
         v2={{ acento, capas: (xy, camino, pxKm, cajasHitos) => (
           <div style={{ position: 'absolute', inset: 0, opacity: interpolate(t, [fin, fin + 0.5], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>
-            <CapasMapa vis={vis} t={t} xy={xy} camino={camino} acento={acento} ancho={W} alto={H} pxKm={pxKm} xyRef={xyRef} reservas={reservas} cajasExtra={[...cajasHitos.map((c) => ({ x0: c.x0 - 24, y0: c.y0 - 24, x1: c.x1 + 24, y1: c.y1 + 24 })), ...reservas]} />
+            <CapasMapa vis={vis} t={t} xy={xy} camino={camino} acento={acento} ancho={W} alto={H} pxKm={pxKm} xyRef={xyRef} reservas={reservas} areasFuertes cajasExtra={[...cajasHitos.map((c) => ({ x0: c.x0 - 24, y0: c.y0 - 24, x1: c.x1 + 24, y1: c.y1 + 24 })), ...reservas]} />
           </div>
         ) }} />
       </div>

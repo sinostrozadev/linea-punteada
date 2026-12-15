@@ -59,6 +59,8 @@ type Props = {
   alto: number;
   /** Opcional (`largo`): cajas de las etiquetas de hitos del mapa base. Los rótulos las esquivan (o se ocultan si son fijos) y los iconos quietos se corren en diagonal con una guía. */
   cajasExtra?: Caja[];
+  /** Relleno de áreas más opaco y saturado (largo 16:9, se ve en celular). Por defecto false = como siempre (Shorts). */
+  areasFuertes?: boolean;
   /** px por km en el centro (para franjas). */
   pxKm: number;
   /** Proyección con la cámara ASENTADA del plano vigente (estabilidad de las colisiones); por defecto `xy`. */
@@ -80,7 +82,8 @@ const correrIcono = (q: [number, number], r: number, cajas: Caja[]): [number, nu
   return null;
 };
 
-export const CapasMapa: React.FC<Props> = ({ vis, t, xy, camino, acento, ancho, alto, pxKm, xyRef, reservas = [], cajasExtra = [] }) => {
+export const CapasMapa: React.FC<Props> = ({ vis, t, xy, camino, acento, ancho, alto, pxKm, xyRef, reservas = [], cajasExtra = [], areasFuertes = false }) => {
+  const AF = areasFuertes ? { fondo: 0.42, raya: 0.9, solida: 0.68, sat: 'saturate(1.5)' } : { fondo: 0.2, raya: 0.62, solida: 0.45, sat: undefined };
   const desfase = (t * 14) % 26;
   const areas = useMemo(() => vis.areas.map((v) => {
     const a = v.d;
@@ -193,8 +196,8 @@ export const CapasMapa: React.FC<Props> = ({ vis, t, xy, camino, acento, ancho, 
         <defs>
           {Object.entries(COLORES_MASCARA).map(([n, c]) => (
             <pattern key={n} id={`rayas2-${n}`} patternUnits="userSpaceOnUse" width={26} height={26} patternTransform={`rotate(45) translate(${desfase} 0)`}>
-              <rect width={26} height={26} fill={c} fillOpacity={0.2} />
-              <rect width={10} height={26} fill={c} fillOpacity={0.62} />
+              <rect width={26} height={26} fill={c} fillOpacity={AF.fondo} />
+              <rect width={10} height={26} fill={c} fillOpacity={AF.raya} />
             </pattern>
           ))}
           <filter id="brilloSuave2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={3} /></filter>
@@ -216,8 +219,8 @@ export const CapasMapa: React.FC<Props> = ({ vis, t, xy, camino, acento, ancho, 
             );
           }
           return (
-            <g key={v.id} opacity={o}>
-              <path d={d} fill={relleno} fillOpacity={v.d.trama === 'solida' ? 0.45 : 1} />
+            <g key={v.id} opacity={o} style={AF.sat ? { filter: AF.sat } : undefined}>
+              <path d={d} fill={relleno} fillOpacity={v.d.trama === 'solida' ? AF.solida : 1} />
               <path d={d} fill="none" stroke={c} strokeWidth={10} strokeOpacity={0.4} filter="url(#brilloSuave2)" />
               <path d={d} fill="none" stroke="#fff" strokeWidth={3.5} strokeOpacity={0.9} strokeLinejoin="round" />
             </g>
