@@ -57,3 +57,13 @@ Reserva esta semana (contenido/reserva/): tren-arica-la-paz, sag-manzana, tren-t
   CARACTERES (con tildes/emojis puede pasar de 5000 bytes) y, si corta, se pierden créditos de fotos (licencia CC BY exige crédito).
   Causa: los créditos de fotos salen DOS veces (bloque "Videos y fotos de archivo" de scripts/lib/medios.mts + párrafo "Fotos: «…»"
   escrito en el guion). Arreglo en curso por LP: guion sin párrafo de créditos + validador de largo en bytes.
+
+## Relevo mar 15-12 00:20 (LP)
+- O'Higgins `3oS4mSQkoKM` sáb 19 18:00 (publishAt 2026-12-19T21:00Z, processed): HECHO.
+- Tráiler Tacna `ZI1qRUH4TQw` privado SIN fecha (71 s, processed). Largo Tacna `FXzhfV9LT10` privado SIN fecha, PT9M1S, carátula puesta, processed.
+- Plan B: título cambiado a "Tacna volvió al Perú y Arica no. ¿Qué pasó?" (en YouTube y en la bandeja/borrador). Descripción del largo compactada a 4873 bytes (créditos de dominio público en una línea).
+  Carátula "¿Y ARICA?" solo mapa pedida a GPT 00:10 → llega a salida/caratulas/tacna-arica-mapa.png (log salida/tmp/caratula-tacna-mapa.log); ponerla con `npx tsx scripts/miniatura.mts FXzhfV9LT10 <png>`.
+  Para publicar el plan B: `npx tsx scripts/reprogramar.mts FXzhfV9LT10 2026-12-15T19:00:00-03:00`.
+- Lima 1881 (JKpJDX1lN6Q): la bandera "CHILE" estaba dibujada como franjas azul/blanco/rojo horizontales. Corregida (cantón azul + estrella) y re-puesta por API; original en salida/caratulas/lima-1881.v1-bandera-mal.png.
+- sin-fecha.mts ahora manda `publishAt: null` (sin eso YouTube conservaba la fecha).
+- Huáscar: carátulas + chequeo de plantilla delegados a un subagente Opus (salida/caratulas/huascar-a/b.png).

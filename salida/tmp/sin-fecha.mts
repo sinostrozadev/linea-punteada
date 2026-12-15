@@ -11,6 +11,6 @@ if (!v) { console.error('no existe', id); process.exit(1); }
 if (v.snippet.channelId !== 'UCp05AZK18-TL8pp74ntbdUw') { console.error('otro canal'); process.exit(1); }
 if (v.status.privacyStatus === 'public') { console.error('YA es público; no se toca'); process.exit(1); }
 const st = v.status;
-await yt.videos.update({ part: ['status'], requestBody: { id, status: { privacyStatus: 'private', selfDeclaredMadeForKids: false, embeddable: st.embeddable, license: st.license, publicStatsViewable: st.publicStatsViewable, containsSyntheticMedia: st.containsSyntheticMedia } } });
+await yt.videos.update({ part: ['status'], requestBody: { id, status: { privacyStatus: 'private', publishAt: null, selfDeclaredMadeForKids: false, embeddable: st.embeddable, license: st.license, publicStatsViewable: st.publicStatsViewable, containsSyntheticMedia: st.containsSyntheticMedia } } });
 const w: any = (await yt.videos.list({ part: ['status', 'processingDetails', 'contentDetails'], id: [id] })).data.items?.[0];
 console.log(`${id}: ${w.status.privacyStatus} publishAt=${w.status.publishAt ?? '—'} processing=${w.processingDetails?.processingStatus} dur=${w.contentDetails?.duration}`);
