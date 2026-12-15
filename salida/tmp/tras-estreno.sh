@@ -22,9 +22,9 @@ TXT[SWR-tOLjGls]="Este Short es la punta. En el video completo: cómo un barco q
 TXT[CY28-6RNBlE]="Grau y Prat murieron en el mismo barco. La historia completa del Huáscar, de Iquique a Talcahuano: https://youtu.be/$L"
 TXT[IXH2dtVCeZM]="Los libros no fueron lo único que cambió de manos en esa guerra. El caso del Huáscar, completo: https://youtu.be/$L"
 for S in $PUB; do
-  CID[$S]=$(npx tsx scripts/comentar.mts $S "${TXT[$S]}" 2>&1 | grep -o 'publicado: [^ ]*' | cut -d' ' -f2); echo "comentario $S ${CID[$S]}"
+  CID[$S]=$(npx tsx salida/tmp/ya-comentado.mts $S "youtu.be/$L") || CID[$S]=$(npx tsx scripts/comentar.mts $S "${TXT[$S]}" 2>&1 | grep -o 'publicado: [^ ]*' | cut -d' ' -f2); echo "comentario $S ${CID[$S]}"
 done
-CL=$(npx tsx scripts/comentar.mts $L "Pregunta honesta: ¿qué debería pasar con el Huáscar? ¿Seguir en Talcahuano, volver al Perú o ser un museo de los dos países? Te leo." 2>&1 | grep -o 'publicado: [^ ]*' | cut -d' ' -f2); echo "comentario largo $CL"
+CL=$(npx tsx salida/tmp/ya-comentado.mts $L "Pregunta honesta") || CL=$(npx tsx scripts/comentar.mts $L "Pregunta honesta: ¿qué debería pasar con el Huáscar? ¿Seguir en Talcahuano, volver al Perú o ser un museo de los dos países? Te leo." 2>&1 | grep -o 'publicado: [^ ]*' | cut -d' ' -f2); echo "comentario largo $CL"
 # 4) piloto en tandas cortas: fijar, pantalla final, related video
 pil(){ timeout 900 flock -w 1800 /tmp/piloto.lock bash -c "node salida/tmp/canal-raiz.mjs && $1"; echo "  [$?] $1"; }
 [ -n "$CL" ] && pil "node herramientas/navegador/fijar-comentario.mjs $L $CL @lineapunteada"

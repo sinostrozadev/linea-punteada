@@ -73,3 +73,10 @@ Reserva esta semana (contenido/reserva/): tren-arica-la-paz, sag-manzana, tren-t
   Al volver: validar → `gh workflow run producir-largo.yml` → hoja 60 s → subir privado sin fecha → FXzhfV9LT10 pasa a "(versión anterior)".
 - Tras-estreno del Huáscar listo: `setsid nohup bash salida/tmp/tras-estreno.sh <largoId> > salida/tmp/tras-estreno.log 2>&1 &` (espera a que sea público).
 - 01:30 CARÁTULA HUÁSCAR CERRADA: salida/caratulas/huascar-d3.png (GPT D2 + bandera del Perú encima). Descripción: 'Miniatura: ilustración generada con inteligencia artificial'. Respaldo: huascar-c.png.
+
+## 15-12 08:55 (tras apagón 00:32–08:40)
+- Tacna v2 (re-render run 49455578029, 542 s): cuadro 0 = mapa Tacna rojo/Arica azul + "46 AÑOS" desde 2 s; promesa ("Ninguna de las dos votó nunca") a ~8 s; tramos planos con fotos/tarjetas/iconos.
+  Subido **vuF0hcjN88M** privado SIN fecha, carátula "¿Y ARICA?", PT9M3S, processed. ESTE es el plan B: `npx tsx scripts/reprogramar.mts vuF0hcjN88M 2026-12-15T19:00:00-03:00`.
+- FXzhfV9LT10 = "(versión anterior)", privado sin fecha.
+- Hoy 12:00 i5XhbhB_nCY y 18:00 vGxdSL8OpVw verificados con su publishAt.
+- Herramientas: salida/tmp/compactar-desc.py (descripción ≤ 4800 B sin perder créditos), titulo.mts, ya-comentado.mts (tras-estreno ya no duplica comentarios al reiniciar).
