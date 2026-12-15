@@ -33,6 +33,30 @@ Comparar también contra los fines de semana anteriores (el grupo dinámico sale
 4. Segunda cama musical + golpe de sonido en el remate (barato, sin evidencia medida aún).
 5. Largos: ver la propuesta de canal solo de largos (`salida/revisiones/2026-12-01.md`, Pendiente); no ejecutar sin el OK de la sesión principal.
 
+## 🔒 Semana 14 → 20-12 (estado 15-12 09:40; manda sobre lo de abajo)
+Fórmula: Chile + vecino, paradoja práctica + remate-dilema, escena humana al abrir; D 12:00 (70–90 s) / C 18:00 (110–140 s). Revisor independiente ≥ 4,0.
+
+| Fecha | Hora | Tipo | Tema | Video | Estado |
+|---|---|---|---|---|---|
+| 2026-12-14 | 12:00 | D | Grau y Prat | `CY28-6RNBlE` | publicado |
+| 2026-12-14 | 18:00 | C | Los libros de la Biblioteca de Lima | `IXH2dtVCeZM` | publicado |
+| 2026-12-15 | 12:00 | D | Gracias a la vida | `i5XhbhB_nCY` | programado |
+| 2026-12-15 | 18:00 | C | La iglesia de Eiffel en Arica | `vGxdSL8OpVw` | programado |
+| 2026-12-15 | 19:00 | largo | LARGO: El Huáscar era del Perú. ¿Por qué lo tiene Chile? (plan B: Tacna vuF0hcjN88M) | — | en-produccion |
+| 2026-12-16 | 12:00 | D | Copa América por penales | `L0ju6PKWHSE` | programado |
+| 2026-12-16 | 18:00 | C | El Perú que quedó en Arica | `PiEilSxhUA8` | programado |
+| 2026-12-17 | 12:00 | D | La Covadonga | `SJdfVwuofMQ` | programado |
+| 2026-12-17 | 18:00 | C | Santiago y Mendoza: otra hora en invierno | — | en-guion |
+| 2026-12-18 | 12:00 | D | Laguna del Desierto | `5aj77ilChmY` | privado-sin-fecha (ops lo programa) |
+| 2026-12-18 | 18:00 | C | Futaleufú | `xaWyiQNUJCs` | programado |
+| 2026-12-19 | 12:00 | D | Neruda cruza los Andes | `cDGv9O4T6XM` | programado |
+| 2026-12-19 | 18:00 | C | O'Higgins murió en Lima | `3oS4mSQkoKM` | programado |
+| 2026-12-20 | 12:00 | D | La Bandera de los Andes | `LZKuM6BMoQQ` | programado |
+| 2026-12-20 | 18:00 | C | Tráiler Tacna | `ZI1qRUH4TQw` | privado-sin-fecha |
+| 2026-12-20 | 19:00 | largo | LARGO: Tacna volvió al Perú y Arica no (si no sale el 15) | `vuF0hcjN88M` | privado-sin-fecha |
+
+Semana 21 → 27-12: se arma en el hito del jue 17-12 17:00 (guiones lun → dom).
+
 ## 🔒 Hito tardío lun 07-12 (cerrado mié 09-12) — semana 07 → 13-12 (manda sobre lo de abajo)
 El ritual del jue 03 no corrió. Fórmula: Chile + vecino, `medios[]`, remate-dilema; A/B de duración D (12:00, 70–90 s) vs C (18:00, 110–140 s). Se lee el jue 17-12.
 Todo verificado por API (`publishAt`, hora de Chile):
@@ -246,16 +270,16 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
  "version": 1,
  "canal": "linea-punteada",
  "zona": "America/Santiago",
- "actualizado": "2026-12-07T12:00:00.000Z",
+ "actualizado": "2026-12-15T12:40:00.000Z",
  "semanas": [
-  {
-   "inicio": "2026-12-07",
-   "fin": "2026-12-13",
-   "rol": "en-curso"
-  },
   {
    "inicio": "2026-12-14",
    "fin": "2026-12-20",
+   "rol": "en-curso"
+  },
+  {
+   "inicio": "2026-12-21",
+   "fin": "2026-12-27",
    "rol": "siguiente"
   }
  ],
@@ -1417,7 +1441,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-puerto-williams-vs-ushuaia.json",
    "videoId": "TJkoZ0Rw8y0",
    "referente": "https://www.youtube.com/watch?v=4vNyBy_Bfm0",
@@ -1433,7 +1457,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-santiago-punta-arenas-por-argentina.json",
    "videoId": "uVQ0nHO26JI",
    "referente": "https://www.youtube.com/shorts/izJ7BzH8uwc",
@@ -1449,7 +1473,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-pisco-chile-peru.json",
    "videoId": "XFC4A-FJeLs",
    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
@@ -1465,7 +1489,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-huascar.json",
    "videoId": "SWR-tOLjGls",
    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
@@ -1481,7 +1505,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-beagle-1978.json",
    "videoId": "vZ8gHNSf5Vc",
    "referente": "https://www.youtube.com/shorts/hYzFaRO0_C8",
@@ -1497,7 +1521,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-bolivia-puerto-arica.json",
    "videoId": "xFLCviU79qA",
    "referente": "https://www.youtube.com/shorts/JdUCY8-PSU8",
@@ -1513,7 +1537,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-chiloe-1826.json",
    "videoId": "vlmOYgApkUQ",
    "referente": "https://www.youtube.com/shorts/Z51DtnpA9K8",
@@ -1529,7 +1553,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-valdivia-1960.json",
    "videoId": "8_ObWmfpg5Y",
    "referente": "https://www.youtube.com/watch?v=kLklN9-qllA",
@@ -1545,7 +1569,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-ojos-del-salado.json",
    "videoId": "cvcQZrIsbaI",
    "referente": "https://www.youtube.com/shorts/9Y5bltTFVZI",
@@ -1561,7 +1585,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-patagonia-1881.json",
    "videoId": "2fnKRmQHQ6M",
    "referente": "https://www.youtube.com/shorts/XGmIcyDKEzY",
@@ -1577,7 +1601,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-cruce-de-los-andes.json",
    "videoId": "0ACVBtp-Xrg",
    "referente": "https://www.youtube.com/watch?v=2gtM4uVoSl8",
@@ -1593,7 +1617,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-compras-cordillera.json",
    "videoId": "lHn0tXKi7do",
    "referente": "https://www.youtube.com/watch?v=PDNiypHrvns",
@@ -1609,7 +1633,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-manjar-dulce-de-leche.json",
    "videoId": "PLlpNiP0TiE",
    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
@@ -1625,7 +1649,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": "La Guerra del Pacífico en el mapa",
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/guiones/2026-12-07-frontera-lima-1881-trailer.json",
    "videoId": "eFn2FvREkMg",
    "referente": "https://youtube.com/watch?v=cBHvE-Cv3g0",
@@ -1641,11 +1665,267 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": "La Guerra del Pacífico en el mapa",
    "contingencia": null,
-   "estado": "programado",
+   "estado": "publicado",
    "guion": "contenido/borradores/largo-lima-1881.json",
    "videoId": "JKpJDX1lN6Q",
    "referente": null,
    "porQue": "largo semanal (horas YPP); carátula GPT lima-1881-c; render producir-largo.yml run 47749560250",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Grau y Prat",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "publicado",
+   "guion": null,
+   "videoId": "CY28-6RNBlE",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Los libros de la Biblioteca de Lima",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "publicado",
+   "guion": null,
+   "videoId": "IXH2dtVCeZM",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Gracias a la vida",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": null,
+   "videoId": "i5XhbhB_nCY",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "La iglesia de Eiffel en Arica",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": null,
+   "videoId": "vGxdSL8OpVw",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "19:00",
+   "formato": "largo",
+   "plantilla": "largo",
+   "tema": "LARGO: El Huáscar era del Perú. ¿Por qué lo tiene Chile? (plan B: Tacna vuF0hcjN88M)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": null,
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "largo semanal",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Copa América por penales",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": null,
+   "videoId": "L0ju6PKWHSE",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "El Perú que quedó en Arica",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": null,
+   "videoId": "PiEilSxhUA8",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "La Covadonga",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": null,
+   "videoId": "SJdfVwuofMQ",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Santiago y Mendoza: otra hora en invierno",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-guion",
+   "guion": null,
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Laguna del Desierto",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "privado-sin-fecha (ops lo programa)",
+   "guion": null,
+   "videoId": "5aj77ilChmY",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Futaleufú",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": null,
+   "videoId": "xaWyiQNUJCs",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Neruda cruza los Andes",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": null,
+   "videoId": "cDGv9O4T6XM",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-19",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "O'Higgins murió en Lima",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": null,
+   "videoId": "3oS4mSQkoKM",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "La Bandera de los Andes",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": null,
+   "videoId": "LZKuM6BMoQQ",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Tráiler Tacna",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "privado-sin-fecha",
+   "guion": null,
+   "videoId": "ZI1qRUH4TQw",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "19:00",
+   "formato": "largo",
+   "plantilla": "largo",
+   "tema": "LARGO: Tacna volvió al Perú y Arica no (si no sale el 15)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "privado-sin-fecha",
+   "guion": null,
+   "videoId": "vuF0hcjN88M",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "largo semanal",
    "bloqueo": null
   }
  ]
