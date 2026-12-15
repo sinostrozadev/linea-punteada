@@ -47,3 +47,6 @@ NO existe una trayectoria animada con punta de flecha (costaría 2–3 h; queda 
 - Título legal de la captura: James Brown Scott, "Property in Naval Captures", AJIL 11 (1917) 162-164: la captura de buque de guerra enemigo transfiere la propiedad sin tribunal de presas. Tratado de Ancón (Wikisource) no menciona al Huáscar.
 - Memorando Garezón 1890: Díez Canseco (el del torpedo) es uno de los 4 que decide hundirlo; Goñi (chileno) deja una banderita peruana en la tumba.
 - 01:10 Borrador contenido/borradores/largo-huascar.json generado por salida/tmp/huascar-gen.py (necesita fuentes.json y desc.txt al lado; editar el JSON directo si falta). Cámara 0 errores. Falta: preparar-largo, verificaciones.md, revisor.
+
+### OJO validador (15-12 00:30)
+`npx tsx scripts/validar-guion.mts contenido/borradores/largo-huascar.json` ahora exige en largos: `"formula": "directa"` dentro de `props` y al menos un elemento de la apertura con `"aparecerEn": 0` (foto, área, tarjeta o etiqueta). Regla nueva en docs/GUION.md §10.8: cuadro 0 con conflicto visible, promesa antes de 10 s, ningún tramo > 15 s con el mismo lenguaje visual. Apertura ≤ 20 s de voz real.
