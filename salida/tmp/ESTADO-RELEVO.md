@@ -67,3 +67,9 @@ Reserva esta semana (contenido/reserva/): tren-arica-la-paz, sag-manzana, tren-t
 - Lima 1881 (JKpJDX1lN6Q): la bandera "CHILE" estaba dibujada como franjas azul/blanco/rojo horizontales. Corregida (cantón azul + estrella) y re-puesta por API; original en salida/caratulas/lima-1881.v1-bandera-mal.png.
 - sin-fecha.mts ahora manda `publishAt: null` (sin eso YouTube conservaba la fecha).
 - Huáscar: carátulas + chequeo de plantilla delegados a un subagente Opus (salida/caratulas/huascar-a/b.png).
+- 00:25 Carátula "¿Y ARICA?" (mapa) LLEGÓ, revisada y PUESTA en FXzhfV9LT10 → plan B completo (solo falta reprogramar si se usa).
+- 00:25 Orden de main: re-render de Tacna con arranque nuevo (mapa rojo/azul + 46 AÑOS en cuadro 0, promesa < 10 s) y tramos planos re-dirigidos.
+  Voz: 1 frase de apertura cambiada, aprobada por el revisor (Sonnet). Dirección visual delegada a un agente Opus (edita contenido/borradores/largo-tacna-arica.json).
+  Al volver: validar → `gh workflow run producir-largo.yml` → hoja 60 s → subir privado sin fecha → FXzhfV9LT10 pasa a "(versión anterior)".
+- Tras-estreno del Huáscar listo: `setsid nohup bash salida/tmp/tras-estreno.sh <largoId> > salida/tmp/tras-estreno.log 2>&1 &` (espera a que sea público).
+- 01:30 CARÁTULA HUÁSCAR CERRADA: salida/caratulas/huascar-d3.png (GPT D2 + bandera del Perú encima). Descripción: 'Miniatura: ilustración generada con inteligencia artificial'. Respaldo: huascar-c.png.
