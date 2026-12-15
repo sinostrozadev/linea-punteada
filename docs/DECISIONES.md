@@ -164,3 +164,12 @@
   (dos sin respaldo sugieren que puede haber más); sin huecos de ritmo ni imágenes bajo el mínimo. Si no queda limpio con ≥ 4,0,
   largo y tráiler a reserva y dom 20 19:00 vacío.
 - Lección: en los largos, el autor debe abrir la fuente de cada atribución a un historiador antes de escribirla (no parafrasear desde un resumen).
+
+### 2026-12-15 · Largo Huáscar: hasta 3 rondas autorizadas; aprobado en la ronda 2
+- La sesión principal autorizó hasta 3 rondas para `largo-huascar` (la regla general es 2). Ronda 1: rechazado (B3 por una URL truncada de Emol,
+  B8 por 1.432 palabras). Ronda 2: **aprobado, 4,29, sin bloqueantes**. Después se aplicaron los retoques menores que pidió el mismo revisor
+  (puntos de abandono 0:36, 2:33 y 7:25) y él confirma solo esas líneas.
+- Estructura: los cortes de capítulo se movieron para terminar en la pregunta (cap. 2 acaba con el humo adelante; cap. 3, con las dos versiones
+  sobre la bandera) y no en un resumen.
+- Lección: en `fuentes[]` va la URL COMPLETA (Emol y El Comercio redirigen a portada si falta el final), o el revisor no puede abrirla.
+- Pendiente de medir: retención frente a 5–35 vistas de los largos anteriores.

@@ -12,7 +12,7 @@ Formato: afirmación → fuente → qué dice. Todas abiertas el 14/15-12-2026 s
 - Iquique, 21-5-1879: la Independencia encalla persiguiendo a la Covadonga; la Esmeralda se hunde al tercer espolonazo; Prat muere en la cubierta del Huáscar (nacido el 3-4-1848: 31 años) → verificado en `grau-prat.md`, `covadonga.md` y `VERIFICACION-largo-iquique-1879.md`.
 - Náufragos: **las cuentas difieren**. 57 (es.wikipedia, Monitor Huáscar) / 62 (Marina de Guerra del Perú, citada por El Peruano, https://elperuano.pe/noticia/296261-combate-naval-de-iquique-a-147-anos-de-la-gesta-heroica-y-humanitaria-de-miguel-grau ). Se dicen las dos.
 - Carta de Grau a Carmela Carvajal, Pisagua, 2-6-1879: «víctima de su temerario arrojo en defensa y gloria de la bandera de su patria»; inventario: espada sin vaina, anillo de matrimonio, tres fotografías (una de su señora y las otras dos «probablemente de sus niños», cita exacta del inventario), guantes, pañuelo, memorándum → Ministerio de Educación de Chile, https://www.curriculumnacional.cl/614/articles-31206_recurso_pdf.pdf ; Wikisource, «Carta de condolencias de Miguel Grau Seminario a Carmela Carvajal vda. de Prat»; facsímil `File:Miguel Grau - Brev.jpg`.
-- Respuesta de Carmela Carvajal, Valparaíso, 1-8-1879: «la hidalguía del caballero antiguo» → mismas fuentes.
+- Respuesta de Carmela Carvajal, Valparaíso, 1-8-1879: «la hidalguía del caballero antiguo» → https://es.wikisource.org/wiki/Carta_de_Carmela_Carvajal_de_Prat_a_Miguel_Grau (encabezado: «Valparaíso, 1° de Agosto de 1879»; reabierta el 15-12).
 
 ## 2. Uno contra la escuadra
 - Basadre: «era un buque inferior a cualquiera de los blindados enemigos, y sin embargo mantuvo la lucha como dueño del mar» → citado por El Comercio (388101).

@@ -352,7 +352,7 @@
       ]
      },
      {
-      "texto": "Es nuevo, hecho en Inglaterra. Bajito, de hierro, con una torre que gira y dos cañones adentro. En la proa lleva un espolón: una punta para clavársela a otro barco.",
+      "texto": "Es nuevo, bajito, de hierro. Y en la proa lleva un arma rara: un espolón, una punta para clavársela a otro barco. Acuérdate de esa punta.",
       "tramo": [
        9,
        9
@@ -375,7 +375,7 @@
         "zoom": 7.8,
         "entrada": "corte",
         "deriva": 0.2,
-        "en": "cañones"
+        "en": "punta"
        }
       ],
       "medios": [
@@ -385,14 +385,6 @@
         "archivo": "File:Huascar13.jpg",
         "pie": "PLANO DEL HUÁSCAR · 1865",
         "aparecerEn": "nuevo",
-        "duracionSeg": 4
-       },
-       {
-        "tipo": "foto",
-        "buscar": "Huascar 221",
-        "archivo": "File:Huascar 221.jpg",
-        "pie": "LA TORRE Y SUS DOS CAÑONES · HOY",
-        "aparecerEn": "cañones",
         "duracionSeg": 4
        }
       ],
@@ -900,7 +892,7 @@
       ]
      },
      {
-      "texto": "Una espada sin vaina. El anillo de matrimonio. Y tres fotos: una de ella, y dos que son, dice la carta, «probablemente de sus niños».",
+      "texto": "Una espada sin vaina. El anillo de matrimonio. Y tres fotos: una de ella, y dos que son, dice el inventario, «probablemente de sus niños».",
       "tramo": [
        16,
        16
@@ -1032,99 +1024,9 @@
     "titulo": "UNO CONTRA LA ESCUADRA",
     "bloques": [
      {
-      "texto": "Chile tiene dos blindados, el Cochrane y el Blanco Encalada. Jorge Basadre, el historiador peruano, escribió que el Huáscar era «un buque inferior a cualquiera de los blindados enemigos, y sin embargo mantuvo la lucha como dueño del mar».",
+      "texto": "Chile tiene dos blindados, y cada uno es más fuerte que el Huáscar. Así que Grau pega y se va. Aparece en un puerto, corta el cable del telégrafo, y cuando llegan los blindados ya es una mancha de humo.",
       "tramo": [
        16,
-       17
-      ],
-      "planos": [
-       {
-        "centro": [
-         -71.5,
-         -22
-        ],
-        "zoom": 5.4,
-        "entrada": "zoom",
-        "deriva": 0.2
-       },
-       {
-        "centro": [
-         -71.5,
-         -22
-        ],
-        "zoom": 5.9,
-        "entrada": "corte",
-        "deriva": 0.2,
-        "en": "Basadre"
-       },
-       {
-        "centro": [
-         -71.5,
-         -22
-        ],
-        "zoom": 6.4,
-        "entrada": "corte",
-        "deriva": 0.2,
-        "en": "lucha"
-       }
-      ],
-      "medios": [
-       {
-        "tipo": "foto",
-        "buscar": "Blindado Almirante Cochrane",
-        "archivo": "File:Blindado Almirante Cochrane.JPG",
-        "pie": "EL COCHRANE · FOTO DE 1903",
-        "aparecerEn": "Cochrane",
-        "duracionSeg": 4
-       }
-      ],
-      "iconos": [
-       {
-        "lon": -72.2,
-        "lat": -22.4,
-        "icono": "🚢",
-        "aparecerEn": "Blanco",
-        "duracionSeg": 6,
-        "escala": 1.2,
-        "ruta": [
-         [
-          -72.2,
-          -22.4
-         ],
-         [
-          -71.8,
-          -21.6
-         ]
-        ]
-       },
-       {
-        "lon": -72.6,
-        "lat": -23.2,
-        "icono": "🚢",
-        "aparecerEn": "Blanco",
-        "duracionSeg": 6,
-        "escala": 1.2,
-        "ruta": [
-         [
-          -72.6,
-          -23.2
-         ],
-         [
-          -72.2,
-          -22.4
-         ]
-        ]
-       }
-      ],
-      "contexto": {
-       "texto": "«INFERIOR» A LOS DOS",
-       "dice": "inferior"
-      }
-     },
-     {
-      "texto": "Grau no pelea con ellos. Pega y se va. Aparece en un puerto, corta el cable del telégrafo, y cuando llegan los blindados ya es una mancha de humo.",
-      "tramo": [
-       17,
        21
       ],
       "planos": [
@@ -1155,7 +1057,7 @@
         "zoom": 5.9,
         "entrada": "corte",
         "deriva": 0.2,
-        "en": "blindados"
+        "en": "mancha"
        }
       ],
       "iconos": [
@@ -1163,7 +1065,7 @@
         "lon": -70.38,
         "lat": -18.48,
         "icono": "barco",
-        "aparecerEn": "Pega",
+        "aparecerEn": "pega",
         "duracionSeg": 10,
         "escala": 1.1,
         "ruta": [
@@ -1215,7 +1117,17 @@
       "contexto": {
        "texto": "PEGAR Y DESAPARECER",
        "dice": "va"
-      }
+      },
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Blindado Almirante Cochrane",
+        "archivo": "File:Blindado Almirante Cochrane.JPG",
+        "pie": "EL COCHRANE, BLINDADO CHILENO · 1903",
+        "aparecerEn": "blindados",
+        "duracionSeg": 4
+       }
+      ]
      },
      {
       "texto": "En julio le toca al Rímac, un vapor chileno cargado de caballería: doscientos cincuenta y ocho hombres y doscientos quince caballos. El Huáscar y la corbeta Unión lo capturan entero. No es fácil perder un escuadrón de caballería en el mar.",
@@ -1501,7 +1413,7 @@
       ]
      },
      {
-      "texto": "Van casi cinco meses así. Un barco, y una escuadra entera detrás.",
+      "texto": "Van casi cinco meses así. Un barco contra una escuadra. Y un barco, escribió el historiador peruano Jorge Basadre, «inferior a cualquiera de los blindados enemigos», que aun así se movía «como dueño del mar».",
       "tramo": [
        25,
        27
@@ -1525,6 +1437,16 @@
         "entrada": "corte",
         "deriva": 0.2,
         "en": "escuadra"
+       },
+       {
+        "centro": [
+         -71.6,
+         -24.5
+        ],
+        "zoom": 5.9,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "inferior"
        }
       ],
       "tarjetas": [
@@ -1601,7 +1523,7 @@
         "lon": -72.0,
         "lat": -20.8,
         "icono": "🚢",
-        "aparecerEn": "detrás",
+        "aparecerEn": "escuadra",
         "duracionSeg": 6,
         "escala": 1.0,
         "ruta": [
@@ -1615,7 +1537,11 @@
          ]
         ]
        }
-      ]
+      ],
+      "contexto": {
+       "texto": "«COMO DUEÑO DEL MAR»",
+       "dice": "dueño"
+      }
      },
      {
       "texto": "Entonces el nuevo jefe, Galvarino Riveros, cambia la pregunta. Ya no es dónde está Grau. Es por dónde tiene que pasar para volver a casa.",
@@ -2216,7 +2142,7 @@
      }
     ],
     "siguiente": {
-     "texto": "Y ni siquiera coinciden en el final. El comandante del Cochrane, Juan José Latorre, informó que el Huáscar arrió la bandera y se rindió. Gárezon, que la bandera estaba en el suelo porque se rompió la cadena que la sostenía.",
+     "texto": "Y ni siquiera coinciden en el final. El comandante del blindado Cochrane, Juan José Latorre, informó que el Huáscar arrió la bandera y se rindió. Gárezon, que la bandera estaba en el suelo porque se rompió la cadena que la sostenía.",
      "tramo": [
       30,
       30
@@ -2366,7 +2292,7 @@
       ]
      },
      {
-      "texto": "El barco no descansa. El jefe chileno informa que puede «volver a entrar en combate enarbolando la bandera nacional». La de Chile. Menos de cinco meses después está frente a Arica, todavía peruana, bloqueando el puerto donde antes se refugiaba.",
+      "texto": "El barco no descansa. Riveros informa que puede «volver a entrar en combate enarbolando la bandera nacional». La de Chile. Menos de cinco meses después está frente a Arica, todavía peruana, bloqueando el puerto donde antes se refugiaba.",
       "tramo": [
        30,
        34
@@ -2423,7 +2349,7 @@
       ],
       "fuente": {
        "texto": "Parte de Galvarino Riveros, 10-10-1879",
-       "dice": "jefe"
+       "dice": "informa"
       }
      },
      {
@@ -2860,7 +2786,7 @@
       ]
      },
      {
-      "texto": "Y entonces, ¿quién tiene razón? Según el derecho de guerra, la respuesta es corta: si capturas un buque de guerra enemigo, es tuyo. El jurista James Brown Scott lo explicaba en 1917: no hace falta un tribunal. Y el tratado de paz con el Perú no menciona al Huáscar.",
+      "texto": "Y entonces, ¿quién tiene razón? El derecho de guerra contesta corto: si capturas un buque de guerra enemigo, es tuyo. No hace falta ni un tribunal. Y el tratado de paz con el Perú no menciona al Huáscar.",
       "tramo": [
        39,
        39
@@ -2880,20 +2806,10 @@
          -73,
          -27
         ],
-        "zoom": 4.3,
+        "zoom": 4.5,
         "entrada": "corte",
         "deriva": 0.2,
-        "en": "corta"
-       },
-       {
-        "centro": [
-         -73,
-         -27
-        ],
-        "zoom": 4.8,
-        "entrada": "corte",
-        "deriva": 0.2,
-        "en": "Scott"
+        "en": "corto"
        },
        {
         "centro": [
@@ -2910,7 +2826,7 @@
          -73,
          -27
         ],
-        "zoom": 5.6,
+        "zoom": 5.8,
         "entrada": "corte",
         "deriva": 0.2,
         "en": "menciona"
@@ -2940,14 +2856,14 @@
       ],
       "fuente": {
        "texto": "J. B. Scott, AJIL, 1917",
-       "dice": "jurista"
+       "dice": "guerra"
       },
       "tarjetas": [
        {
         "texto": "¿DE QUIÉN ES?",
         "sub": "SEGÚN EL DERECHO DE GUERRA",
         "tipo": "cifra",
-        "aparecerEn": "Según",
+        "aparecerEn": "razón",
         "duracionSeg": 3.6
        },
        {
@@ -3257,7 +3173,7 @@
    }
   ],
   "cierre": {
-   "texto": "Ciento cuarenta y siete años después, sigue a flote. ¿Tú qué harías: dejarlo en Talcahuano, prestárselo al Perú, o terminar lo que empezó Gárezon?",
+   "texto": "Ciento cuarenta y siete años después, sigue a flote. ¿Tú qué harías: dejarlo en Talcahuano, prestárselo al Perú, o hundirlo, como quiso Gárezon?",
    "planos": [
     {
      "centro": [
