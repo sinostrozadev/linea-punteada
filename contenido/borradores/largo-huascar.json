@@ -1,0 +1,3321 @@
+{
+ "plantilla": "largo",
+ "id": "largo-huascar",
+ "titulo": "El Huáscar era del Perú. ¿Por qué lo tiene Chile?",
+ "descripcion": "El monitor Huáscar lo encargó el Perú y hoy flota en Talcahuano, Chile. En su cubierta murió Arturo Prat; en su torre de mando, Miguel Grau. Seguimos el barco en el mapa de 1865 a hoy: llegó como aliado de Chile, tuvo en jaque a una escuadra durante casi cinco meses, y en Angamos su propia tripulación abrió las válvulas para hundirlo. Después peleó con la otra bandera, llevó a Prat a Valparaíso y terminó convertido en santuario de los dos países. Donde las fuentes peruanas y chilenas no coinciden, van las dos versiones.\n\n¿Dejarlo en Talcahuano, prestárselo al Perú o hundirlo? Te leo en los comentarios.\n\nMapa propio; recorridos aproximados. Voz sintetizada. Las pinturas son recreaciones posteriores a los hechos.",
+ "hashtags": [
+  "#huascar",
+  "#historia",
+  "#peru",
+  "#chile",
+  "#guerradelpacifico",
+  "#miguelgrau"
+ ],
+ "miniatura": "salida/caratulas/huascar.png",
+ "props": {
+  "id": "largo-huascar",
+  "formula": "directa",
+  "vozRitmo": "+6%",
+  "acento": "amarillo",
+  "mapa": {
+   "proyeccion": "globo",
+   "fondo": "relieve",
+   "color": "amarillo",
+   "escala": 1.1,
+   "mostrarContador": false,
+   "mes": 10,
+   "puntos": [
+    {
+     "lon": -3.02,
+     "lat": 53.39,
+     "etiqueta": "BIRKENHEAD",
+     "fecha": "1865-10-07"
+    },
+    {
+     "lon": -12,
+     "lat": 46
+    },
+    {
+     "lon": -24,
+     "lat": 15
+    },
+    {
+     "lon": -33,
+     "lat": -10
+    },
+    {
+     "lon": -50,
+     "lat": -36
+    },
+    {
+     "lon": -64.5,
+     "lat": -54.5
+    },
+    {
+     "lon": -69,
+     "lat": -56.6
+    },
+    {
+     "lon": -76,
+     "lat": -52
+    },
+    {
+     "lon": -76,
+     "lat": -45
+    },
+    {
+     "lon": -73.9,
+     "lat": -41.83,
+     "etiqueta": "ANCUD",
+     "fecha": "1866-06-06"
+    },
+    {
+     "lon": -74.6,
+     "lat": -36
+    },
+    {
+     "lon": -73.2,
+     "lat": -25
+    },
+    {
+     "lon": -77.19,
+     "lat": -12.07,
+     "etiqueta": "CALLAO"
+    },
+    {
+     "lon": -76.7,
+     "lat": -14.6
+    },
+    {
+     "lon": -71.9,
+     "lat": -17.9
+    },
+    {
+     "lon": -70.18,
+     "lat": -20.2,
+     "etiqueta": "IQUIQUE",
+     "fecha": "1879-05-21"
+    },
+    {
+     "lon": -70.25,
+     "lat": -19.6,
+     "etiqueta": "PISAGUA",
+     "fecha": "1879-06-02"
+    },
+    {
+     "lon": -70.38,
+     "lat": -18.48,
+     "etiqueta": "ARICA"
+    },
+    {
+     "lon": -70.9,
+     "lat": -21.4
+    },
+    {
+     "lon": -70.47,
+     "lat": -23.64,
+     "etiqueta": "ANTOFAGASTA",
+     "fecha": "1879-07-23"
+    },
+    {
+     "lon": -71.2,
+     "lat": -25.2
+    },
+    {
+     "lon": -70.9,
+     "lat": -27.05,
+     "etiqueta": "CALDERA",
+     "fecha": "1879-08-06"
+    },
+    {
+     "lon": -71.5,
+     "lat": -22.6
+    },
+    {
+     "lon": -70.45,
+     "lat": -18.55
+    },
+    {
+     "lon": -71.0,
+     "lat": -21.2
+    },
+    {
+     "lon": -70.5,
+     "lat": -23.6
+    },
+    {
+     "lon": -71.7,
+     "lat": -26.2
+    },
+    {
+     "lon": -71.4,
+     "lat": -29.92,
+     "etiqueta": "COQUIMBO",
+     "fecha": "1879-10-05"
+    },
+    {
+     "lon": -71.9,
+     "lat": -26.6
+    },
+    {
+     "lon": -70.55,
+     "lat": -23.5
+    },
+    {
+     "lon": -70.62,
+     "lat": -22.95,
+     "etiqueta": "PUNTA ANGAMOS",
+     "fecha": "1879-10-08"
+    },
+    {
+     "lon": -72.2,
+     "lat": -27.5
+    },
+    {
+     "lon": -71.65,
+     "lat": -32.99,
+     "etiqueta": "VALPARAÍSO"
+    },
+    {
+     "lon": -72.4,
+     "lat": -25.5
+    },
+    {
+     "lon": -70.42,
+     "lat": -18.5
+    },
+    {
+     "lon": -70.2,
+     "lat": -20.22
+    },
+    {
+     "lon": -72.0,
+     "lat": -26.8
+    },
+    {
+     "lon": -71.66,
+     "lat": -33.0
+    },
+    {
+     "lon": -73.4,
+     "lat": -35.2
+    },
+    {
+     "lon": -73.08,
+     "lat": -36.69,
+     "etiqueta": "TALCAHUANO"
+    }
+   ]
+  },
+  "apertura": {
+   "texto": "Este barco era del Perú. Hoy flota en Chile, y hay peruanos que lo quieren de vuelta. ¿Quién tiene razón? En su cubierta murió Arturo Prat, héroe de Chile. En su torre murió Miguel Grau, héroe del Perú. Y su destino se decidió abajo, en la sala de máquinas, con el agua subiendo.",
+   "tramo": [
+    0,
+    0
+   ],
+   "planos": [
+    {
+     "centro": [
+      -73.08,
+      -36.69
+     ],
+     "zoom": 12.4,
+     "entrada": "corte",
+     "deriva": 0.2
+    },
+    {
+     "centro": [
+      -73.08,
+      -36.69
+     ],
+     "zoom": 13.0,
+     "entrada": "corte",
+     "deriva": 0.2,
+     "en": "razón"
+    }
+   ],
+   "medios": [
+    {
+     "tipo": "foto",
+     "buscar": "Huascar 293",
+     "archivo": "File:Huascar 293.jpg",
+     "pie": "MONITOR HUÁSCAR · TALCAHUANO, CHILE",
+     "aparecerEn": 0,
+     "duracionSeg": 4
+    },
+    {
+     "tipo": "foto",
+     "buscar": "Lugar de muerte de Arturo Prat",
+     "archivo": "File:Lugar de muerte de Arturo Prat.JPG",
+     "pie": "AQUÍ CAYÓ PRAT",
+     "aparecerEn": "cubierta",
+     "duracionSeg": 3.2
+    },
+    {
+     "tipo": "foto",
+     "buscar": "Huascar en Talcahuano 01",
+     "archivo": "File:Huascar en Talcahuano 01.jpg",
+     "pie": "AQUÍ CAYÓ GRAU",
+     "aparecerEn": "torre",
+     "duracionSeg": 3.2
+    },
+    {
+     "tipo": "foto",
+     "buscar": "Sala de maquinas en el RH Huáscar",
+     "archivo": "File:Sala de maquinas en el RH Huáscar.JPG",
+     "pie": "SALA DE MÁQUINAS DEL HUÁSCAR · HOY",
+     "aparecerEn": "sala",
+     "duracionSeg": 4
+    }
+   ],
+   "contexto": {
+    "texto": "ERA DEL PERÚ. HOY, EN CHILE",
+    "dice": "barco"
+   }
+  },
+  "tarjetaTitulo": {
+   "texto": "EL HUÁSCAR ERA DEL PERÚ. ¿POR QUÉ LO TIENE CHILE?",
+   "clave": "HUÁSCAR"
+  },
+  "capitulos": [
+   {
+    "titulo": "LLEGÓ COMO AMIGO",
+    "bloques": [
+     {
+      "texto": "Lo construyen en Birkenhead, frente a Liverpool, en 1865. Lo encarga el Perú, que está en guerra con España.",
+      "tramo": [
+       0,
+       0
+      ],
+      "planos": [
+       {
+        "centro": [
+         -3.02,
+         53.39
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -3.02,
+         53.39
+        ],
+        "zoom": 7.0,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "Liverpool"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "1865",
+        "sub": "LO ENCARGA EL PERÚ",
+        "tipo": "cifra",
+        "aparecerEn": "1865",
+        "duracionSeg": 3.4
+       }
+      ]
+     },
+     {
+      "texto": "Es un barco raro. Bajito, de hierro, con una torre que gira y dos cañones adentro. En la proa lleva un espolón: una punta para clavársela a otro barco.",
+      "tramo": [
+       0,
+       0
+      ],
+      "planos": [
+       {
+        "centro": [
+         -3.02,
+         53.39
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -3.02,
+         53.39
+        ],
+        "zoom": 8.0,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "cañones"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Huascar13",
+        "archivo": "File:Huascar13.jpg",
+        "pie": "PLANO DEL HUÁSCAR · 1865",
+        "aparecerEn": "raro",
+        "duracionSeg": 4
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Huascar 221",
+        "archivo": "File:Huascar 221.jpg",
+        "pie": "LA TORRE Y SUS DOS CAÑONES · HOY",
+        "aparecerEn": "cañones",
+        "duracionSeg": 4
+       }
+      ],
+      "contexto": {
+       "texto": "PROA = ARMA",
+       "dice": "espolón"
+      }
+     },
+     {
+      "texto": "Baja por el Atlántico, da la vuelta por el sur, y en junio de 1866 entra en Ancud. Que queda en Chile. ¿Qué hace ahí un barco peruano?",
+      "tramo": [
+       0,
+       9
+      ],
+      "planos": [
+       {
+        "centro": [
+         -35,
+         5
+        ],
+        "zoom": 2.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70,
+         -50
+        ],
+        "zoom": 3.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "sur"
+       },
+       {
+        "centro": [
+         -73.9,
+         -41.9
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Ancud"
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -12,
+        "lat": 46,
+        "icono": "barco",
+        "aparecerEn": "Atlántico",
+        "duracionSeg": 5,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -12,
+          46
+         ],
+         [
+          -24,
+          15
+         ],
+         [
+          -33,
+          -10
+         ],
+         [
+          -50,
+          -36
+         ]
+        ]
+       },
+       {
+        "lon": -69,
+        "lat": -56.6,
+        "icono": "barco",
+        "aparecerEn": "vuelta",
+        "duracionSeg": 5,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -69,
+          -56.6
+         ],
+         [
+          -76,
+          -52
+         ],
+         [
+          -76,
+          -45
+         ],
+         [
+          -73.9,
+          -41.83
+         ]
+        ]
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -72.6,
+        "lat": -43.6,
+        "texto": "CHILE",
+        "tipo": "pais",
+        "aparecerEn": "Chile"
+       }
+      ]
+     },
+     {
+      "texto": "Viene a ayudar. Perú y Chile son aliados, los dos contra España. Solo que llega tarde: el gran combate del Callao fue hace un mes.",
+      "tramo": [
+       9,
+       9
+      ],
+      "planos": [
+       {
+        "centro": [
+         -75,
+         -27
+        ],
+        "zoom": 3.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -77.15,
+         -12.06
+        ],
+        "zoom": 6.0,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Callao"
+       }
+      ],
+      "areas": [
+       {
+        "pais": "Peru",
+        "color": "rojo",
+        "trama": "rayas",
+        "aparecerEn": "Perú",
+        "etiqueta": "PERÚ",
+        "etiquetaEn": [
+         -75.5,
+         -9.5
+        ]
+       },
+       {
+        "pais": "Chile",
+        "color": "azul",
+        "trama": "rayas",
+        "aparecerEn": "Chile",
+        "etiqueta": "CHILE",
+        "etiquetaEn": [
+         -71.2,
+         -30
+        ]
+       }
+      ],
+      "contexto": {
+       "texto": "1866: ALIADOS",
+       "dice": "aliados"
+      },
+      "iconos": [
+       {
+        "lon": -77.3,
+        "lat": -12.06,
+        "icono": "guerra",
+        "aparecerEn": "combate",
+        "duracionSeg": 4,
+        "escala": 1.0
+       }
+      ]
+     },
+     {
+      "texto": "Trece años después lo manda un marino que hasta hace poco era diputado: Miguel Grau. Y el enemigo ya no es España. Es Chile.",
+      "tramo": [
+       9,
+       13
+      ],
+      "planos": [
+       {
+        "centro": [
+         -77.2,
+         -12.2
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -74,
+         -18
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "enemigo"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Captain Miguel Grau Seminario",
+        "archivo": "File:Captain Miguel Grau Seminario.png",
+        "pie": "MIGUEL GRAU · FOTO DE COURRET",
+        "aparecerEn": "marino",
+        "duracionSeg": 4,
+        "encuadre": "arriba"
+       }
+      ],
+      "contexto": {
+       "texto": "EL ALIADO, AHORA ENEMIGO",
+       "dice": "enemigo"
+      },
+      "etiquetas": [
+       {
+        "lon": -77.1,
+        "lat": -12.05,
+        "texto": "CALLAO",
+        "tipo": "pin",
+        "aparecerEn": "años"
+       }
+      ]
+     },
+     {
+      "texto": "1879. Chile está en guerra con el Perú y Bolivia, y bloquea Iquique, que entonces era peruano. Pero sus barcos grandes andan lejos. Ahí quedan dos viejos de madera: la Esmeralda y la Covadonga.",
+      "tramo": [
+       13,
+       14
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.6,
+         -20.4
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.22,
+         -20.2
+        ],
+        "zoom": 8.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Iquique"
+       },
+       {
+        "centro": [
+         -70.22,
+         -20.2
+        ],
+        "zoom": 9.2,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "viejos"
+       }
+      ],
+      "areas": [
+       {
+        "poligono": [
+         [
+          -70.38,
+          -18.35
+         ],
+         [
+          -69.6,
+          -17.6
+         ],
+         [
+          -69.5,
+          -18.2
+         ],
+         [
+          -68.8,
+          -20.0
+         ],
+         [
+          -68.8,
+          -21.4
+         ],
+         [
+          -70.08,
+          -21.4
+         ],
+         [
+          -70.2,
+          -20.2
+         ],
+         [
+          -70.3,
+          -18.9
+         ]
+        ],
+        "color": "rojo",
+        "trama": "rayas",
+        "etiqueta": "PERÚ EN 1879",
+        "etiquetaEn": [
+         -69.4,
+         -19.6
+        ],
+        "aparecerEn": "Perú"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "1879",
+        "sub": "GUERRA DEL PACÍFICO",
+        "tipo": "cifra",
+        "aparecerEn": "1879",
+        "duracionSeg": 3.2
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.25,
+        "lat": -20.17,
+        "icono": "barco",
+        "aparecerEn": "Esmeralda",
+        "duracionSeg": 6,
+        "escala": 0.9
+       },
+       {
+        "lon": -70.25,
+        "lat": -20.28,
+        "icono": "barco",
+        "aparecerEn": "Covadonga",
+        "duracionSeg": 5,
+        "escala": 0.9
+       }
+      ]
+     },
+     {
+      "texto": "El 21 de mayo, temprano, aparecen el Huáscar y la Independencia, los dos buques más fuertes del Perú. La Independencia persigue a la Covadonga, choca contra unas rocas y se pierde. Queda uno.",
+      "tramo": [
+       14,
+       15
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.4,
+         -20.25
+        ],
+        "zoom": 8.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.25,
+         -20.36
+        ],
+        "zoom": 9.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "persigue"
+       },
+       {
+        "centro": [
+         -70.25,
+         -20.36
+        ],
+        "zoom": 9.8,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "rocas"
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.5,
+        "lat": -20.0,
+        "icono": "barco",
+        "aparecerEn": "Huáscar",
+        "duracionSeg": 5,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -70.5,
+          -20.0
+         ],
+         [
+          -70.32,
+          -20.15
+         ]
+        ]
+       },
+       {
+        "lon": -70.27,
+        "lat": -20.28,
+        "icono": "🚢",
+        "aparecerEn": "persigue",
+        "duracionSeg": 5,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -70.27,
+          -20.28
+         ],
+         [
+          -70.24,
+          -20.36
+         ],
+         [
+          -70.19,
+          -20.45
+         ]
+        ]
+       },
+       {
+        "lon": -70.23,
+        "lat": -20.33,
+        "icono": "barco",
+        "aparecerEn": "Covadonga",
+        "duracionSeg": 5,
+        "escala": 0.8,
+        "ruta": [
+         [
+          -70.23,
+          -20.33
+         ],
+         [
+          -70.2,
+          -20.42
+         ],
+         [
+          -70.17,
+          -20.5
+         ]
+        ]
+       }
+      ],
+      "contexto": {
+       "texto": "QUEDA EL HUÁSCAR",
+       "dice": "pierde"
+      }
+     },
+     {
+      "texto": "Grau embiste a la Esmeralda con el espolón. Los cascos se tocan un momento. Y el comandante chileno, Arturo Prat, salta a la cubierta del Huáscar, casi solo. Muere ahí mismo. Tenía treinta y un años.",
+      "tramo": [
+       15,
+       15
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.22,
+         -20.2
+        ],
+        "zoom": 9.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.22,
+         -20.2
+        ],
+        "zoom": 10.2,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "cascos"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Combate Naval Iquique-Thomas Somerscales",
+        "archivo": "File:Combate Naval Iquique-Thomas Somerscales.jpg",
+        "pie": "IQUIQUE · ÓLEO DE SOMERSCALES",
+        "aparecerEn": "embiste",
+        "duracionSeg": 4
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Cuadro de Arturo Prat en el Huáscar",
+        "archivo": "File:Cuadro de Arturo Prat en el Huáscar.JPG",
+        "pie": "RETRATO DE PRAT · A BORDO DEL HUÁSCAR",
+        "aparecerEn": "Prat",
+        "duracionSeg": 4,
+        "encuadre": "arriba"
+       }
+      ]
+     },
+     {
+      "texto": "Al tercer golpe, la Esmeralda se hunde. Y Grau manda bajar los botes, para sacar del agua a los mismos que le estaban disparando. Unas cuentas dicen cincuenta y siete; la Marina peruana, sesenta y dos.",
+      "tramo": [
+       15,
+       15
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.22,
+         -20.2
+        ],
+        "zoom": 9.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.22,
+         -20.2
+        ],
+        "zoom": 10.0,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "botes"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Combate Naval de Iquique - Nicolás Guzmán",
+        "archivo": "File:Combate Naval de Iquique - Nicolás Guzmán.jpg",
+        "pie": "SE HUNDE LA ESMERALDA · ÓLEO, 1882",
+        "aparecerEn": "golpe",
+        "duracionSeg": 4
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "57 O 62",
+        "sub": "NÁUFRAGOS RESCATADOS",
+        "tipo": "cifra",
+        "aparecerEn": "cincuenta",
+        "duracionSeg": 3.6
+       }
+      ],
+      "fuente": {
+       "texto": "Marina de Guerra del Perú",
+       "dice": "Marina"
+      }
+     },
+     {
+      "texto": "Doce días más tarde, Grau se sienta a escribirle a la viuda de Prat. Le dice que su marido murió «en defensa y gloria de la bandera de su patria». Y le manda lo que él llevaba encima.",
+      "tramo": [
+       15,
+       16
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.25,
+         -19.65
+        ],
+        "zoom": 8.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.25,
+         -19.65
+        ],
+        "zoom": 9.4,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "patria"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Miguel Grau - Brev",
+        "archivo": "File:Miguel Grau - Brev.jpg",
+        "pie": "LA CARTA DE GRAU · 1879",
+        "aparecerEn": "escribirle",
+        "duracionSeg": 4
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Carmela carvajal-2",
+        "archivo": "File:Carmela carvajal-2.jpg",
+        "pie": "CARMELA CARVAJAL",
+        "aparecerEn": "marido",
+        "duracionSeg": 4,
+        "encuadre": "arriba"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.22,
+        "lat": -19.6,
+        "texto": "PISAGUA",
+        "tipo": "pin",
+        "aparecerEn": "Grau"
+       }
+      ]
+     },
+     {
+      "texto": "Una espada sin vaina. El anillo de matrimonio. Y tres fotos: una de ella, y dos de unos niños. Grau supone que son sus hijos.",
+      "tramo": [
+       16,
+       16
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.25,
+         -19.65
+        ],
+        "zoom": 9.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.25,
+         -19.65
+        ],
+        "zoom": 9.6,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "fotos"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "SU ESPADA",
+        "sub": "SIN VAINA",
+        "tipo": "cifra",
+        "aparecerEn": "espada",
+        "duracionSeg": 3.0
+       },
+       {
+        "texto": "3 FOTOS",
+        "sub": "SU MUJER Y DOS NIÑOS",
+        "tipo": "cifra",
+        "aparecerEn": "fotos",
+        "duracionSeg": 4.0
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.45,
+        "lat": -19.65,
+        "icono": "💍",
+        "aparecerEn": "anillo",
+        "duracionSeg": 4,
+        "escala": 1.4
+       }
+      ]
+     },
+     {
+      "texto": "Carmela Carvajal le contesta desde Valparaíso. Le habla de «la hidalguía del caballero antiguo».",
+      "tramo": [
+       16,
+       16
+      ],
+      "planos": [
+       {
+        "centro": [
+         -71.5,
+         -33.0
+        ],
+        "zoom": 6.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -71.5,
+         -33.0
+        ],
+        "zoom": 7.4,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "hidalguía"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -71.62,
+        "lat": -33.03,
+        "texto": "VALPARAÍSO",
+        "tipo": "pin",
+        "aparecerEn": "Valparaíso"
+       }
+      ],
+      "fuente": {
+       "texto": "Carta de Carmela Carvajal, 1-8-1879",
+       "dice": "contesta"
+      }
+     }
+    ],
+    "siguiente": {
+     "texto": "Mientras esas cartas van y vienen, la escuadra chilena busca a Grau. No lo encuentra.",
+     "tramo": [
+      16,
+      16
+     ],
+     "planos": [
+      {
+       "centro": [
+        -72.5,
+        -23.5
+       ],
+       "zoom": 4.6,
+       "entrada": "zoom",
+       "deriva": 0.2
+      },
+      {
+       "centro": [
+        -72.5,
+        -23.5
+       ],
+       "zoom": 5.1,
+       "entrada": "corte",
+       "deriva": 0.2,
+       "en": "busca"
+      }
+     ],
+     "contexto": {
+      "texto": "¿DÓNDE ESTÁ GRAU?",
+      "dice": "busca"
+     }
+    }
+   },
+   {
+    "titulo": "UNO CONTRA LA ESCUADRA",
+    "bloques": [
+     {
+      "texto": "Chile tiene dos blindados, el Cochrane y el Blanco Encalada. Jorge Basadre, el historiador peruano, escribió que el Huáscar era «un buque inferior a cualquiera de los blindados enemigos».",
+      "tramo": [
+       16,
+       17
+      ],
+      "planos": [
+       {
+        "centro": [
+         -71.5,
+         -22
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -71.5,
+         -22
+        ],
+        "zoom": 5.9,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "Basadre"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Blindado Almirante Cochrane",
+        "archivo": "File:Blindado Almirante Cochrane.JPG",
+        "pie": "EL COCHRANE · FOTO DE 1903",
+        "aparecerEn": "Cochrane",
+        "duracionSeg": 4
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -72.2,
+        "lat": -22.4,
+        "icono": "🚢",
+        "aparecerEn": "Blanco",
+        "duracionSeg": 6,
+        "escala": 1.2,
+        "ruta": [
+         [
+          -72.2,
+          -22.4
+         ],
+         [
+          -71.8,
+          -21.6
+         ]
+        ]
+       },
+       {
+        "lon": -72.6,
+        "lat": -23.2,
+        "icono": "🚢",
+        "aparecerEn": "Blanco",
+        "duracionSeg": 6,
+        "escala": 1.2,
+        "ruta": [
+         [
+          -72.6,
+          -23.2
+         ],
+         [
+          -72.2,
+          -22.4
+         ]
+        ]
+       }
+      ],
+      "contexto": {
+       "texto": "«INFERIOR» A LOS DOS",
+       "dice": "inferior"
+      }
+     },
+     {
+      "texto": "Así que Grau no pelea con ellos. Pega y se va. Arica, Iquique, Antofagasta, Caldera. Corta el cable del telégrafo, se lleva un transporte. Y cuando llegan los blindados, ya es una mancha de humo.",
+      "tramo": [
+       17,
+       21
+      ],
+      "planos": [
+       {
+        "centro": [
+         -71.4,
+         -20.5
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -71.4,
+         -24.5
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Antofagasta"
+       },
+       {
+        "centro": [
+         -71.4,
+         -24.5
+        ],
+        "zoom": 5.9,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "blindados"
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.38,
+        "lat": -18.48,
+        "icono": "barco",
+        "aparecerEn": "Arica",
+        "duracionSeg": 10,
+        "escala": 1.1,
+        "ruta": [
+         [
+          -70.38,
+          -18.48
+         ],
+         [
+          -70.9,
+          -21.4
+         ],
+         [
+          -70.6,
+          -23.5
+         ],
+         [
+          -71.2,
+          -25.2
+         ],
+         [
+          -71.0,
+          -27.0
+         ]
+        ]
+       },
+       {
+        "lon": -73.4,
+        "lat": -24.2,
+        "icono": "🚢",
+        "aparecerEn": "llegan",
+        "duracionSeg": 6,
+        "escala": 1.1,
+        "ruta": [
+         [
+          -73.4,
+          -24.2
+         ],
+         [
+          -72.0,
+          -25.6
+         ],
+         [
+          -71.4,
+          -26.6
+         ]
+        ]
+       }
+      ],
+      "contexto": {
+       "texto": "PEGAR Y DESAPARECER",
+       "dice": "Pega"
+      }
+     },
+     {
+      "texto": "En julio le toca al Rímac, un vapor chileno cargado de caballería: doscientos cincuenta y ocho hombres y doscientos quince caballos. El Huáscar y la corbeta Unión lo capturan entero. No es fácil perder un escuadrón de caballería en el mar.",
+      "tramo": [
+       21,
+       21
+      ],
+      "planos": [
+       {
+        "centro": [
+         -71.0,
+         -23.5
+        ],
+        "zoom": 6.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -71.0,
+         -23.5
+        ],
+        "zoom": 7.4,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "caballos"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "215",
+        "sub": "CABALLOS CAPTURADOS EN EL MAR",
+        "tipo": "cifra",
+        "aparecerEn": "caballos",
+        "duracionSeg": 4.0,
+        "icono": "🐎"
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.7,
+        "lat": -24.3,
+        "icono": "🚢",
+        "aparecerEn": "Rímac",
+        "duracionSeg": 8,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -70.7,
+          -24.3
+         ],
+         [
+          -70.65,
+          -23.9
+         ],
+         [
+          -71.0,
+          -23.2
+         ]
+        ]
+       },
+       {
+        "lon": -71.6,
+        "lat": -23.9,
+        "icono": "barco",
+        "aparecerEn": "Huáscar",
+        "duracionSeg": 5,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -71.6,
+          -23.9
+         ],
+         [
+          -71.15,
+          -23.5
+         ],
+         [
+          -71.2,
+          -23.0
+         ]
+        ]
+       },
+       {
+        "lon": -70.5,
+        "lat": -23.4,
+        "icono": "barco",
+        "aparecerEn": "Unión",
+        "duracionSeg": 5,
+        "escala": 0.9,
+        "ruta": [
+         [
+          -70.5,
+          -23.4
+         ],
+         [
+          -70.75,
+          -23.1
+         ]
+        ]
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.4,
+        "lat": -23.65,
+        "texto": "ANTOFAGASTA",
+        "tipo": "pin",
+        "aparecerEn": "vapor"
+       }
+      ]
+     },
+     {
+      "texto": "En Chile hay protestas, y el jefe de la escuadra, Juan Williams Rebolledo, termina renunciando.",
+      "tramo": [
+       21,
+       21
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.7,
+         -33.2
+        ],
+        "zoom": 5.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.7,
+         -33.2
+        ],
+        "zoom": 6.4,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "renunciando"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.65,
+        "lat": -33.45,
+        "texto": "SANTIAGO",
+        "tipo": "pin",
+        "aparecerEn": "protestas"
+       }
+      ],
+      "contexto": {
+       "texto": "RENUNCIA EL ALMIRANTE",
+       "dice": "renunciando"
+      }
+     },
+     {
+      "texto": "En agosto, de noche, Grau prueba un arma nueva: un torpedo. Lo lanza contra un barco chileno. El torpedo sale, da una vuelta, y vuelve. Derechito hacia el Huáscar.",
+      "tramo": [
+       21,
+       25
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.55,
+         -23.6
+        ],
+        "zoom": 8.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.55,
+         -23.6
+        ],
+        "zoom": 9.3,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "torpedo"
+       },
+       {
+        "centro": [
+         -70.55,
+         -23.6
+        ],
+        "zoom": 9.9,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "vuelve"
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.56,
+        "lat": -23.6,
+        "icono": "barco",
+        "aparecerEn": "prueba",
+        "duracionSeg": 9,
+        "escala": 1.1
+       },
+       {
+        "lon": -70.44,
+        "lat": -23.62,
+        "icono": "🚢",
+        "aparecerEn": "chileno",
+        "duracionSeg": 7,
+        "escala": 1.1
+       },
+       {
+        "lon": -70.54,
+        "lat": -23.6,
+        "icono": "💥",
+        "aparecerEn": "sale",
+        "duracionSeg": 5,
+        "escala": 0.7,
+        "ruta": [
+         [
+          -70.54,
+          -23.6
+         ],
+         [
+          -70.48,
+          -23.61
+         ],
+         [
+          -70.47,
+          -23.575
+         ],
+         [
+          -70.51,
+          -23.57
+         ],
+         [
+          -70.55,
+          -23.59
+         ]
+        ]
+       }
+      ],
+      "contexto": {
+       "texto": "EL TORPEDO VUELVE",
+       "dice": "vuelve"
+      }
+     },
+     {
+      "texto": "Un teniente, Fermín Díez Canseco, alcanza a desviarlo. Unos cuentan que en un bote; otros, que se tiró al agua. Guárdate ese apellido.",
+      "tramo": [
+       25,
+       25
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.55,
+         -23.6
+        ],
+        "zoom": 9.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.55,
+         -23.6
+        ],
+        "zoom": 10.2,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "apellido"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Cañón en el Monitor Huáscar",
+        "archivo": "File:Cañón en el Monitor Huáscar.JPG",
+        "pie": "CAÑÓN A BORDO DEL HUÁSCAR · HOY",
+        "aparecerEn": "cuentan",
+        "duracionSeg": 3.6
+       }
+      ],
+      "contexto": {
+       "texto": "TENIENTE DÍEZ CANSECO",
+       "dice": "teniente"
+      }
+     },
+     {
+      "texto": "Van casi cinco meses así. Un barco, y una escuadra entera detrás.",
+      "tramo": [
+       25,
+       27
+      ],
+      "planos": [
+       {
+        "centro": [
+         -71.6,
+         -24.5
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -71.6,
+         -24.5
+        ],
+        "zoom": 5.3,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "escuadra"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "5 MESES",
+        "sub": "LA CAZA DEL HUÁSCAR, 1879",
+        "tipo": "linea-tiempo",
+        "aparecerEn": "meses",
+        "duracionSeg": 3.8,
+        "desde": "21 MAY",
+        "hasta": "8 OCT"
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.6,
+        "lat": -23.6,
+        "icono": "barco",
+        "aparecerEn": "barco",
+        "duracionSeg": 7,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -70.6,
+          -23.6
+         ],
+         [
+          -71.7,
+          -26.2
+         ],
+         [
+          -71.5,
+          -29.8
+         ]
+        ]
+       },
+       {
+        "lon": -72.6,
+        "lat": -21.5,
+        "icono": "🚢",
+        "aparecerEn": "escuadra",
+        "duracionSeg": 6,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -72.6,
+          -21.5
+         ],
+         [
+          -72.4,
+          -24.0
+         ]
+        ]
+       },
+       {
+        "lon": -73.2,
+        "lat": -21.2,
+        "icono": "🚢",
+        "aparecerEn": "escuadra",
+        "duracionSeg": 6,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -73.2,
+          -21.2
+         ],
+         [
+          -73.0,
+          -23.7
+         ]
+        ]
+       },
+       {
+        "lon": -72.0,
+        "lat": -20.8,
+        "icono": "🚢",
+        "aparecerEn": "detrás",
+        "duracionSeg": 6,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -72.0,
+          -20.8
+         ],
+         [
+          -71.8,
+          -23.2
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "siguiente": {
+     "texto": "Entonces el nuevo jefe, Galvarino Riveros, cambia la pregunta. Ya no es dónde está Grau. Es por dónde tiene que pasar para volver a casa.",
+     "tramo": [
+      27,
+      27
+     ],
+     "planos": [
+      {
+       "centro": [
+        -71.2,
+        -24.2
+       ],
+       "zoom": 5.6,
+       "entrada": "zoom",
+       "deriva": 0.2
+      },
+      {
+       "centro": [
+        -70.65,
+        -23.0
+       ],
+       "zoom": 7.4,
+       "entrada": "zoom",
+       "deriva": 0.2,
+       "en": "pasar"
+      }
+     ],
+     "etiquetas": [
+      {
+       "lon": -70.53,
+       "lat": -23.03,
+       "texto": "PUNTA ANGAMOS",
+       "tipo": "pin",
+       "aparecerEn": "pasar"
+      }
+     ],
+     "contexto": {
+      "texto": "CERRARLE EL CAMINO",
+      "dice": "cambia"
+     }
+    }
+   },
+   {
+    "titulo": "LAS VÁLVULAS",
+    "bloques": [
+     {
+      "texto": "8 de octubre, de madrugada. El Huáscar y la Unión navegan de vuelta al norte. A las tres y media ven humo. Viran, se alejan. A las siete y cuarto ven más humo. Esta vez, adelante.",
+      "tramo": [
+       27,
+       29
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.75,
+         -23.6
+        ],
+        "zoom": 8.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.75,
+         -23.6
+        ],
+        "zoom": 8.5,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "Viran"
+       },
+       {
+        "centro": [
+         -70.75,
+         -23.1
+        ],
+        "zoom": 8.0,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "siete"
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.62,
+        "lat": -23.75,
+        "icono": "barco",
+        "aparecerEn": "Huáscar",
+        "duracionSeg": 10,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -70.62,
+          -23.75
+         ],
+         [
+          -70.95,
+          -23.6
+         ],
+         [
+          -70.85,
+          -23.3
+         ]
+        ]
+       },
+       {
+        "lon": -70.5,
+        "lat": -23.35,
+        "icono": "🚢",
+        "aparecerEn": "humo",
+        "duracionSeg": 7,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -70.5,
+          -23.35
+         ],
+         [
+          -70.75,
+          -23.6
+         ]
+        ]
+       },
+       {
+        "lon": -71.1,
+        "lat": -22.6,
+        "icono": "🚢",
+        "aparecerEn": "siete",
+        "duracionSeg": 5,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -71.1,
+          -22.6
+         ],
+         [
+          -70.9,
+          -22.85
+         ]
+        ]
+       },
+       {
+        "lon": -70.95,
+        "lat": -22.5,
+        "icono": "🚢",
+        "aparecerEn": "siete",
+        "duracionSeg": 5,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -70.95,
+          -22.5
+         ],
+         [
+          -70.8,
+          -22.78
+         ]
+        ]
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "3:30",
+        "sub": "HUMO DETRÁS",
+        "tipo": "cifra",
+        "aparecerEn": "media",
+        "duracionSeg": 3.0
+       },
+       {
+        "texto": "7:15",
+        "sub": "HUMO ADELANTE",
+        "tipo": "cifra",
+        "aparecerEn": "cuarto",
+        "duracionSeg": 3.0
+       }
+      ]
+     },
+     {
+      "texto": "La Unión es rápida y se escapa. El Huáscar no: según su maquinista, con el casco sucio da once nudos, y limpio daría doce.",
+      "tramo": [
+       29,
+       30
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.75,
+         -23.05
+        ],
+        "zoom": 8.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.75,
+         -23.05
+        ],
+        "zoom": 9.1,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "sucio"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "11 NUDOS",
+        "sub": "CON EL CASCO SUCIO",
+        "tipo": "barras",
+        "aparecerEn": "once",
+        "duracionSeg": 4.2,
+        "barras": [
+         {
+          "etiqueta": "SUCIO",
+          "valor": 11
+         },
+         {
+          "etiqueta": "LIMPIO",
+          "valor": 12
+         }
+        ]
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.8,
+        "lat": -23.1,
+        "icono": "barco",
+        "aparecerEn": "Unión",
+        "duracionSeg": 4,
+        "escala": 0.9,
+        "ruta": [
+         [
+          -70.8,
+          -23.1
+         ],
+         [
+          -70.7,
+          -22.6
+         ]
+        ]
+       },
+       {
+        "lon": -70.8,
+        "lat": -23.2,
+        "icono": "barco",
+        "aparecerEn": "Huáscar",
+        "duracionSeg": 7,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -70.8,
+          -23.2
+         ],
+         [
+          -70.72,
+          -23.02
+         ]
+        ]
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.53,
+        "lat": -23.03,
+        "texto": "PUNTA ANGAMOS",
+        "tipo": "pin",
+        "aparecerEn": "Unión"
+       }
+      ]
+     },
+     {
+      "texto": "Pasadas las nueve empiezan los cañones. Un proyectil entra en la torre de mando, donde está Grau, y revienta adentro. El almirante muere en el acto. Las marcas de aquellos disparos todavía se ven en el barco.",
+      "tramo": [
+       30,
+       30
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 9.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 9.9,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "proyectil"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Le Huascar attaque l'escadre chilienne",
+        "archivo": "File:Le Huascar attaque l'escadre chilienne.jpg",
+        "pie": "EL COMBATE · GRABADO DE LA ÉPOCA",
+        "aparecerEn": "cañones",
+        "duracionSeg": 4
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Huascar en Talcahuano 02",
+        "archivo": "File:Huascar en Talcahuano 02.jpg",
+        "pie": "MARCA DE ANGAMOS · HOY",
+        "aparecerEn": "marcas",
+        "duracionSeg": 4
+       }
+      ]
+     },
+     {
+      "texto": "Toma el mando el segundo, y muere. El que sigue, herido. El que sigue, muerto. Y le toca a un teniente de veintiocho años: Pedro Garezón.",
+      "tramo": [
+       30,
+       30
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 9.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 9.6,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "herido"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "28 AÑOS",
+        "sub": "PEDRO GAREZÓN, TENIENTE PRIMERO",
+        "tipo": "cifra",
+        "aparecerEn": "veintiocho",
+        "duracionSeg": 3.6
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Combate naval de Angamos - Somerscales (1890)",
+        "archivo": "File:Combate naval de Angamos - Somerscales (1890).jpg",
+        "pie": "ANGAMOS · ÓLEO DE SOMERSCALES, 1890",
+        "aparecerEn": "segundo",
+        "duracionSeg": 4
+       }
+      ]
+     },
+     {
+      "texto": "El timón está roto. Los cañones, inútiles. Hay fuego a bordo. Y quedan cuatro oficiales en pie, contándolo a él. Uno es Díez Canseco, el del torpedo. Entre los cuatro deciden hundir el barco.",
+      "tramo": [
+       30,
+       30
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 9.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 10.4,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "cuatro"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Huascar timonera",
+        "archivo": "File:Huascar timonera.JPG",
+        "pie": "LAS RUEDAS DEL TIMÓN · HOY",
+        "aparecerEn": "timón",
+        "duracionSeg": 3.4
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "4",
+        "sub": "OFICIALES EN PIE",
+        "tipo": "cifra",
+        "aparecerEn": "cuatro",
+        "duracionSeg": 3.4
+       }
+      ],
+      "contexto": {
+       "texto": "HUNDIR SU BARCO",
+       "dice": "deciden"
+      }
+     },
+     {
+      "texto": "Garezón lo escribió así: hundirlo «antes de que fuera presa del enemigo». Abajo, los maquinistas abren las válvulas. Empieza a entrar el mar. Pero para abrirlas tienen que parar la máquina. Y con el barco quieto, los botes chilenos lo alcanzan.",
+      "tramo": [
+       30,
+       30
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 10.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 10.8,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "válvulas"
+       },
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 11.2,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "quieto"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Huascar sala de Maquinas",
+        "archivo": "File:Huascar sala de Maquinas.jpg",
+        "pie": "LA MÁQUINA DEL HUÁSCAR · HOY",
+        "aparecerEn": "maquinistas",
+        "duracionSeg": 4
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.75,
+        "lat": -23.03,
+        "icono": "🚣",
+        "aparecerEn": "botes",
+        "duracionSeg": 4,
+        "escala": 1.1,
+        "ruta": [
+         [
+          -70.75,
+          -23.03
+         ],
+         [
+          -70.67,
+          -23.005
+         ]
+        ]
+       },
+       {
+        "lon": -70.74,
+        "lat": -22.95,
+        "icono": "🚣",
+        "aparecerEn": "botes",
+        "duracionSeg": 4,
+        "escala": 1.1,
+        "ruta": [
+         [
+          -70.74,
+          -22.95
+         ],
+         [
+          -70.67,
+          -22.985
+         ]
+        ]
+       },
+       {
+        "lon": -70.65,
+        "lat": -23.0,
+        "icono": "barco",
+        "aparecerEn": "quieto",
+        "duracionSeg": 6,
+        "escala": 1.2
+       }
+      ],
+      "fuente": {
+       "texto": "Parte de Garezón, 10-10-1879",
+       "dice": "escribió"
+      }
+     },
+     {
+      "texto": "Los marinos chilenos obligan a los maquinistas, «revólver en mano», a cerrar las válvulas. Ya había más de un metro de agua adentro.",
+      "tramo": [
+       30,
+       30
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 10.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 11.0,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "agua"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "4 PIES",
+        "sub": "DE AGUA",
+        "tipo": "cifra",
+        "aparecerEn": "válvulas",
+        "duracionSeg": 3.6
+       }
+      ],
+      "contexto": {
+       "texto": "«REVÓLVER EN MANO»",
+       "dice": "revólver"
+      }
+     },
+     {
+      "texto": "O sea: los peruanos que lo defendían lo estaban hundiendo, y los chilenos que lo atacaban lo salvaron. Si esos botes se demoran, hoy no hay barco que pedir ni que devolver.",
+      "tramo": [
+       30,
+       30
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 9.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -73.08,
+         -36.69
+        ],
+        "zoom": 8.0,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "hoy"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Huascar1",
+        "archivo": "File:Huascar1.jpg",
+        "pie": "EL HUÁSCAR EN TALCAHUANO",
+        "aparecerEn": "salvaron",
+        "duracionSeg": 4
+       }
+      ],
+      "contexto": {
+       "texto": "SUS ENEMIGOS LO SALVARON",
+       "dice": "salvaron"
+      }
+     },
+     {
+      "texto": "Y ni siquiera coinciden en el final. El comandante del Cochrane, Juan José Latorre, informó que el Huáscar arrió la bandera y se rindió. Garezón, que la bandera estaba en el suelo porque se rompió la cadena que la sostenía.",
+      "tramo": [
+       30,
+       30
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 8.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -23.0
+        ],
+        "zoom": 9.2,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "rindió"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Juan José Latorre - BCN",
+        "archivo": "File:Juan José Latorre - BCN.jpg",
+        "pie": "JUAN JOSÉ LATORRE, DEL COCHRANE",
+        "aparecerEn": "Latorre",
+        "duracionSeg": 4,
+        "encuadre": "arriba"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "¿SE RINDIÓ?",
+        "sub": "DOS PARTES, DOS VERSIONES",
+        "tipo": "cifra",
+        "aparecerEn": "Garezón",
+        "duracionSeg": 3.8
+       }
+      ],
+      "fuente": {
+       "texto": "Partes oficiales de Latorre y Garezón, 1879",
+       "dice": "informó"
+      }
+     }
+    ],
+    "siguiente": {
+     "texto": "Garezón pide quedarse a bordo. No por el barco: está buscando a Grau.",
+     "tramo": [
+      30,
+      30
+     ],
+     "planos": [
+      {
+       "centro": [
+        -70.65,
+        -23.0
+       ],
+       "zoom": 9.8,
+       "entrada": "zoom",
+       "deriva": 0.2
+      },
+      {
+       "centro": [
+        -70.65,
+        -23.0
+       ],
+       "zoom": 10.3,
+       "entrada": "corte",
+       "deriva": 0.2,
+       "en": "buscando"
+      }
+     ],
+     "contexto": {
+      "texto": "FALTA GRAU",
+      "dice": "buscando"
+     }
+    }
+   },
+   {
+    "titulo": "LA OTRA BANDERA",
+    "bloques": [
+     {
+      "texto": "Encuentra muy poco. Lo acompaña un teniente chileno, Goñi. Y al sepultarlo, contó Garezón, fue Goñi quien marcó el lugar con una banderita peruana.",
+      "tramo": [
+       30,
+       30
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.5,
+         -23.05
+        ],
+        "zoom": 9.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.5,
+         -23.05
+        ],
+        "zoom": 9.6,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "sepultarlo"
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.45,
+        "lat": -23.1,
+        "icono": "bandera",
+        "aparecerEn": "banderita",
+        "duracionSeg": 5,
+        "escala": 1.3
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.45,
+        "lat": -23.1,
+        "texto": "MEJILLONES",
+        "tipo": "pin",
+        "aparecerEn": "sepultarlo"
+       }
+      ],
+      "fuente": {
+       "texto": "Memorando de Garezón, 1890",
+       "dice": "contó"
+      },
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Dolores y Miguel Grau",
+        "archivo": "File:Dolores y Miguel Grau.jpg",
+        "pie": "MIGUEL GRAU Y DOLORES CABERO",
+        "aparecerEn": "poco",
+        "duracionSeg": 4,
+        "encuadre": "arriba"
+       }
+      ]
+     },
+     {
+      "texto": "El barco no descansa. Menos de cinco meses después está frente a Arica, todavía peruana, reparado y con bandera chilena. Bloquea el puerto donde antes se refugiaba.",
+      "tramo": [
+       30,
+       34
+      ],
+      "planos": [
+       {
+        "centro": [
+         -71.6,
+         -28
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.4,
+         -18.5
+        ],
+        "zoom": 7.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Arica"
+       },
+       {
+        "centro": [
+         -70.4,
+         -18.5
+        ],
+        "zoom": 8.4,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "bandera"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Huáscar (ship, 1865)",
+        "archivo": "File:Huáscar (ship, 1865).jpg",
+        "pie": "EL HUÁSCAR · FOTO DE HACIA 1880",
+        "aparecerEn": "reparado",
+        "duracionSeg": 4
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "27-2-1880",
+        "sub": "ARICA",
+        "tipo": "cifra",
+        "aparecerEn": "Menos",
+        "duracionSeg": 3.2
+       }
+      ]
+     },
+     {
+      "texto": "Lo manda Manuel Thomson. Hasta seis días antes de Iquique, Thomson mandaba la Esmeralda. Lo cambiaron de buque, y le quedó a Prat.",
+      "tramo": [
+       34,
+       34
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.4,
+         -18.5
+        ],
+        "zoom": 8.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.4,
+         -18.5
+        ],
+        "zoom": 8.7,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "cambiaron"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "6 DÍAS",
+        "sub": "ANTES, LA ESMERALDA ERA SUYA",
+        "tipo": "cifra",
+        "aparecerEn": "seis",
+        "duracionSeg": 3.6
+       }
+      ],
+      "contexto": {
+       "texto": "ANTES QUE PRAT",
+       "dice": "cambiaron"
+      }
+     },
+     {
+      "texto": "Sale a enfrentarlo un monitor peruano, el Manco Cápac. Thomson quiere hacer lo de Grau: clavarle el espolón. La máquina no responde a tiempo. Un proyectil lo mata en la cubierta.",
+      "tramo": [
+       34,
+       34
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.42,
+         -18.49
+        ],
+        "zoom": 9.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.42,
+         -18.49
+        ],
+        "zoom": 9.8,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "espolón"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "21 monitor Manco Cápac (Archivo Histórico de Marina)",
+        "archivo": "File:21 monitor Manco Cápac (Archivo Histórico de Marina).jpg",
+        "pie": "EL MANCO CÁPAC · LITOGRAFÍA DE ÉPOCA",
+        "aparecerEn": "monitor",
+        "duracionSeg": 4
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.52,
+        "lat": -18.52,
+        "icono": "barco",
+        "aparecerEn": "quiere",
+        "duracionSeg": 5,
+        "escala": 1.1,
+        "ruta": [
+         [
+          -70.52,
+          -18.52
+         ],
+         [
+          -70.44,
+          -18.495
+         ]
+        ]
+       },
+       {
+        "lon": -70.37,
+        "lat": -18.48,
+        "icono": "🚢",
+        "aparecerEn": "quiere",
+        "duracionSeg": 8,
+        "escala": 1.1
+       },
+       {
+        "lon": -70.44,
+        "lat": -18.495,
+        "icono": "💥",
+        "aparecerEn": "proyectil",
+        "duracionSeg": 3,
+        "escala": 1.1
+       }
+      ]
+     },
+     {
+      "texto": "En nueve meses, el mismo barco vio morir a Prat, a Grau y a Thomson. Un chileno que lo asaltaba, un peruano que lo mandaba, y otro chileno, que lo mandaba también.",
+      "tramo": [
+       34,
+       34
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.9,
+         -21
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.9,
+         -21
+        ],
+        "zoom": 6.1,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "peruano"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "9 MESES",
+        "sub": "PRAT, GRAU, THOMSON",
+        "tipo": "cifra",
+        "aparecerEn": "nueve",
+        "duracionSeg": 4.5
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.15,
+        "lat": -20.21,
+        "texto": "PRAT",
+        "tipo": "pin",
+        "aparecerEn": "asaltaba"
+       },
+       {
+        "lon": -70.53,
+        "lat": -23.03,
+        "texto": "GRAU",
+        "tipo": "pin",
+        "aparecerEn": "peruano"
+       },
+       {
+        "lon": -70.33,
+        "lat": -18.48,
+        "texto": "THOMSON",
+        "tipo": "pin",
+        "aparecerEn": "también"
+       }
+      ]
+     },
+     {
+      "texto": "En 1888, ya en paz, el Huáscar vuelve a Iquique a buscar los restos de Prat. El barco donde murió lo lleva a Valparaíso.",
+      "tramo": [
+       34,
+       37
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.22,
+         -20.2
+        ],
+        "zoom": 7.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -71.6,
+         -27
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "barco"
+       },
+       {
+        "centro": [
+         -71.6,
+         -27
+        ],
+        "zoom": 5.3,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "Valparaíso"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "1888",
+        "sub": "EL HUÁSCAR LLEVA A PRAT",
+        "tipo": "cifra",
+        "aparecerEn": "1888",
+        "duracionSeg": 3.4
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -70.2,
+        "lat": -20.22,
+        "icono": "barco",
+        "aparecerEn": "barco",
+        "duracionSeg": 5,
+        "escala": 1.1,
+        "ruta": [
+         [
+          -70.2,
+          -20.22
+         ],
+         [
+          -72.0,
+          -26.8
+         ],
+         [
+          -71.66,
+          -33.0
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "texto": "¿Y Grau? Estuvo años en el mausoleo de una familia chilena, en Santiago. La de Óscar Viel, marino de la otra escuadra y concuñado suyo: se habían casado con dos hermanas. Recién en 1890 volvió al Perú.",
+      "tramo": [
+       37,
+       37
+      ],
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 7.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 8.2,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "escuadra"
+       },
+       {
+        "centro": [
+         -74,
+         -22
+        ],
+        "zoom": 4.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "1890"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.65,
+        "lat": -33.45,
+        "texto": "SANTIAGO",
+        "tipo": "pin",
+        "aparecerEn": "mausoleo"
+       },
+       {
+        "lon": -77.04,
+        "lat": -12.05,
+        "texto": "LIMA",
+        "tipo": "pin",
+        "aparecerEn": "volvió"
+       }
+      ],
+      "contexto": {
+       "texto": "FAMILIA EN LOS DOS BANDOS",
+       "dice": "hermanas"
+      },
+      "iconos": [
+       {
+        "lon": -71.8,
+        "lat": -32.5,
+        "icono": "barco",
+        "aparecerEn": "volvió",
+        "duracionSeg": 3,
+        "escala": 1.0,
+        "ruta": [
+         [
+          -71.8,
+          -32.5
+         ],
+         [
+          -74.5,
+          -22
+         ],
+         [
+          -77.3,
+          -12.3
+         ]
+        ]
+       }
+      ],
+      "fuente": {
+       "texto": "Garezón, 1890; El Comercio (Lima)",
+       "dice": "marino"
+      }
+     }
+    ],
+    "siguiente": {
+     "texto": "Años después le revienta una caldera. Lo normal era venderlo por kilo. Chile hizo otra cosa.",
+     "tramo": [
+      37,
+      37
+     ],
+     "planos": [
+      {
+       "centro": [
+        -72.4,
+        -35
+       ],
+       "zoom": 5.8,
+       "entrada": "zoom",
+       "deriva": 0.2
+      },
+      {
+       "centro": [
+        -73.08,
+        -36.69
+       ],
+       "zoom": 8.4,
+       "entrada": "zoom",
+       "deriva": 0.2,
+       "en": "Chile"
+      }
+     ],
+     "medios": [
+      {
+       "tipo": "foto",
+       "buscar": "Monitor Huascar en 1903",
+       "archivo": "File:Monitor Huascar en 1903.JPG",
+       "pie": "EL HUÁSCAR · 1903",
+       "aparecerEn": "caldera",
+       "duracionSeg": 4
+      }
+     ],
+     "contexto": {
+      "texto": "¿CHATARRA?",
+      "dice": "kilo"
+     }
+    }
+   },
+   {
+    "titulo": "¿QUIÉN TIENE RAZÓN?",
+    "bloques": [
+     {
+      "texto": "Con los años lo convirtió en santuario, y no solo de los suyos. En la cámara del comandante está el retrato de Grau. Y donde cayó hay una placa de la Armada de Chile. Dice: «caído en defensa de su patria». Casi las palabras que Grau usó para Prat.",
+      "tramo": [
+       37,
+       39
+      ],
+      "planos": [
+       {
+        "centro": [
+         -73.08,
+         -36.69
+        ],
+        "zoom": 9.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -73.08,
+         -36.69
+        ],
+        "zoom": 10.2,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "cayó"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Huascar Chapel 251",
+        "archivo": "File:Huascar Chapel 251.jpg",
+        "pie": "EL ORATORIO A BORDO · HOY",
+        "aparecerEn": "santuario",
+        "duracionSeg": 3.2
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Huascar2",
+        "archivo": "File:Huascar2.jpg",
+        "pie": "EL RETRATO DE GRAU · 2005",
+        "aparecerEn": "cámara",
+        "duracionSeg": 3.6
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Huascar en Talcahuano 01",
+        "archivo": "File:Huascar en Talcahuano 01.jpg",
+        "pie": "PLACA DE LA ARMADA CHILENA",
+        "aparecerEn": "placa",
+        "duracionSeg": 4
+       }
+      ]
+     },
+     {
+      "texto": "Ahora sí: ¿quién tiene razón? Con el derecho de guerra en la mano, es corto: si capturas un buque de guerra enemigo, es tuyo. El jurista James Brown Scott lo explicaba en 1917: ni siquiera hace falta un tribunal. Y el tratado de paz con el Perú no menciona al Huáscar.",
+      "tramo": [
+       39,
+       39
+      ],
+      "planos": [
+       {
+        "centro": [
+         -73,
+         -27
+        ],
+        "zoom": 3.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -73,
+         -27
+        ],
+        "zoom": 4.3,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "jurista"
+       },
+       {
+        "centro": [
+         -73,
+         -27
+        ],
+        "zoom": 4.8,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "tratado"
+       }
+      ],
+      "contexto": {
+       "texto": "CAPTURA = PROPIEDAD",
+       "dice": "tuyo"
+      },
+      "iconos": [
+       {
+        "lon": -70.6,
+        "lat": -28,
+        "icono": "tribunal",
+        "aparecerEn": "tribunal",
+        "duracionSeg": 4,
+        "escala": 1.3
+       },
+       {
+        "lon": -75.5,
+        "lat": -18,
+        "icono": "tratado",
+        "aparecerEn": "tratado",
+        "duracionSeg": 4,
+        "escala": 1.3
+       }
+      ],
+      "fuente": {
+       "texto": "J. B. Scott, AJIL, 1917",
+       "dice": "jurista"
+      }
+     },
+     {
+      "texto": "Por eso, en el Perú hay quien lo pide como un gesto. En 2016, unos cincuenta congresistas propusieron que volviera de visita: noventa días, por el bicentenario.",
+      "tramo": [
+       39,
+       39
+      ],
+      "planos": [
+       {
+        "centro": [
+         -77.04,
+         -12.05
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -77.04,
+         -12.05
+        ],
+        "zoom": 7.0,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "congresistas"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -77.04,
+        "lat": -12.05,
+        "texto": "LIMA",
+        "tipo": "pin",
+        "aparecerEn": "Perú"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "90 DÍAS",
+        "sub": "DE VISITA EN EL PERÚ",
+        "tipo": "cifra",
+        "aparecerEn": "noventa",
+        "duracionSeg": 3.6
+       }
+      ],
+      "contexto": {
+       "texto": "PERÚ: UN GESTO",
+       "dice": "gesto"
+      }
+     },
+     {
+      "texto": "Otros peruanos no lo quieren de vuelta. El vicealmirante retirado Jorge Montoya dijo que es «un trofeo de guerra», y que el tema terminó cuando Grau dejó de mandarlo.",
+      "tramo": [
+       39,
+       39
+      ],
+      "planos": [
+       {
+        "centro": [
+         -77.04,
+         -12.05
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -77.04,
+         -12.05
+        ],
+        "zoom": 7.9,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "retirado"
+       }
+      ],
+      "contexto": {
+       "texto": "«UN TROFEO DE GUERRA»",
+       "dice": "trofeo"
+      },
+      "fuente": {
+       "texto": "Declaraciones a El Comercio, citadas por RPP",
+       "dice": "dijo"
+      },
+      "iconos": [
+       {
+        "lon": -77.4,
+        "lat": -12.2,
+        "icono": "barco",
+        "aparecerEn": "terminó",
+        "duracionSeg": 4,
+        "escala": 1.3
+       }
+      ]
+     },
+     {
+      "texto": "En 2021, un ministro chileno contestó que el buque honra a los muertos de los dos países. Y el alcalde de Talcahuano, que de ahí no se mueve.",
+      "tramo": [
+       39,
+       39
+      ],
+      "planos": [
+       {
+        "centro": [
+         -73.08,
+         -36.69
+        ],
+        "zoom": 9.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -73.08,
+         -36.69
+        ],
+        "zoom": 9.6,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "Talcahuano"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Buque museo Huascar",
+        "archivo": "File:Buque museo Huascar.jpg",
+        "pie": "EL HUÁSCAR, BUQUE MUSEO · TALCAHUANO",
+        "aparecerEn": "buque",
+        "duracionSeg": 4
+       }
+      ],
+      "contexto": {
+       "texto": "CHILE: NO SE MUEVE",
+       "dice": "países"
+      }
+     },
+     {
+      "texto": "En 2010 apareció una tercera idea. El vicepresidente del Perú, Luis Giampietri, marino retirado, propuso, a título personal, hundirlo. Una tumba en el mar para los dos héroes. Así se terminaría, dijo, «lo que quiso hacer la dotación del Huáscar».",
+      "tramo": [
+       39,
+       39
+      ],
+      "planos": [
+       {
+        "centro": [
+         -74.2,
+         -34
+        ],
+        "zoom": 5.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -73.6,
+         -36.4
+        ],
+        "zoom": 7.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "mar"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "2010",
+        "sub": "LA TERCERA IDEA: HUNDIRLO",
+        "tipo": "cifra",
+        "aparecerEn": "tercera",
+        "duracionSeg": 3.4
+       }
+      ],
+      "iconos": [
+       {
+        "lon": -73.1,
+        "lat": -36.62,
+        "icono": "barco",
+        "aparecerEn": "hundirlo",
+        "duracionSeg": 7,
+        "escala": 1.1,
+        "ruta": [
+         [
+          -73.1,
+          -36.62
+         ],
+         [
+          -73.35,
+          -36.45
+         ],
+         [
+          -73.7,
+          -36.4
+         ]
+        ]
+       }
+      ],
+      "contexto": {
+       "texto": "CERRAR LO DE GAREZÓN",
+       "dice": "terminaría"
+      }
+     },
+     {
+      "texto": "Entonces, ¿por qué lo tiene Chile? Porque lo capturó peleando, y porque alcanzó a cerrar las válvulas. De quién es, está claro: de la Armada de Chile. Lo que no está claro es qué se hace con un barco donde murieron los héroes de los dos.",
+      "tramo": [
+       39,
+       39
+      ],
+      "planos": [
+       {
+        "centro": [
+         -73.08,
+         -36.69
+        ],
+        "zoom": 10.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -73.08,
+         -36.69
+        ],
+        "zoom": 10.9,
+        "entrada": "corte",
+        "deriva": 0.2,
+        "en": "válvulas"
+       },
+       {
+        "centro": [
+         -73.08,
+         -36.69
+        ],
+        "zoom": 9.0,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "murieron"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Monitor Huáscar",
+        "archivo": "File:Monitor Huáscar.jpg",
+        "pie": "EL HUÁSCAR, EMBANDERADO · 2013",
+        "aparecerEn": "claro",
+        "duracionSeg": 4
+       }
+      ],
+      "contexto": {
+       "texto": "CAPTURADO EN 1879",
+       "dice": "capturó"
+      }
+     }
+    ]
+   }
+  ],
+  "cierre": {
+   "texto": "Ciento cuarenta y siete años después, sigue a flote. ¿Tú qué harías: dejarlo en Talcahuano, prestárselo al Perú, o terminar lo que empezó Garezón?",
+   "planos": [
+    {
+     "centro": [
+      -73.08,
+      -36.69
+     ],
+     "zoom": 9.4,
+     "entrada": "zoom",
+     "deriva": 0.2,
+     "duracionSeg": 4
+    },
+    {
+     "centro": [
+      -74,
+      -26
+     ],
+     "zoom": 4.2,
+     "entrada": "zoom",
+     "deriva": 0.1
+    }
+   ],
+   "etiquetas": [
+    {
+     "lon": -73.11,
+     "lat": -36.72,
+     "texto": "EL HUÁSCAR, HOY"
+    },
+    {
+     "lon": -77.15,
+     "lat": -12.06,
+     "texto": "EL CALLAO"
+    }
+   ],
+   "serie": "LA GUERRA DEL PACÍFICO EN EL MAPA",
+   "pie": "¿Dejarlo, prestarlo o hundirlo? Te leo abajo",
+   "segundosFinales": 14
+  },
+  "fuentes": [
+   {
+    "texto": "Partes oficiales de Angamos (Garezón, Carvajal, Mac Mahon; El Peruano, 3-11-1879)",
+    "url": "https://elperuano.pe/noticia/105098-partes-oficiales-de-los-sucesos-del-combate-de-angamos"
+   },
+   {
+    "texto": "Parte oficial de Juan José Latorre sobre Angamos (1879)",
+    "url": "https://es.wikisource.org/wiki/Parte_oficial_del_capit%C3%A1n_de_fragata_chileno_Juan_Jos%C3%A9_Latorre_sobre_el_combate_de_Angamos"
+   },
+   {
+    "texto": "Memorando de Pedro Garezón sobre los restos de Grau (1890)",
+    "url": "https://es.wikisource.org/wiki/Memorando_del_teniente_primero_AP_Pedro_G%C3%A1rezon_Thomas_sobre_el_combate_naval_de_Angamos"
+   },
+   {
+    "texto": "Cartas de Miguel Grau y Carmela Carvajal (1879), Ministerio de Educación de Chile",
+    "url": "https://www.curriculumnacional.cl/614/articles-31206_recurso_pdf.pdf"
+   },
+   {
+    "texto": "Debate sobre el Huáscar en la Cámara de los Comunes, 7-8-1877 (Hansard)",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1877/aug/07/peru-the-peruvian-iron-clad-huascar"
+   },
+   {
+    "texto": "«Monitor Huáscar, nave de héroes», El Comercio (Lima), con cita de Jorge Basadre",
+    "url": "https://elcomercio.pe/eldominical/actualidad/monitor-huascar-nave-heroes-388101"
+   },
+   {
+    "texto": "La captura del Rímac, La Tercera (2022)",
+    "url": "https://www.latercera.com/culto/2022/11/16/la-desconocida-incursion-de-un-barco-de-guerra-peruano-en-punta-arenas-en-la-guerra-del-pacifico/"
+   },
+   {
+    "texto": "La muerte de Thomson en Arica, La Tercera (2022), con Rafael Mellafe y Gonzalo Bulnes",
+    "url": "https://www.latercera.com/culto/2022/12/19/el-dia-en-que-el-huascar-peleo-por-chile-y-el-tragico-fin-de-su-comandante/"
+   },
+   {
+    "texto": "G. Little, la guerra naval de 1879-1884, Scientia Militaria 24/1 (1994)",
+    "url": "https://scientiamilitaria.journals.ac.za/pub/article/download/282/324"
+   },
+   {
+    "texto": "James Brown Scott, «Property in Naval Captures», Am. J. of International Law 11 (1917)",
+    "url": "https://doi.org/10.2307/2187284"
+   },
+   {
+    "texto": "La moción peruana de 2016 y la respuesta de Jorge Montoya, RPP",
+    "url": "https://rpp.pe/politica/congreso/el-monitor-huascar-a-un-paso-de-retornar-al-peru-noticia-971044"
+   },
+   {
+    "texto": "La propuesta de Luis Giampietri (2010), Emol",
+    "url": "https://www.emol.com/noticias/nacional/2010/08/20/431673/"
+   }
+  ],
+  "descripcion": "El monitor Huáscar lo encargó el Perú y hoy flota en Talcahuano, Chile. En su cubierta murió Arturo Prat; en su torre de mando, Miguel Grau. Seguimos el barco en el mapa de 1865 a hoy: llegó como aliado de Chile, tuvo en jaque a una escuadra durante casi cinco meses, y en Angamos su propia tripulación abrió las válvulas para hundirlo. Después peleó con la otra bandera, llevó a Prat a Valparaíso y terminó convertido en santuario de los dos países. Donde las fuentes peruanas y chilenas no coinciden, van las dos versiones.\n\n¿Dejarlo en Talcahuano, prestárselo al Perú o hundirlo? Te leo en los comentarios.\n\nMapa propio; recorridos aproximados. Voz sintetizada. Las pinturas son recreaciones posteriores a los hechos."
+ }
+}
