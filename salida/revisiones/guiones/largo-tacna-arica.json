@@ -108,5 +108,13 @@
       "'se lo' es ambiguo al oido: 'votó' es verbo conjugado y no hay antecedente claro para 'lo' (se infiere 'votar'); ademas se pierde la palabra 'plebiscito', que da contexto. No bloqueante, pero mejor explicitar.",
       "Alternativa de igual longitud: 'aunque un tratado les prometió votar hace cuarenta y seis años'. Verificar que las anclas de render 'cuarenta', 'vecino' y 'torre' sigan en el texto (si), y que la tarjeta '46 AÑOS / ESPERANDO UN PLEBISCITO' aun se entienda (si, sigue en pantalla)."
     ]
+  },
+  "recorte2_apertura_2026-12-15": {
+    "aprobado": true,
+    "notas": [
+      "Sin inexactitudes: Tacna vuelve al Perú, Arica queda en Chile, 46 años (1883-1929), el tratado prometió el plebiscito a ambas provincias; 'agosto de 1929' correcto.",
+      "'Vuelve al Perú' tiene como sujeto a Tacna: la frase anterior es 'Tacna, agosto de 1929.' y el mapa/pin muestra TACNA, así que el oyente lo entiende sin problema. Mejora opcional (sin alargar mucho): 'Tacna vuelve al Perú.' en vez de 'Vuelve al Perú.' (+1 palabra), que además deja el sujeto explícito para la promesa del título.",
+      "'Ninguna de las dos' sin 'Y' suena algo seco pero claro; no bloqueante."
+    ]
   }
 }
