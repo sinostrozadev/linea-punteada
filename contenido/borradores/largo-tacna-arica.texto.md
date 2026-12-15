@@ -17,7 +17,7 @@ Texto: **NUNCA VOTARON** (alternativa: **46 AÑOS SIN VOTAR**). Prompt GPT en el
 ## GUION (voz)
 
 ### APERTURA (≤ 20 s)
-Tacna, 28 de agosto de 1929. La ciudad vuelve al Perú sin haber votado nunca, aunque un tratado le prometió un plebiscito hace cuarenta y seis años. Según la prensa peruana, un vecino, Edgar Empson, sube a la torre de la catedral y cuelga ahí la bandera.
+Tacna, agosto de 1929. La ciudad vuelve al Perú. Arica, al lado, se queda en Chile. Y ninguna de las dos votó nunca, aunque un tratado les prometió votar hace cuarenta y seis años. Según la prensa peruana, un vecino, Edgar Empson, sube a la torre de la catedral y cuelga la bandera.
 
 **[TARJETA DE TÍTULO: «LA VOTACIÓN QUE NUNCA SE HIZO» — clave: NUNCA]**
 

@@ -6,7 +6,7 @@
  */
 import { estimarTiempos, planificar, type Plan, type Tiempos } from '../comun/plan';
 import { contarPalabras } from '../comun/guion';
-import { T_TITULO, type Visual } from '../frontera/visual';
+import { tTitulo, type Visual } from '../frontera/visual';
 import { lineasConPlanos } from '../lugar/compartido/visualV2';
 import { limitesEscala, vistaGeneral, type Contexto, type ContextoV2 } from '../ruta/camara';
 import { visualRuta } from '../ruta/modelo';
@@ -103,7 +103,7 @@ export const modeloLargo = (g: GuionLargo, plan: Plan, tr: Trazado): ModeloLargo
     c: ctx,
     planos: vis.v2 ? vis.planos : [],
     conPlanos: vis.v2 ? lineasConPlanos(flat) : plan.bloques.map(() => false),
-    inicios: plan.bloques.map((b, i) => (i === 0 ? T_TITULO : b.linea.inicio)),
+    inicios: plan.bloques.map((b, i) => (i === 0 ? tTitulo(flat) : b.linea.inicio)),
     yPlano: LARGO.camY,
   };
   return { flat, tr, tramos, rec, ctx, vis, v2 };
@@ -136,7 +136,7 @@ export const problemasDeRitmo = (g: GuionLargo, plan: Plan, m: ModeloLargo): Pro
   };
   const fin = plan.cierreDesde / plan.fps;
   const { vis } = m;
-  const cambios: number[] = [0, T_TITULO];
+  const cambios: number[] = [0, tTitulo(m.flat)];
   const planosGuion = vis.planos.filter((p) => !p.micro);
   planosGuion.forEach((p) => cambios.push(p.t0));
   const capas = [...vis.areas, ...vis.etiquetas, ...vis.cotas, ...vis.iconos, ...vis.resaltes, ...vis.tarjetas, ...vis.fotos, ...vis.polaroids, ...vis.contextos, ...vis.fuentes];

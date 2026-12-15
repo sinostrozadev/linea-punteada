@@ -10,7 +10,7 @@
     "#peru",
     "#chile"
   ],
-  "miniatura": "salida/caratulas/tacna-arica.png",
+  "miniatura": "salida/caratulas/tacna-arica-mapa.png",
   "props": {
     "id": "largo-tacna-arica",
     "vozRitmo": "+4%",
@@ -132,7 +132,7 @@
       "mes": 8
     },
     "apertura": {
-      "texto": "Tacna, 28 de agosto de 1929. La ciudad vuelve al Perú sin haber votado nunca, aunque un tratado le prometió un plebiscito hace cuarenta y seis años. Según la prensa peruana, un vecino, Edgar Empson, sube a la torre de la catedral y cuelga ahí la bandera.",
+      "texto": "Tacna, agosto de 1929. La ciudad vuelve al Perú. Arica, al lado, se queda en Chile. Y ninguna de las dos votó nunca, aunque un tratado les prometió votar hace cuarenta y seis años. Según la prensa peruana, un vecino, Edgar Empson, sube a la torre de la catedral y cuelga la bandera.",
       "tramo": [
         0,
         0
@@ -140,10 +140,10 @@
       "planos": [
         {
           "centro": [
-            -70.246,
-            -18.006
+            -70.05,
+            -17.95
           ],
-          "zoom": 10.8,
+          "zoom": 8.5,
           "entrada": "corte",
           "deriva": 0.2
         },
@@ -152,31 +152,13 @@
             -70.246,
             -18.006
           ],
-          "zoom": 11.4,
+          "zoom": 10.4,
           "entrada": "zoom",
-          "deriva": 0.2,
-          "en": "cuarenta"
-        },
-        {
-          "centro": [
-            -70.246,
-            -18.006
-          ],
-          "zoom": 12.6,
-          "entrada": "corte",
           "deriva": 0.2,
           "en": "vecino"
         }
       ],
       "medios": [
-        {
-          "tipo": "foto",
-          "buscar": "Diario reincorporación de Tacna",
-          "archivo": "File:Diario sobre reincorporación de Tacna.jpg",
-          "pie": "DIARIO DEL 28 DE AGOSTO DE 1929",
-          "aparecerEn": 0,
-          "duracionSeg": 4
-        },
         {
           "tipo": "foto",
           "buscar": "Catedral de Tacna",
@@ -188,11 +170,35 @@
       ],
       "etiquetas": [
         {
+          "lon": -70.313,
+          "lat": -18.478,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": "Arica",
+          "desaparecerEn": "vecino"
+        },
+        {
+          "lon": -70.2,
+          "lat": -16.95,
+          "texto": "PERÚ",
+          "tipo": "pais",
+          "aparecerEn": "Perú",
+          "desaparecerEn": "vecino"
+        },
+        {
+          "lon": -69.75,
+          "lat": -19.55,
+          "texto": "CHILE",
+          "tipo": "pais",
+          "aparecerEn": "Chile",
+          "desaparecerEn": "vecino"
+        },
+        {
           "lon": -70.246,
           "lat": -18.006,
           "texto": "TACNA",
           "tipo": "pin",
-          "aparecerEn": "Tacna"
+          "aparecerEn": "vecino"
         }
       ],
       "tarjetas": [
@@ -200,14 +206,186 @@
           "texto": "46 AÑOS",
           "sub": "ESPERANDO UN PLEBISCITO",
           "tipo": "cifra",
-          "aparecerEn": "cuarenta",
-          "duracionSeg": 3.2
+          "aparecerEn": 0,
+          "duracionSeg": 12
         }
       ],
       "fuente": {
         "texto": "Según la prensa peruana (Andina, RPP)",
         "dice": "prensa"
-      }
+      },
+      "areas": [
+        {
+          "poligono": [
+            [
+              -70.84,
+              -18.12
+            ],
+            [
+              -70.35,
+              -17.6
+            ],
+            [
+              -69.5,
+              -17.3
+            ],
+            [
+              -69.511,
+              -17.505
+            ],
+            [
+              -69.511,
+              -17.505
+            ],
+            [
+              -69.587,
+              -17.573
+            ],
+            [
+              -69.684,
+              -17.649
+            ],
+            [
+              -69.806,
+              -17.665
+            ],
+            [
+              -69.853,
+              -17.703
+            ],
+            [
+              -69.842,
+              -17.785
+            ],
+            [
+              -69.803,
+              -17.899
+            ],
+            [
+              -69.803,
+              -17.99
+            ],
+            [
+              -69.839,
+              -18.094
+            ],
+            [
+              -69.925,
+              -18.207
+            ],
+            [
+              -70.059,
+              -18.283
+            ],
+            [
+              -70.185,
+              -18.325
+            ],
+            [
+              -70.282,
+              -18.325
+            ],
+            [
+              -70.375,
+              -18.351
+            ]
+          ],
+          "color": "rojo",
+          "trama": "plena",
+          "etiqueta": "TACNA",
+          "aparecerEn": 0,
+          "desaparecerEn": "vecino"
+        },
+        {
+          "poligono": [
+            [
+              -70.375,
+              -18.351
+            ],
+            [
+              -70.282,
+              -18.325
+            ],
+            [
+              -70.185,
+              -18.325
+            ],
+            [
+              -70.059,
+              -18.283
+            ],
+            [
+              -69.925,
+              -18.207
+            ],
+            [
+              -69.839,
+              -18.094
+            ],
+            [
+              -69.803,
+              -17.99
+            ],
+            [
+              -69.803,
+              -17.899
+            ],
+            [
+              -69.842,
+              -17.785
+            ],
+            [
+              -69.853,
+              -17.703
+            ],
+            [
+              -69.806,
+              -17.665
+            ],
+            [
+              -69.684,
+              -17.649
+            ],
+            [
+              -69.587,
+              -17.573
+            ],
+            [
+              -69.511,
+              -17.505
+            ],
+            [
+              -69.1,
+              -18
+            ],
+            [
+              -69.3,
+              -19
+            ],
+            [
+              -70.27,
+              -19.19
+            ],
+            [
+              -70.33,
+              -18.48
+            ]
+          ],
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "desaparecerEn": "vecino"
+        }
+      ],
+      "resaltes": [
+        {
+          "lon": -70.313,
+          "lat": -18.478,
+          "radio": 90,
+          "aparecerEn": "Arica",
+          "duracionSeg": 1.8
+        }
+      ]
     },
     "tarjetaTitulo": {
       "texto": "LA VOTACIÓN QUE NUNCA SE HIZO",
@@ -226,10 +404,10 @@
             "planos": [
               {
                 "centro": [
-                  -77.177,
-                  -11.774
+                  -70.28,
+                  -18.24
                 ],
-                "zoom": 9.6,
+                "zoom": 9.2,
                 "entrada": "zoom",
                 "deriva": 0.2
               },
@@ -238,13 +416,29 @@
                   -77.177,
                   -11.774
                 ],
-                "zoom": 10.2,
-                "entrada": "corte",
+                "zoom": 9.4,
+                "entrada": "zoom",
                 "deriva": 0.2,
-                "en": "Ancón"
+                "en": "volver"
               }
             ],
             "etiquetas": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "texto": "TACNA",
+                "tipo": "pin",
+                "aparecerEn": "Tacna",
+                "desaparecerEn": "volver"
+              },
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "texto": "ARICA",
+                "tipo": "pin",
+                "aparecerEn": "Arica",
+                "desaparecerEn": "volver"
+              },
               {
                 "lon": -77.177,
                 "lat": -11.774,
@@ -273,7 +467,184 @@
             "contexto": {
               "texto": "OCTUBRE DE 1883",
               "dice": "octubre"
-            }
+            },
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -70.84,
+                    -18.12
+                  ],
+                  [
+                    -70.35,
+                    -17.6
+                  ],
+                  [
+                    -69.5,
+                    -17.3
+                  ],
+                  [
+                    -69.511,
+                    -17.505
+                  ],
+                  [
+                    -69.511,
+                    -17.505
+                  ],
+                  [
+                    -69.587,
+                    -17.573
+                  ],
+                  [
+                    -69.684,
+                    -17.649
+                  ],
+                  [
+                    -69.806,
+                    -17.665
+                  ],
+                  [
+                    -69.853,
+                    -17.703
+                  ],
+                  [
+                    -69.842,
+                    -17.785
+                  ],
+                  [
+                    -69.803,
+                    -17.899
+                  ],
+                  [
+                    -69.803,
+                    -17.99
+                  ],
+                  [
+                    -69.839,
+                    -18.094
+                  ],
+                  [
+                    -69.925,
+                    -18.207
+                  ],
+                  [
+                    -70.059,
+                    -18.283
+                  ],
+                  [
+                    -70.185,
+                    -18.325
+                  ],
+                  [
+                    -70.282,
+                    -18.325
+                  ],
+                  [
+                    -70.375,
+                    -18.351
+                  ]
+                ],
+                "color": "rojo",
+                "trama": "solida",
+                "aparecerEn": "peruana",
+                "desaparecerEn": "volver"
+              },
+              {
+                "poligono": [
+                  [
+                    -70.375,
+                    -18.351
+                  ],
+                  [
+                    -70.282,
+                    -18.325
+                  ],
+                  [
+                    -70.185,
+                    -18.325
+                  ],
+                  [
+                    -70.059,
+                    -18.283
+                  ],
+                  [
+                    -69.925,
+                    -18.207
+                  ],
+                  [
+                    -69.839,
+                    -18.094
+                  ],
+                  [
+                    -69.803,
+                    -17.99
+                  ],
+                  [
+                    -69.803,
+                    -17.899
+                  ],
+                  [
+                    -69.842,
+                    -17.785
+                  ],
+                  [
+                    -69.853,
+                    -17.703
+                  ],
+                  [
+                    -69.806,
+                    -17.665
+                  ],
+                  [
+                    -69.684,
+                    -17.649
+                  ],
+                  [
+                    -69.587,
+                    -17.573
+                  ],
+                  [
+                    -69.511,
+                    -17.505
+                  ],
+                  [
+                    -69.1,
+                    -18
+                  ],
+                  [
+                    -69.3,
+                    -19
+                  ],
+                  [
+                    -70.27,
+                    -19.19
+                  ],
+                  [
+                    -70.33,
+                    -18.48
+                  ]
+                ],
+                "color": "azul",
+                "trama": "solida",
+                "aparecerEn": "chilena",
+                "desaparecerEn": "volver"
+              }
+            ],
+            "cotas": [
+              {
+                "desde": [
+                  -70.246,
+                  -18.006
+                ],
+                "hasta": [
+                  -70.313,
+                  -18.478
+                ],
+                "texto": "~60 KM",
+                "aparecerEn": "sesenta",
+                "desaparecerEn": "volver"
+              }
+            ]
           },
           {
             "texto": "Ahí Chile y el Perú firman la paz. Tarapacá pasa a Chile para siempre. Pero con Tacna y Arica hacen algo raro.",
@@ -434,7 +805,16 @@
             "fuente": {
               "texto": "Tratado de Ancón (1883), artículo 3",
               "dice": "artículo"
-            }
+            },
+            "iconos": [
+              {
+                "lon": -70.1,
+                "lat": -18.3,
+                "icono": "🗳️",
+                "escala": 1.3,
+                "aparecerEn": "vota"
+              }
+            ]
           },
           {
             "texto": "Es un territorio chico: va del río Sama, al norte, hasta el río Camarones, al sur. Tiene un puerto, Arica, y una ciudad en el valle, Tacna.",
@@ -655,7 +1035,23 @@
             "contexto": {
               "texto": "CHILE: TAMBIÉN LOS QUE VIVEN",
               "dice": "viven"
-            }
+            },
+            "iconos": [
+              {
+                "lon": -70.33,
+                "lat": -17.96,
+                "icono": "👶",
+                "escala": 1.1,
+                "aparecerEn": "nacidos"
+              },
+              {
+                "lon": -70.16,
+                "lat": -18.05,
+                "icono": "🏠",
+                "escala": 1.1,
+                "aparecerEn": "viven"
+              }
+            ]
           },
           {
             "texto": "En 1898 los dos gobiernos firman un protocolo para destrabarlo. El Congreso chileno nunca lo aprueba.",
@@ -712,22 +1108,14 @@
               "deriva": 0.3
             }
           ],
-          "resaltes": [
+          "medios": [
             {
-              "lon": -70.246,
-              "lat": -18.006,
-              "radio": 110,
-              "aparecerEn": "Tacna",
-              "duracionSeg": 2.5
-            }
-          ],
-          "etiquetas": [
-            {
-              "lon": -70.246,
-              "lat": -18.006,
-              "texto": "TACNA",
-              "tipo": "pin",
-              "aparecerEn": "Tacna"
+              "tipo": "foto",
+              "buscar": "Ciudad y Campo Album de Tacna mercado",
+              "archivo": "File:(CCC No. 44, 1929) - Ciudad y Campo, Album de Tacna (7).png",
+              "pie": "MERCADO PÚBLICO DE TACNA · 1929",
+              "aparecerEn": "cancillerías",
+              "duracionSeg": 4
             }
           ]
         }
@@ -765,7 +1153,16 @@
             "contexto": {
               "texto": "CHILENIZACIÓN",
               "dice": "chilenización"
-            }
+            },
+            "iconos": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "bandera",
+                "escala": 1.2,
+                "aparecerEn": "chilena"
+              }
+            ]
           },
           {
             "texto": "Chile se apoyaba en el mismo tratado: el artículo tercero dice que, durante esos años, el territorio queda sujeto a la legislación y autoridades chilenas. Para Santiago, gobernarlo era cumplir el tratado.",
@@ -842,7 +1239,16 @@
             "contexto": {
               "texto": "CHILE: GOBERNAR ERA CUMPLIR",
               "dice": "Santiago"
-            }
+            },
+            "tarjetas": [
+              {
+                "texto": "ART. 3",
+                "sub": "LEGISLACIÓN Y AUTORIDADES CHILENAS",
+                "tipo": "cifra",
+                "aparecerEn": "artículo",
+                "duracionSeg": 4
+              }
+            ]
           },
           {
             "texto": "En 1900 se cierran las escuelas peruanas de Tacna. Al año siguiente abren las escuelas del Estado chileno.",
@@ -877,7 +1283,17 @@
                 "sub": "CIERRAN LAS ESCUELAS PERUANAS",
                 "tipo": "cifra",
                 "aparecerEn": "1900",
-                "duracionSeg": 3.4
+                "duracionSeg": 2.8
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Ciudad y Campo Album de Tacna liceo",
+                "archivo": "File:(CCC No. 44, 1929) - Ciudad y Campo, Album de Tacna (5).png",
+                "pie": "LICEO DE HOMBRES DE TACNA · 1929",
+                "aparecerEn": "Tacna",
+                "duracionSeg": 4
               }
             ]
           },
@@ -1061,7 +1477,17 @@
             "contexto": {
               "texto": "SIN RELACIONES",
               "dice": "rompiendo"
-            }
+            },
+            "iconos": [
+              {
+                "lon": -72.6,
+                "lat": -16.2,
+                "icono": "🤝",
+                "escala": 1.4,
+                "tachado": true,
+                "aparecerEn": "rompiendo"
+              }
+            ]
           }
         ],
         "siguiente": {
@@ -1094,7 +1520,26 @@
           "contexto": {
             "texto": "FUERA DE LOS TRATADOS",
             "dice": "tratado"
-          }
+          },
+          "tarjetas": [
+            {
+              "texto": "1911",
+              "sub": "GRUPOS QUE NO SON EL GOBIERNO",
+              "tipo": "cifra",
+              "aparecerEn": "grupos",
+              "duracionSeg": 3.6
+            }
+          ],
+          "iconos": [
+            {
+              "lon": -70.2,
+              "lat": -19.0,
+              "icono": "📜",
+              "escala": 1.2,
+              "tachado": true,
+              "aparecerEn": "tratado"
+            }
+          ]
         }
       },
       {
@@ -1325,7 +1770,20 @@
             "contexto": {
               "texto": "CIFRAS EN DISPUTA",
               "dice": "cifras"
-            }
+            },
+            "tarjetas": [
+              {
+                "texto": "¿CUÁNTAS?",
+                "sub": "NINGUNA CIFRA ESTÁ CONFIRMADA",
+                "tipo": "cifra",
+                "aparecerEn": "familias",
+                "duracionSeg": 4,
+                "pictos": {
+                  "icono": "🏠",
+                  "n": 6
+                }
+              }
+            ]
           },
           {
             "texto": "Para el Perú, fue una expulsión para ganar la votación antes de hacerla. Pero la campaña tenía dos lados: en 1925 la revista limeña Mundial publica para Tacna y Arica: «Tened confianza, seréis peruanos».",
@@ -1357,7 +1815,16 @@
             "contexto": {
               "texto": "PERÚ: UNA EXPULSIÓN",
               "dice": "expulsión"
-            }
+            },
+            "iconos": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "🗳️",
+                "escala": 1.3,
+                "aparecerEn": "votación"
+              }
+            ]
           },
           {
             "texto": "Tampoco en Chile las apoyaron todos. Al líder obrero Luis Emilio Recabarren, que se les opuso en Iquique, las Ligas lo acusaron de estar vendido al oro peruano.",
@@ -1398,6 +1865,14 @@
             "contexto": {
               "texto": "«VENDIDO AL ORO PERUANO»",
               "dice": "vendido"
+            },
+            "polaroid": {
+              "buscar": "Luis Emilio Recabarren",
+              "archivo": "File:L.E Recabarren 0023.jpg",
+              "pie": "Luis Emilio Recabarren, líder obrero chileno",
+              "aparecerEn": "Recabarren",
+              "duracionSeg": 5,
+              "lado": "izquierda"
             }
           },
           {
@@ -1431,10 +1906,15 @@
               "texto": "Sergio González Miranda, en La Tercera (2021)",
               "dice": "González"
             },
-            "contexto": {
-              "texto": "NI PROMOVIDAS NI CONTENIDAS",
-              "dice": "promovieron"
-            }
+            "tarjetas": [
+              {
+                "texto": "NI PROMOVIDAS",
+                "sub": "NI CONTENIDAS",
+                "tipo": "cifra",
+                "aparecerEn": "promovieron",
+                "duracionSeg": 4
+              }
+            ]
           }
         ],
         "siguiente": {
@@ -1903,7 +2383,20 @@
             "clave": [
               "Jorge Basadre",
               "veintitrés"
-            ]
+            ],
+            "iconos": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "⚠️",
+                "escala": 1.2,
+                "aparecerEn": "ataques"
+              }
+            ],
+            "fuente": {
+              "texto": "Según la prensa peruana",
+              "dice": "prensa"
+            }
           },
           {
             "texto": "Chile sostiene que la votación sí se puede hacer, y que la comisión no tiene por qué suspenderla.",
@@ -1925,7 +2418,16 @@
             "contexto": {
               "texto": "CHILE: SÍ SE PUEDE VOTAR",
               "dice": "sostiene"
-            }
+            },
+            "iconos": [
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "icono": "🗳️",
+                "escala": 1.3,
+                "aparecerEn": "votación"
+              }
+            ]
           },
           {
             "texto": "En enero de 1926 Pershing deja Arica, enfermo. Lo reemplaza otro general, William Lassiter. En marzo se abren las inscripciones.",
@@ -1971,7 +2473,15 @@
                 "tipo": "pin",
                 "aparecerEn": "Arica"
               }
-            ]
+            ],
+            "polaroid": {
+              "buscar": "William Lassiter general",
+              "archivo": "File:LASSITER, WILLIAM. GENERAL LCCN2016860541.jpg",
+              "pie": "General William Lassiter",
+              "aparecerEn": "Lassiter",
+              "duracionSeg": 5,
+              "lado": "izquierda"
+            }
           },
           {
             "texto": "Ese mismo mes, Lassiter le escribe a Washington: las condiciones no permiten una votación limpia, y le toca a Chile arreglarlas. El Perú avisa que no va a inscribir a nadie mientras siga igual.",
@@ -2007,7 +2517,25 @@
             "contexto": {
               "texto": "NO HAY CONDICIONES",
               "dice": "limpia"
-            }
+            },
+            "iconos": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "✉️",
+                "escala": 1.2,
+                "aparecerEn": "escribe",
+                "desaparecerEn": "Perú"
+              },
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "🗳️",
+                "escala": 1.3,
+                "tachado": true,
+                "aparecerEn": "inscribir"
+              }
+            ]
           },
           {
             "texto": "El 14 de junio de 1926 la comisión aprueba una frase que lo cierra todo: un plebiscito libre y justo es impracticable. El delegado chileno responde que la comisión no tenía derecho a decidir eso.",
@@ -2048,7 +2576,16 @@
             "contexto": {
               "texto": "IMPRACTICABLE",
               "dice": "impracticable"
-            }
+            },
+            "iconos": [
+              {
+                "lon": -70.1,
+                "lat": -18.3,
+                "icono": "⚖️",
+                "escala": 1.3,
+                "aparecerEn": "derecho"
+              }
+            ]
           },
           {
             "texto": "Washington prueba una salida más rara: que Tacna y Arica no sean ni chilenas ni peruanas, sino de Bolivia. Chile dice que lo va a estudiar. El Perú dice que no.",
@@ -2118,7 +2655,23 @@
             "contexto": {
               "texto": "¿Y SI FUERA BOLIVIANA?",
               "dice": "Bolivia"
-            }
+            },
+            "iconos": [
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "icono": "🔍",
+                "escala": 1.1,
+                "aparecerEn": "estudiar"
+              },
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "❌",
+                "escala": 1.1,
+                "aparecerEn": "no#2"
+              }
+            ]
           }
         ],
         "siguiente": {
@@ -2151,7 +2704,82 @@
           "contexto": {
             "texto": "PARTIR EL MAPA",
             "dice": "partir"
-          }
+          },
+          "iconos": [
+            {
+              "lon": -70.375,
+              "lat": -18.351,
+              "icono": "✂️",
+              "escala": 1.0,
+              "ruta": [
+                [
+                  -70.375,
+                  -18.351
+                ],
+                [
+                  -70.282,
+                  -18.325
+                ],
+                [
+                  -70.185,
+                  -18.325
+                ],
+                [
+                  -70.059,
+                  -18.283
+                ],
+                [
+                  -69.925,
+                  -18.207
+                ],
+                [
+                  -69.839,
+                  -18.094
+                ],
+                [
+                  -69.803,
+                  -17.99
+                ],
+                [
+                  -69.803,
+                  -17.899
+                ],
+                [
+                  -69.842,
+                  -17.785
+                ],
+                [
+                  -69.853,
+                  -17.703
+                ],
+                [
+                  -69.806,
+                  -17.665
+                ],
+                [
+                  -69.684,
+                  -17.649
+                ],
+                [
+                  -69.587,
+                  -17.573
+                ],
+                [
+                  -69.511,
+                  -17.505
+                ]
+              ],
+              "duracionSeg": 3.5,
+              "aparecerEn": "partir"
+            },
+            {
+              "lon": -70.313,
+              "lat": -18.478,
+              "icono": "🚂",
+              "escala": 1.2,
+              "aparecerEn": "tren"
+            }
+          ]
         }
       },
       {
@@ -2398,7 +3026,7 @@
                 "buscar": "Mapa Provincia de Tacna 1929",
                 "archivo": "File:Mapa de la Provincia de Tacna correspondiente a los recientes arreglos con el Perú (1929).jpg",
                 "pie": "MAPA CHILENO DE LA DIVISIÓN · 1929",
-                "aparecerEn": "artículo",
+                "aparecerEn": "Biblioteca",
                 "duracionSeg": 4
               }
             ],
@@ -2623,7 +3251,16 @@
             "contexto": {
               "texto": "NADA A UN TERCERO",
               "dice": "ceder"
-            }
+            },
+            "iconos": [
+              {
+                "lon": -70.1,
+                "lat": -18.3,
+                "icono": "🤝",
+                "escala": 1.2,
+                "aparecerEn": "acuerdo"
+              }
+            ]
           },
           {
             "texto": "El tratado le da a Chile treinta días, desde el canje de las ratificaciones, para entregar Tacna.",
@@ -2883,6 +3520,7 @@
         "url": "https://rpp.pe/lima/actualidad/tacna-y-la-historia-de-la-procesion-de-la-bandera-noticia-720475"
       }
     ],
-    "descripcion": "El Tratado de Ancón (1883) dejó Tacna y Arica bajo Chile por diez años: después, un plebiscito decidiría. Nunca se hizo. Seguimos en el mapa los 46 años que vinieron: quién votaba, la chilenización y las Ligas Patrióticas, el arbitraje de Coolidge, la comisión de Pershing y Lassiter que declaró el plebiscito impracticable, y el Tratado de Lima de 1929, que dejó Tacna para el Perú y Arica para Chile. En cada punto disputado van las dos versiones. Mapa propio; límites y recorridos aproximados. Voz sintetizada."
+    "descripcion": "El Tratado de Ancón (1883) dejó Tacna y Arica bajo Chile por diez años: después, un plebiscito decidiría. Nunca se hizo. Seguimos en el mapa los 46 años que vinieron: quién votaba, la chilenización y las Ligas Patrióticas, el arbitraje de Coolidge, la comisión de Pershing y Lassiter que declaró el plebiscito impracticable, y el Tratado de Lima de 1929, que dejó Tacna para el Perú y Arica para Chile. En cada punto disputado van las dos versiones. Mapa propio; límites y recorridos aproximados. Voz sintetizada.",
+    "formula": "directa"
   }
 }

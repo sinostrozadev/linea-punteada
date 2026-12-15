@@ -267,3 +267,8 @@ Argentina dejó de ser potencia?" 347 K; Orbi Explicando: Centroamérica 126 K; 
    la capa se corta cuando termina la línea aunque `duracionSeg` diga más (la foto del Morro en el largo de 1975 quedaba en 1,3 s).
    Ponla en una palabra temprana o en una línea más larga. El validador lo rechaza (`problemasDeRitmo`, regla `foto`, en
    `src/plantillas/largo/modelo.ts`; lo corre `preparar-largo.mts`, también en la nube).
+8. **Cuadro 0 con conflicto visible y nada plano** (hoja de contacto de Tacna, 2026-12-15: arrancaba en desierto satelital vacío,
+   seguía con un diario borroso y tenía tramos de 30 s del mismo mapa): el cuadro 0 muestra el conflicto (mapa coloreado, cara o
+   cifra), nunca paisaje vacío ni documento borroso; la promesa se dice antes del segundo 10; ningún tramo > 15 s con el mismo
+   lenguaje visual (alternar mapa, foto/video, tarjeta, polaroid, globo, iconos). En el JSON: `"formula": "directa"` en `props` y
+   algo con `"aparecerEn": 0` en la apertura (área, tarjeta, etiqueta o medio); `scripts/validar-guion.mts` lo rechaza si falta.

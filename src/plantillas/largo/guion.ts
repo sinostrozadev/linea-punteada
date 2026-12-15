@@ -56,6 +56,8 @@ export const CamposLargo = z.object({
   /** Velocidad de la voz ("+4%" por defecto). Ver comun/guion.ts. */
   vozRitmo: z.string().regex(/^[+-]\d{1,2}%$/).optional(),
   acento: AcentoVideo.optional(),
+  /** "directa": lo que la apertura pide en el momento 0 (foto, área, tarjeta) ya está en el cuadro 0 (sin el piso de 0,9 s). */
+  formula: z.enum(['clasica', 'directa']).optional(),
   mapa: MapaLargo,
   /** Cold open ≤ 20 s de voz: imperativo visual sobre el mapa + lo raro + LA pregunta. Debe declarar ≥ 1 plano. */
   apertura: BloqueLargo.extend({ planos: z.array(Plano).min(1).max(8) }),
@@ -93,6 +95,7 @@ export type Aplanado = {
   voz?: GuionLargo['voz'];
   vozRitmo?: string;
   acento?: GuionLargo['acento'];
+  formula?: GuionLargo['formula'];
   cabecera: string;
   mapa: MapaLargo;
   gancho: GuionLargo['apertura'] & { rotulo: string };
@@ -122,6 +125,7 @@ export const aplanar = (g: GuionLargo): Aplanado => ({
   voz: g.voz,
   vozRitmo: g.vozRitmo,
   acento: g.acento,
+  formula: g.formula,
   cabecera: g.tarjetaTitulo.texto.slice(0, 44),
   mapa: g.mapa,
   gancho: { ...g.apertura, rotulo: g.tarjetaTitulo.texto.slice(0, 28) },
