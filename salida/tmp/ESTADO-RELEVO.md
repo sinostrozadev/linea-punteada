@@ -6,7 +6,7 @@
 | lun 14 12:00 | grau-prat | r2 · 4,0 | SUBIDO `CY28-6RNBlE`, publishAt 2026-12-14T15:00Z verificado, processing succeeded |
 | lun 14 18:00 | libros-lima | r3 · 4,0 | SUBIDO `IXH2dtVCeZM`, publishAt 2026-12-14T21:00Z verificado, succeeded |
 | mar 15 12:00 | gracias-a-la-vida | r3 · 4,0 | SUBIDO `i5XhbhB_nCY`, publishAt 2026-12-15T15:00Z verificado, succeeded |
-| mar 15 18:00 | eiffel-arica | r3 · 4,0 | APROBADO; run nube 49224344114 → auto-cola (salida/tmp/auto-cola-3.log) sube a 2026-12-15 18:00 |
+| mar 15 18:00 | eiffel-arica | r3 · 4,0 | SUBIDO `vGxdSL8OpVw` (rescatado por descripción >5000 B), publishAt 2026-12-15T21:00Z, succeeded, hoja OK |
 | mié 16 12:00 | copa-america-penales | r3 · 4,0 | SUBIDO `L0ju6PKWHSE`, publishAt 2026-12-16T15:00Z, succeeded, hoja OK |
 | mié 16 18:00 | peru-en-arica | r2 · 4,0 | SUBIDO `PiEilSxhUA8` (rescatado: descripción >5000 bytes → meta.mts + reprogramar), publishAt 2026-12-16T21:00Z, succeeded, hojas OK |
 | jue 17 12:00 | covadonga | r2 · 4,0 | SUBIDO `SJdfVwuofMQ`, publishAt 2026-12-17T15:00Z, succeeded, hoja OK |
@@ -15,9 +15,9 @@
 | vie 18 18:00 | futaleufu | r3 · 4,0 | SUBIDO `xaWyiQNUJCs`, publishAt 2026-12-18T21:00Z, succeeded, 113 s, hoja OK |
 | sáb 19 12:00 | neruda-cruce-andes | r2 · 4,0 | SUBIDO `cDGv9O4T6XM`, publishAt 2026-12-19T15:00Z, succeeded, hoja OK |
 | sáb 19 18:00 | ohiggins-lima | r2 · 4,14 | APROBADO (+2 ajustes de precisión de Claude); auto-cola-7.log sube a 2026-12-19 18:00 |
-| dom 20 12:00 | bandera-de-los-andes (D) | r2 · 4,0 | APROBADO; auto-cola-5.log sube a 2026-12-20 12:00 |
-| dom 20 18:00 | tacna-arica-trailer | r3 · 4,0 | APROBADO; render RETENIDO hasta que se apruebe el largo |
-| dom 20 19:00 | largo-tacna-arica | r2 en revisión (aa2cee4224cd58af2); preparar-largo corriendo (scratchpad/tacna/prep5.log) | carátula GPT pedida 03:17 (salida/tmp/caratula-tacna.log) |
+| dom 20 12:00 | bandera-de-los-andes (D) | r2 · 4,0 | SUBIDO `LZKuM6BMoQQ`, publishAt 2026-12-20T15:00Z, succeeded, hoja OK (~63 s) |
+| dom 20 18:00 | tacna-arica-trailer | r3 · 4,0 | run 49227216261 → auto-cola-8.log sube a 2026-12-20 18:00 |
+| dom 20 19:00 | largo-tacna-arica | r3 · 4,0 (excepción del coordinador; repaso total de hechos) | producir-largo run 49227176197; carátula GPT OK en salida/caratulas/tacna-arica.png; falta bajar-largo, hoja, subir-largo, miniatura, verificar processing≠P0D |
 
 Reserva esta semana (contenido/reserva/): tren-arica-la-paz, sag-manzana, tren-trasandino, gas-argentina-chile, abrazo-del-estrecho, morro-de-arica, bariloche-chileno, chilenos-en-argentina, titicaca-PREMISA-FALSA, puna-de-atacama-REPETIDO. Veredictos en salida/revisiones/guiones/2026-12-14-frontera-<slug>.json.
 

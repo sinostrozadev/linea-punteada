@@ -1,4 +1,4 @@
-# Largo — ¿Por qué Tacna es peruana y Arica chilena? El voto que nunca se hizo (16:9, ~9:0x (pendiente)) · dom 20-12-2026 19:00
+# Largo — ¿Por qué Tacna es peruana y Arica chilena? El voto que nunca se hizo (16:9, 9:00) · dom 20-12-2026 19:00
 
 Serie: **La Guerra del Pacífico en el mapa** (3.º, tras Iquique 1879 y Lima 1881; texto 100 % nuevo; los hechos de Ancón, Tarata y el tratado de 1929 se
 reutilizan de los Shorts "prometieron votar" y "Tacna 1929", reescritos).
@@ -69,7 +69,7 @@ Preside una comisión de tres: un estadounidense, un chileno y un peruano. Tiene
 
 ### 5. IMPRACTICABLE
 Desde el primer mes llegan denuncias de los dos lados, y la tensión sube en Tacna y Arica.
-El Perú denuncia ataques a sus votantes y a sus delegados. Según la prensa peruana, a un estudiante de veintitrés años, Jorge Basadre, nacido en Tacna bajo administración chilena, le parten la frente de una pedrada. Con los años sería uno de los grandes historiadores del Perú.
+El Perú denuncia ataques a sus votantes y a sus delegados. Según sus biógrafos, a un estudiante de veintitrés años, Jorge Basadre, nacido en Tacna bajo administración chilena, le parten la frente de una pedrada. Con los años sería uno de los grandes historiadores del Perú.
 Chile sostiene que la votación sí se puede hacer, y que la comisión no tiene por qué suspenderla.
 En enero de 1926 Pershing deja Arica, enfermo. Lo reemplaza otro general, William Lassiter. En marzo se abren las inscripciones.
 Ese mismo mes, Lassiter le escribe a Washington: las condiciones no permiten una votación limpia, y le toca a Chile arreglarlas. El Perú avisa que no va a inscribir a nadie mientras siga igual.
@@ -102,7 +102,8 @@ Cuarenta y seis años esperando una votación. La bandera de la torre subió sin
 - Mapa: globo relieve (mes 8, invierno austral). Línea = el viaje de la cuestión: Ancón → Arica/Tacna → Washington (1922) → Arica (Pershing, 1925) → Tacna (1926)
   → Lima (1929) → Concordia y la línea de 1929 hasta el trifinio (14 puntos de la frontera, Natural Earth). Polígonos de Tacna-Arica, Tarata y las dos partes: aproximados.
 - Medios: 21 fotos/grabados de Commons (todas ≥ 1200 px) + 2 clips (puna; costa de Arica) + 3 polaroids (Coolidge, Pershing, Hoover). Licencias en la verificación.
-- preparar-largo: 0 problemas, ~9:0x (pendiente) (pendiente s) con +4 %. Intermedios borrados.
+- preparar-largo: 0 problemas, 9:00 (540,5 s) con +4 %. Intermedios borrados.
+- Ronda 2 (2026-12-13): 46 años coherente; postura chilena en caps. 2, 3 y 5 (art. 3 de Ancón, argumento de los curas, etapas de González Miranda, publicación de junio de 1926); Empson, procesión 1901, El Ajicito y Basadre atribuidos en la voz; quitadas las familias chilenas de 1929.
 - Ronda 2 (2026-12-13): 46 años coherente; postura chilena en caps. 2, 3 y 5 (art. 3 de Ancón, argumento de los curas, etapas de González Miranda, publicación de junio de 1926); Empson, procesión 1901, El Ajicito y Basadre atribuidos en la voz; quitadas las familias chilenas de 1929.
 - Ronda 2 (2026-12-13): 46 años coherente; postura chilena en caps. 2, 3 y 5 (art. 3 de Ancón, argumento de los curas, etapas de González Miranda, publicación de junio de 1926); Empson, procesión 1901, El Ajicito y Basadre atribuidos en la voz; quitadas las familias chilenas de 1929.
 - Carátula: falta generarla (`salida/caratulas/tacna-arica.png`, skill caratulas-con-gpt); el envoltorio ya apunta a esa ruta.
