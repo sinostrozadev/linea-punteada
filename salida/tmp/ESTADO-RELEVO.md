@@ -44,3 +44,16 @@ Reserva esta semana (contenido/reserva/): tren-arica-la-paz, sag-manzana, tren-t
 
 - 14-12 03:05: auto-cola.sh ahora lee COLA del entorno o de salida/tmp/auto-cola.txt; lanzar con `COLA="<run> <fecha> <hora>" setsid nohup bash salida/tmp/auto-cola.sh > salida/tmp/auto-cola-N.log 2>&1 < /dev/null &`.
 - 14-12 03:35: subir.sh recorta la descripción si pasa de 4900 bytes (YouTube rechaza >5000). Rescate de subida a medias: `npx tsx salida/tmp/meta.mts <vid> <bandejaId>` + reprogramar.mts.
+
+## Relevo lun 14-12 23:58 (PC reiniciado ~23:50; colas auto-cola-* MURIERON)
+- Orden del coordinador: largo en LP mar 15 ~19:00 (Tacna adelantado u otro, lo decide un investigador). Tacna queda listo para ambos casos.
+- `salida/tmp/relevo-1215.sh` (log `salida/tmp/relevo-1215.log`) sube por API (scripts/subir-nube.mts, SIN piloto):
+  1) O'Higgins (run 49226171148) → programado sáb 19 18:00; 2) tráiler Tacna (run 49227216261) → privado SIN fecha;
+  3) largo Tacna (run 49227176197, bajar-largo) → privado SIN fecha con carátula salida/caratulas/tacna-arica.png.
+  Registro de cada subida en salida/subidas/<clave>.json (videoId). Programar luego: `npx tsx scripts/reprogramar.mts <vid> <ISO-03:00>`.
+- Laguna `5aj77ilChmY` (privado sin fecha) la programa ops: vie 18 12:00.
+- `salida/tmp/sin-fecha.mts <vid>`: deja privado sin fecha sin tocar título.
+- NOTA para el agente de nube (subir-nube.mts): YouTube rechaza descripciones > 5000 BYTES; el `.slice(0, 4900)` de la línea 177 corta
+  CARACTERES (con tildes/emojis puede pasar de 5000 bytes) y, si corta, se pierden créditos de fotos (licencia CC BY exige crédito).
+  Causa: los créditos de fotos salen DOS veces (bloque "Videos y fotos de archivo" de scripts/lib/medios.mts + párrafo "Fotos: «…»"
+  escrito en el guion). Arreglo en curso por LP: guion sin párrafo de créditos + validador de largo en bytes.

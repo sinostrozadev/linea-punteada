@@ -136,6 +136,11 @@ export const textoCreditos = (imagenes: ImagenesResueltas): string => {
 /** Agrega los créditos a una descripción, antes de la línea final de hashtags si la hay. Idempotente. */
 export const agregarCreditos = (descripcion: string, creditos: string | undefined): string => {
   if (!creditos || descripcion.includes(creditos.trim())) return descripcion;
+  // Si llegan créditos estructurados de fotos, fuera el párrafo de créditos escrito a mano en el guion ("Fotos: «…»" o "Imágenes: …"):
+  // salían DOS veces y empujaban la descripción sobre los 5000 bytes que acepta YouTube (peru-en-arica y eiffel, 14-12-2026).
+  if (/commons\.wikimedia\.org/.test(creditos)) {
+    descripcion = descripcion.split('\n\n').filter((b) => !/^\s*(Fotos|Imágenes)\s*:\s*«/.test(b)).join('\n\n');
+  }
   const partes = descripcion.trimEnd().split('\n\n');
   // Los créditos de preparar-* empiezan con su propio "Fuentes:" (más completo). Antes se comparaba solo la primera línea
   // ("Fuentes:") y, si la descripción ya traía su lista de fuentes, los créditos de fotos y clips se perdían sin aviso (2026-12-01).
