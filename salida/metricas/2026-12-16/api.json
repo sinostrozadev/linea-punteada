@@ -1,17 +1,17 @@
 {
   "fecha": "2026-12-16",
-  "generadoEn": "2026-12-16T04:34:20.492Z",
+  "generadoEn": "2026-12-16T19:41:18.384Z",
   "fuente": "Data API v3 + YouTube Analytics API v2 (metricas.yml)",
   "nota": "Analytics llega con 1–2 días de retraso; \"hoy\" no está. Impresiones y CTR NO salen por esta API (solo Studio).",
   "canal": {
     "id": "UCp05AZK18-TL8pp74ntbdUw",
     "titulo": "Línea Punteada",
-    "suscriptores": 191,
-    "vistas": 138705,
-    "videos": 87
+    "suscriptores": 196,
+    "vistas": 143873,
+    "videos": 88
   },
   "ypp": {
-    "suscriptores": 191,
+    "suscriptores": 196,
     "metaSuscriptores": 1000,
     "horasLargos365": 5,
     "metaHoras": 4000,
@@ -230,8 +230,8 @@
     },
     {
       "day": "2026-12-12",
-      "views": 2782,
-      "estimatedMinutesWatched": 2188,
+      "views": 2771,
+      "estimatedMinutesWatched": 2183,
       "subscribersGained": 5,
       "subscribersLost": 1
     },
@@ -246,13 +246,13 @@
   "trafico28": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 85952,
-      "estimatedMinutesWatched": 59624
+      "views": 85941,
+      "estimatedMinutesWatched": 59618
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
       "views": 3672,
-      "estimatedMinutesWatched": 1615
+      "estimatedMinutesWatched": 1616
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
@@ -309,7 +309,7 @@
     {
       "video": "SWR-tOLjGls",
       "views": 10868,
-      "estimatedMinutesWatched": 10759,
+      "estimatedMinutesWatched": 10760,
       "averageViewDuration": 107,
       "averageViewPercentage": 85.55,
       "subscribersGained": 14,
@@ -341,7 +341,7 @@
     },
     {
       "video": "TJkoZ0Rw8y0",
-      "views": 4390,
+      "views": 4388,
       "estimatedMinutesWatched": 2646,
       "averageViewDuration": 58,
       "averageViewPercentage": 75.48,
@@ -396,8 +396,8 @@
     },
     {
       "video": "lHn0tXKi7do",
-      "views": 1539,
-      "estimatedMinutesWatched": 1225,
+      "views": 1537,
+      "estimatedMinutesWatched": 1221,
       "averageViewDuration": 80,
       "averageViewPercentage": 59.91,
       "subscribersGained": 4,
@@ -429,7 +429,7 @@
     },
     {
       "video": "cvcQZrIsbaI",
-      "views": 1497,
+      "views": 1494,
       "estimatedMinutesWatched": 783,
       "averageViewDuration": 52,
       "averageViewPercentage": 74.59,
@@ -451,7 +451,7 @@
     },
     {
       "video": "vlmOYgApkUQ",
-      "views": 1459,
+      "views": 1458,
       "estimatedMinutesWatched": 602,
       "averageViewDuration": 40,
       "averageViewPercentage": 55.69,
@@ -627,8 +627,8 @@
     },
     {
       "video": "2fnKRmQHQ6M",
-      "views": 1243,
-      "estimatedMinutesWatched": 884,
+      "views": 1240,
+      "estimatedMinutesWatched": 881,
       "averageViewDuration": 72,
       "averageViewPercentage": 58.040000000000006,
       "subscribersGained": 3,
@@ -1222,14 +1222,25 @@
   ],
   "videos": [
     {
+      "id": "L0ju6PKWHSE",
+      "titulo": "Chile ganó 2 finales a la Argentina de Messi sin hacerle gol 🇨🇱🇦🇷",
+      "publicado": "2026-12-16T15:00:09Z",
+      "duracion": "PT1M12S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1129,
+      "likes": 21,
+      "comentarios": 0
+    },
+    {
       "id": "vGxdSL8OpVw",
       "titulo": "La iglesia de Eiffel en Arica la pagó Perú. ¿Es de Eiffel? 🇵🇪🇨🇱",
       "publicado": "2026-12-15T21:00:19Z",
       "duracion": "PT1M53S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1325,
-      "likes": 38,
+      "vistas": 1409,
+      "likes": 40,
       "comentarios": 0
     },
     {
@@ -1239,9 +1250,9 @@
       "duracion": "PT1M8S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 2409,
-      "likes": 48,
-      "comentarios": 6
+      "vistas": 8872,
+      "likes": 116,
+      "comentarios": 26
     },
     {
       "id": "vuF0hcjN88M",
@@ -1294,7 +1305,7 @@
       "duracion": "PT2M",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1294,
+      "vistas": 1315,
       "likes": 25,
       "comentarios": 5
     },
@@ -1305,8 +1316,8 @@
       "duracion": "PT1M10S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1724,
-      "likes": 38,
+      "vistas": 1761,
+      "likes": 39,
       "comentarios": 4
     },
     {
@@ -1376,17 +1387,6 @@
       "comentarios": 0
     },
     {
-      "id": "L0ju6PKWHSE",
-      "titulo": "Chile ganó 2 finales a la Argentina de Messi sin hacerle gol 🇨🇱🇦🇷",
-      "publicado": "2026-12-14T01:53:02Z",
-      "duracion": "PT1M12S",
-      "privacidad": "private",
-      "publishAt": "2026-12-16T15:00:00Z",
-      "vistas": 0,
-      "likes": 0,
-      "comentarios": 0
-    },
-    {
       "id": "JKpJDX1lN6Q",
       "titulo": "Chile tomó Lima en 3 días. A este general no lo atrapó nunca",
       "publicado": "2026-12-13T22:00:27Z",
@@ -1404,7 +1404,7 @@
       "duracion": "PT1M8S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1187,
+      "vistas": 1203,
       "likes": 16,
       "comentarios": 3
     },
@@ -1415,7 +1415,7 @@
       "duracion": "PT1M7S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1338,
+      "vistas": 1347,
       "likes": 25,
       "comentarios": 6
     },
@@ -1426,7 +1426,7 @@
       "duracion": "PT2M15S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1552,
+      "vistas": 1556,
       "likes": 17,
       "comentarios": 1
     },
@@ -1437,7 +1437,7 @@
       "duracion": "PT1M15S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 536,
+      "vistas": 539,
       "likes": 7,
       "comentarios": 2
     },
@@ -1448,7 +1448,7 @@
       "duracion": "PT2M5S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1244,
+      "vistas": 1246,
       "likes": 30,
       "comentarios": 1
     },
@@ -1459,7 +1459,7 @@
       "duracion": "PT1M11S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1516,
+      "vistas": 1519,
       "likes": 28,
       "comentarios": 4
     },
@@ -1470,7 +1470,7 @@
       "duracion": "PT1M57S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1455,
+      "vistas": 1458,
       "likes": 26,
       "comentarios": 2
     },
@@ -1492,7 +1492,7 @@
       "duracion": "PT1M56S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 5629,
+      "vistas": 5643,
       "likes": 75,
       "comentarios": 3
     },
@@ -1503,7 +1503,7 @@
       "duracion": "PT1M21S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1563,
+      "vistas": 1564,
       "likes": 32,
       "comentarios": 4
     },
@@ -1514,7 +1514,7 @@
       "duracion": "PT2M6S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 10984,
+      "vistas": 11040,
       "likes": 161,
       "comentarios": 29
     },
@@ -1525,7 +1525,7 @@
       "duracion": "PT1M9S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1273,
+      "vistas": 1278,
       "likes": 13,
       "comentarios": 1
     },
@@ -1536,7 +1536,7 @@
       "duracion": "PT1M54S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1821,
+      "vistas": 1828,
       "likes": 25,
       "comentarios": 3
     },
@@ -1547,7 +1547,7 @@
       "duracion": "PT1M17S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 4393,
+      "vistas": 4397,
       "likes": 73,
       "comentarios": 9
     },
@@ -1657,9 +1657,9 @@
       "duracion": "PT1M22S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 10419,
+      "vistas": 10425,
       "likes": 205,
-      "comentarios": 34
+      "comentarios": 38
     },
     {
       "id": "nM5kAOPMiaY",
@@ -1668,7 +1668,7 @@
       "duracion": "PT1M26S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1046,
+      "vistas": 1047,
       "likes": 20,
       "comentarios": 1
     },
@@ -1778,9 +1778,9 @@
       "duracion": "PT1M22S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 10419,
+      "vistas": 10425,
       "likes": 205,
-      "comentarios": 34
+      "comentarios": 38
     },
     {
       "id": "3699jF6jxyg",
@@ -1855,7 +1855,7 @@
       "duracion": "PT1M25S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1392,
+      "vistas": 1393,
       "likes": 20,
       "comentarios": 1
     },
@@ -1877,7 +1877,7 @@
       "duracion": "PT1M26S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1275,
+      "vistas": 1276,
       "likes": 18,
       "comentarios": 7
     },
@@ -1932,7 +1932,7 @@
       "duracion": "PT1M27S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 2061,
+      "vistas": 2065,
       "likes": 54,
       "comentarios": 6
     },
@@ -1965,7 +1965,7 @@
       "duracion": "PT1M20S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 657,
+      "vistas": 660,
       "likes": 26,
       "comentarios": 1
     },
@@ -2064,7 +2064,7 @@
       "duracion": "PT2M14S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 1267,
+      "vistas": 1268,
       "likes": 33,
       "comentarios": 0
     },
@@ -2108,7 +2108,7 @@
       "duracion": "PT2M23S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 2006,
+      "vistas": 2008,
       "likes": 41,
       "comentarios": 0
     },
@@ -2196,7 +2196,7 @@
       "duracion": "PT2M11S",
       "privacidad": "public",
       "publishAt": null,
-      "vistas": 2836,
+      "vistas": 2839,
       "likes": 48,
       "comentarios": 1
     },
