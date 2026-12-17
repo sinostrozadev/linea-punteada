@@ -173,3 +173,15 @@
   sobre la bandera) y no en un resumen.
 - Lección: en `fuentes[]` va la URL COMPLETA (Emol y El Comercio redirigen a portada si falta el final), o el revisor no puede abrirla.
 - Pendiente de medir: retención frente a 5–35 vistas de los largos anteriores.
+
+### 2026-12-17 · Lectura del A/B de duración: los Shorts quedan en directa
+- Semana 07 → 14-12 a ≥ 72 h (api.json 17-12): mediana 12:00 directa 1.496 (8 piezas) contra 18:00 clásica 1.568 (7, sin tráiler):
+  1,05×, bajo el umbral pre-registrado de 1,3×. Los dos tipos tienen outliers (directa: Ushuaia 10,4 K, Gracias a la vida 11,0 K;
+  clásica: Huáscar 11,1 K, Bolivia/Arica 5,7 K): lo que separa es el tema, no la duración. Desde la semana 21 → 27-12, todos los
+  Shorts en directa (70–90 s); las 12:00 y 18:00 se mantienen como horarios.
+
+### 2026-12-17 · El ritual del jueves en la nube no tiene web
+- La rutina "LP · ritual del jueves" corrió en un entorno cuyo proxy solo deja pasar GitHub: sin fuentes no hay verificación ni revisor,
+  así que no se aprobó nada y la semana 21 → 27-12 quedó vacía (preferimos ranura vacía a guion sin verificar). Para que el ritual
+  funcione en la nube, el entorno de la rutina necesita acceso a la web (lo cambia Santiago en la configuración del entorno).
+

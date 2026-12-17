@@ -1,31 +1,38 @@
-# Revisión 13 → 15-12-2026 (semana 14 → 20-12, LP)
+# Revisión 2026-12-17 · ritual del jueves en la nube (semana 21 → 27-12) · BLOQUEADO POR RED
 
 ## Detectado
-- Descripciones de más de 5.000 bytes: los créditos de fotos salían duplicados (guion + automáticos) y dejaban la subida por Studio a medias (Perú, Eiffel en Draft, con el nombre del archivo como título).
-- El largo de Tacna (v1) abría con un desierto vacío y un diario borroso, decía la promesa a los 20 s y tenía 10 tramos de más de 12 s con el mismo desierto.
-- La plantilla `largo` no permitía una foto a pantalla completa en el cuadro 0 (había un piso de 0,9 s). Las áreas del largo se veían pálidas en un celular.
-- La carátula de Lima 1881 tenía la bandera de Chile dibujada como un tricolor horizontal.
-- `sin-fecha` no quitaba la fecha programada: YouTube la conserva si no se manda `publishAt: null`.
-- `subir-nube` no sube un video si ya hay otro con el mismo título: para reemplazar, primero hay que renombrar el viejo.
+- **La sesión en la nube no tiene acceso a la web.** El proxy rechaza con HTTP 403 ("this session's network settings don't allow this
+  host") memoriachilena.gob.cl, commons.wikimedia.org, es.wikipedia.org, bcn.cl, icj-cij.org, latercera.com, inym.org.ar, bcr.com.ar,
+  google.com. WebFetch da ENOTFOUND. Solo responden GitHub (api.github.com, raw.githubusercontent.com) y los resúmenes de WebSearch.
+- Sin abrir fuentes no se cumple "cada hecho verificado con fuente primaria" ni la comprobación de fotos en Commons, y el revisor
+  independiente tampoco puede verificar. Regla del ritual: "Sin web o una fuente caída: esa afirmación no entra" → **0 guiones aprobados**.
+- Se lanzaron 15 autores (13 Shorts, tráiler y largo); el primero en terminar reportó el bloqueo y se detuvieron todos sin dejar archivos.
+- Métricas (api.json 17-12): 201 suscriptores (meta 1.000), 5 h de largos en 365 días (meta 4.000), 136.910 vistas de Shorts en 90 días.
+  Últimos 7 días publicados: Gracias a la vida 11.003 (12:00, D) · Perú muelle en Arica 2.711 a 1 día (18:00) · Grau y Prat 1.776 ·
+  Eiffel en Arica 1.456 · Copa América 1.410 · Libros de Lima 1.333 (58,7 % visto) · Covadonga 43 (recién publicado).
+  Mejor: Gracias a la vida (obra chilena que hizo famosa una argentina: el patrón "objeto de un país en manos del otro", 36 comentarios).
+  Peor de los maduros: Libros de Lima (tema de devolución ya cerrado, sin dilema vivo).
+- **Lectura del A/B de duración (pre-registrada para hoy, DECISIONES 07-12):** semana 07 → 14-12, ≥ 72 h. Mediana 12:00 directa = 1.496
+  (8 piezas); 18:00 clásica = 1.568 (7 piezas, sin el tráiler). Razón 1,05×, bajo el umbral de 1,3× → **los Shorts quedan en directa**.
 
 ## Mejorado
-- Créditos sin duplicar (`imagenes.mts`). El validador limita la descripción a 2.800 bytes, sin contar los créditos. Hay tope de 4.900 bytes en `subir.sh`, y `compactar-desc.py` deja cualquier descripción en ≤ 4.800 bytes sin perder créditos: los CC que no caben van completos en un comentario sin fijar.
-- Largo Tacna v2 (`vuF0hcjN88M`): cuadro 0 con el mapa en rojo y azul más la tarjeta "46 AÑOS", promesa a los 8 s y los tramos planos re-dirigidos con fotos, tarjetas e iconos. El cambio de voz lo aprobó el revisor.
-- `formula: "directa"` en el largo: foto o área en el cuadro 0. `areasFuertes` en las capas del mapa, solo para el largo.
-- Carátulas: Tacna "¿Y ARICA?", solo mapa (GPT). Huáscar D3: GPT más la bandera del Perú encima; a 160 px le gana a la competencia. Lima 1881 con la bandera corregida.
+- Nada publicado. Se dejó escrita la lectura del A/B y el plan de temas de la semana (abajo) para que la sesión que retome no lo rehaga.
 
 ## Herramientas exploradas
-- GPT por el canal de pedidos de Entender Chile para dos carátulas con varias variantes, en unos 3 min cada una. Para las carátulas, una ilustración fiel le gana a una foto real de Commons a 160 px: las fotos del buque museo están a contraluz.
-- Composición de imágenes con HTML + Playwright (el ffmpeg de Remotion no trae drawtext ni overlay) y edición de PNG en Python puro.
-- Stills de Remotion (`npx remotion still … --frame`) para probar cambios de plantilla sin renderizar el video entero.
+- Prueba de red de la sesión (curl a 9 dominios): solo GitHub pasa.
 
 ## Agregado
-- docs/GUION.md §10.8: cuadro 0 con conflicto visible, promesa antes de 10 s y ningún tramo de más de 15 s con el mismo lenguaje visual. `validar-guion.mts` ahora valida largos: exige `formula: "directa"` y algo visible en el cuadro 0.
-- `salida/tmp/`: `sin-fecha.mts`, `titulo.mts`, `meta.mts`, `desc-linea.mts`, `ya-comentado.mts`, `compactar-desc.py` y `tras-estreno.sh`, que es idempotente (enlaces Short → largo, comentarios propios por tema, pantalla final, créditos).
-- `herramientas/navegador/fijar-comentario.mjs`, copiado de NR.
+- `docs/DECISIONES.md`: lectura del A/B (directa en todos los Shorts) y el bloqueo de red del ritual en la nube.
+- `docs/PLAN-SEMANAL.md`: sección de la semana 21 → 27-12 con las 15 ranuras **vacías** y los temas propuestos.
 
 ## Pendiente
-- Largo del Huáscar: el guion está en escritura. Render → revisión → subida con publishAt 19:00 → `tras-estreno.sh`. A las 14:00 hay un corte: si no hay render en marcha, sale el plan B, Tacna `vuF0hcjN88M`.
-- Jue 17 18:00: guion C "Santiago y Mendoza, otra hora", en escritura más revisor.
-- El comentario de Covadonga va el jue 17 después de las 12:00. Los créditos CC de Tacna van en un comentario cuando el video sea público.
-- Lectura del A/B D vs C el jue 17. Hito: guiones de la semana 21 → 27.
+- **URGENTE (Santiago):** la semana 21 → 27-12 no tiene ningún guion. Hay que correr el ritual en una sesión con web: local, o cambiar
+  la política de red del entorno de la rutina "LP · ritual del jueves" a acceso completo (o permitir al menos memoriachilena.gob.cl,
+  bcn.cl, commons.wikimedia.org, upload.wikimedia.org, *.wikipedia.org, icj-cij.org, gob.cl, gob.pe, argentina.gob.ar, la prensa de
+  Chile, Perú, Argentina y Bolivia). Plazo: los Shorts del lun 21-12 12:00 necesitan estar en `contenido/semana/` con ≥ 150 min de
+  margen para el render (idealmente antes del dom 20-12).
+- Carátula del largo: no se pidió (no hay largo aprobado).
+- Plan B: no existe ninguna pieza aprobada sin fecha en reserva (todas las aprobadas del 14-12 ya están programadas).
+
+## Cumplimiento
+- No se produjo ni subió nada; no hay guiones sin verificar en el repo. Ninguna afirmación de hecho entró sin fuente abierta.

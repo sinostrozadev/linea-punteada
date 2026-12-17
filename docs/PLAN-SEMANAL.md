@@ -36,6 +36,29 @@ Comparar también contra los fines de semana anteriores (el grupo dinámico sale
 4. Segunda cama musical + golpe de sonido en el remate (barato, sin evidencia medida aún).
 5. Largos: ver la propuesta de canal solo de largos (`salida/revisiones/2026-12-01.md`, Pendiente); no ejecutar sin el OK de la sesión principal.
 
+## 🔒 Semana 21 → 27-12 · ritual en la nube jue 17-12 · BLOQUEADO (sin web en la sesión): 0 guiones, todo vacío
+El ritual no pudo verificar fuentes (el proxy de la sesión solo deja pasar GitHub). Ninguna ranura tiene guion; lo debe hacer una sesión
+con web antes del lun 21-12 (detalle en `salida/revisiones/2026-12-17.md`). Lectura del A/B: todo en **directa** (DECISIONES 17-12).
+Temas propuestos (sin escribir; el ángulo "objeto o territorio de un país en manos del otro"):
+
+| Día | Hora | Formato | Tema propuesto | Revisor | Estado |
+|---|---|---|---|---|---|
+| lun 21 | 12:00 | D | Chile, 2.º comprador de yerba mate argentina tras Siria (BCR/INDEC 2025: Siria 64 %, Chile 13 %) | — | vacía |
+| lun 21 | 18:00 | D | José Bernardo Alcedo: el autor del himno del Perú hizo su carrera en Chile | — | vacía |
+| mar 22 | 12:00 | D | Alberdi escribió en Valparaíso las Bases de la Constitución argentina (1852) | — | vacía |
+| mar 22 | 18:00 | D | Abaroa, héroe de Bolivia, cayó en Calama (Topáter, 23-03-1879) | — | vacía |
+| mié 23 | 12:00 | D | La Haya 27-01-2014: Perú y Chile dijeron que ganaron | — | vacía |
+| mié 23 | 18:00 | D | Bariloche empezó con el almacén de un comerciante llegado de Chile (reserva 3,86, reescribir) | — | vacía |
+| jue 24 | 12:00 | D | "Todo cambia": la escribió un chileno exiliado en Suecia, la hizo famosa Mercedes Sosa | — | vacía |
+| jue 24 | 18:00 | D | La independencia del Perú zarpó de Valparaíso (Expedición Libertadora, 20-08-1820) | — | vacía |
+| vie 25 | 12:00 | D | La primera letra del himno de Chile la escribió un santafesino (Vera y Pintado) | — | vacía |
+| vie 25 | 18:00 | D | Arica se atiende en Tacna (reserva 3,86, reescribir con cifras fechadas) | — | vacía |
+| sáb 26 | 12:00 | D | José Miguel Carrera, fusilado en Mendoza (04-09-1821) | — | vacía |
+| sáb 26 | 18:00 | D | Chile y Bolivia sin embajadores desde el 17-03-1978 | — | vacía |
+| dom 27 | 12:00 | D | Antofagasta, puerto boliviano lleno de chilenos (reserva 3,86, reescribir) | — | vacía |
+| dom 27 | 18:00 | tráiler | Navidad de 1978: el Beagle a horas de la guerra | — | vacía |
+| dom 27 | 19:00 | largo | Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra (aniversario 22/23-12) | — | vacía |
+
 ## 🔒 Semana 14 → 20-12 (estado 15-12 09:40; manda sobre lo de abajo)
 Fórmula: Chile + vecino, paradoja práctica + remate-dilema, escena humana al abrir; D 12:00 (70–90 s) / C 18:00 (110–140 s). Revisor independiente ≥ 4,0.
 
