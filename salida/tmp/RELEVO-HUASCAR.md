@@ -50,3 +50,11 @@ NO existe una trayectoria animada con punta de flecha (costaría 2–3 h; queda 
 
 ### OJO validador (15-12 00:30)
 `npx tsx scripts/validar-guion.mts contenido/borradores/largo-huascar.json` ahora exige en largos: `"formula": "directa"` dentro de `props` y al menos un elemento de la apertura con `"aparecerEn": 0` (foto, área, tarjeta o etiqueta). Regla nueva en docs/GUION.md §10.8: cuadro 0 con conflicto visible, promesa antes de 10 s, ningún tramo > 15 s con el mismo lenguaje visual. Apertura ≤ 20 s de voz real.
+- 08:55 Borrador+verificaciones commiteados y pusheados; preparar-largo pasa ritmo/cámara con voz real (9:43). Revisor ronda 1 lanzado. Editar con salida/tmp/huascar-ed.py
+- 09:00 (productor): pre-validé el borrador: apertura estimada 20.1 s; la nube rechaza > 20 real y su medida da ~0,6 s menos que la local, pero RECORTA 2–3 palabras para tener margen. Ritmo: cap. 5 @8:20 8.6 s sin cambio visual.
+- 09:05 Ronda 1 rechazada (B3 chicos, B8); ronda 2 en git, 9:32 con voz real. Enviada al revisor.
+- 09:30 Aprobado ronda 2 (4,29, commit f5a104d); retoques en git, revisor confirmando el diff. Falta stills y entrega.
+- FINAL pusheado; no tocar más el guion.
+
+## Comentario fijado
+Los que defendían el Huáscar abrieron las válvulas para hundirlo, y los que lo atacaban las cerraron. ¿Tú qué harías hoy: dejarlo en Talcahuano, prestárselo al Perú o hundirlo, como quiso Gárezon? Cuéntame también desde qué país escribes.

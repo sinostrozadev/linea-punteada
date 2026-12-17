@@ -53,6 +53,12 @@ jobs:
       - name: Comentario de estreno
         if: steps.hay.outputs.n != '0'
         run: npx tsx scripts/subir-nube.mts tras-estreno
+      - name: Tras estreno de largos (enlaces y comentarios por API, salida/tras-estreno/*.json)
+        if: steps.hay.outputs.n != '0'
+        run: |
+          mkdir -p secrets && printf '%s' "$YOUTUBE_TOKEN_JSON" > secrets/youtube-token.json && printf '%s' "$YOUTUBE_CLIENT_JSON" > secrets/youtube-client.json
+          [ -d salida/tras-estreno ] && npx tsx salida/tmp/tras-estreno-api.mts || true
+          rm -f secrets/youtube-token.json secrets/youtube-client.json
       - name: Aviso (issue) si se desprogramó algo
         if: steps.hay.outputs.n != '0'
         run: |

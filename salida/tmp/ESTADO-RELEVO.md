@@ -83,3 +83,12 @@ Reserva esta semana (contenido/reserva/): tren-arica-la-paz, sag-manzana, tren-t
 - 09:20 Áreas del largo más fuertes (`areasFuertes` en CapasMapa, solo Largo.tsx; Shorts igual). Still probado (Lima 1881).
 - Créditos CC sin enlace → comentario NO fijado. Huáscar: lo hace tras-estreno.sh (lee salida/bandeja/largo-huascar.creditos-cc.txt). Si sale el PLAN B Tacna, cuando sea público:
   `npx tsx scripts/comentar.mts vuF0hcjN88M "$(cat salida/bandeja/largo-tacna-arica.creditos-cc.txt)"`
+- 09:10 jue 17 18:00 (hora Chile–Argentina): r1 3,57 → r2 3,86 sin bloqueantes → ronda 3 escrita (apertura con aviso oficial del paso Cristo Redentor 9:00 AR = 8:00 CL). FALTA: revisor ronda 3 (mismo revisor). En pausa hasta que el Huáscar esté programado.
+- 09:35 jue 17 18:00 hora Chile–Argentina APROBADO r3 4,14 (excepción ronda 3); render nube producir.yml run 49536591270. Después: procesar.sh 49536591270 → hoja → subir-nube --publicar-en '2026-12-17 18:00' --tipo short. Huáscar render run 49536422729 (8df73ef).
+
+## jue 17-12 01:45 (tras caída de WSL 01:10)
+- Huáscar v1 **IG41qTodIoA** private, publishAt 2026-12-17T22:00Z (hoy 19:00), processed, 9:25, carátula D3, descripción 4.031 B (fuentes primarias + línea IA). Hojas: salida/revisiones/hojas/largo-huascar-60s*.jpg y -resto*.jpg.
+- Huáscar **v2 visual** en curso (agente Opus: retratos "contain", ritmo de mapas, zoom 22,5 s). Si queda mejor y verificada antes de 17:30 → subir con 19:00 y quitarle la fecha a IG41qTodIoA; si no, sale IG41qTodIoA. Si cambia el id: editar salida/tras-estreno/IG41qTodIoA.json (renombrar y reemplazar el id).
+- Short hora Chile–Argentina **2IuwuozGc2o** hoy 18:00 (21:00Z), processed.
+- Tacna **vuF0hcjN88M** dom 20 19:00 (22:00Z); tráiler **ZI1qRUH4TQw** dom 20 11:00 (14:00Z; su voz dice "hoy a las siete"); no choca con LZKuM6BMoQQ 12:00.
+- Tras-estreno: lo de API va en la NUBE (tras-estreno.yml cada hora :07 → salida/tmp/tras-estreno-api.mts con salida/tras-estreno/<largo>.json: línea en 4 Shorts, comentario por tema en 4 Shorts, pregunta y créditos en el largo; Covadonga se comenta cuando esté pública). Lo de PILOTO (fijar, Related video, pantalla final) tras las 19:00: `setsid nohup bash salida/tmp/tras-estreno.sh <largoId> > salida/tmp/tras-estreno.log 2>&1 &` (reanudable).

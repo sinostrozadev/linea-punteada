@@ -1,0 +1,14 @@
+{
+  "largo": "IG41qTodIoA",
+  "nota": "Huáscar. Partes por API (nube). Fijar comentarios, Related video y pantalla final: piloto (salida/tmp/tras-estreno.sh).",
+  "linea": "▶ Video completo: ¿De quién es el Huáscar? https://youtu.be/IG41qTodIoA",
+  "shortsDescripcion": ["SWR-tOLjGls", "CY28-6RNBlE", "IXH2dtVCeZM", "SJdfVwuofMQ"],
+  "comentarios": [
+    { "video": "SWR-tOLjGls", "marca": "youtu.be/IG41qTodIoA", "texto": "Este Short es la punta. En el video completo: cómo un barco que mandó construir el Perú terminó siendo museo de la Armada de Chile. https://youtu.be/IG41qTodIoA" },
+    { "video": "CY28-6RNBlE", "marca": "youtu.be/IG41qTodIoA", "texto": "Grau y Prat murieron en el mismo barco. La historia completa del Huáscar, de Iquique a Talcahuano: https://youtu.be/IG41qTodIoA" },
+    { "video": "IXH2dtVCeZM", "marca": "youtu.be/IG41qTodIoA", "texto": "Los libros no fueron lo único que cambió de manos en esa guerra. El caso del Huáscar, completo: https://youtu.be/IG41qTodIoA" },
+    { "video": "SJdfVwuofMQ", "marca": "youtu.be/IG41qTodIoA", "texto": "La Covadonga y el Huáscar pelearon el mismo día en Iquique. El video completo del Huáscar: https://youtu.be/IG41qTodIoA" },
+    { "video": "IG41qTodIoA", "marca": "abrieron las válvulas", "texto": "Los que defendían el Huáscar abrieron las válvulas para hundirlo, y los que lo atacaban las cerraron. ¿Tú qué harías hoy: dejarlo en Talcahuano, prestárselo al Perú o hundirlo, como quiso Gárezon? Cuéntame también desde qué país escribes." },
+    { "video": "IG41qTodIoA", "marca": "Créditos completos", "archivo": "salida/bandeja/largo-huascar.creditos-cc.txt" }
+  ]
+}

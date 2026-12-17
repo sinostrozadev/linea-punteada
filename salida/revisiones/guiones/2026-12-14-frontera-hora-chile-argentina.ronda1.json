@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-14-frontera-hora-chile-argentina",
+  "canal": "linea-punteada",
+  "titulo": "Santiago y Mendoza: a 180 km, y en invierno con otra hora 🇨🇱🇦🇷",
+  "ranura": "2026-12-17T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "319 palabras, ~128,8 s, título 62 chars, schema+fórmula+cámara OK",
+    "camara": "12 planos en 128,3 s, 10,69 s/plano (5,6 planos/min), 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 3,
+    "giro": 4,
+    "variedad": 3,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.57,
+  "motivos": [
+    "Hechos verificados sin bloqueantes: amanecer 15-07-2026 Santiago 07:44 y Mendoza 08:35 (timeanddate, hora local, confirmado en vivo); Argentina UTC-3 fija desde 2009 (Ley 26.350 + Wikipedia); túnel ~3 km (3.080 m), frontera a la mitad; Diputados 151-66, sin hallazgo de tratamiento en el Senado (Sitio Andino ago-2026 lo da pendiente; la voz dice 'todavía no lo ha votado', sostenible); Decreto 98/2026 cambio de hora hasta abril de 2029; aritmética del viajero 8:00 + 6 h = 14:00 Chile = 15:00 Mendoza correcta.",
+    "No aprueba por umbral (3,57 < 4), no por error. Ritmo: 10,7 s/plano y 5,6 planos/min es lo más lento de la semana; en 129 s hay tramos largos de mapa casi quieto (escena 'Chile continental' con un solo plano y tarjeta; remate de 1 plano). Variedad: la escena 'mito' (siete minutos) es andamiaje; el brief pide evitarlo y aquí se usa solo por el zod, y la fórmula 'Y aquí está el giro' pesa. La voz repite 'la hora de cuatro / la de cuatro horas al oeste de Greenwich' de forma críptica para oído: UTC-4/UTC-3 dichos así no se entienden de una sola vez.",
+    "Parecido a Ushuaia/Huáscar: 3. Es un tema abstracto (reloj) sin objeto físico ni orgullo en disputa; el 'viajero' del gancho es hipotético, no escena humana verificable. Lo mejor es el túnel donde cambia la hora (objeto concreto) pero llega recién en el minuto ~1:10.",
+    "Gancho 4: paradoja completa en la primera frase con cifra en la palabra 6, pero la segunda frase es larga (~30 palabras) y mezcla '180 km' (línea recta) con 'seis horas' de ruta: el espectador puede leer inconsistencia (180 km en 6 h). Decir 'en línea recta'.",
+    "Matiz de hecho (no bloqueante): 'por su longitud le correspondería la de cuatro' vale para Argentina en general (Wikipedia/UADE); Mendoza (68,8° O) y Santiago (70,6° O) caen en banda nominal UTC-5. Si alguien lo señala, la frase sobre Mendoza queda frágil; conviene decir 'a Argentina en general' o 'según su longitud, buena parte del país'. Además la frase 'cada invierno el túnel seguirá cobrando una hora' es ligera pero aceptable."
+  ],
+  "cambios": [
+    "Gancho: partir en dos frases cortas y poner la escena primero: 'Un viajero sale de Santiago a las ocho de una mañana de julio. Seis horas después, en Mendoza, son las tres de la tarde.' y luego 'Están a 180 km en línea recta, pero en invierno no comparten hora'. Mantener el número antes de la palabra 22.",
+    "Reducir la escena 'mito' (siete minutos) a una frase o fusionarla con la de los amaneceres para ganar planos; no inflar el andamiaje.",
+    "Reescribir la escena de Chile continental sin 'la hora de cuatro horas al oeste de Greenwich': decir 'en invierno Chile va una hora atrás de Argentina; en septiembre la adelanta y se igualan' y dejar UTC-4/UTC-3 solo en rótulo/tarjeta.",
+    "Subir el ritmo de cámara: llevar de 12 a 15-16 planos (≥ 7 planos/min); partir las escenas del túnel, de Magallanes/Diputados y del remate en 2 planos cada una, y mover el túnel (lo más físico) antes, hacia el segundo 45-60, antes del dato de Diputados.",
+    "Matizar 'por su longitud le correspondería la de cuatro' como 'a Argentina en general' (no a Mendoza en particular) o apoyarlo con la fuente UADE en voz como estimación.",
+    "Opcional para parecido_viral: añadir el detalle físico de la aduana/control de Horcones o el cartel de frontera dentro del túnel como imagen (con licencia) para que haya un objeto, y el contraste con Magallanes/Aysén ('chilenos con la hora de Mendoza') como segundo giro más arriba.",
+    "Ronda 2 con las correcciones; si llega ≥ 4,0 sin bloqueantes se aprueba."
+  ],
+  "hechos_dudosos": [
+    "Estado del proyecto Cobos en el Senado a dic-2026 (ausencia de evidencia; la media sanción podría caducar en feb-2027 por ley 13.640, según la tabla).",
+    "'Desde 2009': una fuente secundaria dice 2010; la voz acierta con el fin del último horario de verano.",
+    "Duración real del viaje Santiago-Mendoza (depende de la aduana; dicho como 'unas seis horas')."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-15",
+  "fuentes_revisor": [
+    "https://www.timeanddate.com/sun/argentina/mendoza?month=7&year=2026",
+    "https://www.timeanddate.com/sun/chile/santiago?month=7&year=2026",
+    "https://www.sitioandino.com.ar/politica/cambio-hora-argentina-que-dice-el-proyecto-ley-y-cuando-empezaria-n5706559",
+    "https://chequeado.com/el-explicador/cambio-de-huso-horario-en-la-argentina-que-dice-el-proyecto-de-ley-que-aprobo-diputados-y-que-opinan-los-especialistas/",
+    "https://en.wikipedia.org/wiki/Time_in_Argentina",
+    "https://es.wikipedia.org/wiki/T%C3%BAnel_del_Cristo_Redentor"
+  ]
+}

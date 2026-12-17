@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-14-frontera-hora-chile-argentina",
+  "canal": "linea-punteada",
+  "titulo": "Santiago y Mendoza: a 180 km, y en invierno con otra hora 🇨🇱🇦🇷",
+  "ranura": "2026-12-17T18:00",
+  "ronda": 2,
+  "aprobado": false,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "310 palabras, ~126,7 s, título 62 chars, schema+fórmula+cámara OK",
+    "camara": "21 planos en 126,2 s, 6,01 s/plano (~10 planos/min), 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Sin bloqueantes y todos los cambios verificados. Atribución nueva correcta: Chequeado cita a Diego Golombek (Conicet: 'Argentina está mal situada, en el huso -3') y Andrea Pattini (recomienda UTC-4); UADE CIS dice que GMT-4 es 'el huso que corresponde geográficamente a la mayor parte del territorio'. 'Según los especialistas... le correspondería una hora menos' se dice de Argentina, no de Mendoza: fiel. Amanecer 07:44/08:35 reconfirmado; 151-66 y Senado pendiente (sin evidencia de tratamiento); 'en septiembre Chile adelanta y hasta abril marcan la misma hora' correcto (Decreto 98/2026 + Ley 26.350); 180 km 'en línea recta' correcto; viajero 8:00+6 h = 15:00 Mendoza correcto.",
+    "Mejoras reales: gancho en 3 frases cortas con la escena primero (número en la palabra ~4), ritmo de 5,6 a ~10 planos/min, mito reducido a una frase, UTC-3/UTC-4 fuera de la voz, 7 fotos y 4 tarjetas variadas.",
+    "Queda en 3,86 (<4) solo por parecido_viral 3: el tema sigue siendo un reloj, sin objeto en disputa ni orgullo de ambos lados como Huáscar o Ushuaia; el túnel (lo físico) llega hacia el segundo 58 y la rivalidad Chile–Argentina es débil. El viajero es hipotético, no una escena humana verificable. Es el mismo promedio que la versión corta de la semana 07-12. Sin bloqueantes y ninguna nota < 3: publicable por decisión de quien coordina; por umbral estricto no aprueba."
+  ],
+  "cambios": [
+    "Ninguno obligatorio. Ronda 2 es la última. Si se quiere subir parecido_viral sin otra ronda: nada que corregir en texto; la mejora sería de tema (objeto/lugar físico en disputa), no de redacción.",
+    "Decisión del coordinador: publicar con 3,86 (sin bloqueantes, ninguna < 3) o dejar en reserva."
+  ],
+  "hechos_dudosos": [
+    "Estado del proyecto Cobos en el Senado a dic-2026 (ausencia de evidencia; podría caducar feb-2027).",
+    "Duración real del viaje (dicha como 'seis horas', estimación)."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-15",
+  "fuentes_revisor": [
+    "https://www.timeanddate.com/sun/argentina/mendoza?month=7&year=2026",
+    "https://www.timeanddate.com/sun/chile/santiago?month=7&year=2026",
+    "https://chequeado.com/el-explicador/cambio-de-huso-horario-en-la-argentina-que-dice-el-proyecto-de-ley-que-aprobo-diputados-y-que-opinan-los-especialistas/",
+    "https://www.uade.edu.ar/media/iweb3ty5/informe-cis-huso-horario-ok.pdf",
+    "https://www.sitioandino.com.ar/politica/cambio-hora-argentina-que-dice-el-proyecto-ley-y-cuando-empezaria-n5706559"
+  ]
+}

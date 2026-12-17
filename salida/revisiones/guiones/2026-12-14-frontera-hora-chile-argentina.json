@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-14-frontera-hora-chile-argentina",
+  "canal": "linea-punteada",
+  "titulo": "Santiago y Mendoza: a 180 km, y en invierno con otra hora 🇨🇱🇦🇷",
+  "ranura": "2026-12-17T18:00",
+  "ronda": 3,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "326 palabras, ~132,5 s, título 62 chars, schema+fórmula+cámara OK",
+    "camara": "21 planos en 132,0 s, 6,29 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 5,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "motivos": [
+    "Hecho nuevo verificado en la fuente primaria: argentina.gob.ar/node/503350 'Paso Internacional Cristo Redentor' (publicado 31-05-2026) dice 'de 9 a 21 hs. de Argentina (8 a 20 hs. de Chile)'; la tabla suma iProfesional 29-05-2026 y Los Andes; una nota de Diario de Cuyo confirma el mismo esquema de 9-21 / 8-20 en invierno. La voz ('abre a las nueve en Argentina y a las ocho en Chile, en el mismo minuto'; 'así lo publicó el gobierno argentino') es fiel y no añade fechas. El resto de hechos ya verificado en rondas 1 y 2 sigue intacto (07:44/08:35, 2009, túnel 3 km, 151-66, decreto hasta 2029).",
+    "El cambio sube el gancho a 5: paradoja completa en la primera frase con objeto físico y fuente oficial, número en la palabra ~8, y el paso en pantalla desde el cuadro 0 con rótulo '9:00 = 8:00'. Parecido a Ushuaia/Huáscar sube a 4: ahora hay un lugar concreto con una paradoja práctica Chile–Argentina que se entiende en una frase y que cualquier viajero reconoce; la rivalidad sigue siendo débil, por eso no 5.",
+    "Sin bloqueantes, promedio 4,14, ninguna nota < 3: aprobado. Observaciones menores (no bloquean): el paso en la foto 'EL PASO EN INVIERNO' ya no está en la última escena (la 'hoy' queda sin medio, solo tarjeta); 'abre... en el mismo minuto' vale para el horario de invierno publicado, no para todo el año, y la voz ya dice 'en invierno'."
+  ],
+  "cambios": [
+    "Ninguno obligatorio. Si el autor tiene un minuto: la escena final ('hoy') no lleva imagen; reponer una foto o dejar el mapa vivo para no cerrar sobre tarjeta sola. Antes de publicar confirmar que el horario del paso sigue vigente (cambia por temporada)."
+  ],
+  "hechos_dudosos": [
+    "Estado del proyecto Cobos en el Senado a dic-2026 (ausencia de evidencia; podría caducar feb-2027).",
+    "Vigencia del horario del paso 9-21/8-20: es el de invierno; en verano lo fija Vialidad/Gendarmería."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-15",
+  "fuentes_revisor": [
+    "https://www.argentina.gob.ar/node/503350",
+    "https://www.diariodecuyo.com.ar/noticias/paso-a-chile-habilitado-y-con-nuevo-horario-desde-manana-564309.html",
+    "https://www.timeanddate.com/sun/argentina/mendoza?month=7&year=2026",
+    "https://chequeado.com/el-explicador/cambio-de-huso-horario-en-la-argentina-que-dice-el-proyecto-de-ley-que-aprobo-diputados-y-que-opinan-los-especialistas/",
+    "https://www.uade.edu.ar/media/iweb3ty5/informe-cis-huso-horario-ok.pdf"
+  ]
+}

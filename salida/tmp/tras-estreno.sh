@@ -24,7 +24,7 @@ TXT[IXH2dtVCeZM]="Los libros no fueron lo único que cambió de manos en esa gue
 for S in $PUB; do
   CID[$S]=$(npx tsx salida/tmp/ya-comentado.mts $S "youtu.be/$L") || CID[$S]=$(npx tsx scripts/comentar.mts $S "${TXT[$S]}" 2>&1 | grep -o 'publicado: [^ ]*' | cut -d' ' -f2); echo "comentario $S ${CID[$S]}"
 done
-CL=$(npx tsx salida/tmp/ya-comentado.mts $L "Pregunta honesta") || CL=$(npx tsx scripts/comentar.mts $L "Pregunta honesta: ¿qué debería pasar con el Huáscar? ¿Seguir en Talcahuano, volver al Perú o ser un museo de los dos países? Te leo." 2>&1 | grep -o 'publicado: [^ ]*' | cut -d' ' -f2); echo "comentario largo $CL"
+CL=$(npx tsx salida/tmp/ya-comentado.mts $L "abrieron las válvulas") || CL=$(npx tsx scripts/comentar.mts $L "Los que defendían el Huáscar abrieron las válvulas para hundirlo, y los que lo atacaban las cerraron. ¿Tú qué harías hoy: dejarlo en Talcahuano, prestárselo al Perú o hundirlo, como quiso Gárezon? Cuéntame también desde qué país escribes." 2>&1 | grep -o 'publicado: [^ ]*' | cut -d' ' -f2); echo "comentario largo $CL"
 # 3b) créditos CC completos en un comentario NO fijado (los que en la descripción quedaron sin enlace)
 CRED=salida/bandeja/${BANDEJA:-largo-huascar}.creditos-cc.txt
 if [ -s "$CRED" ]; then npx tsx salida/tmp/ya-comentado.mts $L "Créditos completos" >/dev/null || npx tsx scripts/comentar.mts $L "$(cat $CRED)" 2>&1 | grep -o 'publicado: [^ ]*'; fi

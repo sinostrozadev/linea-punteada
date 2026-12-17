@@ -28,3 +28,30 @@ Medios: File:Vista Santiago, Parque Metropolitano, Santiago 20210808.jpg (CC BY-
 - Remate neutro: "¿Quién debería mover el reloj: Chile, Argentina, o nadie?".
 - Fuentes: se quitó la mención a la Ley 8.777; la hora oficial se atribuye al decreto.
 - 192 palabras, ~83 s estimados.
+
+## Ronda 3 — versión C (larga) para jue 17-12 18:00 (2026-12-15)
+Guion: `contenido/borradores/semana-1214/2026-12-17-1800-frontera-hora-chile-argentina.json` (fórmula `clasica`, +8 %, 319 palabras, ~128,8 s estimados).
+
+| Afirmación | Fuente 1 | Fuente 2 | Confianza |
+|---|---|---|---|
+| A mediados de julio (15-07-2026) el sol sale en Santiago a las 07:44 y en Mendoza a las 08:35 (hora local) | timeanddate.com/sun/chile/santiago y /argentina/mendoza (julio 2026): 07:44 y 08:35 | API sunrise-sunset.org (lat/lon de cada ciudad, 2026-07-15, tzid America/Santiago y America/Argentina/Mendoza): 07:44:16 y 08:35:46 | Alta (cálculo astronómico, dos calculadoras independientes) |
+| Mendoza, más al este, ve el sol primero (en hora de Chile, 07:35 vs 07:44) | Deducción: 08:35 UTC-3 = 07:35 UTC-4; longitudes 68,84° O vs 70,65° O | Misma API (mediodía solar Mendoza 13:41 UTC-3 = 12:41 UTC-4; Santiago 12:48) | Alta |
+| Argentina no cambia la hora desde 2009 (último horario de verano 2008-09; desde entonces UTC-3 todo el año) | Ley 26.350 (argentina.gob.ar; fija UTC-3) + en.wikipedia "Time in Argentina" (UTC-3 todo el año desde 2009) | El Cronista, "Cambio de hora en la Argentina: esta fue la última vez que se hizo en el país" ; informe UADE CIS | Alta (una fuente secundaria dice 2010: la voz dice "desde 2009", el año en que terminó el último horario de verano) |
+| Túnel Cristo Redentor: unos 3 km, a más de 3.000 m, la frontera lo corta por la mitad | es.wikipedia "Túnel del Cristo Redentor" (3.080 m; 3.185 m s. n. m.; mitad en cada país) | PIARC, ponencia de Ramírez Torres y otros (túnel de 3.080 m a más de 3.000 m s. n. m.) | Alta |
+| El proyecto Cobos (151–66, agosto 2025) sigue sin votarse en el Senado a diciembre de 2026 | Lista tz de IANA, M. Absatz 16-10-2025 ("yet to be approved in the Senate") | iProfesional y Sitio Andino ("resta su tratamiento en el Senado"); búsqueda del 15-12-2026 sin ninguna nota de tratamiento o sanción en el Senado | Media-alta (ausencia de evidencia; la voz dice "todavía no lo ha votado", no que esté caducado). Ojo: por la ley 13.640 la media sanción podría caducar a fines de feb-2027 |
+| Decreto 98/2026: Chile continental cambia la hora hasta abril de 2029; Aysén y Magallanes en UTC-3 permanente | Diario Oficial 02-07-2026 (ver ronda 1) | T13 2026 ("entre 2026 y abril de 2029"); 24horas.cl 2026 (regiones sin cambio) | Alta (sin novedades al 15-12-2026) |
+
+Quitado de la voz: años de Magallanes (2016) y Aysén (2025) — reduce fechas a 3 (2009, 2025, 2029); la tabla de ronda 1 los sigue respaldando.
+No usado: privatización del complejo Horcones (Emol 27-11-2026): tema vivo y ajeno al reloj.
+Medios nuevos: File:Tunel del Cristo Redentor - Chilean entrance.jpg (dominio público, 2008) · File:Switchbacks on the road up to Tunel del Cristo Redentor.jpg (dominio público, 2008). Sin video: `videos.mts buscar` no dio clips del paso/túnel con licencia.
+
+## Ronda 2 de la versión C (2026-12-15, tras el revisor: 3,57)
+- Sin hechos nuevos. "Por su longitud le correspondería la de cuatro" pasa a "según los especialistas, por su ubicación le correspondería una hora menos" (atribuido: informe UADE CIS y Chequeado; se dice de Argentina, no de Mendoza en particular).
+- "En septiembre Chile adelanta y hasta abril Santiago y Mendoza marcan la misma hora": Decreto 98/2026 (adelanto de septiembre a abril) + Ley 26.350 (UTC-3 fija).
+- "180 kilómetros en línea recta" (cálculo haversine, ronda 1). Viajero: 8:00 + unas 6 h = 14:00 en Chile = 15:00 en Mendoza.
+
+## Ronda 3 de la versión C (2026-12-15) — apertura con hecho real
+| Afirmación | Fuente 1 (primaria) | Fuente 2 | Confianza |
+|---|---|---|---|
+| En invierno el paso Cristo Redentor abre a las 9 en Argentina y a las 8 en Chile (misma apertura); horario de 9 a 21 hora argentina = 8 a 20 hora chilena, publicado por el gobierno argentino | argentina.gob.ar/node/503350, alerta oficial "Paso Internacional Cristo Redentor" del 31-05-2026: reapertura el 1-06 "a las 9 hs. de Argentina (8 hs. de Chile)"; horario "de 9 a 21 hs. de Argentina (8 a 20 hs. de Chile)" | iProfesional 29-05-2026 ("desde las 9:00 hasta las 21:00 (horario argentino)" / "a las 8:00 y cerrará a las 20:00 (horario chileno)"; la diferencia rige hasta septiembre); Los Andes, "¿Cuál es el nuevo horario del paso Cristo Redentor en invierno?" | Alta |
+- La voz dice "en invierno" y "así lo publicó el gobierno argentino" (sin año, para no sumar fechas). El viajero hipotético salió del guion.

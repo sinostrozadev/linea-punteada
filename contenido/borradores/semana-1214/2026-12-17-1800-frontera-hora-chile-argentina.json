@@ -1,0 +1,795 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-14-frontera-hora-chile-argentina",
+  "titulo": "Santiago y Mendoza: a 180 km, y en invierno con otra hora 🇨🇱🇦🇷",
+  "descripcion": "Este invierno, el gobierno argentino publicó el horario del paso Cristo Redentor así: de 9 a 21 hora de Argentina, de 8 a 20 hora de Chile. Es la misma apertura, en el mismo minuto. Santiago y Mendoza están a unos 180 km y por el sol deberían tener casi la misma hora, pero a mediados de julio el sol sale a las 07:44 en Santiago y a las 08:35 en Mendoza, aunque Mendoza está más al este: Argentina usa UTC-3 todo el año y Chile continental, UTC-4 en invierno. Magallanes y Aysén ya tienen todo el año la hora de Mendoza; en agosto de 2025 Diputados de Argentina aprobó volver a UTC-4 en invierno (falta el Senado), y Chile seguirá cambiando la hora al menos hasta abril de 2029. ¿Quién debería mover el reloj?\n\nFuentes:\nhttps://www.argentina.gob.ar/node/503350\nhttps://www.iprofesional.com/actualidad/455984-atentos-en-vacaciones-de-invierno-cambio-importante-para-una-de-las-fronteras-argentinas\nhttps://www.diariooficial.interior.gob.cl/publicaciones/2026/07/02/44489-B/01/2833942.pdf\nhttps://www.t13.cl/noticia/te-puede-servir/nacional/se-acerca-horario-verano-2026-revisa-cuando-sera-proximo-cambio-hora-9-8-2026\nhttps://en.wikipedia.org/wiki/Time_in_Argentina\nhttps://chequeado.com/el-explicador/cambio-de-huso-horario-en-la-argentina-que-dice-el-proyecto-de-ley-que-aprobo-diputados-y-que-opinan-los-especialistas/\nhttps://www.uade.edu.ar/media/iweb3ty5/informe-cis-huso-horario-ok.pdf\nhttps://energia.gob.cl/noticias/nacional/gobierno-anuncia-horario-unico-para-la-region-de-magallanes\nhttps://www.timeanddate.com/sun/argentina/mendoza?month=7&year=2026\nhttps://www.timeanddate.com/sun/chile/santiago?month=7&year=2026\nhttps://www.argentina.gob.ar/normativa/nacional/ley-26350-136191/texto\nhttps://es.wikipedia.org/wiki/T%C3%BAnel_del_Cristo_Redentor\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA. Fotos de Wikimedia Commons (créditos y licencias abajo).",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#husohorario"
+  ],
+  "props": {
+    "id": "2026-12-14-frontera-hora-chile-argentina",
+    "formula": "clasica",
+    "vozRitmo": "+8%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "SANTIAGO–MENDOZA — UNA HORA DE CORDILLERA",
+    "acento": "cian",
+    "gancho": {
+      "texto": "En invierno, el paso Cristo Redentor abre a las nueve en Argentina y a las ocho en Chile, en el mismo minuto. Así lo publicó el gobierno argentino: de nueve a veintiuna en un país, de ocho a veinte en el otro. Y Santiago y Mendoza, a 180 kilómetros en línea recta, viven con una hora de diferencia.",
+      "rotulo": "9:00 = 8:00",
+      "planos": [
+        {
+          "centro": [
+            -70.07,
+            -32.82
+          ],
+          "zoom": 8.4,
+          "entrada": "corte",
+          "deriva": 0.3
+        },
+        {
+          "centro": [
+            -69.75,
+            -33.2
+          ],
+          "zoom": 6.4,
+          "entrada": "zoom",
+          "en": "Santiago",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -72.3,
+          "lat": -34.4,
+          "mirar": [
+            -68.84,
+            -32.89
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.0,
+          "aparecerEn": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -67.2,
+          "lat": -32.0,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.0,
+          "aparecerEn": "Argentina"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.07,
+          "lat": -32.82,
+          "texto": "CRISTO REDENTOR",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "lon": -70.65,
+          "lat": -33.45,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": "Santiago",
+          "quedarse": "siempre"
+        },
+        {
+          "lon": -68.84,
+          "lat": -32.89,
+          "texto": "MENDOZA",
+          "tipo": "pin",
+          "aparecerEn": "Santiago",
+          "quedarse": "siempre"
+        }
+      ],
+      "cotas": [
+        {
+          "desde": [
+            -70.65,
+            -33.45
+          ],
+          "hasta": [
+            -68.84,
+            -32.89
+          ],
+          "texto": "180 KM",
+          "aparecerEn": "180"
+        }
+      ],
+      "clave": [
+        "Cristo Redentor",
+        "nueve",
+        "ocho"
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Paso Internacional Los Libertadores en invierno desde silla Juncalillo.jpg",
+          "buscar": "Paso Los Libertadores invierno",
+          "pie": "PASO LOS LIBERTADORES",
+          "aparecerEn": "publicó",
+          "duracionSeg": 4
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "9:00 = 8:00",
+          "sub": "MISMA APERTURA · ARGENTINA / CHILE",
+          "tipo": "cifra",
+          "icono": "🕘",
+          "aparecerEn": "veintiuna",
+          "duracionSeg": 4
+        }
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "mito",
+        "texto": "Por el sol, solo deberían separarlas unos siete minutos: Mendoza está apenas un poco más al este, al otro lado de la cordillera.",
+        "rotulo": {
+          "texto": "7 MINUTOS",
+          "dice": "siete"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.75,
+              -33.2
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Mendoza"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.75,
+            "lat": -32.4,
+            "icono": "☀️",
+            "escala": 1.2,
+            "aparecerEn": "sol"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Vista Santiago, Parque Metropolitano, Santiago 20210808.jpg",
+            "buscar": "Vista Santiago Parque Metropolitano",
+            "pie": "SANTIAGO, AGOSTO DE 2021",
+            "aparecerEn": "Por",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "sol",
+          "siete",
+          "minutos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "fuenteEnVoz": true,
+        "texto": "Pero a mediados de julio, los relojes dicen otra cosa. Según los cálculos astronómicos de timeanddate, en Santiago el sol sale a las siete y cuarenta y cuatro, y en Mendoza, a las ocho y treinta y cinco.",
+        "rotulo": {
+          "texto": "07:44 · 08:35",
+          "dice": "sol"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "en": "Mendoza",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.1,
+            "icono": "🌅",
+            "escala": 1.1,
+            "aparecerEn": "Santiago"
+          },
+          {
+            "lon": -68.84,
+            "lat": -32.55,
+            "icono": "🌅",
+            "escala": 1.1,
+            "aparecerEn": "Mendoza"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "07:44 → 08:35",
+            "sub": "AMANECER · MEDIADOS DE JULIO",
+            "tipo": "cifra",
+            "icono": "🌅",
+            "aparecerEn": "ocho",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "julio",
+          "siete",
+          "ocho"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y aquí está el giro: Mendoza sí ve el sol primero, pero su reloj marca una hora más. Argentina usa la misma hora todo el año y no la cambia desde 2009, aunque, según los especialistas, por su ubicación le correspondería una hora menos.",
+        "rotulo": {
+          "texto": "UTC−3 TODO EL AÑO",
+          "dice": "año"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.0,
+              -36.0
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Argentina"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:General San Martín Park, Mendoza 01.jpg",
+            "buscar": "General San Martín Park Mendoza",
+            "pie": "PARQUE SAN MARTÍN, MENDOZA",
+            "aparecerEn": "Argentina",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "sol",
+          "Argentina",
+          "reloj"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La hora cambia dentro del túnel Cristo Redentor, de unos tres kilómetros, a más de tres mil metros de altura. La frontera lo corta por la mitad. Entras en Chile y sales en Argentina, donde el reloj marca una hora más.",
+        "rotulo": {
+          "texto": "TÚNEL · 3 KM",
+          "dice": "túnel"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.07,
+              -32.82
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          },
+          {
+            "centro": [
+              -69.95,
+              -32.85
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "frontera"
+          },
+          {
+            "centro": [
+              -69.6,
+              -32.85
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "sales"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.07,
+            "lat": -32.82,
+            "texto": "CRISTO REDENTOR",
+            "tipo": "pin",
+            "aparecerEn": "Cristo"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.07,
+            "lat": -32.6,
+            "icono": "🕐",
+            "escala": 1.0,
+            "aparecerEn": "reloj"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Tunel del Cristo Redentor - Chilean entrance.jpg",
+            "buscar": "Tunel del Cristo Redentor",
+            "pie": "TÚNEL · LADO CHILENO",
+            "aparecerEn": "túnel",
+            "duracionSeg": 4
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Switchbacks on the road up to Tunel del Cristo Redentor.jpg",
+            "buscar": "Switchbacks Cristo Redentor",
+            "pie": "CAMINO AL TÚNEL",
+            "aparecerEn": "Entras",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "túnel",
+          "mitad",
+          "reloj"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Del lado chileno, en invierno el reloj va una hora atrás del argentino. En septiembre, Chile lo adelanta y, hasta abril, Santiago y Mendoza marcan la misma hora.",
+        "rotulo": {
+          "texto": "UTC−4 ↔ UTC−3",
+          "dice": "septiembre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.75,
+              -33.2
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "septiembre"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1 HORA",
+            "sub": "CHILE ATRÁS EN INVIERNO",
+            "tipo": "cifra",
+            "icono": "🕓",
+            "aparecerEn": "hora",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "invierno",
+          "hora",
+          "septiembre"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Y hay chilenos que ya viven con la hora de Mendoza todo el año: los de Magallanes y Aysén.",
+        "rotulo": {
+          "texto": "LA HORA DE MENDOZA",
+          "dice": "Magallanes"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.0,
+              -44.0
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -71.0,
+              -52.0
+            ],
+            "zoom": 4.9,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Magallanes"
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -75.7,
+                -43.6
+              ],
+              [
+                -71.7,
+                -43.6
+              ],
+              [
+                -71.4,
+                -46.5
+              ],
+              [
+                -72.4,
+                -48.6
+              ],
+              [
+                -73.5,
+                -49.2
+              ],
+              [
+                -75.7,
+                -49.2
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "plena",
+            "etiqueta": "AYSÉN",
+            "aparecerEn": "Aysén"
+          },
+          {
+            "poligono": [
+              [
+                -75.7,
+                -49.2
+              ],
+              [
+                -73.5,
+                -49.2
+              ],
+              [
+                -72.3,
+                -51.0
+              ],
+              [
+                -71.0,
+                -52.0
+              ],
+              [
+                -68.4,
+                -52.3
+              ],
+              [
+                -68.6,
+                -55.0
+              ],
+              [
+                -67.0,
+                -56.0
+              ],
+              [
+                -75.7,
+                -56.0
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "plena",
+            "etiqueta": "MAGALLANES",
+            "aparecerEn": "Magallanes"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Plaza Muñoz Gamero,Punta Arenas, Chile - panoramio.jpg",
+            "buscar": "Plaza Muñoz Gamero Punta Arenas",
+            "pie": "PUNTA ARENAS, MAGALLANES",
+            "aparecerEn": "chilenos",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "chilenos",
+          "Magallanes",
+          "Aysén"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Del otro lado, en agosto de 2025, la Cámara de Diputados de Argentina aprobó atrasar el reloj una hora en invierno, 151 votos contra 66. El Senado todavía no lo ha votado.",
+        "rotulo": {
+          "texto": "151 – 66",
+          "dice": "Diputados"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.0,
+              -36.0
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 5.3,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Senado"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "151 – 66",
+            "sub": "DIPUTADOS · FALTA EL SENADO",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "SÍ",
+                "valor": 151
+              },
+              {
+                "etiqueta": "NO",
+                "valor": 66
+              }
+            ],
+            "aparecerEn": "Diputados",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "2025",
+          "Diputados",
+          "Senado"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Chile, por su parte, seguirá cambiando la hora al menos hasta abril de 2029, según el decreto vigente. Mientras nadie se mueva, cada invierno el túnel seguirá cobrando una hora a quien lo cruza.",
+        "rotulo": {
+          "texto": "HASTA 2029",
+          "dice": "2029"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.07,
+              -32.82
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "túnel"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "ABRIL 2029",
+            "sub": "DECRETO VIGENTE · DIARIO OFICIAL",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "decreto",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "decreto",
+          "2029",
+          "túnel"
+        ]
+      }
+    ],
+    "remate": "¿Quién debería mover el reloj: Chile, Argentina, o nadie?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.75,
+          -33.2
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+      },
+      {
+        "centro": [
+          -69.75,
+          -33.2
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Argentina"
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72.8,
+        "lat": -33.0,
+        "texto": "¿CHILE?"
+      },
+      {
+        "lon": -66.6,
+        "lat": -33.0,
+        "texto": "¿ARGENTINA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Gobierno de Argentina, alerta del Paso Internacional Cristo Redentor (31-05-2026): horario de invierno de 9 a 21 hs. de Argentina (8 a 20 hs. de Chile)",
+        "url": "https://www.argentina.gob.ar/node/503350"
+      },
+      {
+        "texto": "iProfesional, 29-05-2026: el paso abre de 9:00 a 21:00 (horario argentino) y de 8:00 a 20:00 (horario chileno); la diferencia horaria rige hasta septiembre",
+        "url": "https://www.iprofesional.com/actualidad/455984-atentos-en-vacaciones-de-invierno-cambio-importante-para-una-de-las-fronteras-argentinas"
+      },
+      {
+        "texto": "Diario Oficial de Chile, 02-07-2026: Decreto 98 del Ministerio del Interior (hora oficial de Chile continental cuatro horas al oeste de Greenwich con adelanto entre septiembre de 2026 y abril de 2029; Aysén y Magallanes en UTC-3 permanente)",
+        "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/02/44489-B/01/2833942.pdf"
+      },
+      {
+        "texto": "T13, 2026: cambio de hora del 5 de septiembre de 2026 según el decreto 98; vuelve al horario de invierno el 3 de abril de 2027",
+        "url": "https://www.t13.cl/noticia/te-puede-servir/nacional/se-acerca-horario-verano-2026-revisa-cuando-sera-proximo-cambio-hora-9-8-2026"
+      },
+      {
+        "texto": "Wikipedia: Time in Argentina (UTC-3 todo el año, Ley 26.350; por longitud le correspondería UTC-4)",
+        "url": "https://en.wikipedia.org/wiki/Time_in_Argentina"
+      },
+      {
+        "texto": "Chequeado, 2025: el proyecto de cambio de huso horario que aprobó Diputados (151 a 66; UTC-4 en invierno; falta el Senado)",
+        "url": "https://chequeado.com/el-explicador/cambio-de-huso-horario-en-la-argentina-que-dice-el-proyecto-de-ley-que-aprobo-diputados-y-que-opinan-los-especialistas/"
+      },
+      {
+        "texto": "UADE, Centro de Investigación: informe sobre el huso horario argentino",
+        "url": "https://www.uade.edu.ar/media/iweb3ty5/informe-cis-huso-horario-ok.pdf"
+      },
+      {
+        "texto": "Ministerio de Energía de Chile: horario único para la Región de Magallanes (2016)",
+        "url": "https://energia.gob.cl/noticias/nacional/gobierno-anuncia-horario-unico-para-la-region-de-magallanes"
+      },
+      {
+        "texto": "timeanddate.com: salida del sol en Mendoza el 15-07-2026 a las 08:35 (hora local)",
+        "url": "https://www.timeanddate.com/sun/argentina/mendoza?month=7&year=2026"
+      },
+      {
+        "texto": "timeanddate.com: salida del sol en Santiago el 15-07-2026 a las 07:44 (hora local)",
+        "url": "https://www.timeanddate.com/sun/chile/santiago?month=7&year=2026"
+      },
+      {
+        "texto": "Ley 26.350 (Argentina): hora oficial UTC-3",
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26350-136191/texto"
+      },
+      {
+        "texto": "Wikipedia: Túnel del Cristo Redentor (3.080 m, 3.185 m s. n. m., mitad en cada país)",
+        "url": "https://es.wikipedia.org/wiki/T%C3%BAnel_del_Cristo_Redentor"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -70.07,
+        -32.82
+      ],
+      "zoomInicial": 8.4,
+      "zoomFinal": 6.2,
+      "paises": [
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "frontera",
+          "fronteraEntre": [
+            "Chile",
+            "Argentina"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": -1,
+          "dice": "Chile",
+          "etiqueta": "FRONTERA"
+        },
+        {
+          "id": "ruta",
+          "puntos": [
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -70.6,
+              -32.83
+            ],
+            [
+              -70.07,
+              -32.82
+            ],
+            [
+              -69.33,
+              -32.6
+            ],
+            [
+              -68.84,
+              -32.89
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 3,
+          "dice": "Cristo",
+          "etiqueta": "RUTA 60 / RN 7"
+        }
+      ]
+    }
+  }
+}
