@@ -1,5 +1,8 @@
 # Línea Punteada — Plan semanal (rodante)
 
+> **Desde 2026-12-17: lo que está en `contenido/semana/` lo sube SOLO la nube (GitHub Actions). Las sesiones locales no lo suben por Studio.** Lo aprobado se programa en el acto, con plan B fechado (ver `CLAUDE.md`).
+
+
 ## 🔁 Mejora diaria (desde 2026-12-01; el agente de cada día empieza AQUÍ)
 
 Orden de Santiago (30-11): "encárgate de hacer virales, revisa cómo le ha ido a los nuevos… aplica mejoras cada día"; renders SOLO en
