@@ -340,6 +340,17 @@ jobs:
           compression-level: 0 # el mp4 ya viene comprimido
           if-no-files-found: warn
 
+      - name: Revisión automática antes de subir (retratos y otras reglas del repo, si existen)
+        if: success() && inputs.subir
+        env:
+          ID: ${{ needs.preparar.outputs.id }}
+        run: |
+          # Contrato: scripts/revisar-antes-de-subir.mts --mp4 <mp4> --guion <ruta> ; exit ≠ 0 = NO se sube (el run falla,
+          # semana.yml no reintenta más de 2 veces en 24 h y avisa). Lo mantiene cada canal (LP: caras cortadas en retratos).
+          if [ -f scripts/revisar-antes-de-subir.mts ]; then
+            npx tsx scripts/revisar-antes-de-subir.mts --mp4 "salida/bandeja/$ID.mp4" --guion "$GUION"
+          else echo "sin scripts/revisar-antes-de-subir.mts: no hay revisión extra"; fi
+
       - name: Subir a YouTube (API, privado con publishAt) y verificar
         id: subida
         if: success() && inputs.subir
