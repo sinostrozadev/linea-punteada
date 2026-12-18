@@ -1,0 +1,57 @@
+{
+  "id": "2026-12-18-frontera-expedicion-libertadora-valparaiso",
+  "canal": "linea-punteada",
+  "titulo": "La independencia del Perú zarpó de Valparaíso, Chile 🇨🇱🇵🇪",
+  "ranura": "2026-12-24T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B3_imagen_engañosa": "El cuadro de Somerscales 'Zarpe de la Primera Escuadra Nacional' muestra el zarpe del 9-10 oct 1818 (División de Blanco Encalada: San Martín, Lautaro, Chacabuco, Araucano; sin Cochrane, que llegó en nov 1818), pintado hacia 1910. Aparece en la escena que habla de los 4.100 soldados y los buques de 1820 con pie 'LA ESCUADRA DE CHILE · SOMERSCALES' sin año: el espectador lo toma por el zarpe de 1820. Es un cambio de una palabra (poner '1818'), pero tal cual es una imagen que sugiere un hecho que no es."
+  },
+  "maquina": {
+    "validar_guion": "207 palabras, ~91 s, título 57 chars, schema+fórmula OK",
+    "camara": "16 planos en 91,4 s, 5,71 s/plano (≈10,5/min), 3 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Fuentes abiertas y comprobadas por el revisor: Memoria Chilena 93423 (20-08-1820, +4.000 hombres, Cochrane escuadra/San Martín ejército, desembarco Paracas 8-09) y 3383 ('con bandera chilena'; ~4.000 chilenos y 600 argentinos); ESGN Perú (8 buques de guerra con San Martín, O'Higgins, Lautaro, Araucano; 17 transportes; 4.118 plazas; 1.600 marinos); RPP (financiado por Chile; 'poco más de 4.000 entre chilenos y rioplatenses'; Paracas 8-09); El Peruano 248697 (decreto de Pisco 21-10-1820, 4 campos en diagonal, arriba/abajo blancos, lados rojos); El Peruano 248542 (proclamación 28-07-1821, Plaza de Armas, San Martín); El Peruano 259607 (Sucre, 9-12-1824, Roberto Mendoza: 'en sus dos terceras partes, por tropa peruana'); Gobierno de Mendoza (Acta de Rancagua 2-04-1820 'no ha caducado, ni puede caducar'; empréstito 300 mil pesos y 15 días: Zenteno 14-04 promete cobrar 'dentro de 15 días' la parte 'a los vecinos de esta Capital'). Todo lo central sostiene lo que dice la voz. Las citas de O'Higgins (crédito 'sino es el mío', 100 mil pesos de caja) no las pude reabrir (la página de Mendoza es de 200 mil caracteres y el fetch las cortó); me apoyo en el informe de verificación, que las cita literal.",
+    "Imágenes: la bandera (Commons 'Flag of Peru (1821-1822)') es la del Protectorado con el diseño diagonal con sol y corona del decreto de Pisco; licencia PD-old/Public Domain Mark, la descripción de dominio público es correcta. Ojo: no es la 'bandera del 21-10-1820' sino la del Protectorado; y según El Peruano la que se izó el 28-07-1821 fue una bicolor, lo que la voz no afirma. Pie debe decir 'BANDERA DEL PROTECTORADO · DISEÑO DE PISCO'.",
+    "Equilibrio Chile/Perú/Argentina: aceptable. Chile aparece como el que paga (con fuentes peruanas: RPP) y zarpa con bandera chilena; Perú tiene la bandera, la proclamación y el giro de Ayacucho dicho por un historiador peruano; el remate pregunta sin responder. Dos puntos finos: (1) 'Buenos Aires iba a poner su parte, pero su gobierno se desarmó' sola deja a Argentina como el socio que falló y omite que el Ejército era el de los Andes, con ~600 argentinos (Memoria Chilena) y oficialidad rioplatense; (2) el chiste 'por si quedaban dudas, Araucano' escoge los 4 nombres más 'chilenos' y omite Independencia, Galvarino, Pueyrredón (nombre de un director supremo argentino) y Montezuma; además San Martín, uno de los cuatro, es argentino, así que el guiño de 'dudas' sobre la chilenidad queda a medias y un oyente peruano o argentino lo leerá como guiño chileno. No es hecho falso, pero en el tema Chile–Perú–Argentina conviene neutro.",
+    "Duplicados: no repite 'El padre de la patria chilena… murió en Lima' (O'Higgins en Perú 1823-42; solo menciona la Expedición en una frase) ni la Bandera de los Andes (zarpe de San Martín en una línea). Sí hay solapamiento parcial con el Short publicado 'Ayacucho: España cayó en horas, pero la paz tardó 55 años' y 'Todo esto era el Virreinato del Perú': la escena Ayacucho es distinta (tropa peruana, dos tercios) pero en el 24-12 conviene no programarlo pegado a otro Ayacucho. No hay otra pieza del zarpe de 1820.",
+    "Claridad 3: la escena de Rancagua (acta, 'su mando seguía vigente') no explica por qué importa a quien no sabe nada (San Martín podía quedar sin mandato legal tras la caída del gobierno de Buenos Aires) y rompe el hilo 'quién pagó'. En la escena de Lima 'proclamó' no tiene sujeto explícito (venía 'San Martín decretó' en la escena anterior, pero hay un salto de 10 meses sin marcar). 'Los vecinos tenían quince días para pagar su parte' es una promesa de recaudar en 15 días (Zenteno) condicionada a la amenaza de renuncia de San Martín, no un plazo legal a los vecinos; fiel en lo grueso, pero la versión real es más interesante.",
+    "Gancho 4: lugar en el cuadro 0, contradicción y gentilicios en la primera frase, pero son 33 palabras (el criterio 5 pide ≤ 30) y no hay pregunta. Giro 4: la inversión (la guerra se decidió en el Perú y con dos tercios de tropa peruana) es real y con cifra, atribuida a un historiador peruano; pierde un punto porque es 'estimación de un historiador', y porque el remate 'Valparaíso o Ayacucho' pone en competencia dos cosas que no son excluyentes. Ritmo 5: 10,5 planos/min, 0 errores, 0 avisos. Cierre 4: remate espejo de 73 caracteres, sin pedir suscripción; falta la huella 'hoy' (no hay escena que muestre qué queda hoy de esto)."
+  ],
+  "cambios": [
+    "BLOQUEANTE: en la escena 'A bordo, unos cuatro mil cien soldados' cambia el pie de la pintura a 'ESCUADRA DE CHILE, 1818 · SOMERSCALES' (o 'LA PRIMERA ESCUADRA, 1818') o reemplázala por una imagen que sí sea de 1820; no uses el cuadro de 1818 como si fuera el zarpe del 20 de agosto de 1820. Anota en la descripción que es de 1818.",
+    "Reescribe el chiste 'por si quedaban dudas, Araucano': o lo quitas ('Los buques de guerra se llamaban San Martín, O'Higgins, Lautaro y Pueyrredón') o das la lista mixta sin guiño de nacionalidad. Agrega en la escena de Rancagua o de los soldados media frase de equilibrio: 'el ejército era el de los Andes, con soldados chilenos y rioplatenses' (RPP), para que Argentina no quede solo como el que no pagó.",
+    "Claridad: o recortas la escena de Rancagua a una frase que diga por qué importa ('sin gobierno en Buenos Aires, San Martín quedó sin mandato; sus oficiales lo ratificaron') o la fundes con la escena de la cuenta; marca el salto 'diez meses después, el 28 de julio de 1821 San Martín proclamó…'. Opcional: acorta el gancho a ≤ 30 palabras y cambia el pie de la bandera a 'BANDERA DEL PROTECTORADO · DISEÑO DE PISCO'; programa lejos de otro Short de Ayacucho."
+  ],
+  "hechos_dudosos": [
+    "'Más de veinte barcos' depende de contar 8 buques de guerra + 14-17 transportes (autores difieren); válido con cualquiera de las cifras.",
+    "Cita de O'Higgins 'no solo el crédito del Estado, sino el mío' y los 100.000 pesos de caja: no reabiertas por el revisor; confiadas al informe de verificación.",
+    "Atribución a Roberto Mendoza (dos tercios de tropa peruana): una estimación de un historiador, bien atribuida en la voz."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://www.memoriachilena.gob.cl/602/w3-article-93423.html",
+    "https://www.memoriachilena.gob.cl/602/w3-article-3383.html",
+    "https://portal.amelica.org/ameli/journal/262/2621457002/html/",
+    "https://rpp.pe/politica/historia/bicentenario-soldados-del-sur-breve-mirada-al-ejercito-que-llego-en-1820-para-contribuir-con-la-independencia-del-peru-noticia-1349039",
+    "https://elperuano.pe/noticia/248697-de-san-martin-a-odria-la-bandera-peruana-a-traves-de-los-tiempos",
+    "https://elperuano.pe/noticia/248542",
+    "https://www.elperuano.pe/noticia/259607-batalla-de-ayacucho-tropa-peruana-del-ejercito-libertador-fue-decisiva-para-lograr-la-victoria",
+    "https://provinciademendoza.ar/MENU=Mendoza&INFO=Jos%C3%A9%20de%20San%20Mart%C3%ADn&ITEM=1820",
+    "https://www.memoriachilena.gob.cl/602/w3-article-79720.html",
+    "https://commons.wikimedia.org/wiki/File:Flag_of_Peru_(1821-1822).svg"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-18-frontera-la-haya-2014-ambos-ganaron",
+  "canal": "linea-punteada",
+  "titulo": "Perú dijo ganar 50 mil km² de mar y Chile, perder 20 mil 🇵🇪🇨🇱",
+  "ranura": "2026-12-23T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "220 palabras, ~96,1 s estimados SIN aplicar vozRitmo +18 % (a ~2,6 pal/s ≈ 84 s reales), título 61 chars, schema+fórmula OK",
+    "camara": "16 planos en 96,5 s, 6,03 s/plano (~10 cambios/min), 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos releídos con la web en esta ronda: El Peruano (Humala: 50.000 km², 'más del 70 %' de la demanda de 2008, 'El triángulo exterior es nuestro'); El Comercio (21.928 + 28.356 = 50.284 km²; la Corte 'no se pronunció expresamente' sobre el exterior; 10 votos a 6 en la equidistante); Emol (Piñera: 'entre 20 mil a 22 mil km2', 'lamentable pérdida'); RPP (Piñera: 'Chile discrepa profundamente', 'la casi totalidad de la pesca se produce al este de la milla 60', 'ha confirmado en lo sustancial los argumentos de la posición chilena'); El Mostrador (misma frase 'en lo sustancial', 28-01). Ronda 1 ya había contrastado CIJ ficha 137 y párr. 198. Sin hechos falsos; nota menor: 'discrepa profundamente' no está en Emol (sí en RPP, que es la fuente citada), y 'en lo sustancial' es del 28-01 (el rótulo 27–28-01 ya lo refleja). Cada gobierno con su cifra y su cita, sin bando; la voz atribuye ('Perú cuenta') y no dice que la Corte otorgó el triángulo exterior.",
+    "Repetición: NO bloqueante. El Short del 05-11 (triángulo-terrestre) trata las 3,7 ha de arena entre el Hito 1 y Concordia; este trata el mar (50.284 km² vs 20–22 mil km²) y no menciona el triángulo terrestre ni Concordia. Ningún título de api.json 2026-12-17 ni de la bandeja coincide; el gancho ya no repite 'repartió el mar'. Solapa solo el fallo como contexto.",
+    "Gancho 4 (era 3): ~22 palabras, lugar y año, primer número hacia la palabra 9, paradoja completa + '¿Cómo cuadran?'. Ya no sugiere que Chile ganó 20 mil; dice 'perder'. No llega a 5 porque no hay una cifra pintoresca (el cuadro 0 es mapa, no un objeto) como la del referente.",
+    "Giro 4: inversión real con cifra (21.928 + 28.356); las dos cifras cuentan cosas distintas, y la tarjeta lo muestra. Claridad 4: densa pero se sigue; la escena Santiago es la más cargada (~50 palabras, cuatro ideas). Anécdotas: cita de Humala, 'lamentable pérdida', 60 millas: cumple ≥ 2.",
+    "Duración: no hace falta recortar. 220 palabras están dentro de 180–230; la estimación de 96 s no aplica +18 % (≈ 2,6 pal/s → ~84 s, dentro de 70–90 y bajo el tope de 95 s). Si el render real midiera > 90 s, recortar primero la escena Santiago.",
+    "Ritmo/cámara 4: 0 errores, 0 avisos, ~10 cambios/min, 3 fotos de Commons con licencia. Cierre 4: remate de 10 palabras ('¿Quién ganó…: Lima, Santiago o los dos?') con etiquetas espejo y huella 'hoy' (puerto de Arica). Viral 4: paradoja Chile–Perú con mapa y líneas punteadas; cercano al arranque de Ñerd, sin superarlo."
+  ],
+  "cambios": [
+    "Opcional, si el render mide > 88 s: acortar la escena Santiago a ~38 palabras (quitar 'discrepaba profundamente' o la segunda mitad de la frase de la pesca), conservando 'lamentable pérdida' y '60 millas'.",
+    "Fuentes: el informe pone 'discrepa profundamente' junto a Emol en la tabla; está en RPP (y Voz de América). Dejar la cita atribuida solo a RPP en la descripción (ya lo está) para que no se lea como cita de Emol.",
+    "Tras el render, comprobar que la tarjeta '21.928 + 28.356' (3,5 s) y la foto de Arica no se pisen con el rótulo ALTA MAR, y que la primera palabra de gancho suene en el primer segundo."
+  ],
+  "hechos_dudosos": [
+    "Mapa aproximado: Puntos B y C y los polígonos de los triángulos son ilustrativos (la descripción lo declara).",
+    "PDF oficial de la CIJ da 403 a lectores automáticos; párr. 151, 186–189 y 198 apoyados en la copia de lagen.nu, la ficha 137 y El Comercio."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://elperuano.pe/noticia/14893-la-haya-reconoce-mas-de-50000-km2-de-mar-al-peru",
+    "https://elcomercio.pe/bicentenario/2014-l-corte-de-la-haya-otorgo-al-peru-50284-km2-de-dominio-maritimo-l-bicentenario-noticia/",
+    "https://www.emol.com/noticias/nacional/2014/01/27/641801/reacciones-al-fallo-de-la-haya.html",
+    "https://rpp.pe/lima/actualidad/pinera-chile-discrepa-profundamente-de-la-decision-de-la-corte-noticia-664998",
+    "https://www.elmostrador.cl/noticias/pais/2014/01/28/que-ganan-y-pierden-peru-y-chile-con-el-fallo-de-la-haya/",
+    "https://www.icj-cij.org/case/137"
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-la-haya-2014-ambos-ganaron",
+  "titulo": "Perú dijo ganar 50 mil km² de mar y Chile, perder 20 mil 🇵🇪🇨🇱",
+  "descripcion": "El 27 de enero de 2014, la Corte Internacional de Justicia fijó el límite marítimo entre Perú y Chile, y Perú dijo ganar unos 50.000 km² de mar y Chile, ceder entre 20.000 y 22.000.\nLa Corte mantuvo el paralelo del Hito 1 hasta la milla 80 (10 votos contra 6) y desde ahí trazó una línea equidistante. En Lima, Ollanta Humala habló de unos 50.000 km², más del 70 % de la demanda peruana. En Santiago, Sebastián Piñera dijo que Chile discrepaba profundamente, que el fallo confirmaba en lo sustancial la posición chilena, que casi toda la pesca ocurre dentro de las primeras 60 millas y que ceder entre 20.000 y 22.000 km² era una lamentable pérdida. La diferencia está en el triángulo exterior, que Chile consideraba alta mar y sobre el que la Corte no tuvo que pronunciarse. ¿Tú qué dices?\n\nFuentes:\n- Corte Internacional de Justicia: Maritime Dispute (Peru v. Chile), sentencia del 27-01-2014\n- El Peruano (28-01-2014): mensaje de Ollanta Humala\n- El Comercio (Perú): superficies de los triángulos interior y exterior\n- Emol, RPP, El Mostrador y Radio Universidad de Chile (27 y 28-01-2014): declaraciones de Sebastián Piñera\n\nImágenes de Wikimedia Commons: «Peace Palace The Hague 1», Steven Lek (CC BY-SA 4.0); «Arica - boats», S. Rae (CC BY 2.0); «Puerto de Arica», Eduardo Woo (CC BY 2.0). Mapa aproximado de los límites, con fines ilustrativos.\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#peru",
+    "#lahaya"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-la-haya-2014-ambos-ganaron",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "LA HAYA — EL MAR DE PERÚ Y CHILE",
+    "acento": "cian",
+    "gancho": {
+      "texto": "En 2014, en La Haya, Perú dijo ganar cincuenta mil kilómetros cuadrados de mar, y Chile, perder veinte mil. ¿Cómo cuadran?",
+      "rotulo": "LA HAYA",
+      "planos": [
+        {
+          "centro": [
+            -71.0,
+            -18.4
+          ],
+          "zoom": 6.6,
+          "entrada": "corte",
+          "deriva": 0.1
+        },
+        {
+          "centro": [
+            -72.4,
+            -19.4
+          ],
+          "zoom": 5.6,
+          "entrada": "zoom",
+          "en": "Chile",
+          "deriva": 0.1
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -71.4,
+          "lat": -17.2,
+          "mirar": [
+            -71.5,
+            -18.9
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -69.6,
+          "lat": -19.4,
+          "mirar": [
+            -71.5,
+            -18.9
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.3,
+          "lat": -18.48,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.25,
+          "lat": -18.01,
+          "texto": "TACNA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -72.6,
+          "lat": -19.0,
+          "texto": "OCÉANO PACÍFICO",
+          "tipo": "mar",
+          "aparecerEn": "mar"
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Peace Palace The Hague 1.jpg",
+          "buscar": "Peace Palace The Hague",
+          "pie": "PALACIO DE LA PAZ · LA HAYA",
+          "aparecerEn": "Haya",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "2014",
+        "cincuenta mil",
+        "veinte mil"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Perú demandó en 2008. Pedía una línea diagonal, a igual distancia de las costas. Chile defendía el paralelo del Hito 1, recto hasta la milla 200.",
+        "rotulo": {
+          "texto": "2008",
+          "dice": "2008"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.4,
+              -18.7
+            ],
+            "zoom": 5.7,
+            "entrada": "paneo",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -72.6,
+              -19.4
+            ],
+            "zoom": 5.8,
+            "entrada": "paneo",
+            "en": "paralelo",
+            "deriva": 0.1
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.375,
+            "lat": -18.35,
+            "texto": "HITO 1",
+            "tipo": "pin",
+            "aparecerEn": "Hito"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -71.6,
+            "lat": -17.3,
+            "mirar": [
+              -72.6,
+              -20.4
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "diagonal"
+          },
+          {
+            "pais": "CL",
+            "lon": -69.6,
+            "lat": -19.4,
+            "mirar": [
+              -73.5,
+              -18.35
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "paralelo"
+          }
+        ],
+        "clave": [
+          "2008",
+          "diagonal",
+          "Hito 1",
+          "milla 200"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Por diez votos contra seis, la Corte dijo que el paralelo vale hasta la milla 80. Un argumento: a comienzos de los cincuenta, lo que se pescaba estaba a menos de 60 millas. Después, la línea baja en diagonal.",
+        "rotulo": {
+          "texto": "MILLA 80",
+          "dice": "80"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.6,
+              -18.6
+            ],
+            "zoom": 5.9,
+            "entrada": "paneo",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -72.5,
+              -19.3
+            ],
+            "zoom": 6.0,
+            "entrada": "paneo",
+            "en": "argumento",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -72.9,
+              -19.6
+            ],
+            "zoom": 6.1,
+            "entrada": "paneo",
+            "en": "diagonal",
+            "deriva": 0.1
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "10 A 6",
+            "sub": "VOTOS DE LOS JUECES",
+            "tipo": "cifra",
+            "icono": "⚖️",
+            "aparecerEn": "votos",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Arica - boats (48338400037).jpg",
+            "buscar": "Arica boats",
+            "pie": "BOTES DE PESCA · ARICA HOY",
+            "aparecerEn": "pescaba",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "diez votos contra seis",
+          "milla 80",
+          "60 millas"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En Lima, Ollanta Humala habló de unos cincuenta mil kilómetros cuadrados, más del setenta por ciento de lo pedido: «El triángulo exterior es nuestro».",
+        "rotulo": {
+          "texto": "LIMA",
+          "dice": "Lima"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.4,
+              -19.5
+            ],
+            "zoom": 6.2,
+            "entrada": "paneo",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -74.0,
+              -19.6
+            ],
+            "zoom": 6.3,
+            "entrada": "paneo",
+            "en": "triángulo",
+            "deriva": 0.1
+          }
+        ],
+        "etiquetas": [
+          {
+            "texto": "LIMA · 27-01-2014",
+            "tipo": "contexto",
+            "aparecerEn": "Lima"
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -73.87,
+                -18.35
+              ],
+              [
+                -75.1,
+                -18.35
+              ],
+              [
+                -73.9,
+                -21.3
+              ],
+              [
+                -73.6,
+                -19.98
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "solida",
+            "etiqueta": "TRIÁNGULO EXTERIOR",
+            "aparecerEn": "triángulo",
+            "quedarse": "siempre"
+          }
+        ],
+        "clave": [
+          "Lima",
+          "cincuenta mil",
+          "setenta por ciento",
+          "es nuestro"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En Santiago, Sebastián Piñera dijo que Chile discrepaba profundamente y llamó lamentable pérdida a ceder entre veinte y veintidós mil kilómetros cuadrados. Pero subrayó que casi toda la pesca ocurre dentro de las primeras 60 millas, y que el fallo confirmaba en lo sustancial la posición chilena.",
+        "rotulo": {
+          "texto": "SANTIAGO",
+          "dice": "Santiago"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.8,
+              -19.0
+            ],
+            "zoom": 6.3,
+            "entrada": "paneo",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -72.6,
+              -18.9
+            ],
+            "zoom": 6.4,
+            "entrada": "paneo",
+            "en": "ceder",
+            "deriva": 0.1
+          }
+        ],
+        "etiquetas": [
+          {
+            "texto": "SANTIAGO · 27–28-01-2014",
+            "tipo": "contexto",
+            "aparecerEn": "Santiago"
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -71.78,
+                -18.35
+              ],
+              [
+                -73.87,
+                -18.35
+              ],
+              [
+                -73.6,
+                -19.98
+              ]
+            ],
+            "color": "violeta",
+            "trama": "solida",
+            "etiqueta": "CEDIDO POR CHILE",
+            "aparecerEn": "ceder",
+            "quedarse": "siempre"
+          }
+        ],
+        "clave": [
+          "discrepaba profundamente",
+          "lamentable pérdida",
+          "60 millas",
+          "en lo sustancial"
+        ],
+        "tarjetas": [
+          {
+            "texto": "60 MILLAS",
+            "sub": "HASTA AHÍ, CASI TODA LA PESCA",
+            "tipo": "cifra",
+            "icono": "🐟",
+            "aparecerEn": "pesca",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Las dos cifras miden cosas distintas. Perú cuenta además veintiocho mil del triángulo exterior, más allá de las 200 millas chilenas, que Chile consideraba alta mar. La Corte no tuvo que decidir sobre él.",
+        "rotulo": {
+          "texto": "ALTA MAR",
+          "dice": "alta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.3,
+              -19.5
+            ],
+            "zoom": 6.4,
+            "entrada": "paneo",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -74.0,
+              -19.7
+            ],
+            "zoom": 6.5,
+            "entrada": "paneo",
+            "en": "alta",
+            "deriva": 0.1
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "21.928 + 28.356",
+            "sub": "KM² QUE CUENTA PERÚ",
+            "tipo": "cifra",
+            "icono": "🧮",
+            "aparecerEn": "cuenta",
+            "duracionSeg": 3.5
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -71.6,
+            "lat": -17.3,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "cuenta"
+          },
+          {
+            "pais": "CL",
+            "lon": -69.6,
+            "lat": -19.4,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "alta"
+          }
+        ],
+        "clave": [
+          "cosas distintas",
+          "veintiocho mil",
+          "alta mar",
+          "no tuvo que decidir"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En marzo, los dos gobiernos aprobaron juntos las coordenadas. Desde entonces dibujan la misma línea, y la cuentan distinto.",
+        "rotulo": {
+          "texto": "COORDENADAS",
+          "dice": "coordenadas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.4,
+              -19.4
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              -70.6,
+              -18.4
+            ],
+            "zoom": 5.7,
+            "entrada": "paneo",
+            "en": "dibujan",
+            "deriva": 0.1
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Puerto de Arica (8209208561).jpg",
+            "buscar": "Puerto de Arica",
+            "pie": "PUERTO DE ARICA · HOY",
+            "aparecerEn": "dibujan",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "marzo",
+          "coordenadas",
+          "la misma línea"
+        ]
+      }
+    ],
+    "remate": "¿Quién ganó en La Haya: Lima, Santiago o los dos?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -72.4,
+          -19.4
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.1
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.4,
+        "lat": -17.2,
+        "texto": "¿GANÓ LIMA?"
+      },
+      {
+        "lon": -69.6,
+        "lat": -20.6,
+        "texto": "¿GANÓ SANTIAGO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Corte Internacional de Justicia: Maritime Dispute (Peru v. Chile), sentencia del 27-01-2014 (párr. 108, 151, 175 y 198) y aprobación de coordenadas del 25-03-2014",
+        "url": "https://www.icj-cij.org/case/137"
+      },
+      {
+        "texto": "Texto de la sentencia (CIJ, 27-01-2014)",
+        "url": "https://www.icj-cij.org/sites/default/files/case-related/137/137-20140127-JUD-01-00-EN.pdf"
+      },
+      {
+        "texto": "El Peruano (28-01-2014): Humala, 50.000 km², más del 70 % de la demanda, «El triángulo exterior es nuestro»",
+        "url": "https://elperuano.pe/noticia/14893-la-haya-reconoce-mas-de-50000-km2-de-mar-al-peru"
+      },
+      {
+        "texto": "El Comercio (Perú): 21.928 km² del triángulo interior y 28.356 km² del triángulo exterior, 50.284 km² en total",
+        "url": "https://elcomercio.pe/bicentenario/2014-l-corte-de-la-haya-otorgo-al-peru-50284-km2-de-dominio-maritimo-l-bicentenario-noticia/"
+      },
+      {
+        "texto": "Emol (27-01-2014): Piñera, ceder derechos en una zona de entre 20 mil y 22 mil km², «una lamentable pérdida»",
+        "url": "https://www.emol.com/noticias/nacional/2014/01/27/641801/reacciones-al-fallo-de-la-haya.html"
+      },
+      {
+        "texto": "RPP (27-01-2014): Piñera, «Chile discrepa profundamente de esta decisión de la Corte»; la casi totalidad de la pesca se produce al este de la milla 60",
+        "url": "https://rpp.pe/lima/actualidad/pinera-chile-discrepa-profundamente-de-la-decision-de-la-corte-noticia-664998"
+      },
+      {
+        "texto": "El Mostrador (28-01-2014): Piñera, el fallo «ha confirmado en lo sustancial la posición chilena»",
+        "url": "https://www.elmostrador.cl/noticias/pais/2014/01/28/que-ganan-y-pierden-peru-y-chile-con-el-fallo-de-la-haya/"
+      },
+      {
+        "texto": "Radio Universidad de Chile (27-01-2014): Piñera, casi la totalidad de la pesca se produce dentro de la zona económica reconocida por la Corte",
+        "url": "https://radio.uchile.cl/2014/01/27/sebastian-pinera-ratifica-compromiso-de-chile-de-cumplir-el-fallo-de-la-haya/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -71.0,
+        -18.4
+      ],
+      "zoomInicial": 6.6,
+      "zoomFinal": 5.6,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "reclamo-peru",
+          "puntos": [
+            [
+              -70.375,
+              -18.35
+            ],
+            [
+              -73.3,
+              -20.8
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "diagonal",
+          "etiqueta": "PERÚ PEDÍA"
+        },
+        {
+          "id": "reclamo-chile",
+          "puntos": [
+            [
+              -70.375,
+              -18.35
+            ],
+            [
+              -75.4,
+              -18.35
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "paralelo",
+          "etiqueta": "CHILE PEDÍA"
+        },
+        {
+          "id": "fallo",
+          "puntos": [
+            [
+              -70.375,
+              -18.35
+            ],
+            [
+              -71.78,
+              -18.35
+            ],
+            [
+              -73.6,
+              -19.98
+            ],
+            [
+              -73.9,
+              -21.3
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 1,
+          "dice": "80",
+          "etiqueta": "FALLO 2014"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-18-frontera-expedicion-libertadora-valparaiso",
+  "canal": "linea-punteada",
+  "titulo": "La independencia del Perú zarpó de Valparaíso, Chile 🇨🇱🇵🇪",
+  "ranura": "2026-12-24T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "205 palabras, ~91,3 s, título 57 chars, schema+fórmula OK",
+    "camara": "15 planos en 91,7 s, 6,11 s/plano (≈9,8/min), 3 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "motivos": [
+    "Bloqueante de ronda 1 resuelto: el cuadro de Somerscales lleva el pie 'ESCUADRA DE CHILE, 1818 · SOMERSCALES' y entra en 'buques' (frase de nombres de buques), no sobre los 4.100 soldados; la bandera dice 'BANDERA DEL PROTECTORADO · DISEÑO DE PISCO'. Sin bloqueantes: sin toma de bando, sin duplicado del zarpe de 1820.",
+    "Fuentes reabiertas por el revisor en esta ronda: Memoria Chilena 93423 (20-08-1820, +4.000 hombres, Cochrane escuadra/San Martín ejército, desembarco Paracas 8-09); RPP (poco más de 4.000 entre chilenos y rioplatenses, financiado por Chile, Paracas 8-09); El Peruano 259607 (Roberto Mendoza: dos terceras partes tropa peruana; 9-dic Día del Ejército); El Peruano 284646 (Día del Ejército cada 9-dic por Ayacucho; Sucre); El Peruano 248542 (proclamación 28-07-1821 desde la Plaza de Armas). Ronda 1 ya había abierto ESGN, El Peruano 248697 y Mendoza. Todo coincide con la voz.",
+    "Equilibrio: Chile paga y zarpa con bandera chilena (fuente peruana RPP); Perú tiene bandera, proclamación, Ayacucho y su Día del Ejército; Argentina ya no queda solo como el que falló ('soldados chilenos y rioplatenses, Ejército de los Andes'). Chiste de nombres de buques eliminado.",
+    "Gancho 4: 30 palabras, lugar en el cuadro 0 y contradicción; la pregunta recae en el remate. Giro 4: inversión real con cifra (2/3 tropa peruana) bien atribuida a un historiador; pierde un punto por ser estimación y porque 'Valparaíso o Ayacucho' enfrenta dos cosas no excluyentes. Cierre 4: escena 'hoy' (9 de diciembre) + remate espejo de 63 caracteres sin pedir suscripción. Ritmo 5: 0 errores, 0 avisos.",
+    "Claridad 4: Rancagua fuera, 'Diez meses después de Paracas' marca el salto; se sigue sin conocimiento previo. Queda la imprecisión menor 'les dieron quince días para pagar' (Zenteno prometió recaudar en 15 días la parte de los vecinos; no es un plazo legal), y el rótulo '4.118' mientras la voz dice 'unos cuatro mil cien'."
+  ],
+  "cambios": [
+    "Opcional: 'A los vecinos de Santiago les dieron quince días para pagar' → 'les pidieron reunir su parte en quince días' (más fiel a la carta de Zenteno).",
+    "Opcional: rótulo '4.118' con dice 'soldados' vs voz 'unos cuatro mil cien': poner '4.100' o 'CASI 4.100' para que rótulo y voz coincidan.",
+    "Programación: no dejar pegado a otro Short de Ayacucho (existe 'Ayacucho: España cayó en horas…'); separar al menos 3-4 días."
+  ],
+  "hechos_dudosos": [
+    "'Más de veinte barcos' válido con 8+14 o 8+17 transportes (los autores difieren).",
+    "Dos tercios de tropa peruana: estimación de un historiador, atribuida en la voz.",
+    "Citas de O'Higgins (crédito 'sino es el mío') y 100.000 pesos de caja: no reabiertas, apoyadas en el informe de verificación."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18"
+}

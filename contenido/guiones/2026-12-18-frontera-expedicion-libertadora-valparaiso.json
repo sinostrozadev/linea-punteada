@@ -1,0 +1,637 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-expedicion-libertadora-valparaiso",
+  "titulo": "La independencia del Perú zarpó de Valparaíso, Chile 🇨🇱🇵🇪",
+  "descripcion": "El 20 de agosto de 1820 salió de Valparaíso, con bandera chilena, la Expedición Libertadora del Perú: 8 buques de guerra y 17 transportes, unos 4.100 soldados y 1.600 marinos, con San Martín al mando del ejército y Lord Cochrane al de la escuadra.\nIban soldados chilenos y rioplatenses, muchos del Ejército de los Andes. Buenos Aires, en plena guerra interna, no pudo poner su parte; Chile pidió un empréstito de 300 mil pesos y O'Higgins escribió que empeñaba el crédito del Estado y el suyo. Desembarcaron en Paracas el 8 de septiembre; en Pisco, San Martín decretó la primera bandera del Perú, y en julio de 1821 proclamó la independencia en Lima. La guerra se decidió en Ayacucho en 1824, con Sucre al mando y, según el historiador peruano Roberto Mendoza, dos tercios de tropa peruana; hoy ese 9 de diciembre es el Día del Ejército del Perú. ¿Dónde se ganó?\n\nFuentes:\n- Memoria Chilena (Biblioteca Nacional de Chile): Escuadra Libertadora; El Ejército Libertador; Lord Cochrane\n- Escuela Superior de Guerra Naval del Perú (2019): composición de la expedición\n- Gobierno de Mendoza: cronología sanmartiniana de 1820 (Acta de Rancagua, empréstito, cartas de O'Higgins)\n- RPP (Perú, 2021) y El Peruano (Perú, 2024): desembarco, bandera de Pisco, proclamación y Ayacucho\n\nImágenes de Wikimedia Commons, dominio público: «Zarpe de la Primera Escuadra Nacional» (1818), Thomas Somerscales; grabado de Thomas Cochrane según James Ramsay; «La Independencia del Perú», Juan Lepiani; «Batalla de Ayacucho», Martín Tovar y Tovar; bandera del Protectorado del Perú, diseño de Pisco.\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#peru",
+    "#valparaiso"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-expedicion-libertadora-valparaiso",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "VALPARAÍSO — LA EXPEDICIÓN DE 1820",
+    "acento": "cian",
+    "gancho": {
+      "texto": "La independencia del Perú zarpó de Valparaíso: el 20 de agosto de 1820 salieron más de veinte barcos con bandera chilena. Mandaban el argentino San Martín y el escocés Cochrane.",
+      "rotulo": "VALPARAÍSO",
+      "planos": [
+        {
+          "centro": [
+            -73.5,
+            -23.0
+          ],
+          "zoom": 4.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -71.62,
+            -33.05
+          ],
+          "zoom": 7.4,
+          "entrada": "zoom",
+          "en": "barcos",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "violeta",
+          "trama": "solida",
+          "aparecerEn": "argentino",
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -75.0,
+          "lat": -10.5,
+          "mirar": [
+            -71.62,
+            -33.05
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -70.6,
+          "lat": -27.0,
+          "mirar": [
+            -75.0,
+            -12.0
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -71.62,
+          "lat": -33.05,
+          "texto": "VALPARAÍSO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Thomas Cochrane, 10th Earl of Dundonald.jpg",
+          "buscar": "Thomas Cochrane 10th Earl of Dundonald",
+          "pie": "LORD COCHRANE · GRABADO",
+          "aparecerEn": "escocés",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "Perú",
+        "Valparaíso",
+        "1820",
+        "bandera chilena",
+        "escocés"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Iban soldados chilenos y rioplatenses, muchos del Ejército de los Andes. Buenos Aires, en plena guerra interna, no pudo poner su parte. La cuenta quedó en Chile: un empréstito de trescientos mil pesos.",
+        "rotulo": {
+          "texto": "300.000 PESOS",
+          "dice": "trescientos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -65.0,
+              -33.5
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "en": "cuenta",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          },
+          {
+            "lon": -69.9,
+            "lat": -32.7,
+            "texto": "LOS ANDES",
+            "tipo": "region",
+            "aparecerEn": "Andes"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -58.38,
+            "lat": -33.4,
+            "icono": "⚔️",
+            "escala": 1,
+            "aparecerEn": "guerra"
+          },
+          {
+            "lon": -70.65,
+            "lat": -33.7,
+            "icono": "💰",
+            "escala": 1,
+            "aparecerEn": "empréstito"
+          }
+        ],
+        "clave": [
+          "chilenos y rioplatenses",
+          "Ejército de los Andes",
+          "guerra interna",
+          "trescientos mil pesos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "A los vecinos de Santiago les pidieron reunir su parte en quince días. Y O'Higgins escribió que no solo empeñaba el crédito del Estado: también el suyo.",
+        "rotulo": {
+          "texto": "EMPEÑADO",
+          "dice": "empeñaba"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.2,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 9.0,
+            "entrada": "corte",
+            "en": "O'Higgins",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "15 DÍAS",
+            "sub": "PARA PAGAR",
+            "tipo": "cifra",
+            "icono": "⏳",
+            "aparecerEn": "quince",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.7,
+            "icono": "✍️",
+            "escala": 1,
+            "aparecerEn": "escribió"
+          }
+        ],
+        "clave": [
+          "quince días",
+          "O'Higgins",
+          "el suyo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "A bordo, unos cuatro mil cien soldados, y la caja militar con cien mil pesos. Los buques de guerra se llamaban O'Higgins, San Martín y Lautaro.",
+        "rotulo": {
+          "texto": "CASI 4.100",
+          "dice": "soldados"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.5,
+              -24.0
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "en": "buques",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Zarpe de la Primera Escuadra Nacional.jpg",
+            "buscar": "Zarpe de la Primera Escuadra Nacional",
+            "pie": "ESCUADRA DE CHILE, 1818 · SOMERSCALES",
+            "aparecerEn": "buques",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "100.000",
+            "sub": "PESOS DE CAJA MILITAR",
+            "tipo": "cifra",
+            "icono": "🧰",
+            "aparecerEn": "cien",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "cuatro mil cien",
+          "cien mil pesos",
+          "O'Higgins",
+          "Lautaro"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El 8 de septiembre desembarcaron en Paracas. En Pisco, San Martín decretó la primera bandera del Perú: blanca y roja, partida en diagonal.",
+        "rotulo": {
+          "texto": "PISCO",
+          "dice": "Pisco"
+        },
+        "planos": [
+          {
+            "centro": [
+              -75.5,
+              -16.0
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -76.22,
+              -13.77
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "Paracas",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -76.25,
+            "lat": -13.83,
+            "texto": "PARACAS",
+            "tipo": "pin",
+            "aparecerEn": "Paracas"
+          },
+          {
+            "lon": -76.2,
+            "lat": -13.71,
+            "texto": "PISCO",
+            "tipo": "pin",
+            "aparecerEn": "Pisco"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Flag of Peru (1821-1822).svg",
+            "buscar": "Flag of Peru 1821-1822",
+            "pie": "BANDERA DEL PROTECTORADO · DISEÑO DE PISCO",
+            "aparecerEn": "bandera",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "8 de septiembre",
+          "Paracas",
+          "primera bandera"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Diez meses después de Paracas, el 28 de julio de 1821, San Martín proclamó la independencia en Lima.",
+        "rotulo": {
+          "texto": "LIMA",
+          "dice": "Lima"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.03,
+              -12.05
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Lima"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:La Independencia del Perú.jpg",
+            "buscar": "La Independencia del Perú Lepiani",
+            "pie": "LA PROCLAMACIÓN · LEPIANI",
+            "aparecerEn": "proclamó",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "diez meses",
+          "28 de julio",
+          "Lima"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "La guerra se decidió en Ayacucho, en 1824, con Sucre al mando. Según el historiador peruano Roberto Mendoza, dos tercios de ese ejército eran peruanos.",
+        "rotulo": {
+          "texto": "AYACUCHO",
+          "dice": "Ayacucho"
+        },
+        "planos": [
+          {
+            "centro": [
+              -75.6,
+              -12.6
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -74.22,
+              -13.16
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "Ayacucho",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -74.22,
+            "lat": -13.16,
+            "texto": "AYACUCHO · 1824",
+            "tipo": "pin",
+            "aparecerEn": "Ayacucho"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -74.9,
+            "lat": -12.2,
+            "mirar": [
+              -74.22,
+              -13.16
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "tercios"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Batalla de Ayacucho by Martín Tovar y Tovar (1827 - 1902).jpg",
+            "buscar": "Batalla de Ayacucho Tovar y Tovar",
+            "pie": "AYACUCHO · TOVAR Y TOVAR",
+            "aparecerEn": "Sucre",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2/3",
+            "sub": "TROPA PERUANA",
+            "tipo": "cifra",
+            "icono": "🇵🇪",
+            "aparecerEn": "tercios",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Ayacucho",
+          "Sucre",
+          "dos tercios",
+          "peruanos"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy, cada 9 de diciembre, el Perú celebra Ayacucho como el Día del Ejército.",
+        "rotulo": {
+          "texto": "9 DE DICIEMBRE",
+          "dice": "diciembre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -74.22,
+              -13.16
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -74.22,
+            "lat": -13.35,
+            "icono": "🎖️",
+            "escala": 1,
+            "aparecerEn": "Ejército"
+          }
+        ],
+        "clave": [
+          "9 de diciembre",
+          "Día del Ejército"
+        ]
+      }
+    ],
+    "remate": "¿La independencia del Perú se ganó en Valparaíso o en Ayacucho?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -73.5,
+          -23.0
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.62,
+        "lat": -33.05,
+        "texto": "¿VALPARAÍSO?"
+      },
+      {
+        "lon": -74.22,
+        "lat": -13.16,
+        "texto": "¿O AYACUCHO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena: Escuadra Libertadora (20-08-1820, más de 4.000 hombres, Cochrane y San Martín, desembarco en Paracas el 8-09)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-93423.html"
+      },
+      {
+        "texto": "Memoria Chilena: El Ejército Libertador (zarpó desde Valparaíso con bandera chilena)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-3383.html"
+      },
+      {
+        "texto": "Memoria Chilena: Lord Thomas Alexander Cochrane, nacido en Annsfield, Escocia",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-726.html"
+      },
+      {
+        "texto": "Kukurelo, Revista de la Escuela Superior de Guerra Naval del Perú (2019): 8 buques de guerra, 17 transportes, 4.118 soldados y ~1.600 marinos",
+        "url": "https://portal.amelica.org/ameli/journal/262/2621457002/html/"
+      },
+      {
+        "texto": "Gobierno de Mendoza: cronología de San Martín en 1820 (Acta de Rancagua, empréstito de 300 mil pesos, cartas de O'Higgins)",
+        "url": "https://provinciademendoza.ar/MENU=Mendoza&INFO=Jos%C3%A9%20de%20San%20Mart%C3%ADn&ITEM=1820"
+      },
+      {
+        "texto": "RPP (Perú): ejército financiado por el Gobierno de Chile; desembarco en Paracas el 8-09-1820",
+        "url": "https://rpp.pe/politica/historia/bicentenario-soldados-del-sur-breve-mirada-al-ejercito-que-llego-en-1820-para-contribuir-con-la-independencia-del-peru-noticia-1349039"
+      },
+      {
+        "texto": "El Peruano (2024): decreto de la primera bandera, Pisco, 21-10-1820",
+        "url": "https://elperuano.pe/noticia/248697-de-san-martin-a-odria-la-bandera-peruana-a-traves-de-los-tiempos"
+      },
+      {
+        "texto": "El Peruano (2024): proclamación del 28-07-1821 en la Plaza de Armas",
+        "url": "https://elperuano.pe/noticia/248542"
+      },
+      {
+        "texto": "El Peruano (2024): Ayacucho, Sucre y dos tercios de tropa peruana (Roberto Mendoza)",
+        "url": "https://www.elperuano.pe/noticia/259607-batalla-de-ayacucho-tropa-peruana-del-ejercito-libertador-fue-decisiva-para-lograr-la-victoria"
+      },
+      {
+        "texto": "El Peruano (2025): el 9 de diciembre, aniversario de Ayacucho, es el Día del Ejército del Perú",
+        "url": "https://elperuano.pe/noticia/284646-presidente-jeri-lidero-ceremonia-por-201-aniversario-de-la-batalla-de-ayacucho-y-dia-del-ejercito-del-peru"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 8,
+      "centro": [
+        -73.5,
+        -23.0
+      ],
+      "zoomInicial": 4.4,
+      "zoomFinal": 4.4,
+      "paises": [
+        "Peru",
+        "Chile",
+        "Argentina"
+      ],
+      "lineas": [
+        {
+          "id": "travesia",
+          "puntos": [
+            [
+              -71.62,
+              -33.05
+            ],
+            [
+              -72.6,
+              -28.0
+            ],
+            [
+              -72.0,
+              -21.0
+            ],
+            [
+              -74.2,
+              -16.6
+            ],
+            [
+              -76.25,
+              -13.83
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 3,
+          "dice": "buques",
+          "etiqueta": "VALPARAÍSO → PARACAS"
+        }
+      ]
+    }
+  }
+}

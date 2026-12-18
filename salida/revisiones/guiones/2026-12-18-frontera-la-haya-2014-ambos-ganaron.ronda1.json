@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-18-frontera-la-haya-2014-ambos-ganaron",
+  "canal": "linea-punteada",
+  "titulo": "La Haya: Perú contó 50 mil km² de mar y Chile, 20 mil 🇵🇪🇨🇱",
+  "ranura": "2026-12-23T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "213 palabras, ~92,4 s, título 58 chars, schema+fórmula OK",
+    "camara": "16 planos en 92,8 s, 5,80 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 3,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Repetición: NO es bloqueante. El Short del 05-11 (triángulo-terrestre) trata las 3,7 ha de arena entre el Hito 1 y Concordia; este trata el mar: 50.284 km² (21.928 + 28.356) frente a 20–22 mil km², y por qué las dos cifras miden cosas distintas. Ningún título del api.json 2026-12-17 ni de la bandeja coincide. Solapan la sentencia y la escena 'milla 80', y el gancho repite 'repartió el mar entre Perú y Chile', casi el título del 05-11: conviene variarlo.",
+    "Hechos verificados con la web: El Peruano (Humala: 50.000 km², 'más del 70%' de la demanda, 'El triángulo exterior es nuestro', 28.000 km² del exterior); El Comercio (21.928 + 28.356 = 50.284); Emol (Piñera, 20–22 mil km², 'lamentable pérdida'); RPP ('discrepa profundamente', pesca); El Mostrador ('en lo sustancial'); Radio U. de Chile (pesca); CIJ ficha 137 (16-01-2008, 27-01-2014, 25-03-2014); sentencia párr. 198: 10 votos a 6 para el Punto A a 80 millas y la equidistante (confirmado por búsqueda; el texto de lagen.nu llegó cortado y no pude leer los párr. 151/188–189 ahí, solo el resumen). Sin hechos falsos ni toma de bando: cada gobierno con su cifra y su frase.",
+    "Gancho 3: viola la fórmula directa (§2: ≤ 24 palabras, primer número en las primeras 22). Tiene 32 palabras y el primer número suena hacia la palabra 27 (~10 s). Además 'los dos gobiernos dijeron que la Corte les dio la razón' fuerza lo que dijo Chile: Piñera dijo 'discrepa profundamente' y 'lamentable pérdida', y solo 'confirmó en lo sustancial' su posición. Es una premisa casi engañosa, aunque la escena 4 la corrige. 'Uno contó 50 mil; el otro, unos veinte mil' (y el título 'Chile, 20 mil') lee como si Chile se atribuyera 20 mil de mar ganado, cuando son los km² que Chile dice ceder. El giro lo aclara, pero el gancho debe ser exacto.",
+    "Giro 4: la inversión real y con cifra (21.928 + 28.356 = 50.284; el triángulo exterior estaba más allá de las 200 millas chilenas, que Chile consideraba alta mar). Matiz: El Comercio aclara que la Corte no se pronunció expresamente sobre el exterior (párr. 189: la segunda petición quedó sin objeto); 'Perú suma veintiocho mil más' está bien atribuido a Perú, pero conviene que la voz no sugiera que la Corte 'otorgó' el triángulo.",
+    "Ritmo/cámara 4: 5,8 s/plano, 0 errores y 0 avisos. Claridad 4: densa (2008, paralelo, milla 80, 60 millas, dos cifras, triángulos) pero se sigue. Cierre 4: remate de una palabra ('¿Lima, Santiago o los dos?') y 'hoy' con foto. Viral 3: hay paradoja Chile–Perú y mapa claro, pero el gancho no iguala al referente en brevedad ni en lugar con cifra pintoresca; faltan anécdotas (solo la cita de Humala; §2 pide ≥ 2)."
+  ],
+  "cambios": [
+    "Gancho ≤ 24 palabras con el primer número antes de la palabra 22 y sin repetir 'repartió el mar'. Ejemplo: 'En 2014, Perú anunció haber ganado cincuenta mil kilómetros cuadrados de mar. Chile dijo que había cedido veinte mil, y ambos dijeron que la Corte confirmaba su posición.' (o más corto). Ajustar `clave` y el título: 'Perú dijo ganar 50 mil km² de mar y Chile, perder 20 mil'.",
+    "Escena Santiago: cambiar el rótulo 'SANTIAGO · 27-01-2014' (la frase 'en lo sustancial' es del 28-01 según El Mostrador) por '27–28-01-2014', y añadir una anécdota/cifra concreta (p. ej. Piñera: 'lamentable pérdida' o la pesca al este de la milla 60) para cumplir ≥ 2 anécdotas.",
+    "Giro: aclarar en la voz que Perú cuenta como suyos 28 mil km² 'del triángulo exterior', que Chile consideraba alta mar, sin decir que la Corte se los 'otorgó'; y verificar en el PDF oficial de la CIJ los párr. 151, 188–189 y 198, porque el revisor no pudo abrirlos en el texto completo."
+  ],
+  "hechos_dudosos": [
+    "Párr. 188–189 y 151 no leídos en el texto completo (lagen.nu cortado, icj-cij.org 403); apoyados en la ficha del caso, el resumen y la búsqueda.",
+    "Mapa aproximado: Puntos B y C y los polígonos de los triángulos son ilustrativos."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://elperuano.pe/noticia/14893-la-haya-reconoce-mas-de-50000-km2-de-mar-al-peru",
+    "https://elcomercio.pe/bicentenario/2014-l-corte-de-la-haya-otorgo-al-peru-50284-km2-de-dominio-maritimo-l-bicentenario-noticia/",
+    "https://www.emol.com/noticias/nacional/2014/01/27/641801/reacciones-al-fallo-de-la-haya.html",
+    "https://rpp.pe/lima/actualidad/pinera-chile-discrepa-profundamente-de-la-decision-de-la-corte-noticia-664998",
+    "https://www.elmostrador.cl/noticias/pais/2014/01/28/que-ganan-y-pierden-peru-y-chile-con-el-fallo-de-la-haya/",
+    "https://radio.uchile.cl/2014/01/27/sebastian-pinera-ratifica-compromiso-de-chile-de-cumplir-el-fallo-de-la-haya/",
+    "https://www.icj-cij.org/case/137"
+  ]
+}
