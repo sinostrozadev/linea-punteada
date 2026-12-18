@@ -290,11 +290,11 @@
       "planos": [
        {
         "centro": [
-         -50,
-         -5
+         -73.08,
+         -36.69
         ],
         "zoom": 2.6,
-        "entrada": "zoom",
+        "entrada": "corte",
         "deriva": 0.2
        },
        {
@@ -385,12 +385,41 @@
         "archivo": "File:Huascar13.jpg",
         "pie": "PLANO DEL HUÁSCAR · 1865",
         "aparecerEn": "nuevo",
-        "duracionSeg": 4
+        "duracionSeg": 4,
+        "marcas": [
+         {
+          "x": 0.555,
+          "y": 0.23,
+          "texto": "TORRE GIRATORIA",
+          "enSeg": 1.2
+         }
+        ]
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Huascar13",
+        "archivo": "File:Huascar13.jpg",
+        "pie": "LA PROA · PLANO DE 1865",
+        "aparecerEn": "espolón",
+        "duracionSeg": 4,
+        "zoom": 2.2,
+        "foco": [
+         0.86,
+         0.36
+        ],
+        "marcas": [
+         {
+          "x": 0.952,
+          "y": 0.43,
+          "texto": "ESPOLÓN",
+          "enSeg": 0.3
+         }
+        ]
        }
       ],
       "contexto": {
        "texto": "PROA = ARMA",
-       "dice": "espolón"
+       "dice": "Acuérdate"
       }
      },
      {
@@ -771,7 +800,20 @@
         "archivo": "File:Combate Naval Iquique-Thomas Somerscales.jpg",
         "pie": "IQUIQUE · ÓLEO DE SOMERSCALES",
         "aparecerEn": "embiste",
-        "duracionSeg": 4
+        "duracionSeg": 3.3
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Combate Naval Iquique-Thomas Somerscales",
+        "archivo": "File:Combate Naval Iquique-Thomas Somerscales.jpg",
+        "pie": "EL HUÁSCAR Y LA ESMERALDA · DETALLE",
+        "aparecerEn": "cascos",
+        "duracionSeg": 4,
+        "zoom": 2.0,
+        "foco": [
+         0.2,
+         0.58
+        ]
        },
        {
         "tipo": "foto",
@@ -984,6 +1026,10 @@
       "fuente": {
        "texto": "Carta de Carmela Carvajal, 1-8-1879",
        "dice": "contesta"
+      },
+      "contexto": {
+       "texto": "«CABALLERO ANTIGUO»",
+       "dice": "hidalguía"
       }
      }
     ],
@@ -1541,7 +1587,17 @@
       "contexto": {
        "texto": "«COMO DUEÑO DEL MAR»",
        "dice": "dueño"
-      }
+      },
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Huáscar (ship, 1865)",
+        "archivo": "File:Huáscar (ship, 1865).jpg",
+        "pie": "EL HUÁSCAR · FOTO DE HACIA 1880",
+        "aparecerEn": "inferior",
+        "duracionSeg": 4
+       }
+      ]
      },
      {
       "texto": "Entonces el nuevo jefe, Galvarino Riveros, cambia la pregunta. Ya no es dónde está Grau. Es por dónde tiene que pasar para volver a casa.",
@@ -1582,7 +1638,16 @@
       "contexto": {
        "texto": "CERRARLE EL CAMINO",
        "dice": "cambia"
-      }
+      },
+      "tarjetas": [
+       {
+        "texto": "NUEVO JEFE",
+        "sub": "GALVARINO RIVEROS",
+        "tipo": "cifra",
+        "aparecerEn": "nuevo",
+        "duracionSeg": 3.4
+       }
+      ]
      }
     ],
     "siguiente": {
@@ -1629,7 +1694,7 @@
        "icono": "barco",
        "aparecerEn": "Huáscar",
        "duracionSeg": 10,
-       "escala": 1.0,
+       "escala": 1.6,
        "ruta": [
         [
          -70.62,
@@ -1651,7 +1716,7 @@
        "icono": "🚢",
        "aparecerEn": "humo",
        "duracionSeg": 7,
-       "escala": 1.0,
+       "escala": 1.6,
        "ruta": [
         [
          -70.5,
@@ -1669,7 +1734,7 @@
        "icono": "🚢",
        "aparecerEn": "siete",
        "duracionSeg": 5,
-       "escala": 1.0,
+       "escala": 1.6,
        "ruta": [
         [
          -71.1,
@@ -1687,7 +1752,7 @@
        "icono": "🚢",
        "aparecerEn": "siete",
        "duracionSeg": 5,
-       "escala": 1.0,
+       "escala": 1.6,
        "ruta": [
         [
          -70.95,
@@ -1774,7 +1839,7 @@
         "icono": "barco",
         "aparecerEn": "Unión",
         "duracionSeg": 4,
-        "escala": 0.9,
+        "escala": 1.5,
         "ruta": [
          [
           -70.8,
@@ -1792,7 +1857,7 @@
         "icono": "barco",
         "aparecerEn": "Huáscar",
         "duracionSeg": 7,
-        "escala": 1.0,
+        "escala": 1.5,
         "ruta": [
          [
           -70.8,
@@ -1849,7 +1914,21 @@
         "archivo": "File:Le Huascar attaque l'escadre chilienne.jpg",
         "pie": "EL COMBATE · GRABADO DE LA ÉPOCA",
         "aparecerEn": "cañones",
-        "duracionSeg": 4
+        "duracionSeg": 4,
+        "ajuste": "contenido"
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Le Huascar attaque l'escadre chilienne",
+        "archivo": "File:Le Huascar attaque l'escadre chilienne.jpg",
+        "pie": "EL HUÁSCAR · DETALLE DEL GRABADO",
+        "aparecerEn": "revienta",
+        "duracionSeg": 3.6,
+        "zoom": 2.3,
+        "foco": [
+         0.17,
+         0.68
+        ]
        },
        {
         "tipo": "foto",
@@ -1904,7 +1983,20 @@
         "archivo": "File:Combate naval de Angamos - Somerscales (1890).jpg",
         "pie": "ANGAMOS · ÓLEO DE SOMERSCALES, 1890",
         "aparecerEn": "segundo",
-        "duracionSeg": 4
+        "duracionSeg": 3.3
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Combate naval de Angamos - Somerscales (1890)",
+        "archivo": "File:Combate naval de Angamos - Somerscales (1890).jpg",
+        "pie": "EL HUÁSCAR EN ANGAMOS · DETALLE",
+        "aparecerEn": "herido",
+        "duracionSeg": 4,
+        "zoom": 2.0,
+        "foco": [
+         0.36,
+         0.5
+        ]
        }
       ]
      },
@@ -1957,7 +2049,25 @@
       "contexto": {
        "texto": "HUNDIR SU BARCO",
        "dice": "deciden"
-      }
+      },
+      "iconos": [
+       {
+        "lon": -70.66,
+        "lat": -23.0,
+        "icono": "barco",
+        "aparecerEn": "fuego",
+        "duracionSeg": 7,
+        "escala": 1.6
+       },
+       {
+        "lon": -70.63,
+        "lat": -22.985,
+        "icono": "💥",
+        "aparecerEn": "fuego",
+        "duracionSeg": 3,
+        "escala": 1.2
+       }
+      ]
      },
      {
       "texto": "Gárezon lo escribió así: hundirlo «antes de que fuera presa del enemigo». Abajo, los maquinistas abren las válvulas. Empieza a entrar el mar. Pero para abrirlas tienen que parar la máquina. Y con el barco quieto, los botes chilenos lo alcanzan.",
@@ -2004,6 +2114,14 @@
         "pie": "LA MÁQUINA DEL HUÁSCAR · HOY",
         "aparecerEn": "maquinistas",
         "duracionSeg": 4
+       },
+       {
+        "tipo": "foto",
+        "buscar": "Sala de maquinas en el RH Huáscar",
+        "archivo": "File:Sala de maquinas en el RH Huáscar.JPG",
+        "pie": "LA SALA DE MÁQUINAS · HOY",
+        "aparecerEn": "parar",
+        "duracionSeg": 3.2
        }
       ],
       "iconos": [
@@ -2013,7 +2131,7 @@
         "icono": "🚣",
         "aparecerEn": "botes",
         "duracionSeg": 4,
-        "escala": 1.1,
+        "escala": 1.6,
         "ruta": [
          [
           -70.75,
@@ -2031,7 +2149,7 @@
         "icono": "🚣",
         "aparecerEn": "botes",
         "duracionSeg": 4,
-        "escala": 1.1,
+        "escala": 1.6,
         "ruta": [
          [
           -70.74,
@@ -2049,13 +2167,22 @@
         "icono": "barco",
         "aparecerEn": "quieto",
         "duracionSeg": 6,
-        "escala": 1.2
+        "escala": 1.6
        }
       ],
       "fuente": {
        "texto": "Parte de Gárezon, 10-10-1879",
        "dice": "escribió"
-      }
+      },
+      "tarjetas": [
+       {
+        "texto": "HUNDIRLO",
+        "sub": "«ANTES DE QUE FUERA PRESA DEL ENEMIGO»",
+        "tipo": "cifra",
+        "aparecerEn": "hundirlo",
+        "duracionSeg": 3.8
+       }
+      ]
      },
      {
       "texto": "Según Gárezon, los marinos chilenos obligan a los maquinistas, «revólver en mano», a cerrar las válvulas. Ya había más de un metro de agua adentro.",
@@ -2086,17 +2213,20 @@
       ],
       "tarjetas": [
        {
+        "texto": "REVÓLVER EN MANO",
+        "sub": "SEGÚN GÁREZON",
+        "tipo": "cifra",
+        "aparecerEn": "revólver",
+        "duracionSeg": 3.2
+       },
+       {
         "texto": "1,2 METROS",
         "sub": "DE AGUA ADENTRO",
         "tipo": "cifra",
-        "aparecerEn": "válvulas",
-        "duracionSeg": 3.6
+        "aparecerEn": "metro",
+        "duracionSeg": 2.2
        }
-      ],
-      "contexto": {
-       "texto": "«REVÓLVER EN MANO»",
-       "dice": "revólver"
-      }
+      ]
      },
      {
       "texto": "Los peruanos que lo defendían lo estaban hundiendo. Los chilenos que lo atacaban lo salvaron. Si esos botes se demoran, hoy no hay barco que pedir ni que devolver.",
@@ -2282,12 +2412,16 @@
       "medios": [
        {
         "tipo": "foto",
-        "buscar": "Dolores y Miguel Grau",
-        "archivo": "File:Dolores y Miguel Grau.jpg",
-        "pie": "MIGUEL GRAU Y DOLORES CABERO",
+        "buscar": "Combate naval de Angamos - Somerscales (1890)",
+        "archivo": "File:Combate naval de Angamos - Somerscales (1890).jpg",
+        "pie": "ANGAMOS · ÓLEO DE SOMERSCALES (DETALLE)",
         "aparecerEn": "poco",
         "duracionSeg": 4,
-        "encuadre": "arriba"
+        "zoom": 1.8,
+        "foco": [
+         0.75,
+         0.45
+        ]
        }
       ]
      },
@@ -2350,6 +2484,10 @@
       "fuente": {
        "texto": "Parte de Galvarino Riveros, 10-10-1879",
        "dice": "informa"
+      },
+      "contexto": {
+       "texto": "LA DE CHILE",
+       "dice": "Chile"
       }
      },
      {
@@ -2682,7 +2820,17 @@
       "fuente": {
        "texto": "Gárezon, 1890; El Comercio (Lima)",
        "dice": "marino"
-      }
+      },
+      "medios": [
+       {
+        "tipo": "foto",
+        "buscar": "Dolores y Miguel Grau",
+        "archivo": "File:Dolores y Miguel Grau.jpg",
+        "pie": "MIGUEL GRAU Y DOLORES CABERO",
+        "aparecerEn": "concuñado",
+        "duracionSeg": 4
+       }
+      ]
      }
     ],
     "siguiente": {

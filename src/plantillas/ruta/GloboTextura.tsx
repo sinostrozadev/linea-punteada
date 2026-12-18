@@ -54,7 +54,7 @@ const OR = 10, OG = 42, OB = 74;
  * `soloCubren` (opcional, lo usa `largo` 16:9): un recorte regional solo se usa si cubre TODO lo visible del globo en
  * este cuadro (si no, se veía su rectángulo de otro tono dentro de un plano más abierto). Por defecto false (Shorts igual).
  */
-export const GloboTextura: React.FC<{ texturas: Textura[]; cam: Camara; ancho: number; alto: number; resolucion?: number; soloCubren?: boolean }> = ({ texturas, cam, ancho, alto, resolucion = 0.6, soloCubren = false }) => {
+export const GloboTextura: React.FC<{ texturas: Textura[]; cam: Camara; ancho: number; alto: number; resolucion?: number; soloCubren?: boolean; filtro?: string }> = ({ texturas, cam, ancho, alto, resolucion = 0.6, soloCubren = false, filtro }) => {
   const ref = useRef<HTMLCanvasElement>(null);
   const [listas, setListas] = useState(() => texturas.every((t) => cache.has(t.src)));
   const [handle] = useState(() => (texturas.every((t) => cache.has(t.src)) ? null : delayRender('textura del globo')));
@@ -164,6 +164,6 @@ export const GloboTextura: React.FC<{ texturas: Textura[]; cam: Camara; ancho: n
   }, [listas, texturas, cam.centro[0], cam.centro[1], cam.k, cam.y, ancho, alto, resolucion, soloCubren]);
 
   return (
-    <canvas ref={ref} style={{ position: 'absolute', left: 0, top: 0, width: ancho, height: alto, filter: 'saturate(1.35) contrast(1.12) brightness(1.05)' }} />
+    <canvas ref={ref} style={{ position: 'absolute', left: 0, top: 0, width: ancho, height: alto, filter: filtro ?? 'saturate(1.35) contrast(1.12) brightness(1.05)' }} />
   );
 };

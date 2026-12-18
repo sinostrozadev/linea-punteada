@@ -16,7 +16,8 @@ import { ALTO_CONTADOR, Contador, TOP_CONTADOR } from '../ruta/Contador';
 import { camaraAsentadaV2, camaraV2, proyeccionDe } from '../ruta/camara';
 import { cabezaEn, type Trazado } from '../ruta/trazado';
 import { CamposLargo, type GuionLargo } from './guion';
-import { MediosCompletos, type MediosResueltos } from '../comun/visuales/Medios';
+import { FotoMedioCompleta, MediosCompletos, type MediosResueltos } from '../comun/visuales/Medios';
+import type { ImagenResuelta } from '../comun/guion';
 import { LARGO, TITULO_SEG, capitulosEn, modeloLargo, planLargo, tiemposEstimadosLargo, trazadoLargo } from './modelo';
 import { BarraCapitulo, Cierre16x9, CreditoFoto, Mover, Subtitulos16x9, TarjetaCapitulo, TarjetaTituloLargo } from './Capas16x9';
 
@@ -113,6 +114,7 @@ export const Largo: React.FC<PropsLargo> = (props) => {
       <div style={{ position: 'absolute', inset: 0, transform: `translateX(${corrimientoCierre}px)` }}>
       <MapaRuta mapa={props.mapa} tr={tr} rec={m.rec} cam={cam} cabeza={cabeza} frame={frame} fondo={props.fondoMapa}
         fantasma={fantasma} franjaRotulo={null} texturas={texturas} anchoRef={LARGO.ref} zonaEtiquetas={[120, H - LARGO.abajo - 140]} franjaSub={LARGO.franjaSub}
+        rastroKm={LARGO.rastroKm} filtroTextura={LARGO.filtroTextura}
         v2={{ acento, capas: (xy, camino, pxKm, cajasHitos) => (
           <div style={{ position: 'absolute', inset: 0, opacity: interpolate(t, [fin, fin + 0.5], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }) }}>
             <CapasMapa vis={vis} t={t} xy={xy} camino={camino} acento={acento} ancho={W} alto={H} pxKm={pxKm} xyRef={xyRef} reservas={reservas} areasFuertes cajasExtra={[...cajasHitos.map((c) => ({ x0: c.x0 - 24, y0: c.y0 - 24, x1: c.x1 + 24, y1: c.y1 + 24 })), ...reservas]} />
@@ -147,15 +149,26 @@ export const Largo: React.FC<PropsLargo> = (props) => {
       {!foto && ind && <IndiceEnumeracion items={ind.items} activo={activo} t={t} hasta={ind.hasta} acento={acento} ancla={null} />}
       {vis.fotos.map((f) => {
         const img = f.d.medio ? undefined : props.fotos?.[String(f.k)];
-        return img ? (
+        if (!img) return null;
+        // Regla: una foto vertical nunca se recorta a pantalla completa en 16:9 (va entera sobre su copia desenfocada).
+        if (img.alto > img.ancho * 0.9) {
+          const desde = Math.round(f.desde * fps), frames = Math.max(1, Math.round((f.hasta - f.desde) * fps));
+          return (
+            <Sequence key={f.id} from={desde} durationInFrames={frames} layout="none">
+              <FotoVerticalLocal imagen={img} pie={f.d.pie} frames={frames} variante={f.k} />
+            </Sequence>
+          );
+        }
+        return (
           <React.Fragment key={f.id}>
             <FotoCompleta imagen={img} pie={f.d.pie} t={t} desde={f.desde} hasta={f.hasta} variante={f.k} />
             <CreditoFoto imagen={img} t={t} desde={f.desde} hasta={f.hasta} />
           </React.Fragment>
-        ) : null;
+        );
       })}
       <MediosCompletos ventanas={vis.fotos} medios={props.medios as MediosResueltos | undefined} />
-      <Mover dx={0} dy={DY_FUENTE}>
+      {/* Con una foto en pantalla, la fuente baja un renglón: arriba a la izquierda va la pastilla de la foto. */}
+      <Mover dx={0} dy={DY_FUENTE + (foto ? 84 : 0)}>
         {vis.fuentes.map((f) => <TarjetaFuente key={f.id} texto={f.d.texto} t={t} desde={f.desde} hasta={f.hasta} acento={acento} />)}
       </Mover>
 
@@ -167,3 +180,8 @@ export const Largo: React.FC<PropsLargo> = (props) => {
     </AbsoluteFill>
   );
 };
+
+/** FotoMedioCompleta con el frame local de su <Sequence> (fotos `foto` verticales del largo). */
+const FotoVerticalLocal: React.FC<{ imagen: ImagenResuelta; pie: string; frames: number; variante: number }> = ({ imagen, pie, frames, variante }) => (
+  <FotoMedioCompleta imagen={imagen} pie={pie} frame={useCurrentFrame()} frames={frames} variante={variante} />
+);

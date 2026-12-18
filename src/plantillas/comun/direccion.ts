@@ -73,6 +73,19 @@ export const Foto = z.object({
   pie: z.string().min(3).max(46),
   aparecerEn: Momento.optional(),
   duracionSeg: z.number().min(1.5).max(4).optional(),
+  /**
+   * Solo en `medios[]`. "contenido" = la foto ENTERA sobre su copia desenfocada (retratos, documentos); "cubrir" (por
+   * defecto) = recortada a pantalla completa. En el largo 16:9 una foto vertical va SIEMPRE en "contenido" (regla).
+   */
+  ajuste: z.enum(['cubrir', 'contenido']).optional(),
+  /** Solo en `medios[]`: detalle de la misma foto. zoom 1,5–3 = cuánto se acerca; foco [x, y] = fracción de la foto (0–1). */
+  zoom: z.number().min(1).max(4).optional(),
+  foco: z.tuple([z.number().min(0).max(1), z.number().min(0).max(1)]).optional(),
+  /**
+   * Solo en `medios[]`: señales sobre la foto (plano, grabado): punto coral + rótulo. x, y en fracción de la foto;
+   * `enSeg` = segundos desde que entra la foto (por defecto 0,5 + 0,8 por marca). Solo lo que respalda la tabla de hechos.
+   */
+  marcas: z.array(z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1), texto: z.string().min(2).max(28), enSeg: z.number().min(0).max(8).optional() })).max(4).optional(),
 });
 export type Foto = z.infer<typeof Foto>;
 

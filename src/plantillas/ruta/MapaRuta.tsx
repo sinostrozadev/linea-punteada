@@ -51,6 +51,13 @@ type Props = {
   anchoRef?: number;
   zonaEtiquetas?: [number, number];
   franjaSub?: [number, number] | null;
+  /**
+   * Largo: solo se dibujan los últimos `rastroKm` km de la línea recorrida (y se desvanece la cola). Sin esto, una ruta que
+   * va y vuelve por la misma costa (el Huáscar) deja líneas de puntos viejas que ensucian el mapa. Por defecto: todo.
+   */
+  rastroKm?: number;
+  /** Largo: filtro CSS de la textura satelital del globo (por defecto el del Short, saturado). */
+  filtroTextura?: string;
 };
 
 /**
@@ -58,7 +65,7 @@ type Props = {
  * puntitos ya recorridos (a distancia geográfica fija), cabeza brillante, marcadores coral de los hitos y
  * etiquetas solo de los dos últimos hitos alcanzados (las demás quedan como punto: el mapa no se ensucia).
  */
-export const MapaRuta: React.FC<Props> = ({ mapa, tr, rec, cam, cabeza, frame, fondo, fantasma, franjaRotulo, texturas, v2, anchoRef, zonaEtiquetas, franjaSub }) => {
+export const MapaRuta: React.FC<Props> = ({ mapa, tr, rec, cam, cabeza, frame, fondo, fantasma, franjaRotulo, texturas, v2, anchoRef, zonaEtiquetas, franjaSub, rastroKm, filtroTextura }) => {
   const { fps, width, height } = useVideoConfig();
   const t = frame / fps;
   const globo = mapa.proyeccion === 'globo';
@@ -84,10 +91,13 @@ export const MapaRuta: React.FC<Props> = ({ mapa, tr, rec, cam, cabeza, frame, f
   // v2, planos muy cerca (un estrecho, un mar): los puntitos precalculados quedan a cientos de px; la línea recorrida
   // se dibuja como trazo punteado en pantalla sobre la polilínea densa (grandes círculos cada ~50 km).
   const fino = !!v2 && globo && cam.k > kRef * 1.4;
+  // El rastro corto solo rige de cerca: en el globo entero se ve la travesía completa.
+  const rastro = rastroKm !== undefined && cam.k > kRef * 0.9 ? rastroKm : undefined;
   let dFino = '';
   if (fino) {
     const coords: [number, number][] = [];
-    for (let i = 0; i < tr.denso.length && tr.km[i] <= cabeza.km; i++) coords.push(tr.denso[i]);
+    const desdeKm = rastro !== undefined ? cabeza.km - rastro : -Infinity;
+    for (let i = 0; i < tr.denso.length && tr.km[i] <= cabeza.km; i++) if (tr.km[i] >= desdeKm) coords.push(tr.denso[i]);
     coords.push(cabeza.pos);
     if (coords.length >= 2) dFino = camino({ type: 'LineString', coordinates: coords }) ?? '';
   }
@@ -101,7 +111,10 @@ export const MapaRuta: React.FC<Props> = ({ mapa, tr, rec, cam, cabeza, frame, f
     const q = proy([lon, lat]);
     if (!q || !enPantalla(q[0], q[1])) continue;
     if (hecho) {
-      recorridos.push(<circle key={i} cx={q[0]} cy={q[1]} r={radio} fill={color} stroke={PALETA.fondo} strokeWidth={2.2} opacity={v} />);
+      // Cola del rastro (largo): se desvanece en el último 40 % de `rastroKm` y desaparece más atrás.
+      const cola = rastro !== undefined ? Math.max(0, Math.min(1, (rastro - (cabeza.km - km)) / (rastro * 0.4))) : 1;
+      if (cola <= 0.01) continue;
+      recorridos.push(<circle key={i} cx={q[0]} cy={q[1]} r={radio} fill={color} stroke={PALETA.fondo} strokeWidth={2.2} opacity={v * cola} />);
     } else {
       fantasmas.push(<circle key={i} cx={q[0]} cy={q[1]} r={radio * 0.85} fill={PALETA.tinta} opacity={0.6 * v * fantasma} />);
     }
@@ -227,7 +240,7 @@ export const MapaRuta: React.FC<Props> = ({ mapa, tr, rec, cam, cabeza, frame, f
   const xyV2 = (p: [number, number]) => (visible(p) > 0.5 ? (proy(p) as [number, number] | null) : null);
   return (
     <div style={{ position: 'absolute', inset: 0, background: PALETA.fondo, overflow: 'hidden' }}>
-      {conTextura && <GloboTextura texturas={texturas!} cam={cam} ancho={width} alto={height} soloCubren={!!anchoRef} />}
+      {conTextura && <GloboTextura texturas={texturas!} cam={cam} ancho={width} alto={height} soloCubren={!!anchoRef} filtro={filtroTextura} />}
       {raster && <Img src={staticFile(raster.src)} style={{ position: 'absolute', left: x0, top: y0, width: x1 - x0, height: y1 - y0, filter: 'saturate(1.3) contrast(1.15)' }} />}
       {raster && <div style={{ position: 'absolute', inset: 0, background: 'rgba(11,29,46,0.4)' }} />}
       <svg width={width} height={height} style={{ position: 'absolute', inset: 0 }}>

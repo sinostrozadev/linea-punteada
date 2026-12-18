@@ -28,6 +28,10 @@ export const LARGO = {
   /** Centro vertical de los subtítulos y su franja (las etiquetas del mapa la evitan). */
   subY: 900,
   franjaSub: [850, 955] as [number, number],
+  /** De cerca solo se ve el último tramo de la línea recorrida (la ruta que va y vuelve no ensucia el mapa). */
+  rastroKm: 600,
+  /** El satélite del Short (saturado y brillante) quema el desierto en 16:9: más sobrio en el largo. */
+  filtroTextura: 'saturate(0.92) contrast(1.06) brightness(0.84)',
   /** Esquina de las tarjetas finales de YouTube (últimos 20 s): 300×150 abajo a la derecha. */
   tarjetasFinales: { ancho: 300, alto: 150, segundos: 20 },
 } as const;

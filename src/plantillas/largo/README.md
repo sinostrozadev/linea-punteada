@@ -61,3 +61,23 @@ Mapa a cuadro completo (cámara en y = 500, escala del globo referida a 1080 px)
 x = 300 y 1620 · nada en los 120 px de abajo · tarjeta de cifra arriba al centro · polaroid a un lado · fuente arriba a la
 izquierda · cierre: línea punteada + "LÍNEA PUNTEADA" + pie arriba a la izquierda (libres el centro y la esquina 300×150 de
 las tarjetas finales), fundido a negro en el último segundo. Sin marca en el resto del video.
+
+## Fotos a pantalla completa (`medios[]`, desde 2026-12-17)
+
+- **Regla: una foto vertical (alto > 0,9 · ancho) NUNCA se recorta a pantalla completa en 16:9.** La plantilla la pone
+  ENTERA ("contenido"), corrida a la derecha de la pastilla, sobre una copia de sí misma ampliada, desenfocada y oscurecida
+  (`ajusteEfectivo` en `comun/visuales/Medios.tsx`; también para `foto` vertical en `Largo.tsx`). Se aplica sola, aunque el
+  guion pida otra cosa. Caso: Grau salía sin ojos en la v1 del Huáscar con `encuadre: "arriba"`. Los Shorts no cambian.
+- `ajuste: "contenido"` también sirve para fotos MUY anchas (grabados con leyenda) que el recorte 16:9 cortaría por los lados.
+- `zoom` (1–4) + `foco` [x, y] (fracción de la foto) = un DETALLE de la misma foto: el óleo en general y después el barco.
+  Dos encuadres de la misma imagen cuentan como dos medios (cada uno ≥ 3 s).
+- `marcas` (máx. 4) = punto coral + rótulo pegado a la foto (plano del barco: torre, espolón). Solo lo que respalda la
+  tabla de hechos; `enSeg` = segundos desde que entra la foto.
+- Con una foto en pantalla, la fuente ("SEGÚN …") baja un renglón para no tapar la pastilla.
+
+## Mapa del largo
+
+`LARGO.rastroKm` (600): de cerca solo se dibuja el último tramo de la línea recorrida y la cola se desvanece (en el globo
+entero se ve la travesía completa) · `LARGO.filtroTextura`: satélite menos saturado y más oscuro que en el Short (el
+desierto se quemaba). Un plano que aleja desde muy cerca (zoom > 10) hasta el globo: entrar con `corte` y centrado sobre el
+plano anterior (R5); la entrada `zoom` pasa por niveles de satélite sin resolución (cuadro borroso de la v1, 22,5 s).
