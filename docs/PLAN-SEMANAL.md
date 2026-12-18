@@ -45,7 +45,7 @@ El ritual en la nube del jue 17-12 no tenía web; la sesión local escribió y v
 |---|---|---|---|---|---|
 | lun 21 | 12:00 | D | Chile, 2.º comprador de yerba mate argentina. El 1.º: Siria 🇨🇱🇦🇷 | 4,00 (r1) | en `contenido/semana/`, la nube renderiza y sube |
 | lun 21 | 18:00 | D | Compuso el himno del Perú y vivió 40 años en Chile. ¿Por qué? 🇵🇪🇨🇱 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
-| mar 22 | 12:00 | D | Alberdi (Bases, Valparaíso 1852): ronda 2 del revisor en curso | — | en-guion |
+| mar 22 | 12:00 | D | Constitución argentina: la inspiró un libro impreso en Chile 🇨🇱🇦🇷 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
 | mar 22 | 18:00 | D | Bolivia honra a Abaroa el día que Calama celebra ser chilena 🇧🇴🇨🇱 | 4,14 (r2) | en `contenido/semana/`, la nube renderiza y sube |
 | mié 23 | 12:00 | D | Perú dijo ganar 50 mil km² de mar y Chile, perder 20 mil 🇵🇪🇨🇱 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
 | mié 23 | 18:00 | D | Bariloche empezó como el almacén de un chileno de Osorno 🇦🇷🇨🇱 | 4,00 (r4) | `E1m5sCWDh3U` programado (publishAt verificado) |
@@ -1991,15 +1991,15 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "12:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "Alberdi (Bases, Valparaíso 1852): ronda 2 del revisor en curso",
+   "tema": "Constitución argentina: la inspiró un libro impreso en Chile 🇨🇱🇦🇷",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-guion",
-   "guion": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-22-1200-frontera-alberdi-bases-valparaiso.json",
    "videoId": null,
-   "referente": null,
-   "porQue": "semana 21→27",
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
   },
   {

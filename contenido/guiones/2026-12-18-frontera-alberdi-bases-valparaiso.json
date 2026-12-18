@@ -1,0 +1,583 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-alberdi-bases-valparaiso",
+  "titulo": "Constitución argentina: la inspiró un libro impreso en Chile 🇨🇱🇦🇷",
+  "descripcion": "El libro que inspiró la Constitución argentina de 1853, las «Bases» de Juan Bautista Alberdi, lo imprimió en 1852 la imprenta de El Mercurio, en Valparaíso, y la portada escribía «República Arjentina», con jota.\nAlberdi, tucumano exiliado por oponerse a Rosas, firmó la introducción en Valparaíso el 1 de mayo de 1852 y le mandó un ejemplar a Urquiza, que le respondió desde Palermo, la antigua residencia de Rosas, que el libro no pudo publicarse en mejor oportunidad. Un año después, el 1 de mayo de 1853, el congreso de Santa Fe sancionó la Constitución, cuyo preámbulo promete libertad «a todos los hombres del mundo que quieran habitar en el suelo argentino», mientras su artículo 25 fomenta la «inmigración europea», con las mismas palabras hoy que en 1853. ¿Tú qué dices?\n\nFuentes:\n- HathiTrust (ejemplar de la NYPL): ficha de la primera edición, Valparaíso, Imprenta del Mercurio, 1852\n- Texto de las Bases (Wikisource): introducción fechada en Valparaíso, 1 de mayo de 1852\n- Carta de Urquiza a Alberdi, Palermo, 22 de julio de 1852 (Wikisource)\n- Tiempo Argentino: Urquiza en la residencia de Rosas en Palermo\n- Memoria Chilena: El Mercurio de Valparaíso y la ortografía chilena\n- Constitución de 1853 (Ravignani, vía Wikisource) y texto vigente (InfoLEG)\n- Casa Rosada y Gobierno de Argentina: Alberdi, Caseros y la Constitución\n\nImágenes de Wikimedia Commons: daguerrotipo de Juan Bautista Alberdi, William George Helsby (dominio público); «Imprenta de El Mercurio de Valparaíso», Chile Ilustrado, 1872 (dominio público); daguerrotipo de Justo José de Urquiza, atribuido a Charles DeForest Fredricks (dominio público); manuscrito de la Constitución de 1853, Museo del Bicentenario (dominio público).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#valparaiso"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-alberdi-bases-valparaiso",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "VALPARAÍSO — LAS BASES DE ALBERDI",
+    "acento": "cian",
+    "gancho": {
+      "texto": "La Constitución argentina se inspiró en un libro impreso en Chile, en Valparaíso, en 1852. Su autor era un argentino exiliado.",
+      "rotulo": "VALPARAÍSO",
+      "planos": [
+        {
+          "centro": [
+            -70.9,
+            -33.1
+          ],
+          "zoom": 6.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -66.5,
+            -33.0
+          ],
+          "zoom": 4.9,
+          "entrada": "zoom",
+          "en": "autor",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.0,
+          "lat": -34.6,
+          "mirar": [
+            -71.62,
+            -33.05
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -68.6,
+          "lat": -33.6,
+          "mirar": [
+            -71.62,
+            -33.05
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -71.62,
+          "lat": -33.05,
+          "texto": "VALPARAÍSO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.1,
+          "lat": -31.9,
+          "texto": "LOS ANDES",
+          "tipo": "region",
+          "aparecerEn": "exiliado"
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Juan Bautista Alberdi.jpg",
+          "buscar": "Juan Bautista Alberdi daguerreotype",
+          "pie": "ALBERDI · DAGUERROTIPO HECHO EN VALPARAÍSO",
+          "aparecerEn": "exiliado",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "Constitución argentina",
+        "Chile",
+        "Valparaíso",
+        "1852"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Juan Bautista Alberdi, abogado nacido en Tucumán, se fue al exilio por oponerse a Rosas. En Chile escribía en El Mercurio de Valparaíso.",
+        "rotulo": {
+          "texto": "EXILIO",
+          "dice": "exilio"
+        },
+        "planos": [
+          {
+            "centro": [
+              -65.8,
+              -29.5
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.4,
+              -33.05
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "en": "Chile",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -65.22,
+            "lat": -26.82,
+            "texto": "TUCUMÁN",
+            "tipo": "pin",
+            "aparecerEn": "Tucumán"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Imprenta de El Mercurio de Valparaiso-memoriachilena.cl.jpg",
+            "buscar": "Imprenta de El Mercurio de Valparaiso",
+            "pie": "EL MERCURIO DE VALPARAÍSO · GRABADO DE 1872",
+            "aparecerEn": "Mercurio",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "Tucumán",
+          "Rosas",
+          "El Mercurio"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1852, Urquiza derrota a Rosas en Caseros, y Argentina va a darse una Constitución. Alberdi firma su libro en Valparaíso el primero de mayo.",
+        "rotulo": {
+          "texto": "CASEROS",
+          "dice": "Caseros"
+        },
+        "planos": [
+          {
+            "centro": [
+              -65.0,
+              -33.6
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -58.6,
+              -34.6
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "en": "Caseros",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.5,
+              -33.05
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "en": "firma",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.56,
+            "lat": -34.6,
+            "texto": "CASEROS",
+            "tipo": "pin",
+            "aparecerEn": "Caseros"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1 MAYO 1852",
+            "sub": "FIRMADO EN VALPARAÍSO",
+            "tipo": "cifra",
+            "icono": "✍️",
+            "aparecerEn": "mayo",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1852",
+          "Urquiza",
+          "Caseros",
+          "primero de mayo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Lo publica la imprenta de El Mercurio. Y en la portada, el país sale escrito a la chilena: República Arjentina, con jota.",
+        "rotulo": {
+          "texto": "ARJENTINA",
+          "dice": "Arjentina"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.6,
+              -33.05
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "ARJENTINA",
+            "sub": "CON JOTA, A LA CHILENA",
+            "tipo": "cifra",
+            "icono": "📖",
+            "aparecerEn": "jota",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -71.62,
+            "lat": -33.15,
+            "icono": "🖨️",
+            "escala": 1,
+            "aparecerEn": "imprenta"
+          }
+        ],
+        "clave": [
+          "imprenta",
+          "a la chilena",
+          "Arjentina"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Alberdi le manda un ejemplar a Urquiza. En julio, Urquiza le contesta desde Palermo, la antigua residencia de Rosas: no pudo ser escrito ni publicado en mejor oportunidad.",
+        "rotulo": {
+          "texto": "OPORTUNIDAD",
+          "dice": "oportunidad"
+        },
+        "planos": [
+          {
+            "centro": [
+              -65.0,
+              -33.8
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -58.4,
+              -34.6
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "en": "Palermo",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.42,
+            "lat": -34.57,
+            "texto": "PALERMO",
+            "tipo": "pin",
+            "aparecerEn": "Palermo"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Daguerrotipo de Justo José de Urquiza (recorte).jpg",
+            "buscar": "Daguerrotipo de Justo José de Urquiza",
+            "pie": "JUSTO JOSÉ DE URQUIZA · DAGUERROTIPO",
+            "aparecerEn": "julio",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "ejemplar",
+          "Palermo",
+          "residencia",
+          "Rosas",
+          "mejor oportunidad"
+        ],
+        "iconos": [
+          {
+            "lon": -58.42,
+            "lat": -34.72,
+            "icono": "🏠",
+            "escala": 0.9,
+            "aparecerEn": "residencia"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "El primero de mayo de 1853, un año después de aquella firma, se sanciona la Constitución en Santa Fe. Su preámbulo promete libertad a todos los hombres del mundo. Pero el artículo 25 nombra una sola inmigración a fomentar: la europea.",
+        "rotulo": {
+          "texto": "1853",
+          "dice": "1853"
+        },
+        "planos": [
+          {
+            "centro": [
+              -60.7,
+              -31.63
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -65.0,
+              -32.6
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "en": "artículo",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -60.7,
+            "lat": -31.63,
+            "texto": "SANTA FE",
+            "tipo": "pin",
+            "aparecerEn": "Santa"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Constitución Nacional Argentina 1853 - página 1.jpeg",
+            "buscar": "Constitución Nacional Argentina 1853",
+            "pie": "CONSTITUCIÓN DE 1853 · MANUSCRITO",
+            "aparecerEn": "sanciona",
+            "duracionSeg": 3.5
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "AR",
+            "lon": -63.5,
+            "lat": -33.0,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "artículo"
+          },
+          {
+            "pais": "CL",
+            "lon": -71.0,
+            "lat": -33.9,
+            "mirar": [
+              -63.5,
+              -33.0
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "artículo"
+          }
+        ],
+        "clave": [
+          "1853",
+          "Santa Fe",
+          "todos los hombres del mundo",
+          "europea"
+        ],
+        "tarjetas": [
+          {
+            "texto": "EUROPEA",
+            "sub": "ART. 25 · 1853",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "europea",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Con reformas, esa Constitución sigue vigente. Y su artículo 25 se lee hoy con las mismas palabras de 1853.",
+        "rotulo": {
+          "texto": "MISMAS PALABRAS",
+          "dice": "mismas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -65.0,
+              -32.6
+            ],
+            "zoom": 5.2,
+            "entrada": "corte",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "ART. 25",
+            "sub": "IGUAL QUE EN 1853",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "25",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "sigue vigente",
+          "artículo 25",
+          "mismas palabras"
+        ]
+      }
+    ],
+    "remate": "¿La Constitución argentina tiene algo de chilena, o Chile solo puso la imprenta?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -66.0,
+          -33.0
+        ],
+        "zoom": 5.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.0,
+        "lat": -35.5,
+        "texto": "¿ALGO DE CHILENA?"
+      },
+      {
+        "lon": -62.5,
+        "lat": -31.5,
+        "texto": "¿O SOLO LA IMPRENTA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "HathiTrust (ejemplar NYPL): «Bases y puntos de partida para la organización política de la República arjentina», Valparaíso, Imprenta del Mercurio, 1852; nota «First edition»",
+        "url": "https://catalog.hathitrust.org/Record/103137695"
+      },
+      {
+        "texto": "Alberdi, Bases (texto en Wikisource): introducción fechada «Valparaíso, 1.º de Mayo de 1852»",
+        "url": "https://es.wikisource.org/wiki/Bases_y_puntos_de_partida_para_la_organización_política_de_la_República_Argentina/Introducción"
+      },
+      {
+        "texto": "Carta de Justo José de Urquiza a Juan B. Alberdi, Palermo (Buenos Aires), 22 de julio de 1852",
+        "url": "https://es.wikisource.org/wiki/Carta_de_Justo_José_de_Urquiza_a_Juan_B._Alberdi"
+      },
+      {
+        "texto": "Memoria Chilena: El Mercurio de Valparaíso (1828-1900); Alberdi entre sus redactores",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-96978.html"
+      },
+      {
+        "texto": "Tiempo Argentino: tras Caseros (3-02-1852), Urquiza se asentó en la estancia que fue residencia de Rosas, en Palermo",
+        "url": "https://www.tiempoar.com.ar/ta_article/el-3-de-febrero-de-1852-cuando-caseros-marco-el-fin-de-una-era/"
+      },
+      {
+        "texto": "Memoria Chilena: la ortografía «chilena» proponía la j en lugar de la g ante e, i",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-600741.html"
+      },
+      {
+        "texto": "Gobierno de Argentina: Alberdi, nacido en Tucumán; exilio por oponerse a Rosas; tras Caseros (1852) envió las Bases a Urquiza",
+        "url": "https://www.argentina.gob.ar/noticias/juan-bautista-alberdi-142-anos-de-su-fallecimiento"
+      },
+      {
+        "texto": "Constitución de la Confederación Argentina, 1 de mayo de 1853 (Ravignani, vía Wikisource): preámbulo y art. 25",
+        "url": "https://es.wikisource.org/wiki/Constitución_de_la_Nación_Argentina_(1853)"
+      },
+      {
+        "texto": "InfoLEG: Constitución Nacional vigente (ley 24.430), preámbulo y art. 25",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm"
+      },
+      {
+        "texto": "Casa Rosada: la Constitución se sancionó el 1 de mayo de 1853 en Santa Fe",
+        "url": "https://casarosada.gob.ar/international/latest-news/50463-171-years-since-the-creation-of-argentina-s-national-constitution"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 5,
+      "centro": [
+        -70.9,
+        -33.1
+      ],
+      "zoomInicial": 6.4,
+      "zoomFinal": 5.0,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "envio",
+          "puntos": [
+            [
+              -71.62,
+              -33.05
+            ],
+            [
+              -69.5,
+              -32.9
+            ],
+            [
+              -65.0,
+              -33.4
+            ],
+            [
+              -61.0,
+              -34.2
+            ],
+            [
+              -58.38,
+              -34.6
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "manda",
+          "etiqueta": "UN EJEMPLAR"
+        }
+      ]
+    }
+  }
+}

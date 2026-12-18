@@ -1,0 +1,41 @@
+# Verificación — alberdi-bases-valparaiso (guion 2026-12-18-frontera-alberdi-bases-valparaiso)
+
+Ranura: mar 22-12-2026 12:00 · fórmula directa · verificado el 2026-12-18 abriendo cada URL. **Ronda 2** (tras revisor 3,71): título/gancho «se inspiró», giro = preámbulo vs art. 25, fuera la reimpresión de Buenos Aires y «gobernar es poblar», entra la anécdota de Palermo. 196 palabras.
+
+| # | Afirmación del guion | Fuente (abierta) | Qué dice exactamente |
+|---|---|---|---|
+| 1 | El libro se imprimió en Chile, en Valparaíso, en 1852; "lo publica la imprenta de El Mercurio" | https://catalog.hathitrust.org/Record/103137695 (API MARC: https://catalog.hathitrust.org/api/volumes/full/recordnumber/103137695.json) | Ficha del ejemplar de la NYPL: 245 "Bases y puntos de partida para la organización política de la República arjentina, derivados de la lei que preside al desarrollo de la civilización en la América del Sud"; 260 "Valparaíso, Imprenta del Mercurio, 1852."; 500 "First edition." |
+| 2 | "La portada: República Arjentina, con jota" | misma ficha (campo 245, transcripción de la portada) | "…de la República arjentina…". |
+| 3 | "A la chilena" (j por g) | https://www.memoriachilena.gob.cl/602/w3-article-600741.html | La "ortografía chilena" "proponía el uso de la 'j' por la 'g' en combinación con la 'e' y la 'i'"; predominaba a fines del XIX; en 1927 se decretó la ortografía académica. |
+| 4 | El libro "inspiró" la Constitución argentina | https://casarosada.gob.ar/international/latest-news/50463-171-years-since-the-creation-of-argentina-s-national-constitution ; https://www.argentina.gob.ar/noticias/juan-bautista-alberdi-142-anos-de-su-fallecimiento ; https://revistaschilenas.uchile.cl/handle/2250/216231 | Casa Rosada: la Constitución "was drafted according to the essays written by Juan Bautista Alberdi". Gob. Argentina: su obra "influyó decisivamente en la redacción de la Constitución Nacional de 1853". Revista Notas Históricas y Geográficas (Chile): las Bases, "fundamento de la Constitución trasandina de 1853". |
+| 5 | Alberdi, abogado nacido en Tucumán; exilio por oponerse a Rosas | https://www.argentina.gob.ar/noticias/juan-bautista-alberdi-142-anos-de-su-fallecimiento | "Nacido el 29 de agosto de 1810 en San Miguel de Tucumán"; "Su oposición al gobierno de Juan Manuel de Rosas lo llevó al exilio"; luego en Chile "como abogado, periodista y ensayista". |
+| 6 | En Chile escribía en El Mercurio de Valparaíso | https://www.memoriachilena.gob.cl/602/w3-article-96978.html | "se sumaron al equipo del periódico los redactores Félix Frías, Juan Bautista Alberdi, ambos exiliados argentinos". (MC lo ubica en 1842; el guion no da año de llegada para no chocar con fuentes que dicen 1844.) |
+| 7 | En 1852 Urquiza derrota a Rosas en Caseros | https://www.argentina.gob.ar/noticias/juan-bautista-alberdi-142-anos-de-su-fallecimiento | "En 1852, tras la derrota de Rosas en la batalla de Caseros", envió a Urquiza su obra. (Urquiza como vencedor: carta del punto 9, "Después de haber vencido una tiranía poderosa".) |
+| 8 | Argentina va a darse una Constitución | carta de Urquiza (punto 9) | "me he puesto al frente de la grande obra de constituir la República". |
+| 9 | Alberdi firma su libro en Valparaíso el 1 de mayo (1852) | https://es.wikisource.org/wiki/Bases_y_puntos_de_partida_para_la_organización_política_de_la_República_Argentina/Introducción | La introducción cierra: "Valparaíso, 1.º de Mayo de 1852." |
+| 10 | Le manda un ejemplar a Urquiza; en julio le contesta desde Buenos Aires: "no pudo ser escrito ni publicado en mejor oportunidad" | https://es.wikisource.org/wiki/Carta_de_Justo_José_de_Urquiza_a_Juan_B._Alberdi | Encabezado "Palermo (Buenos Aires), Julio 22 de 1852", dirigida a Alberdi en "Valparaíso": "La carta que con fecha 30 de Mayo me ha dirigido usted, adjuntándome un ejemplar de su libro…"; "No pudo ser escrito ni publicado en mejor oportunidad." |
+| 11 | En julio Urquiza le contesta desde Palermo, "instalado en la casa que había sido de Rosas" | carta (punto 10) + https://www.tiempoar.com.ar/ta_article/el-3-de-febrero-de-1852-cuando-caseros-marco-el-fin-de-una-era/ | Carta: "Palermo (Buenos Aires), Julio 22 de 1852". Tiempo Argentino (prensa argentina): tras Caseros (3-02-1852) "Urquiza comenzaba a tomar el control de la situación, asentado en la misma estancia que fue la residencia de Rosas". |
+| 12 | El 1 de mayo de 1853, en Santa Fe, un congreso sanciona la Constitución | https://casarosada.gob.ar/international/latest-news/50463-171-years-since-the-creation-of-argentina-s-national-constitution ; https://es.wikisource.org/wiki/Constitución_de_la_Nación_Argentina_(1853) | Casa Rosada: sancionada "on May 1, 1853 in the city of Santa Fe". Wikisource (fuente Ravignani 1937): "texto original de la Constitución argentina sancionada el 1 de mayo de 1853"; el preámbulo: "Nos los representantes del pueblo… reunidos en Congreso General Constituyente". |
+| 13 | "Un año después de aquella firma" (dato, no giro) | puntos 9 y 12 | 1-05-1852 (introducción) → 1-05-1853 (sanción). |
+| 14 | Giro: el preámbulo promete libertad a todos los hombres del mundo; "pero el artículo 25 nombra una sola inmigración a fomentar: la europea" | Constitución 1853 (punto 12) | Preámbulo: "asegurar los beneficios de la libertad, para nosotros, para nuestra posteridad, y para todos los hombres del mundo que quieran habitar en el suelo argentino". Art. 25: "El Gobierno federal fomentará la inmigración europea; y no podrá restringir, limitar ni gravar con impuesto alguno la entrada… de los extranjeros que traigan por objeto labrar la tierra…". La voz no dice que prohíba otra inmigración: solo que la única que nombra para fomentar es la europea. |
+| 15 | Con reformas, sigue vigente; el art. 25 se lee hoy con las mismas palabras de 1853 | https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm (texto vigente, ley 24.430) + Constitución 1853 (punto 12) | 1853 y hoy, idéntico: "Artículo 25.- El Gobierno federal fomentará la inmigración europea; y no podrá restringir, limitar ni gravar con impuesto alguno la entrada en el territorio argentino de los extranjeros que traigan por objeto labrar la tierra, mejorar las industrias, e introducir y enseñar las ciencias y las artes." InfoLEG menciona la Convención de 1994 (reformas). |
+
+## Lo que se quitó por no poder confirmarlo
+- «Gobernar es poblar, decía el libro» (ronda 1): está en el cap. XXXI del texto de 1915 y Alberdi la llama «la máxima de mi libro BASES», pero no se pudo abrir la 1.ª edición (HathiTrust 403): fuera del guion en la ronda 2.
+- Reimpresión de Buenos Aires de 1852 «con ge» y «abogado en Chile y en Montevideo» (verificada en la foto de Commons): fuera por pedido del revisor (confundía); su foto también.
+- Que escribió las Bases en la quinta "Las Delicias" de Quillota (una sola fuente secundaria; otras dicen Valparaíso): no entra.
+- Que la 2.ª edición (Valparaíso, sept. 1852) agregó el proyecto de Constitución: solo en snippets de artículos sin abrir (PDF cifrado); no entra.
+- Años de ausencia de Alberdi de Argentina (las fuentes dan 36 o 41): no entra.
+- La frase de las Bases sobre Chile ("ha escapado del desorden, pero no del atraso…") está en el texto de 1915; no pude comprobar que esté en la 1.ª edición de 1852: no entra.
+- Año de llegada de Alberdi a Chile (MC: 1842; otras: 1844): no se dice.
+
+## Medios (Commons, comprobados por API el 18-12)
+| Archivo | Licencia | Qué muestra |
+|---|---|---|
+| File:Juan Bautista Alberdi.jpg | dominio público (W. G. Helsby, 1850–1853) | daguerrotipo de Alberdi "taken in Valparaíso, Chile, where Helsby had his studio" |
+| File:Imprenta de El Mercurio de Valparaiso-memoriachilena.cl.jpg | dominio público (Chile Ilustrado, R. S. Tornero, 1872) | El Mercurio de Valparaíso (grabado) |
+| File:Daguerrotipo de Justo José de Urquiza (recorte).jpg | dominio público (atrib. C. D. Fredricks, 1850–1854) | retrato de Urquiza |
+| File:Constitución Nacional Argentina 1853 - página 1.jpeg | dominio público (Museo del Bicentenario) | manuscrito original de la Constitución de 1853 |
+
+## Disputa / bando
+No hay disputa territorial. El remate ("¿tiene algo de chilena, o Chile solo puso la imprenta?") deja las dos lecturas abiertas; la voz no opina.

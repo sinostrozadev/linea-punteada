@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-18-frontera-alberdi-bases-valparaiso",
+  "canal": "linea-punteada",
+  "titulo": "La Constitución argentina salió de un libro impreso en Chile 🇨🇱🇦🇷",
+  "ranura": "2026-12-22T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "208 palabras, ~94,0 s, título 65 chars, schema+fórmula+cámara OK",
+    "camara": "15 planos en 94,4 s, 6,30 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Hechos verificados abriendo la fuente: HathiTrust (reg. 103137695, NYPL nyp.33433100943459): 245 'República arjentina', 260 'Valparaíso, Imprenta del Mercurio, 1852', 500 'First edition'. Carta de Urquiza: 'Palermo (Buenos Aires), Julio 22 de 1852', responde la carta del 30 de mayo con el ejemplar; 'No pudo ser escrito ni publicado en mejor oportunidad'. Preámbulo 1853 ('todos los hombres del mundo que quieran habitar en el suelo argentino'), sanción 1-5-1853 en Santa Fe y art. 25 idéntico en 1853 y en el texto vigente (InfoLEG). argentina.gob.ar: Tucumán, exilio por Rosas, envío a Urquiza tras Caseros, 'inspiración'. Portada de Buenos Aires vista en la imagen de Commons: 'Abogado en Chile y en Montevideo', 'Buenos Ayres, Imprenta Argentina, 1852' (con ge). Daguerrotipo de Helsby: Commons dice tomado en Valparaíso. Sin bloqueantes de hechos.",
+    "Tema no publicado en el canal (sin coincidencias en api.json 2026-12-17, bandeja ni semana). Sin toma de bando: el remate deja las dos lecturas abiertas.",
+    "Debilidad 1, el título: 'salió de un libro' afirma origen; las fuentes dicen 'inspirada', 'influyó decisivamente', 'redactada según' los escritos de Alberdi. No es falso pero es más fuerte que el cuerpo del guion (que dice 'inspiró'). Conviene igualarlo.",
+    "Debilidad 2, 'gobernar es poblar, decía el libro': la frase está en Wikisource (cap. XXXI) y Alberdi la llama 'la máxima de mi libro BASES' (texto de 1879), pero no pude abrir la 1.ª edición (HathiTrust devuelve 403 y el facsímil de El Cato no descarga) y la 2.ª edición (sept. 1852, también del Mercurio) se amplió con muchos parágrafos. Como el guion habla del libro de mayo de 1852, 'decía el libro' no está comprobado para esa edición. No bloquea (el libro, en alguna edición impresa en Valparaíso, la dice), pero es un hecho dudoso.",
+    "Giro 3: 'un año exacto' es una coincidencia de calendario, no una inversión; la frase de la promesa a 'todos los hombres del mundo' y 'gobernar es poblar' se enuncian sin remate. La verdadera inversión está en el art. 25 (fomentar 'inmigración europea', igual desde 1853) y queda como dato suelto en la escena 'hoy', sin conectarlo con el giro.",
+    "Parecido a viral 3: paradoja suave (Chile imprimió, Argentina escribió) sin rivalidad ni cifra; el gancho es claro y con lugar nombrado pero la contradicción es leve. La escena 'con ge' (reimpresión en Buenos Aires) es el tramo más confuso: introduce una segunda edición sin necesidad narrativa."
+  ],
+  "cambios": [
+    "Título y gancho: cambiar 'salió de un libro impreso en Chile' por 'se inspiró en un libro impreso en Chile' (o 'nació de un libro…' no; mejor 'se inspiró'), igual que la voz del gancho, para no exagerar la premisa.",
+    "Giro: reordenar la escena 1853 para que la inversión sea la promesa a 'todos los hombres del mundo' frente al art. 25 'inmigración europea' (con las mismas palabras 1853 y hoy), y llevar esa frase a la escena 'giro' en vez de cerrar con 'Gobernar es poblar, decía el libro'.",
+    "Quitar o acortar la escena 'Ese mismo año lo reimprimen en Buenos Aires, ya con ge' (junto con el pie 'EDICIÓN DE BUENOS AIRES') y usar esas ~25 palabras para una anécdota concreta; si se conserva 'gobernar es poblar', decir 'decía Alberdi' (con la fuente de 1879 en `fuentes`) en vez de 'decía el libro', o confirmarla en la 1.ª edición (facsímil HathiTrust nyp.33433100943459).",
+    "Menor: confirmar en el informe de verificación que 'Palermo (Buenos Aires)' es la desde-dónde de la carta (el guion dice 'desde Buenos Aires', correcto) y que el 'daguerrotipo hecho en Valparaíso' del pie viene de la ficha de Commons (sí)."
+  ],
+  "hechos_dudosos": [
+    "'Gobernar es poblar' en la 1.ª edición de mayo de 1852 (no comprobado; sí en el texto de Wikisource y reivindicado por Alberdi como máxima de su libro).",
+    "'Salió de un libro': grado de dependencia de la Constitución respecto de las Bases (las fuentes oficiales dicen inspiración/influencia, no origen único)."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://catalog.hathitrust.org/api/volumes/full/recordnumber/103137695.json",
+    "https://es.wikisource.org/wiki/Carta_de_Justo_José_de_Urquiza_a_Juan_B._Alberdi",
+    "https://es.wikisource.org/wiki/Bases_y_puntos_de_partida_para_la_organización_política_de_la_República_Argentina/31",
+    "https://es.wikisource.org/wiki/Bases_y_puntos_de_partida_para_la_organización_política_de_la_República_Argentina/Páginas_explicativas_de_Juan_B._Alberdi",
+    "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+    "https://es.wikisource.org/wiki/Constitución_de_la_Nación_Argentina_(1853)",
+    "https://www.argentina.gob.ar/noticias/juan-bautista-alberdi-142-anos-de-su-fallecimiento",
+    "https://commons.wikimedia.org/wiki/File:Libro_de_Bases_y_Puntos_de_partida_-_J._B._Alberdi_01_(C.H.I).jpg",
+    "https://commons.wikimedia.org/wiki/File:Juan_Bautista_Alberdi.jpg"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-18-frontera-alberdi-bases-valparaiso",
+ "canal": "linea-punteada",
+ "titulo": "Constitución argentina: la inspiró un libro impreso en Chile 🇨🇱🇦🇷",
+ "ranura": "2026-12-22T12:00",
+ "ronda": 2,
+ "aprobado": true,
+ "bloqueantes": {},
+ "maquina": {
+  "validar_guion": "196 palabras, ~88,6 s, título 65 chars, schema+fórmula+cámara OK",
+  "camara": "14 planos en 89,0 s, 6,35 s/plano, 2 cortes, 0 errores, 0 avisos"
+ },
+ "puntajes": {
+  "gancho": 4,
+  "claridad": 4,
+  "ritmo_camara": 5,
+  "giro": 4,
+  "variedad": 4,
+  "cierre": 4,
+  "parecido_viral": 3
+ },
+ "promedio": 4.0,
+ "motivos": [
+  "Fuentes reabiertas en ronda 2: Constitución 1853 (Wikisource/Ravignani): sanción 1-5-1853 en Santa Fe; preámbulo '…para todos los hombres del mundo que quieran habitar en el suelo argentino'; art. 25 'El Gobierno federal fomentará la inmigración europea; y no podrá restringir, limitar ni gravar…' (el guion no dice que prohíba otras: solo que nombra una a fomentar → exacto). Carta de Urquiza: encabezado 'Palermo (Buenos Aires), Julio 22 de 1852', responde la carta del 30 de mayo con el ejemplar, 'No pudo ser escrito ni publicado en mejor oportunidad'. Tiempo Argentino: Urquiza 'asentado en la misma estancia que fue la residencia de Rosas en los entonces Bañados de Palermo' (tras Caseros, feb. 1852). HathiTrust/Casa Rosada de ronda 1 siguen válidos. Sin bloqueantes de hechos.",
+  "Palermo/casa de Rosas: la fuente única dice 'estancia' y 'asentado' en febrero; el guion dice 'instalado en la casa que había sido de Rosas' en julio. Es inferencia razonable (la carta sale de Palermo) y no engañosa, pero la fuente no cubre julio ni 'casa'. No bloquea; conviene suavizar.",
+  "Preámbulo: la voz dice 'libertad a todos los hombres del mundo' sin el 'que quieran habitar en el suelo argentino'. Acorta la cita sin falsearla, pero el calificador refuerza el contraste con el art. 25 y lo blinda ante comentarios.",
+  "Giro ahora sí es inversión real (promesa universal vs una sola inmigración nombrada, idéntica hoy); 'gobernar es poblar' y la escena 'con ge' ya no están y la narración es más limpia. Sin cifra dura: por eso gancho/parecido no llegan a 5.",
+  "Tema no publicado en el canal (ronda 1 sin coincidencias); sin toma de bando: el remate deja abiertas las dos lecturas. Título 65 chars, 'se inspiró' alineado con fuentes. Aprobado en el umbral exacto (4,00), sin criterio < 3."
+ ],
+ "cambios": [
+  "Escena Palermo: decir 'desde Palermo, donde Rosas había tenido su residencia' (o 'la antigua residencia de Rosas') en vez de 'instalado en la casa que había sido de Rosas'; la fuente dice estancia/residencia y es de febrero.",
+  "Giro: añadir 'que quieran habitar en el suelo argentino' tras 'todos los hombres del mundo' (cabe en el mismo plano) para citar completo.",
+  "Opcional (parecido a Ñerd): sumar una cifra o fecha dura en el gancho (p. ej. '1852') ya está; considerar que el primer plano muestre la portada impresa 'República Arjentina' en el segundo 0–3 en vez del mapa."
+ ]
+}
