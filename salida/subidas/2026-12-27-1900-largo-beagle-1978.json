@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-27-1900-largo-beagle-1978",
+  "videoId": "RrEzIyM2fiE",
+  "titulo": "Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra",
+  "publishAt": "2026-12-27T22:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-18T08:12:30.391Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/50252318279",
+  "subidoAqui": true,
+  "comentario": null,
+  "hoja": "salida/revisiones/hojas/largo-beagle-1978.jpg",
+  "verificado": {
+    "videoId": "RrEzIyM2fiE",
+    "titulo": "Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-27T22:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT8M57S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-18T08:12:30.391Z"
+  }
+}
