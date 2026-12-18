@@ -1,0 +1,3526 @@
+{
+  "plantilla": "largo",
+  "id": "largo-tacna-arica",
+  "titulo": "Tacna volvió al Perú y Arica no. ¿Qué pasó?",
+  "descripcion": "El Tratado de Ancón (1883) dejó Tacna y Arica bajo Chile por diez años: después, un plebiscito decidiría. Nunca se hizo. Seguimos en el mapa los 46 años que vinieron: quién votaba, la chilenización y las Ligas Patrióticas, el arbitraje de Coolidge, la comisión de Pershing y Lassiter que declaró el plebiscito impracticable, y el Tratado de Lima de 1929, que dejó Tacna para el Perú y Arica para Chile. En cada punto disputado van las dos versiones. Mapa propio; límites y recorridos aproximados. Voz sintetizada.",
+  "hashtags": [
+    "#historia",
+    "#mapas",
+    "#guerradelpacifico",
+    "#peru",
+    "#chile"
+  ],
+  "miniatura": "salida/caratulas/tacna-arica-mapa.png",
+  "props": {
+    "id": "largo-tacna-arica",
+    "vozRitmo": "+4%",
+    "acento": "cian",
+    "mapa": {
+      "proyeccion": "globo",
+      "fondo": "relieve",
+      "color": "amarillo",
+      "escala": 1.1,
+      "mostrarContador": false,
+      "puntos": [
+        {
+          "lon": -77.177,
+          "lat": -11.774,
+          "etiqueta": "ANCÓN",
+          "fecha": "1883-10-20"
+        },
+        {
+          "lon": -75.9,
+          "lat": -14.0
+        },
+        {
+          "lon": -72.6,
+          "lat": -16.9
+        },
+        {
+          "lon": -70.313,
+          "lat": -18.478,
+          "etiqueta": "ARICA"
+        },
+        {
+          "lon": -70.246,
+          "lat": -18.006,
+          "etiqueta": "TACNA"
+        },
+        {
+          "lon": -77.037,
+          "lat": 38.898,
+          "etiqueta": "WASHINGTON",
+          "fecha": "1922-07-20"
+        },
+        {
+          "lon": -70.313,
+          "lat": -18.478,
+          "hito": true,
+          "fecha": "1925-08-02"
+        },
+        {
+          "lon": -70.246,
+          "lat": -18.006,
+          "hito": true,
+          "fecha": "1926-06-14"
+        },
+        {
+          "lon": -77.03,
+          "lat": -12.046,
+          "etiqueta": "LIMA",
+          "fecha": "1929-06-03"
+        },
+        {
+          "lon": -70.375,
+          "lat": -18.351,
+          "etiqueta": "CONCORDIA"
+        },
+        {
+          "lon": -70.282,
+          "lat": -18.325
+        },
+        {
+          "lon": -70.185,
+          "lat": -18.325
+        },
+        {
+          "lon": -70.059,
+          "lat": -18.283
+        },
+        {
+          "lon": -69.925,
+          "lat": -18.207
+        },
+        {
+          "lon": -69.839,
+          "lat": -18.094
+        },
+        {
+          "lon": -69.803,
+          "lat": -17.99
+        },
+        {
+          "lon": -69.803,
+          "lat": -17.899
+        },
+        {
+          "lon": -69.842,
+          "lat": -17.785
+        },
+        {
+          "lon": -69.853,
+          "lat": -17.703
+        },
+        {
+          "lon": -69.806,
+          "lat": -17.665
+        },
+        {
+          "lon": -69.684,
+          "lat": -17.649
+        },
+        {
+          "lon": -69.587,
+          "lat": -17.573
+        },
+        {
+          "lon": -69.511,
+          "lat": -17.505,
+          "etiqueta": "LÍMITE DE 1929"
+        }
+      ],
+      "mes": 8
+    },
+    "apertura": {
+      "texto": "Tacna, agosto de 1929. Vuelve al Perú. Arica se queda en Chile. Ninguna de las dos votó nunca, aunque un tratado les prometió votar hace cuarenta y seis años. Según la prensa peruana, un vecino, Edgar Empson, sube a la torre de la catedral y cuelga la bandera.",
+      "tramo": [
+        0,
+        0
+      ],
+      "planos": [
+        {
+          "centro": [
+            -70.05,
+            -17.95
+          ],
+          "zoom": 8.5,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.246,
+            -18.006
+          ],
+          "zoom": 10.4,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "vecino"
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "buscar": "Catedral de Tacna",
+          "archivo": "File:Catedral de tacna.JPG",
+          "pie": "CATEDRAL DE TACNA · HOY",
+          "aparecerEn": "torre",
+          "duracionSeg": 4
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.313,
+          "lat": -18.478,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": "Arica",
+          "desaparecerEn": "vecino"
+        },
+        {
+          "lon": -70.2,
+          "lat": -16.95,
+          "texto": "PERÚ",
+          "tipo": "pais",
+          "aparecerEn": "Perú",
+          "desaparecerEn": "vecino"
+        },
+        {
+          "lon": -69.75,
+          "lat": -19.55,
+          "texto": "CHILE",
+          "tipo": "pais",
+          "aparecerEn": "Chile",
+          "desaparecerEn": "vecino"
+        },
+        {
+          "lon": -70.246,
+          "lat": -18.006,
+          "texto": "TACNA",
+          "tipo": "pin",
+          "aparecerEn": "vecino"
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "46 AÑOS",
+          "sub": "ESPERANDO UN PLEBISCITO",
+          "tipo": "cifra",
+          "aparecerEn": 0,
+          "duracionSeg": 12
+        }
+      ],
+      "fuente": {
+        "texto": "Según la prensa peruana (Andina, RPP)",
+        "dice": "prensa"
+      },
+      "areas": [
+        {
+          "poligono": [
+            [
+              -70.84,
+              -18.12
+            ],
+            [
+              -70.35,
+              -17.6
+            ],
+            [
+              -69.5,
+              -17.3
+            ],
+            [
+              -69.511,
+              -17.505
+            ],
+            [
+              -69.511,
+              -17.505
+            ],
+            [
+              -69.587,
+              -17.573
+            ],
+            [
+              -69.684,
+              -17.649
+            ],
+            [
+              -69.806,
+              -17.665
+            ],
+            [
+              -69.853,
+              -17.703
+            ],
+            [
+              -69.842,
+              -17.785
+            ],
+            [
+              -69.803,
+              -17.899
+            ],
+            [
+              -69.803,
+              -17.99
+            ],
+            [
+              -69.839,
+              -18.094
+            ],
+            [
+              -69.925,
+              -18.207
+            ],
+            [
+              -70.059,
+              -18.283
+            ],
+            [
+              -70.185,
+              -18.325
+            ],
+            [
+              -70.282,
+              -18.325
+            ],
+            [
+              -70.375,
+              -18.351
+            ]
+          ],
+          "color": "rojo",
+          "trama": "plena",
+          "etiqueta": "TACNA",
+          "aparecerEn": 0,
+          "desaparecerEn": "vecino"
+        },
+        {
+          "poligono": [
+            [
+              -70.375,
+              -18.351
+            ],
+            [
+              -70.282,
+              -18.325
+            ],
+            [
+              -70.185,
+              -18.325
+            ],
+            [
+              -70.059,
+              -18.283
+            ],
+            [
+              -69.925,
+              -18.207
+            ],
+            [
+              -69.839,
+              -18.094
+            ],
+            [
+              -69.803,
+              -17.99
+            ],
+            [
+              -69.803,
+              -17.899
+            ],
+            [
+              -69.842,
+              -17.785
+            ],
+            [
+              -69.853,
+              -17.703
+            ],
+            [
+              -69.806,
+              -17.665
+            ],
+            [
+              -69.684,
+              -17.649
+            ],
+            [
+              -69.587,
+              -17.573
+            ],
+            [
+              -69.511,
+              -17.505
+            ],
+            [
+              -69.1,
+              -18
+            ],
+            [
+              -69.3,
+              -19
+            ],
+            [
+              -70.27,
+              -19.19
+            ],
+            [
+              -70.33,
+              -18.48
+            ]
+          ],
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "desaparecerEn": "vecino"
+        }
+      ],
+      "resaltes": [
+        {
+          "lon": -70.313,
+          "lat": -18.478,
+          "radio": 90,
+          "aparecerEn": "Arica",
+          "duracionSeg": 1.8
+        }
+      ]
+    },
+    "tarjetaTitulo": {
+      "texto": "LA VOTACIÓN QUE NUNCA SE HIZO",
+      "clave": "NUNCA"
+    },
+    "capitulos": [
+      {
+        "titulo": "DIEZ AÑOS Y UNA VOTACIÓN",
+        "bloques": [
+          {
+            "texto": "Para entender por qué nunca votó, y por qué hoy Tacna es peruana y Arica, a unos sesenta kilómetros, es chilena, hay que volver a octubre de 1883, a Ancón, una playa al norte de Lima.",
+            "tramo": [
+              0,
+              0
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.28,
+                  -18.24
+                ],
+                "zoom": 9.2,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -77.177,
+                  -11.774
+                ],
+                "zoom": 9.4,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "volver"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "texto": "TACNA",
+                "tipo": "pin",
+                "aparecerEn": "Tacna",
+                "desaparecerEn": "volver"
+              },
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "texto": "ARICA",
+                "tipo": "pin",
+                "aparecerEn": "Arica",
+                "desaparecerEn": "volver"
+              },
+              {
+                "lon": -77.177,
+                "lat": -11.774,
+                "texto": "ANCÓN",
+                "tipo": "pin",
+                "aparecerEn": "Ancón"
+              },
+              {
+                "lon": -77.03,
+                "lat": -12.046,
+                "texto": "LIMA",
+                "tipo": "pin",
+                "aparecerEn": "Lima"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Bahía de Ancón Lima",
+                "archivo": "File:Atardecer en la Bahía de Ancón, Lima 01.jpg",
+                "pie": "BAHÍA DE ANCÓN · HOY",
+                "aparecerEn": "octubre",
+                "duracionSeg": 4
+              }
+            ],
+            "contexto": {
+              "texto": "OCTUBRE DE 1883",
+              "dice": "octubre"
+            },
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -70.84,
+                    -18.12
+                  ],
+                  [
+                    -70.35,
+                    -17.6
+                  ],
+                  [
+                    -69.5,
+                    -17.3
+                  ],
+                  [
+                    -69.511,
+                    -17.505
+                  ],
+                  [
+                    -69.511,
+                    -17.505
+                  ],
+                  [
+                    -69.587,
+                    -17.573
+                  ],
+                  [
+                    -69.684,
+                    -17.649
+                  ],
+                  [
+                    -69.806,
+                    -17.665
+                  ],
+                  [
+                    -69.853,
+                    -17.703
+                  ],
+                  [
+                    -69.842,
+                    -17.785
+                  ],
+                  [
+                    -69.803,
+                    -17.899
+                  ],
+                  [
+                    -69.803,
+                    -17.99
+                  ],
+                  [
+                    -69.839,
+                    -18.094
+                  ],
+                  [
+                    -69.925,
+                    -18.207
+                  ],
+                  [
+                    -70.059,
+                    -18.283
+                  ],
+                  [
+                    -70.185,
+                    -18.325
+                  ],
+                  [
+                    -70.282,
+                    -18.325
+                  ],
+                  [
+                    -70.375,
+                    -18.351
+                  ]
+                ],
+                "color": "rojo",
+                "trama": "solida",
+                "aparecerEn": "peruana",
+                "desaparecerEn": "volver"
+              },
+              {
+                "poligono": [
+                  [
+                    -70.375,
+                    -18.351
+                  ],
+                  [
+                    -70.282,
+                    -18.325
+                  ],
+                  [
+                    -70.185,
+                    -18.325
+                  ],
+                  [
+                    -70.059,
+                    -18.283
+                  ],
+                  [
+                    -69.925,
+                    -18.207
+                  ],
+                  [
+                    -69.839,
+                    -18.094
+                  ],
+                  [
+                    -69.803,
+                    -17.99
+                  ],
+                  [
+                    -69.803,
+                    -17.899
+                  ],
+                  [
+                    -69.842,
+                    -17.785
+                  ],
+                  [
+                    -69.853,
+                    -17.703
+                  ],
+                  [
+                    -69.806,
+                    -17.665
+                  ],
+                  [
+                    -69.684,
+                    -17.649
+                  ],
+                  [
+                    -69.587,
+                    -17.573
+                  ],
+                  [
+                    -69.511,
+                    -17.505
+                  ],
+                  [
+                    -69.1,
+                    -18
+                  ],
+                  [
+                    -69.3,
+                    -19
+                  ],
+                  [
+                    -70.27,
+                    -19.19
+                  ],
+                  [
+                    -70.33,
+                    -18.48
+                  ]
+                ],
+                "color": "azul",
+                "trama": "solida",
+                "aparecerEn": "chilena",
+                "desaparecerEn": "volver"
+              }
+            ],
+            "cotas": [
+              {
+                "desde": [
+                  -70.246,
+                  -18.006
+                ],
+                "hasta": [
+                  -70.313,
+                  -18.478
+                ],
+                "texto": "~60 KM",
+                "aparecerEn": "sesenta",
+                "desaparecerEn": "volver"
+              }
+            ]
+          },
+          {
+            "texto": "Ahí Chile y el Perú firman la paz. Tarapacá pasa a Chile para siempre. Pero con Tacna y Arica hacen algo raro.",
+            "tramo": [
+              0,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -73.8,
+                  -15.2
+                ],
+                "zoom": 5.4,
+                "entrada": "zoom",
+                "deriva": 0.1
+              },
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 7.0,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Tacna"
+              }
+            ],
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -70.27,
+                    -19.19
+                  ],
+                  [
+                    -69.3,
+                    -19
+                  ],
+                  [
+                    -68.4,
+                    -19.2
+                  ],
+                  [
+                    -68.6,
+                    -21.6
+                  ],
+                  [
+                    -70.2,
+                    -21.6
+                  ]
+                ],
+                "color": "rojo",
+                "trama": "solida",
+                "etiqueta": "TARAPACÁ",
+                "aparecerEn": "Tarapacá"
+              },
+              {
+                "poligono": [
+                  [
+                    -70.33,
+                    -18.48
+                  ],
+                  [
+                    -70.38,
+                    -18.35
+                  ],
+                  [
+                    -70.84,
+                    -18.12
+                  ],
+                  [
+                    -70.35,
+                    -17.6
+                  ],
+                  [
+                    -69.5,
+                    -17.3
+                  ],
+                  [
+                    -69.1,
+                    -18
+                  ],
+                  [
+                    -69.3,
+                    -19
+                  ],
+                  [
+                    -70.27,
+                    -19.19
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "rayas",
+                "etiqueta": "TACNA Y ARICA",
+                "etiquetaEn": [
+                  -69.6,
+                  -18.6
+                ],
+                "aparecerEn": "Tacna"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "20-10-1883",
+                "sub": "TRATADO DE ANCÓN",
+                "tipo": "cifra",
+                "aparecerEn": "firman",
+                "duracionSeg": 3.4
+              }
+            ]
+          },
+          {
+            "texto": "Chile se queda con las dos provincias diez años. Después, la gente vota. Y el que gane le paga al otro diez millones de pesos de plata. Está escrito en el artículo tercero del tratado.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 7.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 7.9,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "gane"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "10 AÑOS",
+                "sub": "Y DESPUÉS, UN PLEBISCITO",
+                "tipo": "linea-tiempo",
+                "aparecerEn": "diez",
+                "duracionSeg": 3.8,
+                "desde": "1884",
+                "hasta": "1894"
+              },
+              {
+                "texto": "10 MILLONES",
+                "sub": "DE PESOS DE PLATA AL PERDEDOR",
+                "tipo": "cifra",
+                "aparecerEn": "millones",
+                "duracionSeg": 3.6
+              }
+            ],
+            "fuente": {
+              "texto": "Tratado de Ancón (1883), artículo 3",
+              "dice": "artículo"
+            },
+            "iconos": [
+              {
+                "lon": -70.1,
+                "lat": -18.3,
+                "icono": "🗳️",
+                "escala": 1.3,
+                "aparecerEn": "vota"
+              }
+            ]
+          },
+          {
+            "texto": "Es un territorio chico: va del río Sama, al norte, hasta el río Camarones, al sur. Tiene un puerto, Arica, y una ciudad en el valle, Tacna.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 7.6,
+                "entrada": "zoom",
+                "deriva": 0.1
+              },
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 9.4,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "puerto"
+              },
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 9.6,
+                "entrada": "paneo",
+                "deriva": 0.2,
+                "en": "ciudad"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -70.75,
+                "lat": -17.98,
+                "texto": "RÍO SAMA",
+                "tipo": "rio",
+                "aparecerEn": "Sama"
+              },
+              {
+                "lon": -70.1,
+                "lat": -19.17,
+                "texto": "RÍO CAMARONES",
+                "tipo": "rio",
+                "aparecerEn": "Camarones"
+              },
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "texto": "ARICA",
+                "tipo": "pin",
+                "aparecerEn": "puerto"
+              },
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "texto": "TACNA",
+                "tipo": "pin",
+                "aparecerEn": "ciudad"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Arica vista general playa",
+                "archivo": "File:N° 376. Arica, Vista generál de la playa.png",
+                "pie": "ARICA · HACIA 1900",
+                "aparecerEn": "puerto",
+                "duracionSeg": 3.8
+              }
+            ]
+          },
+          {
+            "texto": "Chile las ocupa desde 1880: en mayo gana la batalla del Alto de la Alianza y entra a Tacna; en junio toma el morro de Arica.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 10.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 10.4,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "junio"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -70.3,
+                "lat": -17.97,
+                "texto": "ALTO DE LA ALIANZA",
+                "tipo": "pin",
+                "aparecerEn": "Alianza"
+              },
+              {
+                "lon": -70.323,
+                "lat": -18.481,
+                "texto": "MORRO DE ARICA",
+                "tipo": "pin",
+                "aparecerEn": "morro"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Morro de Arica desde la playa",
+                "archivo": "File:Morro de Arica desde la playa.JPG",
+                "pie": "MORRO DE ARICA · HOY",
+                "aparecerEn": "ocupa",
+                "duracionSeg": 4
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "1880",
+                "sub": "CHILE OCUPA TACNA Y ARICA",
+                "tipo": "cifra",
+                "aparecerEn": "mayo",
+                "duracionSeg": 3.2
+              }
+            ]
+          },
+          {
+            "texto": "El plazo vence en 1894. Y ahí aparece el primer problema: el tratado nunca dijo quién votaba.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 7.8,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.3,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "problema"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "1894",
+                "sub": "VENCE EL PLAZO",
+                "tipo": "cifra",
+                "aparecerEn": "1894",
+                "duracionSeg": 3.2
+              }
+            ],
+            "contexto": {
+              "texto": "¿QUIÉN VOTA?",
+              "dice": "problema"
+            }
+          },
+          {
+            "texto": "El Perú dice: los nacidos ahí. Chile dice: también los que viven ahí, aunque hayan llegado después.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 9.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 9.5,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "Chile"
+              }
+            ],
+            "etiquetas": [
+              {
+                "texto": "PERÚ: LOS NACIDOS AHÍ",
+                "tipo": "contexto",
+                "aparecerEn": "nacidos"
+              }
+            ],
+            "contexto": {
+              "texto": "CHILE: TAMBIÉN LOS QUE VIVEN",
+              "dice": "viven"
+            },
+            "iconos": [
+              {
+                "lon": -70.33,
+                "lat": -17.96,
+                "icono": "👶",
+                "escala": 1.1,
+                "aparecerEn": "nacidos"
+              },
+              {
+                "lon": -70.16,
+                "lat": -18.05,
+                "icono": "🏠",
+                "escala": 1.1,
+                "aparecerEn": "viven"
+              }
+            ]
+          },
+          {
+            "texto": "En 1898 los dos gobiernos firman un protocolo para destrabarlo. El Congreso chileno nunca lo aprueba.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 7.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.1,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "Congreso"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "1898",
+                "sub": "PROTOCOLO SIN APROBAR",
+                "tipo": "cifra",
+                "aparecerEn": "1898",
+                "duracionSeg": 3.4
+              }
+            ]
+          }
+        ],
+        "siguiente": {
+          "texto": "Y mientras en las cancillerías se discutía quién votaba, en Tacna empezaba a cambiar quién vivía.",
+          "tramo": [
+            4,
+            4
+          ],
+          "planos": [
+            {
+              "centro": [
+                -70.246,
+                -18.006
+              ],
+              "zoom": 10.6,
+              "entrada": "zoom",
+              "deriva": 0.3
+            }
+          ],
+          "medios": [
+            {
+              "tipo": "foto",
+              "buscar": "Ciudad y Campo Album de Tacna mercado",
+              "archivo": "File:(CCC No. 44, 1929) - Ciudad y Campo, Album de Tacna (7).png",
+              "pie": "MERCADO PÚBLICO DE TACNA · 1929",
+              "aparecerEn": "cancillerías",
+              "duracionSeg": 4
+            }
+          ]
+        }
+      },
+      {
+        "titulo": "CHILENIZAR",
+        "bloques": [
+          {
+            "texto": "Los historiadores, chilenos y peruanos, le llaman chilenización: hacer chilena una provincia antes de que se vote.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 11.2,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 11.7,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "chilena"
+              }
+            ],
+            "contexto": {
+              "texto": "CHILENIZACIÓN",
+              "dice": "chilenización"
+            },
+            "iconos": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "bandera",
+                "escala": 1.2,
+                "aparecerEn": "chilena"
+              }
+            ]
+          },
+          {
+            "texto": "Chile se apoyaba en el mismo tratado: el artículo tercero dice que, durante esos años, el territorio queda sujeto a la legislación y autoridades chilenas. Para Santiago, gobernarlo era cumplir el tratado.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.5,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "legislación"
+              }
+            ],
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -70.33,
+                    -18.48
+                  ],
+                  [
+                    -70.38,
+                    -18.35
+                  ],
+                  [
+                    -70.84,
+                    -18.12
+                  ],
+                  [
+                    -70.35,
+                    -17.6
+                  ],
+                  [
+                    -69.5,
+                    -17.3
+                  ],
+                  [
+                    -69.1,
+                    -18
+                  ],
+                  [
+                    -69.3,
+                    -19
+                  ],
+                  [
+                    -70.27,
+                    -19.19
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "rayas",
+                "aparecerEn": "territorio"
+              }
+            ],
+            "fuente": {
+              "texto": "Tratado de Ancón (1883), artículo 3",
+              "dice": "artículo"
+            },
+            "contexto": {
+              "texto": "CHILE: GOBERNAR ERA CUMPLIR",
+              "dice": "Santiago"
+            },
+            "tarjetas": [
+              {
+                "texto": "ART. 3",
+                "sub": "LEGISLACIÓN Y AUTORIDADES CHILENAS",
+                "tipo": "cifra",
+                "aparecerEn": "artículo",
+                "duracionSeg": 4
+              }
+            ]
+          },
+          {
+            "texto": "En 1900 se cierran las escuelas peruanas de Tacna. Al año siguiente abren las escuelas del Estado chileno.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 11.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 11.9,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "siguiente"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "1900",
+                "sub": "CIERRAN LAS ESCUELAS PERUANAS",
+                "tipo": "cifra",
+                "aparecerEn": "1900",
+                "duracionSeg": 2.8
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Ciudad y Campo Album de Tacna liceo",
+                "archivo": "File:(CCC No. 44, 1929) - Ciudad y Campo, Album de Tacna (5).png",
+                "pie": "LICEO DE HOMBRES DE TACNA · 1929",
+                "aparecerEn": "Tacna",
+                "duracionSeg": 4
+              }
+            ]
+          },
+          {
+            "texto": "Pero de 1901, según la prensa y la tradición de Tacna, queda una escena. El 28 de julio, día de la independencia del Perú, los tacneños sacan una bandera peruana a la calle, en procesión. Lo hacen con permiso del jefe militar chileno.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 12.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 12.5,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "procesión"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Ciudad y Campo Album de Tacna panorámica",
+                "archivo": "File:(CCC No. 44, 1929) - Ciudad y Campo, Album de Tacna (1).png",
+                "pie": "TACNA, VISTA PANORÁMICA · 1929",
+                "aparecerEn": "escena",
+                "duracionSeg": 4
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "28-7-1901",
+                "sub": "INDEPENDENCIA DEL PERÚ",
+                "tipo": "cifra",
+                "aparecerEn": "julio",
+                "duracionSeg": 3.4
+              }
+            ],
+            "contexto": {
+              "texto": "CON PERMISO CHILENO",
+              "dice": "permiso"
+            },
+            "fuente": {
+              "texto": "Según la prensa peruana (RPP, Andina)",
+              "dice": "prensa"
+            }
+          },
+          {
+            "texto": "Desde 1929 esa procesión se hace cada 28 de agosto, el día en que Tacna volvió al Perú.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 11.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Procesión de la bandera Tacna",
+                "archivo": "File:Desfile y procesión de la bandera.jpg",
+                "pie": "PROCESIÓN DE LA BANDERA · TACNA, 2017",
+                "aparecerEn": "procesión",
+                "duracionSeg": 4
+              }
+            ]
+          },
+          {
+            "texto": "En 1910 el gobierno chileno expulsa de la provincia a los curas peruanos. Su argumento: dependían de un obispo peruano y ejercían sin permiso de las autoridades chilenas.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 11.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 11.5,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "curas"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Catedral de Tacna 2015",
+                "archivo": "File:Catedral de Tacna, 2015.jpg",
+                "pie": "CATEDRAL DE TACNA · HOY",
+                "aparecerEn": "curas",
+                "duracionSeg": 4
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "1910",
+                "sub": "EXPULSAN A LOS CURAS PERUANOS",
+                "tipo": "cifra",
+                "aparecerEn": "1910",
+                "duracionSeg": 3.4
+              }
+            ],
+            "contexto": {
+              "texto": "CHILE: EJERCÍAN SIN PERMISO",
+              "dice": "argumento"
+            }
+          },
+          {
+            "texto": "El Perú responde rompiendo relaciones con Chile. Y el plebiscito queda congelado.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -74.0,
+                  -15.5
+                ],
+                "zoom": 5.0,
+                "entrada": "zoom",
+                "deriva": 0.1
+              },
+              {
+                "centro": [
+                  -74.0,
+                  -15.5
+                ],
+                "zoom": 5.5,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "plebiscito"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -77.03,
+                "lat": -12.046,
+                "texto": "LIMA",
+                "tipo": "pin",
+                "aparecerEn": "Perú"
+              },
+              {
+                "lon": -70.66,
+                "lat": -27.0,
+                "texto": "CHILE",
+                "tipo": "pais",
+                "aparecerEn": "Chile"
+              }
+            ],
+            "contexto": {
+              "texto": "SIN RELACIONES",
+              "dice": "rompiendo"
+            },
+            "iconos": [
+              {
+                "lon": -72.6,
+                "lat": -16.2,
+                "icono": "🤝",
+                "escala": 1.4,
+                "tachado": true,
+                "aparecerEn": "rompiendo"
+              }
+            ]
+          }
+        ],
+        "siguiente": {
+          "texto": "Y al año siguiente aparece algo que no estaba en ningún tratado: grupos que no son el gobierno, pero deciden quién se queda y quién se va.",
+          "tramo": [
+            4,
+            4
+          ],
+          "planos": [
+            {
+              "centro": [
+                -70.2,
+                -19.2
+              ],
+              "zoom": 7.0,
+              "entrada": "zoom",
+              "deriva": 0.3
+            },
+            {
+              "centro": [
+                -70.2,
+                -19.2
+              ],
+              "zoom": 7.5,
+              "entrada": "corte",
+              "deriva": 0.2,
+              "en": "gobierno"
+            }
+          ],
+          "contexto": {
+            "texto": "FUERA DE LOS TRATADOS",
+            "dice": "tratado"
+          },
+          "tarjetas": [
+            {
+              "texto": "1911",
+              "sub": "GRUPOS QUE NO SON EL GOBIERNO",
+              "tipo": "cifra",
+              "aparecerEn": "grupos",
+              "duracionSeg": 3.6
+            }
+          ],
+          "iconos": [
+            {
+              "lon": -70.2,
+              "lat": -19.0,
+              "icono": "📜",
+              "escala": 1.2,
+              "tachado": true,
+              "aparecerEn": "tratado"
+            }
+          ]
+        }
+      },
+      {
+        "titulo": "LA CRUZ EN LA PUERTA",
+        "bloques": [
+          {
+            "texto": "Se llaman Ligas Patrióticas: grupos de civiles chilenos, primero en Iquique y después en Tacna y Arica, con nombres como la Mano Negra.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.143,
+                  -20.214
+                ],
+                "zoom": 10.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.2,
+                  -19.2
+                ],
+                "zoom": 7.2,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "después"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -70.143,
+                "lat": -20.214,
+                "texto": "IQUIQUE",
+                "tipo": "pin",
+                "aparecerEn": "Iquique"
+              },
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "texto": "TACNA",
+                "tipo": "pin",
+                "aparecerEn": "Tacna"
+              },
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "texto": "ARICA",
+                "tipo": "pin",
+                "aparecerEn": "Arica"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Escuela Santa María Iquique 1910",
+                "archivo": "File:Escuela Santa Maria de Iquique 1910.jpg",
+                "pie": "IQUIQUE · HACIA 1910",
+                "aparecerEn": "Iquique",
+                "duracionSeg": 3.8
+              }
+            ],
+            "contexto": {
+              "texto": "LIGAS PATRIÓTICAS",
+              "dice": "Ligas"
+            }
+          },
+          {
+            "texto": "Pintan una cruz negra en las casas de los peruanos. Atacan sus clubes y una escuela para niños peruanos en Iquique. Y a muchos los obligan a subir a un barco.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.143,
+                  -20.214
+                ],
+                "zoom": 11.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.143,
+                  -20.214
+                ],
+                "zoom": 11.5,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "escuela"
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -70.143,
+                "lat": -20.214,
+                "icono": "✝️",
+                "escala": 0.9,
+                "aparecerEn": "cruz",
+                "quedarse": 0
+              },
+              {
+                "lon": -70.2,
+                "lat": -20.22,
+                "icono": "🚢",
+                "ruta": [
+                  [
+                    -70.2,
+                    -20.22
+                  ],
+                  [
+                    -70.9,
+                    -20.3
+                  ],
+                  [
+                    -71.6,
+                    -19.6
+                  ]
+                ],
+                "duracionSeg": 5,
+                "aparecerEn": "barco"
+              }
+            ],
+            "contexto": {
+              "texto": "UNA CRUZ NEGRA",
+              "dice": "cruz"
+            }
+          },
+          {
+            "texto": "Hay dos oleadas fuertes: de 1911 a 1912, y de 1918 a 1920. Según una investigación de La Tercera, tienen sus propios diarios, como El Ajicito, que en 1925 imprime en Arica: ¡Votad por Chile!",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 10.2,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 10.7,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "1918"
+              },
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 11.2,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "Ajicito"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "2 OLEADAS",
+                "sub": "1911–1912 Y 1918–1920",
+                "tipo": "cifra",
+                "aparecerEn": "oleadas",
+                "duracionSeg": 3.6
+              },
+              {
+                "texto": "EL AJICITO",
+                "sub": "UNO DE LOS DIARIOS DE LAS LIGAS",
+                "tipo": "cifra",
+                "aparecerEn": "diarios",
+                "duracionSeg": 3.6
+              }
+            ],
+            "contexto": {
+              "texto": "«¡VOTAD POR CHILE!»",
+              "dice": "Votad"
+            },
+            "etiquetas": [
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "texto": "ARICA",
+                "tipo": "pin",
+                "aparecerEn": "Arica"
+              }
+            ]
+          },
+          {
+            "texto": "¿Cuántas familias se fueron? Las cifras de un lado y del otro no se parecen, y ninguna está confirmada.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 7.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.1,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "lado"
+              }
+            ],
+            "contexto": {
+              "texto": "CIFRAS EN DISPUTA",
+              "dice": "cifras"
+            },
+            "tarjetas": [
+              {
+                "texto": "¿CUÁNTAS?",
+                "sub": "NINGUNA CIFRA ESTÁ CONFIRMADA",
+                "tipo": "cifra",
+                "aparecerEn": "familias",
+                "duracionSeg": 4,
+                "pictos": {
+                  "icono": "🏠",
+                  "n": 6
+                }
+              }
+            ]
+          },
+          {
+            "texto": "Para el Perú, fue una expulsión para ganar la votación antes de hacerla. Pero la campaña tenía dos lados: en 1925 la revista limeña Mundial publica para Tacna y Arica: «Tened confianza, seréis peruanos».",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 10.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Tened confianza seréis peruanos",
+                "archivo": "File:(Mundial No. 274. 1925) - Tened Confianza, Seréis Peruanos.png",
+                "pie": "AFICHE PERUANO PARA TACNA Y ARICA · 1925",
+                "aparecerEn": "Mundial",
+                "duracionSeg": 4
+              }
+            ],
+            "contexto": {
+              "texto": "PERÚ: UNA EXPULSIÓN",
+              "dice": "expulsión"
+            },
+            "iconos": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "🗳️",
+                "escala": 1.3,
+                "aparecerEn": "votación"
+              }
+            ]
+          },
+          {
+            "texto": "Tampoco en Chile las apoyaron todos. Al líder obrero Luis Emilio Recabarren, que se les opuso en Iquique, las Ligas lo acusaron de estar vendido al oro peruano.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.143,
+                  -20.214
+                ],
+                "zoom": 11.2,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.143,
+                  -20.214
+                ],
+                "zoom": 11.7,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "acusaron"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -70.143,
+                "lat": -20.214,
+                "texto": "IQUIQUE",
+                "tipo": "pin",
+                "aparecerEn": "Iquique"
+              }
+            ],
+            "contexto": {
+              "texto": "«VENDIDO AL ORO PERUANO»",
+              "dice": "vendido"
+            },
+            "polaroid": {
+              "buscar": "Luis Emilio Recabarren",
+              "archivo": "File:L.E Recabarren 0023.jpg",
+              "pie": "Luis Emilio Recabarren, líder obrero chileno",
+              "aparecerEn": "Recabarren",
+              "duracionSeg": 5,
+              "lado": "izquierda"
+            }
+          },
+          {
+            "texto": "El historiador chileno Sergio González Miranda, sobre las Ligas, lo pone así: los gobiernos no las promovieron, pero tampoco hicieron mucho por contenerlas.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.143,
+                  -20.214
+                ],
+                "zoom": 9.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.143,
+                  -20.214
+                ],
+                "zoom": 9.9,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "promovieron"
+              }
+            ],
+            "fuente": {
+              "texto": "Sergio González Miranda, en La Tercera (2021)",
+              "dice": "González"
+            },
+            "tarjetas": [
+              {
+                "texto": "NI PROMOVIDAS",
+                "sub": "NI CONTENIDAS",
+                "tipo": "cifra",
+                "aparecerEn": "promovieron",
+                "duracionSeg": 4
+              }
+            ]
+          }
+        ],
+        "siguiente": {
+          "texto": "Para 1922 nadie cree que esto se arregle solo. Y los dos países le pasan el problema a un tercero: Estados Unidos.",
+          "tramo": [
+            4,
+            5
+          ],
+          "planos": [
+            {
+              "centro": [
+                -72,
+                8
+              ],
+              "zoom": 2.6,
+              "entrada": "zoom",
+              "deriva": 0.1
+            },
+            {
+              "centro": [
+                -75,
+                30
+              ],
+              "zoom": 3.6,
+              "entrada": "zoom",
+              "deriva": 0.2,
+              "en": "Unidos"
+            }
+          ],
+          "etiquetas": [
+            {
+              "lon": -77.037,
+              "lat": 38.898,
+              "texto": "WASHINGTON",
+              "tipo": "pin",
+              "aparecerEn": "Unidos"
+            }
+          ]
+        }
+      },
+      {
+        "titulo": "EL ÁRBITRO",
+        "bloques": [
+          {
+            "texto": "Julio de 1922, Washington. Chile y el Perú firman un protocolo: el presidente de Estados Unidos será el árbitro.",
+            "tramo": [
+              5,
+              5
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -77.037,
+                  38.898
+                ],
+                "zoom": 8.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -77.037,
+                  38.898
+                ],
+                "zoom": 8.9,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "protocolo"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "20-7-1922",
+                "sub": "PROTOCOLO DE WASHINGTON",
+                "tipo": "cifra",
+                "aparecerEn": "Julio",
+                "duracionSeg": 3.4
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -77.037,
+                "lat": 38.898,
+                "texto": "WASHINGTON",
+                "tipo": "pin",
+                "aparecerEn": "Washington"
+              }
+            ]
+          },
+          {
+            "texto": "Tarda casi tres años. El 4 de marzo de 1925, Calvin Coolidge da su fallo: el plebiscito se hace. Es lo que pedía Chile.",
+            "tramo": [
+              5,
+              5
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -77.037,
+                  38.898
+                ],
+                "zoom": 9.2,
+                "entrada": "zoom",
+                "deriva": 0.2
+              }
+            ],
+            "polaroid": {
+              "buscar": "Calvin Coolidge portrait 1924",
+              "archivo": "File:Calvin-Coolidge portrait 1924.png",
+              "pie": "Calvin Coolidge, presidente de EE. UU.",
+              "anio": "1925",
+              "aparecerEn": "Coolidge",
+              "duracionSeg": 4.5,
+              "lado": "derecha"
+            },
+            "tarjetas": [
+              {
+                "texto": "4-3-1925",
+                "sub": "FALLO DE COOLIDGE",
+                "tipo": "cifra",
+                "aparecerEn": "marzo",
+                "duracionSeg": 3.4
+              }
+            ],
+            "contexto": {
+              "texto": "SÍ SE VOTA",
+              "dice": "plebiscito"
+            }
+          },
+          {
+            "texto": "Pero un pedazo de mapa se lo da al Perú. Aquí, en la sierra, está Tarata. Chile la había sumado a la provincia de Tacna, y el fallo dice que no entraba en la votación.",
+            "tramo": [
+              5,
+              5
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.0,
+                  -17.8
+                ],
+                "zoom": 7.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.033,
+                  -17.474
+                ],
+                "zoom": 9.2,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Tarata"
+              }
+            ],
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -70.33,
+                    -18.48
+                  ],
+                  [
+                    -70.38,
+                    -18.35
+                  ],
+                  [
+                    -70.84,
+                    -18.12
+                  ],
+                  [
+                    -70.35,
+                    -17.6
+                  ],
+                  [
+                    -69.5,
+                    -17.3
+                  ],
+                  [
+                    -69.1,
+                    -18
+                  ],
+                  [
+                    -69.3,
+                    -19
+                  ],
+                  [
+                    -70.27,
+                    -19.19
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "rayas",
+                "aparecerEn": "Pero",
+                "etiqueta": "TACNA Y ARICA",
+                "etiquetaEn": [
+                  -69.6,
+                  -18.6
+                ]
+              },
+              {
+                "poligono": [
+                  [
+                    -70.25,
+                    -17.35
+                  ],
+                  [
+                    -69.95,
+                    -17.25
+                  ],
+                  [
+                    -69.7,
+                    -17.38
+                  ],
+                  [
+                    -69.85,
+                    -17.62
+                  ],
+                  [
+                    -70.15,
+                    -17.6
+                  ]
+                ],
+                "color": "rojo",
+                "trama": "solida",
+                "etiqueta": "TARATA",
+                "aparecerEn": "Tarata"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "video",
+                "buscar": "Andean region puna",
+                "archivo": "File:THE ANDEAN REGION- A PLACE TO CONSERVE.webm",
+                "fuente": "commons",
+                "pie": "PUNA ANDINA · HOY",
+                "aparecerEn": "sierra",
+                "duracionSeg": 4.5,
+                "desdeSeg": 2
+              }
+            ]
+          },
+          {
+            "texto": "El 1 de septiembre de 1925 Tarata vuelve al Perú. Cuatro años antes que Tacna.",
+            "tramo": [
+              5,
+              5
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.033,
+                  -17.474
+                ],
+                "zoom": 10.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "La reintegración de Tarata 1925",
+                "archivo": "File:La reintegración de Tarata. (1925, 04 de septiembre). Mundial, N° 728.jpg",
+                "pie": "LA REINTEGRACIÓN DE TARATA · 1925",
+                "aparecerEn": "septiembre",
+                "duracionSeg": 4
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "1-9-1925",
+                "sub": "TARATA VUELVE AL PERÚ",
+                "tipo": "cifra",
+                "aparecerEn": "1925",
+                "duracionSeg": 3.4
+              }
+            ]
+          },
+          {
+            "texto": "Para organizar la votación llega a Arica, en agosto de 1925, el general John Pershing. Había mandado al ejército de Estados Unidos en la Primera Guerra Mundial.",
+            "tramo": [
+              5,
+              6
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -75,
+                  12
+                ],
+                "zoom": 2.8,
+                "entrada": "zoom",
+                "deriva": 0.1
+              },
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 9.6,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "general"
+              }
+            ],
+            "polaroid": {
+              "buscar": "John J. Pershing 1919",
+              "archivo": "File:John J. Pershing 1919.jpg",
+              "pie": "General John J. Pershing",
+              "anio": "1925",
+              "aparecerEn": "Pershing",
+              "duracionSeg": 5,
+              "lado": "izquierda"
+            },
+            "etiquetas": [
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "texto": "ARICA",
+                "tipo": "pin",
+                "aparecerEn": "Arica"
+              }
+            ]
+          },
+          {
+            "texto": "Preside una comisión de tres: un estadounidense, un chileno y un peruano. Tienen que inscribir votantes, abrir mesas, contar votos.",
+            "tramo": [
+              6,
+              6
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 10.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 10.9,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "inscribir"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Delegates Tacna-Arica Plebiscite Commission Coolidge",
+                "archivo": "File:Delegates from Peru and Chile to Tacna-Arica Plebyscite Commission call on President Coolidge. J. Morrow, center, Chairman of the Tacra- Arica Plebiscite on, presented the delegates from LCCN2016888352.jpg",
+                "pie": "DELEGADOS DEL PLEBISCITO, CON COOLIDGE",
+                "aparecerEn": "comisión",
+                "duracionSeg": 4
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "3",
+                "sub": "MIEMBROS: EE. UU., CHILE, PERÚ",
+                "tipo": "cifra",
+                "aparecerEn": "tres",
+                "duracionSeg": 3.4
+              }
+            ]
+          }
+        ],
+        "siguiente": {
+          "texto": "No llegaron a contar ni uno.",
+          "tramo": [
+            6,
+            6
+          ],
+          "planos": [
+            {
+              "centro": [
+                -70.313,
+                -18.478
+              ],
+              "zoom": 9.6,
+              "entrada": "zoom",
+              "deriva": 0.3
+            }
+          ],
+          "contexto": {
+            "texto": "NI UN VOTO",
+            "dice": "contar"
+          }
+        }
+      },
+      {
+        "titulo": "IMPRACTICABLE",
+        "bloques": [
+          {
+            "texto": "Desde el primer mes llegan denuncias de los dos lados, y la tensión sube en Tacna y Arica.",
+            "tramo": [
+              6,
+              7
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Ciudad y Campo Album de Tacna calle San Martín",
+                "archivo": "File:(CCC No. 44, 1929) - Ciudad y Campo, Album de Tacna (2).png",
+                "pie": "CALLE SAN MARTÍN, TACNA · 1929",
+                "aparecerEn": "Desde",
+                "duracionSeg": 4
+              }
+            ]
+          },
+          {
+            "texto": "El Perú denuncia ataques a sus votantes y a sus delegados. Según la prensa peruana, a un estudiante de veintitrés años, Jorge Basadre, nacido en Tacna bajo administración chilena, le parten la frente de una pedrada. Con los años sería uno de los grandes historiadores del Perú.",
+            "tramo": [
+              7,
+              7
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 10.8,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 11.3,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "pedrada"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Jorge Basadre 1926",
+                "archivo": "File:TACNA Jorge Basadre 1926.JPG",
+                "pie": "JORGE BASADRE, HERIDO · 1926",
+                "aparecerEn": "Basadre",
+                "duracionSeg": 4
+              }
+            ],
+            "clave": [
+              "Jorge Basadre",
+              "veintitrés"
+            ],
+            "iconos": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "⚠️",
+                "escala": 1.2,
+                "aparecerEn": "ataques"
+              }
+            ],
+            "fuente": {
+              "texto": "Según la prensa peruana",
+              "dice": "prensa"
+            }
+          },
+          {
+            "texto": "Chile sostiene que la votación sí se puede hacer, y que la comisión no tiene por qué suspenderla.",
+            "tramo": [
+              7,
+              7
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 10.2,
+                "entrada": "zoom",
+                "deriva": 0.2
+              }
+            ],
+            "contexto": {
+              "texto": "CHILE: SÍ SE PUEDE VOTAR",
+              "dice": "sostiene"
+            },
+            "iconos": [
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "icono": "🗳️",
+                "escala": 1.3,
+                "aparecerEn": "votación"
+              }
+            ]
+          },
+          {
+            "texto": "En enero de 1926 Pershing deja Arica, enfermo. Lo reemplaza otro general, William Lassiter. En marzo se abren las inscripciones.",
+            "tramo": [
+              7,
+              7
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 9.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 9.9,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "Lassiter"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "ENERO 1926",
+                "sub": "PERSHING DEJA ARICA",
+                "tipo": "cifra",
+                "aparecerEn": "enero",
+                "duracionSeg": 3.4
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "texto": "ARICA",
+                "tipo": "pin",
+                "aparecerEn": "Arica"
+              }
+            ],
+            "polaroid": {
+              "buscar": "William Lassiter general",
+              "archivo": "File:LASSITER, WILLIAM. GENERAL LCCN2016860541.jpg",
+              "pie": "General William Lassiter",
+              "aparecerEn": "Lassiter",
+              "duracionSeg": 5,
+              "lado": "izquierda"
+            }
+          },
+          {
+            "texto": "Ese mismo mes, Lassiter le escribe a Washington: las condiciones no permiten una votación limpia, y le toca a Chile arreglarlas. El Perú avisa que no va a inscribir a nadie mientras siga igual.",
+            "tramo": [
+              7,
+              7
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 10.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 10.5,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "Perú"
+              }
+            ],
+            "fuente": {
+              "texto": "Telegrama de Lassiter, 11-3-1926 (FRUS 1926)",
+              "dice": "escribe"
+            },
+            "contexto": {
+              "texto": "NO HAY CONDICIONES",
+              "dice": "limpia"
+            },
+            "iconos": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "✉️",
+                "escala": 1.2,
+                "aparecerEn": "escribe",
+                "desaparecerEn": "Perú"
+              },
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "🗳️",
+                "escala": 1.3,
+                "tachado": true,
+                "aparecerEn": "inscribir"
+              }
+            ]
+          },
+          {
+            "texto": "El 14 de junio de 1926 la comisión aprueba una frase que lo cierra todo: un plebiscito libre y justo es impracticable. El delegado chileno responde que la comisión no tenía derecho a decidir eso.",
+            "tramo": [
+              7,
+              7
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.2,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.7,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "delegado"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "14-6-1926",
+                "sub": "«PLEBISCITO IMPRACTICABLE»",
+                "tipo": "cifra",
+                "aparecerEn": "junio",
+                "duracionSeg": 3.8
+              }
+            ],
+            "contexto": {
+              "texto": "IMPRACTICABLE",
+              "dice": "impracticable"
+            },
+            "iconos": [
+              {
+                "lon": -70.1,
+                "lat": -18.3,
+                "icono": "⚖️",
+                "escala": 1.3,
+                "aparecerEn": "derecho"
+              }
+            ]
+          },
+          {
+            "texto": "Washington prueba una salida más rara: que Tacna y Arica no sean ni chilenas ni peruanas, sino de Bolivia. Chile dice que lo va a estudiar. El Perú dice que no.",
+            "tramo": [
+              7,
+              7
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -68.5,
+                  -18.0
+                ],
+                "zoom": 5.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              }
+            ],
+            "areas": [
+              {
+                "pais": "Bolivia",
+                "color": "verde",
+                "trama": "solida",
+                "etiqueta": "BOLIVIA",
+                "aparecerEn": "Bolivia"
+              },
+              {
+                "poligono": [
+                  [
+                    -70.33,
+                    -18.48
+                  ],
+                  [
+                    -70.38,
+                    -18.35
+                  ],
+                  [
+                    -70.84,
+                    -18.12
+                  ],
+                  [
+                    -70.35,
+                    -17.6
+                  ],
+                  [
+                    -69.5,
+                    -17.3
+                  ],
+                  [
+                    -69.1,
+                    -18
+                  ],
+                  [
+                    -69.3,
+                    -19
+                  ],
+                  [
+                    -70.27,
+                    -19.19
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "rayas",
+                "aparecerEn": "Tacna"
+              }
+            ],
+            "contexto": {
+              "texto": "¿Y SI FUERA BOLIVIANA?",
+              "dice": "Bolivia"
+            },
+            "iconos": [
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "icono": "🔍",
+                "escala": 1.1,
+                "aparecerEn": "estudiar"
+              },
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "icono": "❌",
+                "escala": 1.1,
+                "aparecerEn": "no#2"
+              }
+            ]
+          }
+        ],
+        "siguiente": {
+          "texto": "Así que, casi medio siglo después de Ancón, hacen lo que la votación tenía que evitar: partir el mapa en una mesa. Y la línea que trazan va a depender de un tren.",
+          "tramo": [
+            7,
+            7
+          ],
+          "planos": [
+            {
+              "centro": [
+                -70.1,
+                -18.3
+              ],
+              "zoom": 7.4,
+              "entrada": "zoom",
+              "deriva": 0.3
+            },
+            {
+              "centro": [
+                -70.1,
+                -18.3
+              ],
+              "zoom": 7.9,
+              "entrada": "corte",
+              "deriva": 0.2,
+              "en": "tren"
+            }
+          ],
+          "contexto": {
+            "texto": "PARTIR EL MAPA",
+            "dice": "partir"
+          },
+          "iconos": [
+            {
+              "lon": -70.375,
+              "lat": -18.351,
+              "icono": "✂️",
+              "escala": 1.0,
+              "ruta": [
+                [
+                  -70.375,
+                  -18.351
+                ],
+                [
+                  -70.282,
+                  -18.325
+                ],
+                [
+                  -70.185,
+                  -18.325
+                ],
+                [
+                  -70.059,
+                  -18.283
+                ],
+                [
+                  -69.925,
+                  -18.207
+                ],
+                [
+                  -69.839,
+                  -18.094
+                ],
+                [
+                  -69.803,
+                  -17.99
+                ],
+                [
+                  -69.803,
+                  -17.899
+                ],
+                [
+                  -69.842,
+                  -17.785
+                ],
+                [
+                  -69.853,
+                  -17.703
+                ],
+                [
+                  -69.806,
+                  -17.665
+                ],
+                [
+                  -69.684,
+                  -17.649
+                ],
+                [
+                  -69.587,
+                  -17.573
+                ],
+                [
+                  -69.511,
+                  -17.505
+                ]
+              ],
+              "duracionSeg": 3.5,
+              "aparecerEn": "partir"
+            },
+            {
+              "lon": -70.313,
+              "lat": -18.478,
+              "icono": "🚂",
+              "escala": 1.2,
+              "aparecerEn": "tren"
+            }
+          ]
+        }
+      },
+      {
+        "titulo": "LA LÍNEA",
+        "bloques": [
+          {
+            "texto": "3 de junio de 1929, Lima. Con el presidente Herbert Hoover como mediador, firman el tratado Pedro José Rada y Gamio, por el Perú, y Emiliano Figueroa, por Chile.",
+            "tramo": [
+              7,
+              8
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -74.0,
+                  -15.5
+                ],
+                "zoom": 5.2,
+                "entrada": "zoom",
+                "deriva": 0.1
+              },
+              {
+                "centro": [
+                  -77.03,
+                  -12.046
+                ],
+                "zoom": 9.6,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Hoover"
+              }
+            ],
+            "polaroid": {
+              "buscar": "President Hoover portrait",
+              "archivo": "File:President Hoover portrait.jpg",
+              "pie": "Herbert Hoover, presidente de EE. UU.",
+              "anio": "1929",
+              "aparecerEn": "Hoover",
+              "duracionSeg": 4.5,
+              "lado": "derecha"
+            },
+            "tarjetas": [
+              {
+                "texto": "3-6-1929",
+                "sub": "TRATADO DE LIMA",
+                "tipo": "cifra",
+                "aparecerEn": "junio",
+                "duracionSeg": 3.4
+              }
+            ]
+          },
+          {
+            "texto": "El artículo segundo lo resuelve en una frase: Tacna para el Perú y Arica para Chile. La Biblioteca Nacional de Chile lo resume así: Arica quedó definitivamente en territorio chileno.",
+            "tramo": [
+              8,
+              8
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 7.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.1,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "Arica"
+              }
+            ],
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -70.84,
+                    -18.12
+                  ],
+                  [
+                    -70.35,
+                    -17.6
+                  ],
+                  [
+                    -69.5,
+                    -17.3
+                  ],
+                  [
+                    -69.511,
+                    -17.505
+                  ],
+                  [
+                    -69.511,
+                    -17.505
+                  ],
+                  [
+                    -69.587,
+                    -17.573
+                  ],
+                  [
+                    -69.684,
+                    -17.649
+                  ],
+                  [
+                    -69.806,
+                    -17.665
+                  ],
+                  [
+                    -69.853,
+                    -17.703
+                  ],
+                  [
+                    -69.842,
+                    -17.785
+                  ],
+                  [
+                    -69.803,
+                    -17.899
+                  ],
+                  [
+                    -69.803,
+                    -17.99
+                  ],
+                  [
+                    -69.839,
+                    -18.094
+                  ],
+                  [
+                    -69.925,
+                    -18.207
+                  ],
+                  [
+                    -70.059,
+                    -18.283
+                  ],
+                  [
+                    -70.185,
+                    -18.325
+                  ],
+                  [
+                    -70.282,
+                    -18.325
+                  ],
+                  [
+                    -70.375,
+                    -18.351
+                  ]
+                ],
+                "color": "rojo",
+                "trama": "solida",
+                "etiqueta": "TACNA → PERÚ",
+                "aparecerEn": "Tacna"
+              },
+              {
+                "poligono": [
+                  [
+                    -70.375,
+                    -18.351
+                  ],
+                  [
+                    -70.282,
+                    -18.325
+                  ],
+                  [
+                    -70.185,
+                    -18.325
+                  ],
+                  [
+                    -70.059,
+                    -18.283
+                  ],
+                  [
+                    -69.925,
+                    -18.207
+                  ],
+                  [
+                    -69.839,
+                    -18.094
+                  ],
+                  [
+                    -69.803,
+                    -17.99
+                  ],
+                  [
+                    -69.803,
+                    -17.899
+                  ],
+                  [
+                    -69.842,
+                    -17.785
+                  ],
+                  [
+                    -69.853,
+                    -17.703
+                  ],
+                  [
+                    -69.806,
+                    -17.665
+                  ],
+                  [
+                    -69.684,
+                    -17.649
+                  ],
+                  [
+                    -69.587,
+                    -17.573
+                  ],
+                  [
+                    -69.511,
+                    -17.505
+                  ],
+                  [
+                    -69.1,
+                    -18
+                  ],
+                  [
+                    -69.3,
+                    -19
+                  ],
+                  [
+                    -70.27,
+                    -19.19
+                  ],
+                  [
+                    -70.33,
+                    -18.48
+                  ]
+                ],
+                "color": "azul",
+                "trama": "solida",
+                "etiqueta": "ARICA → CHILE",
+                "aparecerEn": "Arica"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Mapa Provincia de Tacna 1929",
+                "archivo": "File:Mapa de la Provincia de Tacna correspondiente a los recientes arreglos con el Perú (1929).jpg",
+                "pie": "MAPA CHILENO DE LA DIVISIÓN · 1929",
+                "aparecerEn": "Biblioteca",
+                "duracionSeg": 4
+              }
+            ],
+            "fuente": {
+              "texto": "Memoria Chilena, Biblioteca Nacional de Chile",
+              "dice": "Biblioteca"
+            }
+          },
+          {
+            "texto": "La línea sale de la costa, diez kilómetros al norte del puente del río Lluta, y sube a la cordillera a diez kilómetros del tren de Arica a La Paz, el que Chile le construyó a Bolivia. Por eso la frontera tiene esta forma.",
+            "tramo": [
+              8,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.375,
+                  -18.351
+                ],
+                "zoom": 10.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -69.9,
+                  -18.0
+                ],
+                "zoom": 8.6,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "cordillera"
+              },
+              {
+                "centro": [
+                  -69.9,
+                  -18.0
+                ],
+                "zoom": 9.1,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "frontera"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -70.375,
+                "lat": -18.351,
+                "texto": "CONCORDIA",
+                "tipo": "pin",
+                "aparecerEn": "costa"
+              },
+              {
+                "lon": -70.15,
+                "lat": -18.42,
+                "texto": "RÍO LLUTA",
+                "tipo": "rio",
+                "aparecerEn": "Lluta"
+              },
+              {
+                "lon": -68.15,
+                "lat": -16.5,
+                "texto": "LA PAZ",
+                "tipo": "pin",
+                "aparecerEn": "Paz"
+              }
+            ],
+            "cotas": [
+              {
+                "desde": [
+                  -70.0,
+                  -18.36
+                ],
+                "hasta": [
+                  -69.98,
+                  -18.27
+                ],
+                "texto": "10 KM",
+                "aparecerEn": "diez"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Línea del Tren Visviri",
+                "archivo": "File:Línea del Tren Visviri.jpg",
+                "pie": "VÍA DEL TREN ARICA–LA PAZ · HOY",
+                "aparecerEn": "Bolivia",
+                "duracionSeg": 4
+              }
+            ]
+          },
+          {
+            "texto": "Chile paga seis millones de dólares. Y se compromete a construir para el Perú, en la bahía de Arica, un muelle, una oficina de aduana y una estación para el tren a Tacna.",
+            "tramo": [
+              22,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 11.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 12.1,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "muelle"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "6 MILLONES",
+                "sub": "DE DÓLARES, DE CHILE AL PERÚ",
+                "tipo": "cifra",
+                "aparecerEn": "millones",
+                "duracionSeg": 3.4
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Puerto de Arica",
+                "archivo": "File:Puerto de Arica (8209208561).jpg",
+                "pie": "PUERTO DE ARICA · HOY",
+                "aparecerEn": "construir",
+                "duracionSeg": 4
+              }
+            ]
+          },
+          {
+            "texto": "El Perú recibe formalmente esas obras recién en 1999. Setenta años después.",
+            "tramo": [
+              22,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.313,
+                  -18.478
+                ],
+                "zoom": 11.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "video",
+                "buscar": "Crab time lapse Arica",
+                "archivo": "File:Crab Time Lapse in Arica.webm",
+                "fuente": "commons",
+                "pie": "COSTA DE ARICA · HOY",
+                "aparecerEn": "Perú",
+                "duracionSeg": 4,
+                "desdeSeg": 10
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "70 AÑOS",
+                "sub": "DEL TRATADO A LA ENTREGA DE LAS OBRAS",
+                "tipo": "linea-tiempo",
+                "aparecerEn": "1999",
+                "duracionSeg": 4,
+                "desde": "1929",
+                "hasta": "1999"
+              }
+            ]
+          },
+          {
+            "texto": "En un protocolo aparte queda una regla que todavía pesa: ninguno de los dos puede ceder esos territorios a otro país sin el acuerdo del otro. En Bolivia la conocen bien.",
+            "tramo": [
+              22,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -68.5,
+                  -17.8
+                ],
+                "zoom": 6.0,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -68.5,
+                  -17.8
+                ],
+                "zoom": 6.5,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "Bolivia"
+              }
+            ],
+            "areas": [
+              {
+                "pais": "Bolivia",
+                "color": "verde",
+                "trama": "solida",
+                "etiqueta": "BOLIVIA",
+                "aparecerEn": "Bolivia"
+              }
+            ],
+            "fuente": {
+              "texto": "Protocolo complementario (1929), artículo 1",
+              "dice": "protocolo"
+            },
+            "contexto": {
+              "texto": "NADA A UN TERCERO",
+              "dice": "ceder"
+            },
+            "iconos": [
+              {
+                "lon": -70.1,
+                "lat": -18.3,
+                "icono": "🤝",
+                "escala": 1.2,
+                "aparecerEn": "acuerdo"
+              }
+            ]
+          },
+          {
+            "texto": "El tratado le da a Chile treinta días, desde el canje de las ratificaciones, para entregar Tacna.",
+            "tramo": [
+              22,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.1,
+                  -18.3
+                ],
+                "zoom": 8.9,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "entregar"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "30 DÍAS",
+                "sub": "PARA ENTREGAR TACNA",
+                "tipo": "cifra",
+                "aparecerEn": "treinta",
+                "duracionSeg": 3.4
+              }
+            ],
+            "fuente": {
+              "texto": "Tratado de Lima (1929), artículo 4",
+              "dice": "ratificaciones"
+            }
+          },
+          {
+            "texto": "El 28 de agosto, en Tacna, los delegados firman el acta de entrega. Afuera, la bandera de Empson ya colgaba de la torre.",
+            "tramo": [
+              22,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 12.2,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.246,
+                  -18.006
+                ],
+                "zoom": 12.7,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "Afuera"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Diario reincorporación de Tacna",
+                "archivo": "File:Diario sobre reincorporación de Tacna.jpg",
+                "pie": "DIARIO DEL 28 DE AGOSTO DE 1929",
+                "aparecerEn": "agosto",
+                "duracionSeg": 4
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "28-8-1929",
+                "sub": "ACTA DE ENTREGA DE TACNA",
+                "tipo": "cifra",
+                "aparecerEn": "acta",
+                "duracionSeg": 3.2
+              }
+            ]
+          },
+          {
+            "texto": "Hoy las dos ciudades están a unos sesenta kilómetros. Y en 2017, Aduanas de Chile llamó a ese cruce el paso terrestre con más pasajeros del país.",
+            "tramo": [
+              22,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.28,
+                  -18.24
+                ],
+                "zoom": 9.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.28,
+                  -18.24
+                ],
+                "zoom": 9.9,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "Aduanas"
+              }
+            ],
+            "cotas": [
+              {
+                "desde": [
+                  -70.246,
+                  -18.006
+                ],
+                "hasta": [
+                  -70.313,
+                  -18.478
+                ],
+                "texto": "~60 KM",
+                "aparecerEn": "sesenta"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Ferrocarril Tacna-Arica",
+                "archivo": "File:Ferrocarril Tacna-Arica.jpg",
+                "pie": "TREN TACNA–ARICA · HOY",
+                "aparecerEn": "2017",
+                "duracionSeg": 4
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -70.246,
+                "lat": -18.006,
+                "texto": "TACNA",
+                "tipo": "pin",
+                "aparecerEn": "ciudades"
+              },
+              {
+                "lon": -70.313,
+                "lat": -18.478,
+                "texto": "ARICA",
+                "tipo": "pin",
+                "aparecerEn": "ciudades"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "cierre": {
+      "texto": "Cuarenta y seis años esperando una votación. La bandera de la torre subió sin un voto: lo decidieron dos gobiernos y un mediador. ¿Tú qué crees: ese plebiscito se podía hacer, o estaba perdido desde 1883?",
+      "planos": [
+        {
+          "centro": [
+            -70.246,
+            -18.006
+          ],
+          "zoom": 10.0,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "duracionSeg": 4.5
+        },
+        {
+          "centro": [
+            -70.1,
+            -18.3
+          ],
+          "zoom": 8.0,
+          "entrada": "zoom",
+          "deriva": 0.1,
+          "duracionSeg": 4.5
+        },
+        {
+          "centro": [
+            -70.5,
+            -17.0
+          ],
+          "zoom": 6.4,
+          "entrada": "zoom",
+          "deriva": -0.1
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.246,
+          "lat": -18.006,
+          "texto": "TACNA · PERÚ"
+        },
+        {
+          "lon": -70.313,
+          "lat": -18.478,
+          "texto": "ARICA · CHILE"
+        }
+      ],
+      "serie": "LA GUERRA DEL PACÍFICO EN EL MAPA",
+      "pie": "La próxima: otro capítulo de la guerra en el mapa",
+      "segundosFinales": 14
+    },
+    "fuentes": [
+      {
+        "texto": "Tratado de Ancón (1883), Wikisource",
+        "url": "https://es.wikisource.org/wiki/Tratado_de_Anc%C3%B3n"
+      },
+      {
+        "texto": "Tratado de Lima y Protocolo Complementario (1929), Congreso del Perú",
+        "url": "https://www.congreso.gob.pe/Docs/comisiones2008/sub-comision-seguimiento-demanda-an/files/tratadodelimayprotocolocomplementario1929.pdf"
+      },
+      {
+        "texto": "Tratado de Lima (1929), Wikisource",
+        "url": "https://es.wikisource.org/wiki/Tratado_de_Lima"
+      },
+      {
+        "texto": "Memoria Chilena: Tratado de 1929",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-92277.html"
+      },
+      {
+        "texto": "Laudo de Coolidge (1925), Naciones Unidas, RIAA vol. II",
+        "url": "https://legal.un.org/riaa/cases/vol_II/921-958.pdf"
+      },
+      {
+        "texto": "FRUS 1926: telegrama de Lassiter, 11-03-1926",
+        "url": "https://history.state.gov/historicaldocuments/frus1926v01/d181"
+      },
+      {
+        "texto": "FRUS 1926: término del plebiscito",
+        "url": "https://history.state.gov/historicaldocuments/frus1926v01/ch11"
+      },
+      {
+        "texto": "FRUS 1929: decisión final del árbitro",
+        "url": "https://history.state.gov/historicaldocuments/frus1929v01/d663"
+      },
+      {
+        "texto": "La Tercera, 05-10-2021: las Ligas Patrióticas",
+        "url": "https://www.latercera.com/culto/2021/10/05/perseguidos-atacados-y-expulsados-cuando-la-xenofobia-azoto-a-iquique-hace-un-siglo/"
+      },
+      {
+        "texto": "El Peruano: claves del cautiverio y el retorno de Tacna",
+        "url": "https://www.elperuano.pe/noticia/185558-claves-del-cautiverio-y-el-retorno-de-tacna"
+      },
+      {
+        "texto": "Andina: aniversario del retorno de Tacna",
+        "url": "https://andina.pe/agencia/noticia-tacna-asi-celebrara-este-viernes-los-91-anos-su-retorno-al-peru-811412.aspx"
+      },
+      {
+        "texto": "RPP: historia de la Procesión de la Bandera",
+        "url": "https://rpp.pe/lima/actualidad/tacna-y-la-historia-de-la-procesion-de-la-bandera-noticia-720475"
+      }
+    ],
+    "descripcion": "El Tratado de Ancón (1883) dejó Tacna y Arica bajo Chile por diez años: después, un plebiscito decidiría. Nunca se hizo. Seguimos en el mapa los 46 años que vinieron: quién votaba, la chilenización y las Ligas Patrióticas, el arbitraje de Coolidge, la comisión de Pershing y Lassiter que declaró el plebiscito impracticable, y el Tratado de Lima de 1929, que dejó Tacna para el Perú y Arica para Chile. En cada punto disputado van las dos versiones. Mapa propio; límites y recorridos aproximados. Voz sintetizada.",
+    "formula": "directa"
+  }
+}
