@@ -43,19 +43,19 @@ El ritual en la nube del jue 17-12 no tenía web; la sesión local escribió y v
 
 | Día | Hora | Formato | Título | Revisor | Estado |
 |---|---|---|---|---|---|
-| lun 21 | 12:00 | D | Chile, 2.º comprador de yerba mate argentina. El 1.º: Siria 🇨🇱🇦🇷 | 4,00 (r1) | en `contenido/semana/`, la nube renderiza y sube |
-| lun 21 | 18:00 | D | Compuso el himno del Perú y vivió 40 años en Chile. ¿Por qué? 🇵🇪🇨🇱 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
-| mar 22 | 12:00 | D | Constitución argentina: la inspiró un libro impreso en Chile 🇨🇱🇦🇷 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
-| mar 22 | 18:00 | D | Bolivia honra a Abaroa el día que Calama celebra ser chilena 🇧🇴🇨🇱 | 4,14 (r2) | en `contenido/semana/`, la nube renderiza y sube |
-| mié 23 | 12:00 | D | Perú dijo ganar 50 mil km² de mar y Chile, perder 20 mil 🇵🇪🇨🇱 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
+| lun 21 | 12:00 | D | Chile, 2.º comprador de yerba mate argentina. El 1.º: Siria 🇨🇱🇦🇷 | 4,00 (r1) | `8GhdOE9f3bw` programado (publishAt verificado) |
+| lun 21 | 18:00 | D | Compuso el himno del Perú y vivió 40 años en Chile. ¿Por qué? 🇵🇪🇨🇱 | 4,00 (r2) | `q5byGc6rtjk` programado (publishAt verificado) |
+| mar 22 | 12:00 | D | Constitución argentina: la inspiró un libro impreso en Chile 🇨🇱🇦🇷 | 4,00 (r2) | `HGfWtjQY_gk` programado (publishAt verificado) |
+| mar 22 | 18:00 | D | Bolivia honra a Abaroa el día que Calama celebra ser chilena 🇧🇴🇨🇱 | 4,14 (r2) | `JouFpulcgtc` programado (publishAt verificado) |
+| mié 23 | 12:00 | D | Perú dijo ganar 50 mil km² de mar y Chile, perder 20 mil 🇵🇪🇨🇱 | 4,00 (r2) | `r0CClRwoeXM` programado (publishAt verificado) |
 | mié 23 | 18:00 | D | Bariloche empezó como el almacén de un chileno de Osorno 🇦🇷🇨🇱 | 4,00 (r4) | `E1m5sCWDh3U` programado (publishAt verificado) |
-| jue 24 | 12:00 | D | Vetaron a Mercedes Sosa en Viña y cantó una canción chilena 🇨🇱🇦🇷 | 4,00 (r1) | en `contenido/semana/`, la nube renderiza y sube |
-| jue 24 | 18:00 | D | La independencia del Perú zarpó de Valparaíso, Chile 🇨🇱🇵🇪 | 4,14 (r2) | en `contenido/semana/`, la nube renderiza y sube |
-| vie 25 | 12:00 | D | El coro del himno de Chile lo escribió un nacido en Argentina 🇨🇱🇦🇷 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
-| vie 25 | 18:00 | D | 52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪 | 4,00 (r3) | en `contenido/semana/`, la nube renderiza y sube |
-| sáb 26 | 12:00 | D | José Miguel Carrera: prócer en Chile, fusilado en Mendoza 🇨🇱🇦🇷 | 4,14 (r2) | en `contenido/semana/`, la nube renderiza y sube |
-| sáb 26 | 18:00 | D | Chile y Bolivia no tienen embajadores desde 1978. ¿Por qué? 🇨🇱🇧🇴 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
-| dom 27 | 12:00 | D | Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱 | 4,00 (r1) | en `contenido/semana/`, la nube renderiza y sube |
+| jue 24 | 12:00 | D | Vetaron a Mercedes Sosa en Viña y cantó una canción chilena 🇨🇱🇦🇷 | 4,00 (r1) | `bV8ucrM0Sak` programado (publishAt verificado) |
+| jue 24 | 18:00 | D | La independencia del Perú zarpó de Valparaíso, Chile 🇨🇱🇵🇪 | 4,14 (r2) | `gJoC1c5xeVA` programado (publishAt verificado) |
+| vie 25 | 12:00 | D | El coro del himno de Chile lo escribió un nacido en Argentina 🇨🇱🇦🇷 | 4,00 (r2) | `w-waVjphZUg` programado (publishAt verificado) |
+| vie 25 | 18:00 | D | 52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪 | 4,00 (r3) | `F8-herEBgac` programado (publishAt verificado) |
+| sáb 26 | 12:00 | D | José Miguel Carrera: prócer en Chile, fusilado en Mendoza 🇨🇱🇦🇷 | 4,14 (r2) | `HK4ADvmj76o` programado (publishAt verificado) |
+| sáb 26 | 18:00 | D | Chile y Bolivia no tienen embajadores desde 1978. ¿Por qué? 🇨🇱🇧🇴 | 4,00 (r2) | `1fmV1mc4Q-g` programado (publishAt verificado) |
+| dom 27 | 12:00 | D | Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱 | 4,00 (r1) | `NoU3aiv9HB8` programado (publishAt verificado) |
 | dom 27 | 18:00 | D | 1978: dos soldados, una boda y una guerra que no fue 🇦🇷🇨🇱 | 4,00 (r1) | en `contenido/semana/`, la nube renderiza y sube |
 | dom 27 | 19:00 | largo | Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra |  | en `contenido/semana/`, la nube renderiza y sube |
 
@@ -1963,9 +1963,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-21-1200-frontera-yerba-mate-chile.json",
-   "videoId": null,
+   "videoId": "8GhdOE9f3bw",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -1979,9 +1979,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-21-1800-frontera-alcedo-himno-peru.json",
-   "videoId": null,
+   "videoId": "q5byGc6rtjk",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -1995,9 +1995,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-22-1200-frontera-alberdi-bases-valparaiso.json",
-   "videoId": null,
+   "videoId": "HGfWtjQY_gk",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -2011,9 +2011,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-22-1800-frontera-abaroa-calama.json",
-   "videoId": null,
+   "videoId": "JouFpulcgtc",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -2027,9 +2027,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-23-1200-frontera-la-haya-2014-ambos-ganaron.json",
-   "videoId": null,
+   "videoId": "r0CClRwoeXM",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -2059,9 +2059,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-24-1200-frontera-todo-cambia-numhauser.json",
-   "videoId": null,
+   "videoId": "bV8ucrM0Sak",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -2075,9 +2075,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-24-1800-frontera-expedicion-libertadora-valparaiso.json",
-   "videoId": null,
+   "videoId": "gJoC1c5xeVA",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -2091,9 +2091,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-25-1200-frontera-vera-y-pintado-himno.json",
-   "videoId": null,
+   "videoId": "w-waVjphZUg",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -2107,9 +2107,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-25-1800-frontera-arica-tacna-cruce.json",
-   "videoId": null,
+   "videoId": "F8-herEBgac",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -2123,9 +2123,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-26-1200-frontera-carrera-fusilado-mendoza.json",
-   "videoId": null,
+   "videoId": "HK4ADvmj76o",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -2139,9 +2139,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-26-1800-frontera-chile-bolivia-sin-embajadores.json",
-   "videoId": null,
+   "videoId": "1fmV1mc4Q-g",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
@@ -2155,9 +2155,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-27-1200-frontera-antofagasta-boliviana.json",
-   "videoId": null,
+   "videoId": "NoU3aiv9HB8",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
