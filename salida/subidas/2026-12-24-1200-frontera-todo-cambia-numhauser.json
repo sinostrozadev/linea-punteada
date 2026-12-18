@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-24-1200-frontera-todo-cambia-numhauser",
+  "videoId": "bV8ucrM0Sak",
+  "titulo": "Vetaron a Mercedes Sosa en Viña y cantó una canción chilena 🇨🇱🇦🇷",
+  "publishAt": "2026-12-24T15:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-18T03:48:37.451Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/50217122579",
+  "subidoAqui": true,
+  "comentario": null,
+  "hoja": "salida/revisiones/hojas/2026-12-18-frontera-todo-cambia-numhauser-2.jpg",
+  "verificado": {
+    "videoId": "bV8ucrM0Sak",
+    "titulo": "Vetaron a Mercedes Sosa en Viña y cantó una canción chilena 🇨🇱🇦🇷",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-24T15:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M14S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-18T03:48:37.450Z"
+  }
+}
