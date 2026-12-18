@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-25-1200-frontera-vera-y-pintado-himno",
+  "videoId": "w-waVjphZUg",
+  "titulo": "El coro del himno de Chile lo escribió un nacido en Argentina 🇨🇱🇦🇷",
+  "publishAt": "2026-12-25T15:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-18T03:46:51.491Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/50217227976",
+  "subidoAqui": true,
+  "comentario": null,
+  "hoja": "salida/revisiones/hojas/2026-12-18-frontera-vera-y-pintado-himno-2.jpg",
+  "verificado": {
+    "videoId": "w-waVjphZUg",
+    "titulo": "El coro del himno de Chile lo escribió un nacido en Argentina 🇨🇱🇦🇷",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-25T15:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M14S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-18T03:46:51.491Z"
+  }
+}
