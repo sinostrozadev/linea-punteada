@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-18-frontera-vera-y-pintado-himno",
+  "canal": "linea-punteada",
+  "titulo": "El coro del himno de Chile lo escribió un nacido en Argentina 🇨🇱🇦🇷",
+  "ranura": "2026-12-25T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "193 palabras, ~90,4 s estimados, título 66 chars, schema+fórmula+cámara OK",
+    "camara": "17 planos en 90,8 s, 5,34 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos: sin bloqueantes. Reabrí Memoria Chilena 93804: pedido de la colectividad española (Manuel Puerta de Vera), fuerza en 1845 tras el pacto España–Chile, Lillo de 21 años y empleado del ministerio, encargo del ministro Vial, Bello propone cambiar el coro, Lillo insiste «en homenaje al viejo cantor» y Bello cede: todo coincide con la voz. El informe cita textual LeyChile (orden del teatro, Decreto 260/1990, texto de 1819) bajado del servicio oficial; coherente con lo que ya vi en BCN/Wikisource en ronda 1. 'Mexicano de origen' sigue omitido y 'Argentina' anacrónico ya salió de la voz.",
+    "Gancho 'Chile cambió su himno en 1847 para no ofender a España, pero conservó el coro: lo escribió un nacido en Santa Fe, hoy Argentina' (24 palabras): paradoja con lugar (pin SANTA FE) y fechas respaldadas; ya no abre con 'Se llamaba…' ni con dos banderas con pin.",
+    "Variedad (3→4): el gancho, el mapa (línea Santa Fe–Mendoza–Santiago) y el remate ('¿Vera o Lillo?') ya no son espejo del de Alcedo; la distancia es de 4 días y ambos siguen siendo 'himno + extranjero', por eso no sube a 5. Tarjetas de cifra con ícono se repiten (andamiaje común del canal).",
+    "Claridad: cadena de nombres densa (Vera, O'Higgins, San Martín, Lillo, Bello) en ~90 s, y el gancho salta a 1847 antes de contar 1811; se sigue gracias a los rótulos 1811/1817/1819/1847.",
+    "Duración ~90,4 s: borde alto del 70–90 de GUION §2 pero dentro del 62–95 del render; no bloquea."
+  ],
+  "cambios": [
+    "Opcional: recortar 5–8 palabras de la escena 2 (Rancagua/Mendoza) para bajar de 90 s.",
+    "Opcional: remate más distinto del de Alcedo, p. ej. '¿De quién es un himno: de quien lo escribió o de quien lo cantó?'.",
+    "Mantener la separación mínima de 4 días con Alcedo y no programar otro 'himno + extranjero' cerca."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://www.memoriachilena.gob.cl/602/w3-article-93804.html",
+    "https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Bernardo_De_Vera_y_Pintado"
+  ]
+}

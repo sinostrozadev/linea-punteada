@@ -1,0 +1,656 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-vera-y-pintado-himno",
+  "titulo": "El coro del himno de Chile lo escribió un nacido en Argentina 🇨🇱🇦🇷",
+  "descripcion": "El coro del himno de Chile, «Dulce patria, recibe los votos», lo escribió Bernardo de Vera y Pintado, nacido en Santa Fe, en la actual Argentina. El Senado chileno aprobó su Canción Nacional el 20 de septiembre de 1819.\nVera fue en 1811 el primer representante del gobierno de Buenos Aires en Chile y volvió a Chile con el ejército de San Martín en 1817. Su letra atacaba a España; tras el tratado de reconocimiento de 1845, los españoles residentes pidieron cambiarla y en 1847 Eusebio Lillo, de 21 años, escribió estrofas nuevas; Andrés Bello quiso cambiar también el coro, pero Lillo insistió en conservarlo «en homenaje al viejo cantor». Desde 1990 se canta la quinta estrofa de Lillo y el coro de Vera. ¿Tú qué dices?\n\nFuentes:\n- BCN, Reseñas parlamentarias: Bernardo De Vera y Pintado: https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Bernardo_De_Vera_y_Pintado\n- Juan María Gutiérrez, Apuntes biográficos: https://es.wikisource.org/wiki/Biograf%C3%ADa_de_Bernardo_Vera_y_Pintado\n- BCN Ley Chile: oficio del Senado del 20-09-1819 y orden de O'Higgins: https://www.bcn.cl/leychile/navegar?idNorma=1095080\n- Memoria Chilena: Primer Himno Nacional: https://www.memoriachilena.gob.cl/602/w3-article-94806.html\n- Memoria Chilena: la nueva letra de la Canción Nacional: https://www.memoriachilena.gob.cl/602/w3-article-93804.html\n- BCN Ley Chile: Decreto 260 de 1990: https://www.bcn.cl/leychile/navegar?idNorma=11640\n- BCN Ley Chile: Decreto 6476 de 1980: https://www.bcn.cl/leychile/navegar?idNorma=214629\n\nImágenes de Wikimedia Commons: retrato de Bernardo de Vera y Pintado (CC BY-SA 3.0 CL); partitura del Himno Nacional con la letra de Vera (dominio público); fotografía de Eusebio Lillo, Archivo Fotográfico de la Universidad de Chile (dominio público); texto autógrafo de Lillo de 1904 (dominio público).\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#chile",
+    "#argentina",
+    "#himno",
+    "#mapas"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-vera-y-pintado-himno",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/i5XhbhB_nCY",
+    "cabecera": "SANTA FE — EL CORO DEL HIMNO",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Chile cambió su himno en 1847 para no ofender a España, pero conservó el coro: lo escribió un nacido en Santa Fe, hoy Argentina.",
+      "rotulo": "SANTA FE",
+      "planos": [
+        {
+          "centro": [
+            -65.5,
+            -32.5
+          ],
+          "zoom": 4.8,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -60.7,
+            -31.63
+          ],
+          "zoom": 6.4,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "Santa"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -60.7,
+          "lat": -31.63,
+          "texto": "SANTA FE",
+          "tipo": "pin",
+          "aparecerEn": "Santa",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Himno Nacional de Chile (1820-1847).jpg",
+          "buscar": "Himno Nacional de Chile 1820-1847",
+          "pie": "PARTITURA CON LA LETRA DE VERA",
+          "aparecerEn": "coro",
+          "duracionSeg": 2.5
+        }
+      ],
+      "clave": [
+        "1847",
+        "España",
+        "coro",
+        "Santa Fe"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Bernardo de Vera y Pintado estudió Leyes en Santiago. En 1811, Buenos Aires lo hizo su primer representante en Chile.",
+        "rotulo": {
+          "texto": "1811",
+          "dice": "1811"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.4,
+              -32.4
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Santiago"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          },
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1811",
+            "sub": "PRIMER REPRESENTANTE DE BUENOS AIRES",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "representante",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Vera y Pintado",
+          "Leyes",
+          "1811",
+          "Buenos Aires"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Bernardo de Vera y Pintado.png",
+            "buscar": "Bernardo de Vera y Pintado",
+            "pie": "BERNARDO DE VERA Y PINTADO",
+            "aparecerEn": "Bernardo",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Tras la derrota de Rancagua escapó a Mendoza, donde San Martín lo hizo auditor de guerra. En 1817 volvió con el ejército libertador.",
+        "rotulo": {
+          "texto": "MENDOZA",
+          "dice": "Mendoza"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.74,
+              -34.17
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.8,
+              -33.5
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Mendoza"
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 7.4,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Martín"
+          },
+          {
+            "centro": [
+              -69.8,
+              -33.2
+            ],
+            "zoom": 6.9,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "1817"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.74,
+            "lat": -34.17,
+            "texto": "RANCAGUA",
+            "tipo": "pin",
+            "aparecerEn": "Rancagua"
+          },
+          {
+            "lon": -68.84,
+            "lat": -32.89,
+            "texto": "MENDOZA",
+            "tipo": "pin",
+            "aparecerEn": "Mendoza"
+          },
+          {
+            "lon": -70.0,
+            "lat": -32.6,
+            "texto": "LOS ANDES",
+            "tipo": "region",
+            "aparecerEn": "escapó"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.74,
+            "lat": -34.42,
+            "icono": "⚔️",
+            "escala": 1,
+            "aparecerEn": "Rancagua"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1817",
+            "sub": "VUELVE CON EL EJÉRCITO",
+            "tipo": "cifra",
+            "icono": "🐎",
+            "aparecerEn": "1817",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Rancagua",
+          "Mendoza",
+          "San Martín",
+          "1817"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "O'Higgins le encargó la Canción Nacional. En 1819 el Senado la aprobó, y O'Higgins ordenó cantarla en el teatro antes de cada función.",
+        "rotulo": {
+          "texto": "1819",
+          "dice": "1819"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "teatro"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "20 SEP 1819",
+            "sub": "LA APRUEBA EL SENADO",
+            "tipo": "cifra",
+            "icono": "🏛️",
+            "aparecerEn": "Senado",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.4,
+            "icono": "🎭",
+            "escala": 1,
+            "aparecerEn": "teatro"
+          }
+        ],
+        "clave": [
+          "O'Higgins",
+          "Canción Nacional",
+          "1819",
+          "teatro"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La letra llamaba «soberbio» al español y ordenaba: «Arrancad el puñal al tirano, quebrantad ese cuello feroz».",
+        "rotulo": {
+          "texto": "SIN FILTRO",
+          "dice": "soberbio"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 10.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.52,
+            "icono": "🗡️",
+            "escala": 1.1,
+            "aparecerEn": "puñal"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "«CUELLO FEROZ»",
+            "sub": "LETRA DE 1819",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "quebrantad",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "soberbio",
+          "puñal",
+          "tirano",
+          "cuello feroz"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Tras el tratado de 1845, en que España reconoce a Chile, los españoles residentes pidieron cambiar la letra. En 1847 se la encargaron a un funcionario de 21 años: Eusebio Lillo.",
+        "rotulo": {
+          "texto": "1847",
+          "dice": "1847"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 9.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Lillo"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -71.4,
+            "lat": -33.0,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "cambiar"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "21 AÑOS",
+            "sub": "EUSEBIO LILLO, 1847",
+            "tipo": "cifra",
+            "icono": "✍️",
+            "aparecerEn": "21",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Eusebio Lillo foto.jpeg",
+            "buscar": "Eusebio Lillo",
+            "pie": "EUSEBIO LILLO",
+            "aparecerEn": "Eusebio",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1845",
+          "España",
+          "1847",
+          "Eusebio Lillo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Lillo escribió estrofas nuevas. Andrés Bello le sugirió cambiar también el coro. Lillo insistió en conservarlo, «en homenaje al viejo cantor», y Bello cedió.",
+        "rotulo": {
+          "texto": "EL CORO",
+          "dice": "coro"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Texto Lillo 1.JPG",
+            "buscar": "Texto Lillo himno",
+            "pie": "MANUSCRITO DE LILLO · 1904",
+            "aparecerEn": "estrofas",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.52,
+            "icono": "🎶",
+            "escala": 1,
+            "aparecerEn": "coro"
+          }
+        ],
+        "clave": [
+          "estrofas nuevas",
+          "Andrés Bello",
+          "viejo cantor"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Desde 1990, por decreto, se canta la quinta estrofa, de Lillo, y el coro de Vera: «Dulce patria, recibe los votos».",
+        "rotulo": {
+          "texto": "HOY",
+          "dice": "canta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -65.5,
+              -32.5
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Vera"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1990",
+            "sub": "QUINTA ESTROFA Y CORO",
+            "tipo": "cifra",
+            "icono": "🎼",
+            "aparecerEn": "1990",
+            "duracionSeg": 3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -60.7,
+            "lat": -31.63,
+            "texto": "SANTA FE",
+            "tipo": "pin",
+            "aparecerEn": "Vera"
+          },
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Vera"
+          }
+        ],
+        "clave": [
+          "1990",
+          "quinta estrofa",
+          "coro de Vera",
+          "Dulce patria"
+        ]
+      }
+    ],
+    "remate": "¿Quién es el verdadero autor del himno: Vera o Lillo?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -65.5,
+          -32.5
+        ],
+        "zoom": 5.0,
+        "entrada": "corte",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -61.5,
+        "lat": -30.6,
+        "texto": "¿VERA?"
+      },
+      {
+        "lon": -71.3,
+        "lat": -34.4,
+        "texto": "¿LILLO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "BCN, Reseñas parlamentarias: Bernardo De Vera y Pintado (nace en Santa Fe de la Vera Cruz, 1780; Córdoba y Leyes en Santiago; representante de Argentina en 1811; exilio en Mendoza, secretario y auditor de guerra de San Martín, vuelve en 1817; Canción Nacional; muere en Santiago 1827; naturalizado chileno)",
+        "url": "https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Bernardo_De_Vera_y_Pintado"
+      },
+      {
+        "texto": "Juan María Gutiérrez, Apuntes biográficos (1860), vía Wikisource: «el primer representante del gobierno de Buenos Aires cerca del de Chile»",
+        "url": "https://es.wikisource.org/wiki/Biograf%C3%ADa_de_Bernardo_Vera_y_Pintado"
+      },
+      {
+        "texto": "BCN Ley Chile: oficio del Senado del 20-09-1819 y orden de O'Higgins (cantar en el teatro antes de cada representación), con el texto de la Canción Nacional de 1819",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=1095080"
+      },
+      {
+        "texto": "Memoria Chilena: Primer Himno Nacional (letra aprobada por el Senado el 20-09-1819; música de Manuel Robles; Lillo en 1847)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-94806.html"
+      },
+      {
+        "texto": "Memoria Chilena: la nueva letra de la Canción Nacional (pedido de la colectividad española tras el tratado de 1845; encargo del ministro Manuel Camilo Vial; Lillo, 21 años; Bello sugiere cambiar el coro y Lillo insiste en conservarlo)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-93804.html"
+      },
+      {
+        "texto": "BCN Ley Chile: Decreto 260 de 1990 (en ceremonias se canta la quinta estrofa y coro)",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=11640"
+      },
+      {
+        "texto": "BCN Ley Chile: Decreto 6476 de 1980 (texto oficial: manuscrito de Eusebio Lillo y música de Ramón Carnicer)",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=214629"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 9,
+      "centro": [
+        -65.5,
+        -32.5
+      ],
+      "zoomInicial": 4.8,
+      "zoomFinal": 5.0,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "cruce",
+          "puntos": [
+            [
+              -60.7,
+              -31.63
+            ],
+            [
+              -64.18,
+              -31.42
+            ],
+            [
+              -66.5,
+              -32.0
+            ],
+            [
+              -68.84,
+              -32.89
+            ],
+            [
+              -69.9,
+              -32.85
+            ],
+            [
+              -70.65,
+              -33.45
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "Santa",
+          "etiqueta": "SANTA FE → SANTIAGO"
+        },
+        {
+          "id": "exilio",
+          "puntos": [
+            [
+              -70.74,
+              -34.17
+            ],
+            [
+              -70.2,
+              -33.4
+            ],
+            [
+              -69.6,
+              -33.0
+            ],
+            [
+              -68.84,
+              -32.89
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "escapó"
+        }
+      ]
+    }
+  }
+}
