@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-27-1800-frontera-beagle-1978-trailer",
+  "videoId": "G7v5MmT0DSk",
+  "titulo": "1978: dos soldados, una boda y una guerra que no fue 🇦🇷🇨🇱",
+  "publishAt": "2026-12-27T21:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-18T04:01:02.127Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/50220222632",
+  "subidoAqui": true,
+  "comentario": null,
+  "hoja": "salida/revisiones/hojas/2026-12-18-frontera-beagle-1978-trailer-2.jpg",
+  "verificado": {
+    "videoId": "G7v5MmT0DSk",
+    "titulo": "1978: dos soldados, una boda y una guerra que no fue 🇦🇷🇨🇱",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-27T21:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M18S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-18T04:01:02.126Z"
+  }
+}
