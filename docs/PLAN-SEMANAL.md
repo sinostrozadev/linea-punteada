@@ -36,28 +36,28 @@ Comparar también contra los fines de semana anteriores (el grupo dinámico sale
 4. Segunda cama musical + golpe de sonido en el remate (barato, sin evidencia medida aún).
 5. Largos: ver la propuesta de canal solo de largos (`salida/revisiones/2026-12-01.md`, Pendiente); no ejecutar sin el OK de la sesión principal.
 
-## 🔒 Semana 21 → 27-12 · ritual en la nube jue 17-12 · BLOQUEADO (sin web en la sesión): 0 guiones, todo vacío
-El ritual no pudo verificar fuentes (el proxy de la sesión solo deja pasar GitHub). Ninguna ranura tiene guion; lo debe hacer una sesión
-con web antes del lun 21-12 (detalle en `salida/revisiones/2026-12-17.md`). Lectura del A/B: todo en **directa** (DECISIONES 17-12).
-Temas propuestos (sin escribir; el ángulo "objeto o territorio de un país en manos del otro"):
+## 🔒 Semana 21 → 27-12 · guiones escritos el jue 18-12 por la sesión local (con web) · revisor independiente ≥ 4,0
+El ritual en la nube del jue 17-12 no tenía web; la sesión local escribió y verificó los guiones. Todo en **directa**
+(DECISIONES 17-12). Lo aprobado está en `contenido/semana/` → la nube lo renderiza y lo programa. Regenerar esta tabla:
+`python3 salida/tmp/plan-2127.py`.
 
-| Día | Hora | Formato | Tema propuesto | Revisor | Estado |
+| Día | Hora | Formato | Título | Revisor | Estado |
 |---|---|---|---|---|---|
-| lun 21 | 12:00 | D | Chile, 2.º comprador de yerba mate argentina tras Siria (BCR/INDEC 2025: Siria 64 %, Chile 13 %) | — | vacía |
-| lun 21 | 18:00 | D | José Bernardo Alcedo: el autor del himno del Perú hizo su carrera en Chile | — | vacía |
-| mar 22 | 12:00 | D | Alberdi escribió en Valparaíso las Bases de la Constitución argentina (1852) | — | vacía |
-| mar 22 | 18:00 | D | Abaroa, héroe de Bolivia, cayó en Calama (Topáter, 23-03-1879) | — | vacía |
-| mié 23 | 12:00 | D | La Haya 27-01-2014: Perú y Chile dijeron que ganaron | — | vacía |
-| mié 23 | 18:00 | D | Bariloche empezó con el almacén de un comerciante llegado de Chile (reserva 3,86, reescribir) | — | vacía |
-| jue 24 | 12:00 | D | "Todo cambia": la escribió un chileno exiliado en Suecia, la hizo famosa Mercedes Sosa | — | vacía |
-| jue 24 | 18:00 | D | La independencia del Perú zarpó de Valparaíso (Expedición Libertadora, 20-08-1820) | — | vacía |
-| vie 25 | 12:00 | D | La primera letra del himno de Chile la escribió un santafesino (Vera y Pintado) | — | vacía |
-| vie 25 | 18:00 | D | Arica se atiende en Tacna (reserva 3,86, reescribir con cifras fechadas) | — | vacía |
-| sáb 26 | 12:00 | D | José Miguel Carrera, fusilado en Mendoza (04-09-1821) | — | vacía |
-| sáb 26 | 18:00 | D | Chile y Bolivia sin embajadores desde el 17-03-1978 | — | vacía |
-| dom 27 | 12:00 | D | Antofagasta, puerto boliviano lleno de chilenos (reserva 3,86, reescribir) | — | vacía |
-| dom 27 | 18:00 | tráiler | Navidad de 1978: el Beagle a horas de la guerra | — | vacía |
-| dom 27 | 19:00 | largo | Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra (aniversario 22/23-12) | — | vacía |
+| lun 21 | 12:00 | D | Chile, 2.º comprador de yerba mate argentina. El 1.º: Siria 🇨🇱🇦🇷 | 4,00 (r1) | en `contenido/semana/`, la nube renderiza y sube |
+| lun 21 | 18:00 | D | Compuso el himno del Perú y vivió 40 años en Chile. ¿Por qué? 🇵🇪🇨🇱 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
+| mar 22 | 12:00 | D | Alberdi (Bases, Valparaíso 1852): ronda 2 del revisor en curso | — | en-guion |
+| mar 22 | 18:00 | D | Bolivia honra a Abaroa el día que Calama celebra ser chilena 🇧🇴🇨🇱 | 4,14 (r2) | en `contenido/semana/`, la nube renderiza y sube |
+| mié 23 | 12:00 | D | Perú dijo ganar 50 mil km² de mar y Chile, perder 20 mil 🇵🇪🇨🇱 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
+| mié 23 | 18:00 | D | Bariloche empezó como el almacén de un chileno de Osorno 🇦🇷🇨🇱 | 4,00 (r4) | `E1m5sCWDh3U` programado (publishAt verificado) |
+| jue 24 | 12:00 | D | Vetaron a Mercedes Sosa en Viña y cantó una canción chilena 🇨🇱🇦🇷 | 4,00 (r1) | en `contenido/semana/`, la nube renderiza y sube |
+| jue 24 | 18:00 | D | La independencia del Perú zarpó de Valparaíso, Chile 🇨🇱🇵🇪 | 4,14 (r2) | en `contenido/semana/`, la nube renderiza y sube |
+| vie 25 | 12:00 | D | El coro del himno de Chile lo escribió un nacido en Argentina 🇨🇱🇦🇷 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
+| vie 25 | 18:00 | D | 52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪 | 4,00 (r3) | en `contenido/semana/`, la nube renderiza y sube |
+| sáb 26 | 12:00 | D | José Miguel Carrera: prócer en Chile, fusilado en Mendoza 🇨🇱🇦🇷 | 4,14 (r2) | en `contenido/semana/`, la nube renderiza y sube |
+| sáb 26 | 18:00 | D | Chile y Bolivia no tienen embajadores desde 1978. ¿Por qué? 🇨🇱🇧🇴 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
+| dom 27 | 12:00 | D | Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱 | 4,00 (r1) | en `contenido/semana/`, la nube renderiza y sube |
+| dom 27 | 18:00 | tráiler | tráiler del largo Beagle 1978: se escribe tras el largo | — | en-guion |
+| dom 27 | 19:00 | largo | LARGO Beagle 1978: guion en redacción; carátula GPT por pedir | — | en-guion |
 
 ## 🔒 Semana 14 → 20-12 (estado 15-12 09:40; manda sobre lo de abajo)
 Fórmula: Chile + vecino, paradoja práctica + remate-dilema, escena humana al abrir; D 12:00 (70–90 s) / C 18:00 (110–140 s). Revisor independiente ≥ 4,0.
@@ -1952,6 +1952,246 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "videoId": "_aVNqadN5X4",
    "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
    "porQue": "largo semanal",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Chile, 2.º comprador de yerba mate argentina. El 1.º: Siria 🇨🇱🇦🇷",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-21-1200-frontera-yerba-mate-chile.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Compuso el himno del Perú y vivió 40 años en Chile. ¿Por qué? 🇵🇪🇨🇱",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-21-1800-frontera-alcedo-himno-peru.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Alberdi (Bases, Valparaíso 1852): ronda 2 del revisor en curso",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-guion",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 21→27",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-22",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Bolivia honra a Abaroa el día que Calama celebra ser chilena 🇧🇴🇨🇱",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-22-1800-frontera-abaroa-calama.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Perú dijo ganar 50 mil km² de mar y Chile, perder 20 mil 🇵🇪🇨🇱",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-23-1200-frontera-la-haya-2014-ambos-ganaron.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-23",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Bariloche empezó como el almacén de un chileno de Osorno 🇦🇷🇨🇱",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": "contenido/semana/2026-12-23-1800-frontera-bariloche-chileno.json",
+   "videoId": "E1m5sCWDh3U",
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Vetaron a Mercedes Sosa en Viña y cantó una canción chilena 🇨🇱🇦🇷",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-24-1200-frontera-todo-cambia-numhauser.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-24",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "La independencia del Perú zarpó de Valparaíso, Chile 🇨🇱🇵🇪",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-24-1800-frontera-expedicion-libertadora-valparaiso.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "El coro del himno de Chile lo escribió un nacido en Argentina 🇨🇱🇦🇷",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-25-1200-frontera-vera-y-pintado-himno.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-25",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-25-1800-frontera-arica-tacna-cruce.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-26",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "José Miguel Carrera: prócer en Chile, fusilado en Mendoza 🇨🇱🇦🇷",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-26-1200-frontera-carrera-fusilado-mendoza.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-26",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Chile y Bolivia no tienen embajadores desde 1978. ¿Por qué? 🇨🇱🇧🇴",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-26-1800-frontera-chile-bolivia-sin-embajadores.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-27-1200-frontera-antofagasta-boliviana.json",
+   "videoId": null,
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "tráiler del largo Beagle 1978: se escribe tras el largo",
+   "tipo": "contingente",
+   "serie": null,
+   "contingencia": "aniversario Beagle 22/23-12-1978",
+   "estado": "en-guion",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 21→27",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-27",
+   "hora": "19:00",
+   "formato": "largo",
+   "plantilla": "largo",
+   "tema": "LARGO Beagle 1978: guion en redacción; carátula GPT por pedir",
+   "tipo": "contingente",
+   "serie": null,
+   "contingencia": "aniversario Beagle 22/23-12-1978",
+   "estado": "en-guion",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 21→27",
    "bloqueo": null
   }
  ]
