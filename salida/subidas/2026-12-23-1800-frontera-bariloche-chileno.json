@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-23-1800-frontera-bariloche-chileno",
+  "videoId": "E1m5sCWDh3U",
+  "titulo": "Bariloche empezó como el almacén de un chileno de Osorno 🇦🇷🇨🇱",
+  "publishAt": "2026-12-23T21:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-18T03:23:44.610Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/50215794816",
+  "subidoAqui": true,
+  "comentario": null,
+  "hoja": "salida/revisiones/hojas/2026-12-18-frontera-bariloche-chileno-2.jpg",
+  "verificado": {
+    "videoId": "E1m5sCWDh3U",
+    "titulo": "Bariloche empezó como el almacén de un chileno de Osorno 🇦🇷🇨🇱",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-23T21:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M14S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-18T03:23:44.610Z"
+  }
+}
