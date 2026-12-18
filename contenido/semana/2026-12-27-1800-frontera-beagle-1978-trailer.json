@@ -1,0 +1,601 @@
+{
+ "plantilla": "frontera",
+ "id": "2026-12-18-frontera-beagle-1978-trailer",
+ "titulo": "1978: dos soldados, una boda y una guerra que no fue 🇦🇷🇨🇱",
+ "descripcion": "Diciembre de 1978. En Las Lajas, Neuquén, el teniente argentino Hugo Bruera, de 23 años, tenía la boda fijada para el 29: diez días antes le ordenan cancelarla. En isla Nueva, en la boca del Beagle, el cabo chileno Rodolfo Guajardo, de 29, defendía una de las tres islas en disputa. Un temporal en el Cabo de Hornos y la mediación de Juan Pablo II frenaron la operación. El video completo, con los dos lados, sale hoy a las 19:00. Si no llega ese temporal, ¿había guerra igual?\n\nFuentes:\n- https://www.infobae.com/historia/2018/09/17/un-general-cuenta-como-fueron-los-preparativos-secretos-para-ir-a-la-guerra-por-el-canal-de-beagle-e-invadir-chile-en-1978/\n- https://www.emol.com/noticias/Nacional/2018/12/08/930072/Conflicto-del-Beagle-Relatos-de-veteranos-chilenos-de-la-casi-guerra-que-hace-40-anos-enfrento-al-pais-con-Argentina.html\n- https://www.memoriachilena.gob.cl/602/w3-article-92401.html\n- https://cea2.unc.edu.ar/boletin/39/docs/Efemerides/mayo-2017/LaudoArbitral.docx\n- https://www.vatican.va/content/john-paul-ii/es/speeches/1978/documents/hf_jp-ii_spe_19781222_auguri-curia.html\n- https://www.lagaceta.com.ar/nota/1061767/opinion/operacion-soberania-plan-para-guerra-chile-no-fue.html\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA. Contornos de las islas aproximados.",
+ "hashtags": [
+  "#shorts",
+  "#chile",
+  "#argentina",
+  "#historia",
+  "#beagle"
+ ],
+ "props": {
+  "id": "2026-12-18-frontera-beagle-1978-trailer",
+  "formula": "directa",
+  "vozRitmo": "+18%",
+  "referente": "https://www.youtube.com/shorts/hYzFaRO0_C8",
+  "cabecera": "BEAGLE 1978 — DOS SOLDADOS",
+  "acento": "amarillo",
+  "gancho": {
+   "texto": "Un teniente argentino de 23 años tuvo que cancelar su boda del 29 de diciembre de 1978 por una guerra con Chile. En el Beagle, un cabo chileno de 29 defendía una isla.",
+   "rotulo": "BODA CANCELADA",
+   "planos": [
+    {
+     "centro": [
+      -68.8,
+      -46.5
+     ],
+     "zoom": 3.6,
+     "entrada": "corte",
+     "deriva": 0.2
+    },
+    {
+     "centro": [
+      -68.8,
+      -46.5
+     ],
+     "zoom": 3.9,
+     "entrada": "zoom",
+     "deriva": 0.2,
+     "en": "cabo"
+    }
+   ],
+   "areas": [
+    {
+     "pais": "Argentina",
+     "color": "azul",
+     "trama": "plena",
+     "aparecerEn": 0,
+     "quedarse": "siempre"
+    },
+    {
+     "pais": "Chile",
+     "color": "rojo",
+     "trama": "plena",
+     "aparecerEn": 0,
+     "quedarse": "siempre"
+    }
+   ],
+   "banderas": [
+    {
+     "pais": "AR",
+     "lon": -65.5,
+     "lat": -42.0,
+     "mirar": [
+      -70.37,
+      -38.53
+     ],
+     "expresion": "normal",
+     "escala": 1,
+     "aparecerEn": 0,
+     "quedarse": 0
+    },
+    {
+     "pais": "CL",
+     "lon": -73.5,
+     "lat": -49.0,
+     "mirar": [
+      -66.55,
+      -55.22
+     ],
+     "expresion": "normal",
+     "escala": 1,
+     "aparecerEn": 0,
+     "quedarse": 0
+    }
+   ],
+   "etiquetas": [
+    {
+     "lon": -70.37,
+     "lat": -38.53,
+     "texto": "NEUQUÉN",
+     "tipo": "pin",
+     "aparecerEn": 0,
+     "quedarse": 0
+    },
+    {
+     "lon": -66.55,
+     "lat": -55.22,
+     "texto": "ISLA NUEVA",
+     "tipo": "pin",
+     "aparecerEn": "cabo"
+    }
+   ],
+   "medios": [
+    {
+     "tipo": "foto",
+     "archivo": "File:Plaza Damas Centinelas Argentinas Gesta 1978, Ushuaia.JPG",
+     "buscar": "Plaza Damas Centinelas Gesta 1978 Ushuaia",
+     "pie": "USHUAIA · PLAZA DE LA GESTA DE 1978",
+     "aparecerEn": "guerra",
+     "duracionSeg": 3
+    },
+    {
+     "tipo": "foto",
+     "archivo": "File:Monumento a los Héroes Anónimos del 78, La Florida, Santiago 20260807.jpg",
+     "buscar": "Monumento Héroes Anónimos del 78",
+     "pie": "SANTIAGO · MONUMENTO A LOS DEL 78",
+     "aparecerEn": "defendía",
+     "duracionSeg": 3
+    }
+   ],
+   "clave": [
+    "23 años",
+    "boda",
+    "1978",
+    "cabo chileno"
+   ]
+  },
+  "escenas": [
+   {
+    "tipo": "acto",
+    "texto": "Se llamaba Hugo Bruera y estaba en Las Lajas, Neuquén. Su unidad tenía más mulas que soldados, y los conscriptos dormían al aire libre con el casco de almohada.",
+    "rotulo": {
+     "texto": "MÁS MULAS",
+     "dice": "mulas"
+    },
+    "planos": [
+     {
+      "centro": [
+       -70.37,
+       -38.53
+      ],
+      "zoom": 6.2,
+      "entrada": "zoom",
+      "deriva": 0.2
+     },
+     {
+      "centro": [
+       -70.37,
+       -38.53
+      ],
+      "zoom": 6.8,
+      "entrada": "corte",
+      "deriva": 0.2,
+      "en": "conscriptos"
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -70.37,
+      "lat": -38.53,
+      "texto": "LAS LAJAS",
+      "tipo": "pin",
+      "aparecerEn": "Lajas"
+     }
+    ],
+    "clave": [
+     "Hugo Bruera",
+     "Las Lajas",
+     "mulas"
+    ]
+   },
+   {
+    "tipo": "acto",
+    "texto": "El cabo era Rodolfo Guajardo, infante de marina. En noviembre su oficial le dijo: viejo, no hagas preguntas, anda a equiparte, que en cuarenta y cinco minutos más zarpamos.",
+    "rotulo": {
+     "texto": "45 MINUTOS",
+     "dice": "cuarenta"
+    },
+    "planos": [
+     {
+      "centro": [
+       -67.0,
+       -55.0
+      ],
+      "zoom": 6.4,
+      "entrada": "zoom",
+      "deriva": 0.2
+     },
+     {
+      "centro": [
+       -66.8,
+       -55.1
+      ],
+      "zoom": 7.0,
+      "entrada": "corte",
+      "deriva": 0.2,
+      "en": "zarpamos"
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -67.62,
+      "lat": -54.93,
+      "texto": "PUERTO WILLIAMS",
+      "tipo": "pin",
+      "aparecerEn": "Guajardo"
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:-00 2289 Puerto Williams - Chile.jpg",
+      "buscar": "Puerto Williams Chile",
+      "pie": "PUERTO WILLIAMS · CHILE · HOY",
+      "aparecerEn": "oficial",
+      "duracionSeg": 3
+     }
+    ],
+    "clave": [
+     "Rodolfo Guajardo",
+     "noviembre",
+     "cuarenta y cinco minutos"
+    ]
+   },
+   {
+    "tipo": "acto",
+    "texto": "La pelea era por Picton, Nueva y Lennox. En 1977 un arbitraje pedido por ambos se las dio a Chile, y Argentina lo declaró nulo.",
+    "rotulo": {
+     "texto": "TRES ISLAS",
+     "dice": "Picton"
+    },
+    "planos": [
+     {
+      "centro": [
+       -66.8,
+       -55.15
+      ],
+      "zoom": 8.0,
+      "entrada": "zoom",
+      "deriva": 0.2
+     },
+     {
+      "centro": [
+       -66.8,
+       -55.15
+      ],
+      "zoom": 8.4,
+      "entrada": "corte",
+      "deriva": 0.2,
+      "en": "arbitraje"
+     }
+    ],
+    "areas": [
+     {
+      "poligono": [
+       [
+        -67.08,
+        -54.98
+       ],
+       [
+        -66.85,
+        -54.97
+       ],
+       [
+        -66.8,
+        -55.08
+       ],
+       [
+        -67,
+        -55.12
+       ]
+      ],
+      "color": "amarillo",
+      "trama": "plena",
+      "etiqueta": "PICTON",
+      "aparecerEn": "Picton"
+     },
+     {
+      "poligono": [
+       [
+        -66.7,
+        -55.17
+       ],
+       [
+        -66.45,
+        -55.15
+       ],
+       [
+        -66.38,
+        -55.25
+       ],
+       [
+        -66.62,
+        -55.3
+       ]
+      ],
+      "color": "amarillo",
+      "trama": "plena",
+      "etiqueta": "NUEVA",
+      "aparecerEn": "Nueva"
+     },
+     {
+      "poligono": [
+       [
+        -67,
+        -55.25
+       ],
+       [
+        -66.78,
+        -55.24
+       ],
+       [
+        -66.72,
+        -55.36
+       ],
+       [
+        -66.95,
+        -55.38
+       ]
+      ],
+      "color": "amarillo",
+      "trama": "plena",
+      "etiqueta": "LENNOX",
+      "aparecerEn": "Lennox"
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Laudo arbitral de 1977.svg",
+      "buscar": "Laudo arbitral de 1977",
+      "pie": "EL LAUDO DE 1977 · ESQUEMA",
+      "aparecerEn": "nulo",
+      "duracionSeg": 3
+     }
+    ],
+    "clave": [
+     "Picton",
+     "Nueva",
+     "Lennox",
+     "1977",
+     "nulo"
+    ]
+   },
+   {
+    "tipo": "acto",
+    "texto": "El plan argentino era desembarcar infantes de marina en esas islas el 21 o el 22 de diciembre, según quién lo cuente. Guajardo estaba en una de ellas.",
+    "rotulo": {
+     "texto": "DÍA D",
+     "dice": "desembarcar"
+    },
+    "planos": [
+     {
+      "centro": [
+       -66.6,
+       -55.2
+      ],
+      "zoom": 8.4,
+      "entrada": "zoom",
+      "deriva": 0.2
+     },
+     {
+      "centro": [
+       -66.55,
+       -55.22
+      ],
+      "zoom": 9.0,
+      "entrada": "corte",
+      "deriva": 0.2,
+      "en": "Guajardo"
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:ARA25mayo 1979 DN-SN-82-09623.jpg",
+      "buscar": "ARA 25 de Mayo 1979",
+      "pie": "PORTAAVIONES 25 DE MAYO · 1979",
+      "aparecerEn": "plan",
+      "duracionSeg": 3
+     }
+    ],
+    "clave": [
+     "21",
+     "22 de diciembre",
+     "infantes de marina"
+    ]
+   },
+   {
+    "tipo": "giro",
+    "texto": "Pero un temporal en el Cabo de Hornos dejó los helicópteros en tierra, y el 22 Juan Pablo II anunció que los dos gobiernos aceptaban recibir a su enviado. La operación se frenó.",
+    "rotulo": {
+     "texto": "TEMPORAL",
+     "dice": "temporal"
+    },
+    "planos": [
+     {
+      "centro": [
+       -67.0,
+       -55.6
+      ],
+      "zoom": 7.2,
+      "entrada": "zoom",
+      "deriva": 0.2
+     },
+     {
+      "centro": [
+       -67.0,
+       -55.6
+      ],
+      "zoom": 7.6,
+      "entrada": "corte",
+      "deriva": 0.2,
+      "en": "frenó"
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -67.27,
+      "lat": -55.98,
+      "texto": "CABO DE HORNOS",
+      "tipo": "pin",
+      "aparecerEn": "Hornos"
+     }
+    ],
+    "banderas": [
+     {
+      "pais": "AR",
+      "lon": -65.6,
+      "lat": -54.7,
+      "mirar": [
+       -66.55,
+       -55.22
+      ],
+      "expresion": "sorpresa",
+      "escala": 0.9,
+      "aparecerEn": "frenó",
+      "quedarse": 0
+     },
+     {
+      "pais": "CL",
+      "lon": -68.4,
+      "lat": -55.7,
+      "mirar": [
+       -66.55,
+       -55.22
+      ],
+      "expresion": "sorpresa",
+      "escala": 0.9,
+      "aparecerEn": "frenó",
+      "quedarse": 0
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "video",
+      "archivo": "File:A \"bomb cyclone\" impacts Tierra del Fuego (CIRA 2019-04-12).webm",
+      "buscar": "bomb cyclone Tierra del Fuego",
+      "pie": "UN TEMPORAL EN TIERRA DEL FUEGO · 2019",
+      "aparecerEn": "temporal",
+      "duracionSeg": 3
+     },
+     {
+      "tipo": "foto",
+      "archivo": "File:Habemus papam Ioannes Paulus II.jpg",
+      "buscar": "Habemus papam Ioannes Paulus II",
+      "pie": "JUAN PABLO II · OCTUBRE DE 1978",
+      "aparecerEn": "Juan",
+      "duracionSeg": 3
+     }
+    ],
+    "clave": [
+     "temporal",
+     "helicópteros",
+     "enviado"
+    ]
+   },
+   {
+    "tipo": "hoy",
+    "texto": "Bruera manejó unos novecientos kilómetros en su Fiat 600 para avisarle a su novia, y se casó en Rosario en febrero de 1979. Ya general, él y un general chileno coincidieron: si se armaba la guerra, nos matábamos.",
+    "rotulo": {
+     "texto": "FIAT 600",
+     "dice": "Fiat"
+    },
+    "planos": [
+     {
+      "centro": [
+       -65.5,
+       -36.0
+      ],
+      "zoom": 4.8,
+      "entrada": "zoom",
+      "deriva": 0.2
+     },
+     {
+      "centro": [
+       -65.5,
+       -36.0
+      ],
+      "zoom": 5.2,
+      "entrada": "corte",
+      "deriva": 0.2,
+      "en": "general"
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -60.65,
+      "lat": -32.95,
+      "texto": "ROSARIO",
+      "tipo": "pin",
+      "aparecerEn": "Rosario"
+     }
+    ],
+    "cotas": [
+     {
+      "desde": [
+       -70.37,
+       -38.53
+      ],
+      "hasta": [
+       -60.65,
+       -32.95
+      ],
+      "texto": "~900 KM",
+      "aparecerEn": "novecientos"
+     }
+    ],
+    "clave": [
+     "novecientos kilómetros",
+     "Rosario",
+     "nos matábamos"
+    ]
+   }
+  ],
+  "remate": "El video completo, hoy a las siete. Si no llega ese temporal, ¿había guerra igual?",
+  "rematePlanos": [
+   {
+    "centro": [
+     -67.0,
+     -55.1
+    ],
+    "zoom": 6.6,
+    "entrada": "zoom",
+    "deriva": 0.2
+   }
+  ],
+  "remateEtiquetas": [
+   {
+    "lon": -66.0,
+    "lat": -54.6,
+    "texto": "VIDEO COMPLETO · HOY 19:00"
+   },
+   {
+    "lon": -67.3,
+    "lat": -55.7,
+    "texto": "¿HABÍA GUERRA IGUAL?"
+   }
+  ],
+  "fuentes": [
+   {
+    "texto": "Infobae, 17-09-2018: testimonio del teniente (hoy general retirado) Hugo D. Bruera",
+    "url": "https://www.infobae.com/historia/2018/09/17/un-general-cuenta-como-fueron-los-preparativos-secretos-para-ir-a-la-guerra-por-el-canal-de-beagle-e-invadir-chile-en-1978/"
+   },
+   {
+    "texto": "Emol, 08-12-2018: relatos de veteranos chilenos (Rodolfo Guajardo)",
+    "url": "https://www.emol.com/noticias/Nacional/2018/12/08/930072/Conflicto-del-Beagle-Relatos-de-veteranos-chilenos-de-la-casi-guerra-que-hace-40-anos-enfrento-al-pais-con-Argentina.html"
+   },
+   {
+    "texto": "Memoria Chilena: Canal Beagle",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-92401.html"
+   },
+   {
+    "texto": "Univ. Nac. de Córdoba: A 40 años del Laudo Arbitral",
+    "url": "https://cea2.unc.edu.ar/boletin/39/docs/Efemerides/mayo-2017/LaudoArbitral.docx"
+   },
+   {
+    "texto": "Juan Pablo II a la Curia, 22-12-1978",
+    "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1978/documents/hf_jp-ii_spe_19781222_auguri-curia.html"
+   },
+   {
+    "texto": "La Gaceta, 29-11-2024: Operación Soberanía",
+    "url": "https://www.lagaceta.com.ar/nota/1061767/opinion/operacion-soberania-plan-para-guerra-chile-no-fue.html"
+   }
+  ],
+  "mapa": {
+   "fondo": "satelite",
+   "mes": 12,
+   "centro": [
+    -68.8,
+    -46.5
+   ],
+   "zoomInicial": 3.6,
+   "zoomFinal": 6.6,
+   "lineas": [],
+   "marcadores": []
+  }
+ }
+}

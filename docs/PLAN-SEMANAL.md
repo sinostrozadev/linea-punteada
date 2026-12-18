@@ -56,8 +56,8 @@ El ritual en la nube del jue 17-12 no tenía web; la sesión local escribió y v
 | sáb 26 | 12:00 | D | José Miguel Carrera: prócer en Chile, fusilado en Mendoza 🇨🇱🇦🇷 | 4,14 (r2) | en `contenido/semana/`, la nube renderiza y sube |
 | sáb 26 | 18:00 | D | Chile y Bolivia no tienen embajadores desde 1978. ¿Por qué? 🇨🇱🇧🇴 | 4,00 (r2) | en `contenido/semana/`, la nube renderiza y sube |
 | dom 27 | 12:00 | D | Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱 | 4,00 (r1) | en `contenido/semana/`, la nube renderiza y sube |
-| dom 27 | 18:00 | tráiler | tráiler del largo Beagle 1978: se escribe tras el largo | — | en-guion |
-| dom 27 | 19:00 | largo | LARGO Beagle 1978: guion en redacción; carátula GPT por pedir | — | en-guion |
+| dom 27 | 18:00 | D | 1978: dos soldados, una boda y una guerra que no fue 🇦🇷🇨🇱 | 4,00 (r1) | en `contenido/semana/`, la nube renderiza y sube |
+| dom 27 | 19:00 | largo | Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra |  | en `contenido/semana/`, la nube renderiza y sube |
 
 ## 🔒 Semana 14 → 20-12 (estado 15-12 09:40; manda sobre lo de abajo)
 Fórmula: Chile + vecino, paradoja práctica + remate-dilema, escena humana al abrir; D 12:00 (70–90 s) / C 18:00 (110–140 s). Revisor independiente ≥ 4,0.
@@ -2167,15 +2167,15 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "18:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "tráiler del largo Beagle 1978: se escribe tras el largo",
-   "tipo": "contingente",
+   "tema": "1978: dos soldados, una boda y una guerra que no fue 🇦🇷🇨🇱",
+   "tipo": "evergreen",
    "serie": null,
-   "contingencia": "aniversario Beagle 22/23-12-1978",
-   "estado": "en-guion",
-   "guion": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-27-1800-frontera-beagle-1978-trailer.json",
    "videoId": null,
-   "referente": null,
-   "porQue": "semana 21→27",
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
   },
   {
@@ -2183,15 +2183,15 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "19:00",
    "formato": "largo",
    "plantilla": "largo",
-   "tema": "LARGO Beagle 1978: guion en redacción; carátula GPT por pedir",
-   "tipo": "contingente",
+   "tema": "Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra",
+   "tipo": "evergreen",
    "serie": null,
-   "contingencia": "aniversario Beagle 22/23-12-1978",
-   "estado": "en-guion",
-   "guion": null,
+   "contingencia": null,
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2026-12-27-1900-largo-beagle-1978.json",
    "videoId": null,
-   "referente": null,
-   "porQue": "semana 21→27",
+   "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
+   "porQue": "semana 21→27, todo directa (A/B 17-12)",
    "bloqueo": null
   }
  ]

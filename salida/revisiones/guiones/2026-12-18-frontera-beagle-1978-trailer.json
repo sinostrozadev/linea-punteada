@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-18-frontera-beagle-1978-trailer",
+  "canal": "linea-punteada",
+  "titulo": "1978: canceló su boda por una guerra con Chile que no fue 🇦🇷🇨🇱",
+  "ranura": "2026-12-27T18:00",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "228 palabras, ~97,1 s, título 62 chars, schema+fórmula+cámara OK",
+    "camara": "15 planos en 97,5 s, 6,50 s/plano, 7 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos reabiertos en la web: Infobae 17-09-2018 confirma Bruera 23 años, teniente, Las Lajas, boda del 29-12 suspendida diez días antes, 'más mulas que soldados', 'de almohada el casco', 'mi Fiat 600' y '900 kilómetros', boda en Rosario 2-2-1979, 'si se armaba la guerra nos matábamos' (con el general Hernán Mardones), helicópteros sin poder despegar de las cubiertas, día D 22-12 20 h. Emol 08-12-2018 confirma Guajardo 29 años, cabo primero de infantería de marina, isla Nueva, noviembre, cita de los 45 minutos. Vaticano 22-12-1978 confirma la aceptación de ambos gobiernos.",
+    "Diferencia con el Short del 09-12 (título 'Chile y Argentina a horas de la guerra por el Beagle'; gancho 'noche del 21 al 22, invasión lista'): el del 09-12 era plan militar desde arriba; este es desde dos personas con nombre y remate contrafactual distinto. Mismo tema pero ángulo y remate distintos y es un tráiler declarado del largo: no es bloqueante.",
+    "Neutralidad: un protagonista por país, mismo peso, plan atribuido ('según quién lo cuente'), remate sin respuesta. El título solo nombra al lado argentino y 'guerra con Chile' pone a Chile como contraparte; no toma bando, pero es el único punto asimétrico.",
+    "Matices menores de fidelidad: (a) Infobae dice que la frase 'nos matábamos' la dijeron los dos ('los dos dijimos'); la voz la pone solo en boca de Bruera. (b) Vaticano: lo aceptado fue la propuesta de enviar un representante especial, no 'la mediación' en abstracto. (c) Emol cita '45 minutos' sin 'que' y el oficial es quien lo dice; la voz es paráfrasis aceptable. (d) El 'dejó los helicópteros en tierra' se apoya en Infobae (no podían despegar de las cubiertas) y MEGA; el bomb cyclone 2019 en pantalla está rotulado con su año."
+  ],
+  "cambios": [
+    "Título (opcional, más equilibrado, 58 chars): '1978: dos soldados, una boda cancelada y una guerra que no fue 🇦🇷🇨🇱'.",
+    "Escena 'hoy': cambiar 'le dijo a un general chileno: si se armaba la guerra, nos matábamos' por 'coincidió con un general chileno y los dos dijeron: si se armaba la guerra, nos matábamos'.",
+    "Escena 'giro': cambiar 'anunció que los dos gobiernos aceptaban su mediación' por 'anunció que los dos gobiernos aceptaban recibir a su enviado'."
+  ],
+  "hechos_dudosos": [
+    "Fecha del día D (21 o 22-12) discrepa entre fuentes; el guion lo dice así."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://www.infobae.com/historia/2018/09/17/un-general-cuenta-como-fueron-los-preparativos-secretos-para-ir-a-la-guerra-por-el-canal-de-beagle-e-invadir-chile-en-1978/",
+    "https://www.emol.com/noticias/Nacional/2018/12/08/930072/Conflicto-del-Beagle-Relatos-de-veteranos-chilenos-de-la-casi-guerra-que-hace-40-anos-enfrento-al-pais-con-Argentina.html",
+    "https://www.vatican.va/content/john-paul-ii/es/speeches/1978/documents/hf_jp-ii_spe_19781222_auguri-curia.html"
+  ]
+}
