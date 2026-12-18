@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-18-frontera-chile-bolivia-sin-embajadores",
+  "canal": "linea-punteada",
+  "titulo": "Chile y Bolivia no tienen embajadores desde 1978. ¿Por qué? 🇨🇱🇧🇴",
+  "ranura": "2026-12-26T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "180 palabras, ~88,0 s, título 64 chars, schema+fórmula+cámara OK",
+    "camara": "15 planos en 88,4 s, 5,90 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 3,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.71,
+  "motivos": [
+    "Hechos: abiertos El Deber 21-11 ('No anuncia el intercambio de embajadores ni fija una fecha'; consulados generales; 1962 y breve restablecimiento 1975-1978), EJU 22-11 (ruta hacia embajadores pendiente desde 1978; reunión en Santiago 20-11; visita de Paz a Chile 1.er semestre 2027), EJU 10-03 (vocera: 'Se va a restablecer a los embajadores'), EJU 17-03 (aclaración por error de comunicación y renuncia), Pauta 26-05 (Ruiz ascendido a embajador, cónsul general en La Paz), BioBioChile 16-10 (Kast: primera visita oficial a la capital boliviana desde 1955), Meganoticias 16-10 (71 años), Wikipedia (1962 Lauca, 17-03-1978). Todo coincide con la voz. Sin bloqueantes de veracidad. Vigencia: búsqueda al 18-12 sin noticia de embajadores ni fecha tras la reunión de libre tránsito del 11-12.",
+    "Matices: (a) 'Días después, un 17 de marzo, renunció' pone la renuncia pegada al error sin que ninguna fuente las una (EJU: 'nueva etapa'); insinuación de causa, premisa engañosa leve. (b) 'primera visita oficial desde 1955' en BioBio es dicho de Kast y en Meganoticias va sin atribución; se sostiene con tres medios, pero conviene que la voz/descripción lo atribuya. (c) El Deber y Cooperativa dicen 'sin embajadores desde 1962, salvo 1975-78'; el gancho 'desde 1978' es correcto solo gracias a la escena 1; mantener la frase 'No es la primera ruptura'. Sin toma de bando: causas sin culpables, remate neutro. Tema nuevo: no hay título sobre embajadores/relaciones publicado; Charaña (reserva) solo es media frase aquí, aunque Bolivia ya tiene mucho espacio en el canal (Armada, Haya, dos capitales, puerto de Arica, largo).",
+    "Claridad 3: en 149 palabras caben 1962, 1975, 1978, vocera, error, renuncia, Ruiz, Kast, 1955, ruta de noviembre y 2027; el tramo vocera→renuncia→cónsul con grado de embajador exige contexto que un espectador nuevo no tiene (¿qué es un cónsul general frente a un embajador?). Parecido viral 3: es un tema diplomático procedimental, sin objeto físico ni paradoja visual fuerte; la mejor frase ('embajador de grado, cónsul de cargo') llega en la escena 3 y no en el gancho. Gancho 4: lugar y contradicción en ≤ 30 palabras, pero sin cifra ni objeto concreto.",
+    "Promedio 3,71 < 4,0 (claridad y parecido en 3): no aprobado. Sin bloqueantes; la reescritura es corta."
+  ],
+  "cambios": [
+    "Escena 2 (vocera): cortar 'Días después, un 17 de marzo, renunció' (insinúa causa que ninguna fuente afirma y gasta 5 s); dejar 'En marzo, la vocera del gobierno boliviano anunció que volvían los embajadores. Esa misma semana lo desmintieron: error de comunicación.' (EJU: aclaración el 10-03, no se verifica 'esa misma semana' exacto; usar 'Luego se aclaró').",
+    "Gancho: subir el objeto/cifra y la rareza en las primeras 12 palabras, p.ej. 'Chile y Bolivia llevan 48 años sin embajadores' (sin cifra de frontera: no verificada) o abrir con la paradoja del cónsul que tiene grado de embajador (hoy en la escena 3, es lo más memorable y verificado por Pauta). Reordenar: gancho = cónsul con grado de embajador, luego 1978.",
+    "Claridad: reducir fechas a las imprescindibles (quitar 1962/Lauca o Charaña de la escena 0, o juntarlas en 'cortaron, repusieron en 1975, cortaron en 1978') y definir en una oración corta 'cónsul general = rango consular, no representa al jefe de Estado'. Atribuir 1955: 'Kast dijo que era la primera visita oficial desde 1955' (o 'según Kast'). Antes de publicar el 26-12, reconfirmar que no se anunció intercambio de embajadores."
+  ],
+  "hechos_dudosos": [
+    "Vigencia al 26-12-2026: no hay noticia posterior al 11-12 sobre embajadores; un anuncio lo invalidaría.",
+    "Wikipedia se contradice en fechas (1962 vs 1964; Charaña); no se usa como única fuente de nada relevante.",
+    "Primera visita 'desde 1955': dicho por Kast (BioBio) y sin atribución en Meganoticias."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://eldeber.com.bo/pais/bolivia-chile-avanzan-normalizacion-diplomatica-agenda-ocho-puntos_1795311037",
+    "https://eju.tv/2026/11/bolivia-y-chile-abren-una-nueva-era-en-sus-relaciones-en-diciembre-revisaran-en-la-paz-la-situacion-del-libre-transito/",
+    "https://eju.tv/?p=4915488",
+    "https://eju.tv/?p=4921801",
+    "https://www.pauta.cl/actualidad/2026/05/26/kast-nombra-nuevos-embajadores-y-consul-en-bolivia-quienes-asumiran-en-china-mexico-espana-suecia-y-belgica.html",
+    "https://www.biobiochile.cl/noticias/nacional/chile/2026/10/16/kast-y-paz-acuerdan-avanzar-en-reestablecer-relaciones-diplomaticas-entre-chile-y-bolivia.shtml",
+    "https://www.meganoticias.cl/nacional/534072-jose-antonio-kast-llega-la-paz-bolivia-rodrigo-paz-acuerdos-economicos-visita-71-anos-16-10-2026.html",
+    "https://es.wikipedia.org/wiki/Relaciones_Bolivia-Chile"
+  ]
+}

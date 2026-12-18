@@ -1,0 +1,595 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-chile-bolivia-sin-embajadores",
+  "titulo": "Chile y Bolivia no tienen embajadores desde 1978. ¿Por qué? 🇨🇱🇧🇴",
+  "descripcion": "Chile y Bolivia comparten frontera y comercio, pero desde el 17 de marzo de 1978 no tienen embajadores: se relacionan a través de cónsules generales en La Paz y en Santiago.\nBolivia ya había roto relaciones en 1962, en la disputa por las aguas del río Lauca; se repusieron en 1975, tras el encuentro de Charaña, y se cortaron otra vez en 1978. En 2026 hubo de todo: un cónsul chileno con grado de embajador, un anuncio de la vocería boliviana que luego se atribuyó a un error de comunicación, la visita de Kast a La Paz (la primera visita oficial de un presidente chileno desde 1955, destacó) y, en noviembre, una hoja de ruta hacia la normalización, todavía sin fecha para los embajadores. ¿Tú qué dices?\n\nFuentes:\n- El Deber (21-11-2026): sin intercambio de embajadores ni fecha; consulados generales; 1962 y 1975–1978\n- EJU (22-11-2026): ruta hacia relaciones a nivel de embajadores, pendiente desde 1978; visita de Rodrigo Paz a Chile en el primer semestre de 2027\n- CNN Chile (2022): en marzo de 1978 Bolivia rompió relaciones; desde entonces, solo nivel consular\n- EJU (10-03-2026 y 17-03-2026): anuncio de la vocera y aclaración por error de comunicación\n- Convenciones de Viena sobre Relaciones Diplomáticas (1961, art. 3) y Consulares (1963, art. 5): qué hace un embajador y qué hace un cónsul\n- Pauta (26-05-2026): Roberto Ruiz, ascendido al grado de embajador, cónsul general de Chile en La Paz\n- Meganoticias y BioBioChile (16-10-2026): visita de José Antonio Kast a La Paz, la primera desde Carlos Ibáñez en 1955\n- Gobierno de Chile, Consulado General en La Paz: declaración conjunta del 16-10-2026\n\nImágenes de Wikimedia Commons: «Valle del río Lauca, Región de Arica y Parinacota», Jfbustos (CC BY-SA 3.0); «Charaña, Bolivia en 2009», Belfor (CC BY-SA 2.0); «Palacio Quemado (Palacio de Gobierno) y Catedral Metropolitana de La Paz, Bolivia», Rodrigo Achá (CC BY 2.0); «Palacio de La Moneda», Uzuqbo (CC BY-SA 3.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#bolivia",
+    "#diplomacia"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-chile-bolivia-sin-embajadores",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/52y6DiqeKp4",
+    "cabecera": "CHILE — BOLIVIA: SIN EMBAJADORES",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Chile tiene en La Paz a un diplomático con grado de embajador, pero su cargo es cónsul general. Desde 1978, Chile y Bolivia no tienen embajadores.",
+      "rotulo": "LA PAZ",
+      "planos": [
+        {
+          "centro": [
+            -69.0,
+            -24.5
+          ],
+          "zoom": 4.3,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.15,
+            -16.5
+          ],
+          "zoom": 6.4,
+          "entrada": "zoom",
+          "en": "diplomático",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.0,
+            -24.5
+          ],
+          "zoom": 4.4,
+          "entrada": "zoom",
+          "en": "Desde",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -72.5,
+          "lat": -27,
+          "mirar": [
+            -65.5,
+            -17.5
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "BO",
+          "lon": -65.5,
+          "lat": -17.5,
+          "mirar": [
+            -72.5,
+            -27
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -68.15,
+          "lat": -16.5,
+          "texto": "LA PAZ",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "lon": -70.65,
+          "lat": -33.45,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": "Desde",
+          "quedarse": "siempre"
+        }
+      ],
+      "clave": [
+        "La Paz",
+        "grado de embajador",
+        "cónsul general",
+        "1978"
+      ],
+      "tarjetas": [
+        {
+          "texto": "EMBAJADOR",
+          "sub": "DE GRADO · CÓNSUL DE CARGO",
+          "tipo": "cifra",
+          "icono": "🎖️",
+          "aparecerEn": "cónsul",
+          "duracionSeg": 2.5
+        }
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Se llama Roberto Ruiz y Chile lo nombró en mayo. Un cónsul atiende a la gente: pasaportes, trámites, ayuda a sus compatriotas. Un embajador representa a su país ante el otro gobierno. Entre Chile y Bolivia solo hay cónsules.",
+        "rotulo": {
+          "texto": "CÓNSUL",
+          "dice": "cónsul"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.15,
+              -16.5
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.15,
+              -16.5
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "embajador",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.0,
+              -24.5
+            ],
+            "zoom": 4.5,
+            "entrada": "zoom",
+            "en": "Entre",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.4,
+            "lat": -16.75,
+            "icono": "🛂",
+            "escala": 1,
+            "aparecerEn": "pasaportes"
+          },
+          {
+            "lon": -67.9,
+            "lat": -16.75,
+            "icono": "🏛️",
+            "escala": 1,
+            "aparecerEn": "gobierno"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Palacio Quemado (Palacio de Gobierno) y Catedral Metropolitana de La Paz, Bolivia.jpg",
+            "buscar": "Palacio Quemado La Paz",
+            "pie": "PALACIO QUEMADO · LA PAZ",
+            "aparecerEn": "gobierno",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Roberto Ruiz",
+          "pasaportes",
+          "representa",
+          "solo hay cónsules"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "No es la primera ruptura: Bolivia cortó relaciones en 1962, en la disputa por las aguas del río Lauca, y las repuso en 1975, en Charaña. El 17 de marzo de 1978, fracasada la negociación por una salida al mar, rompió otra vez.",
+        "rotulo": {
+          "texto": "1978",
+          "dice": "1978"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.3,
+              -18.1
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.45,
+              -17.6
+            ],
+            "zoom": 7.6,
+            "entrada": "paneo",
+            "en": "Charaña",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.0,
+              -24.5
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "en": "marzo",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.15,
+            "lat": -18.35,
+            "texto": "RÍO LAUCA",
+            "tipo": "pin",
+            "aparecerEn": "Lauca"
+          },
+          {
+            "lon": -69.45,
+            "lat": -17.59,
+            "texto": "CHARAÑA",
+            "tipo": "pin",
+            "aparecerEn": "Charaña"
+          },
+          {
+            "lon": -70.31,
+            "lat": -18.48,
+            "texto": "ARICA",
+            "tipo": "pin",
+            "aparecerEn": "aguas"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Valle del río Lauca, Región de Arica y Parinacota.JPG",
+            "buscar": "Valle del río Lauca",
+            "pie": "RÍO LAUCA · HOY",
+            "aparecerEn": "Lauca",
+            "duracionSeg": 3
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Charaña, Bolivia en 2009.jpg",
+            "buscar": "Charaña Bolivia",
+            "pie": "CHARAÑA · 2009",
+            "aparecerEn": "Charaña",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1962",
+          "río Lauca",
+          "1975",
+          "1978"
+        ],
+        "tarjetas": [
+          {
+            "texto": "17-03-1978",
+            "sub": "BOLIVIA ROMPE RELACIONES",
+            "tipo": "cifra",
+            "icono": "✂️",
+            "aparecerEn": "marzo",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En marzo de 2026, la vocera del gobierno boliviano anunció que volvían los embajadores. Luego se aclaró: había sido un error de comunicación.",
+        "rotulo": {
+          "texto": "ERROR",
+          "dice": "error"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.15,
+              -16.5
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.15,
+              -16.5
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "en": "error",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "MARZO 2026",
+            "sub": "«VUELVEN LOS EMBAJADORES»",
+            "tipo": "cifra",
+            "icono": "📢",
+            "aparecerEn": "anunció",
+            "duracionSeg": 2.5
+          }
+        ],
+        "clave": [
+          "vocera",
+          "embajadores",
+          "error de comunicación"
+        ],
+        "iconos": [
+          {
+            "lon": -68.15,
+            "lat": -16.65,
+            "icono": "❌",
+            "escala": 1,
+            "aparecerEn": "error"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "En octubre, José Antonio Kast viajó a La Paz y destacó que era la primera visita oficial de un presidente chileno desde 1955. Prometieron normalizar relaciones. Embajadores, todavía no.",
+        "rotulo": {
+          "texto": "1955",
+          "dice": "1955"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69,
+              -24.5
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.15,
+              -16.5
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "en": "destacó",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1955 → 2026",
+            "sub": "71 AÑOS SIN VISITA OFICIAL",
+            "tipo": "cifra",
+            "icono": "✈️",
+            "aparecerEn": "1955",
+            "duracionSeg": 3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -71.2,
+            "lat": -19.5,
+            "mirar": [
+              -68.15,
+              -16.5
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "destacó"
+          },
+          {
+            "pais": "BO",
+            "lon": -66,
+            "lat": -17.2,
+            "mirar": [
+              -68.15,
+              -16.5
+            ],
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "destacó"
+          }
+        ],
+        "clave": [
+          "José Antonio Kast",
+          "1955",
+          "normalizar",
+          "todavía no"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En noviembre, en Santiago, acordaron una ruta hacia los embajadores, sin fecha. Rodrigo Paz visitará Chile en el primer semestre de 2027.",
+        "rotulo": {
+          "texto": "SIN FECHA",
+          "dice": "fecha"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8,
+            "entrada": "zoom",
+            "en": "Paz",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Palacio de La Moneda.jpg",
+            "buscar": "Palacio de La Moneda",
+            "pie": "LA MONEDA · SANTIAGO HOY",
+            "aparecerEn": "Paz",
+            "duracionSeg": 3
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2027",
+            "sub": "VISITA DE RODRIGO PAZ",
+            "tipo": "cifra",
+            "icono": "🗓️",
+            "aparecerEn": "2027",
+            "duracionSeg": 2.5
+          }
+        ],
+        "clave": [
+          "Santiago",
+          "sin fecha",
+          "Rodrigo Paz",
+          "2027"
+        ]
+      }
+    ],
+    "remate": "¿Deberían nombrar embajadores ya, o primero resolver sus diferencias?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69,
+          -24.5
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72.8,
+        "lat": -30,
+        "texto": "¿EMBAJADORES YA?"
+      },
+      {
+        "lon": -64.8,
+        "lat": -20,
+        "texto": "¿O PRIMERO HABLAR?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "El Deber (21-11-2026): Bolivia y Chile avanzan hacia la normalización; sin intercambio de embajadores ni fecha; consulados generales",
+        "url": "https://eldeber.com.bo/pais/bolivia-chile-avanzan-normalizacion-diplomatica-agenda-ocho-puntos_1795311037"
+      },
+      {
+        "texto": "EJU (22-11-2026): ruta para restablecer relaciones a nivel de embajadores, pendiente desde 1978; visita de Rodrigo Paz en el primer semestre de 2027",
+        "url": "https://eju.tv/2026/11/bolivia-y-chile-abren-una-nueva-era-en-sus-relaciones-en-diciembre-revisaran-en-la-paz-la-situacion-del-libre-transito/"
+      },
+      {
+        "texto": "CNN Chile (2022): en marzo de 1978 Bolivia rompió relaciones; desde entonces solo nivel consular, sin embajadas",
+        "url": "https://www.cnnchile.com/pais/boric-insta-bolivia-retomar-relaciones-diplomaticas_20220315/"
+      },
+      {
+        "texto": "Wikipedia: Relaciones Bolivia-Chile (ruptura de 1962 por las obras del Lauca, 1975, 17-03-1978)",
+        "url": "https://es.wikipedia.org/wiki/Relaciones_Bolivia-Chile"
+      },
+      {
+        "texto": "EJU (10-03-2026): la vocera anuncia que Bolivia y Chile repondrán embajadores",
+        "url": "https://eju.tv/?p=4915488"
+      },
+      {
+        "texto": "Pauta (26-05-2026): Roberto Ruiz, ascendido al grado de embajador, cónsul general de Chile en La Paz",
+        "url": "https://www.pauta.cl/actualidad/2026/05/26/kast-nombra-nuevos-embajadores-y-consul-en-bolivia-quienes-asumiran-en-china-mexico-espana-suecia-y-belgica.html"
+      },
+      {
+        "texto": "Meganoticias (16-10-2026): primera visita de un presidente chileno a La Paz desde Carlos Ibáñez del Campo en 1955",
+        "url": "https://www.meganoticias.cl/nacional/534072-jose-antonio-kast-llega-la-paz-bolivia-rodrigo-paz-acuerdos-economicos-visita-71-anos-16-10-2026.html"
+      },
+      {
+        "texto": "BioBioChile (16-10-2026): Kast y Paz acuerdan avanzar hacia la normalización de relaciones",
+        "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/10/16/kast-y-paz-acuerdan-avanzar-en-reestablecer-relaciones-diplomaticas-entre-chile-y-bolivia.shtml"
+      },
+      {
+        "texto": "EJU (17-03-2026): la vocera aclaró el 10-03 que fue un error de comunicación",
+        "url": "https://eju.tv/?p=4921801"
+      },
+      {
+        "texto": "Convención de Viena sobre Relaciones Diplomáticas (1961), art. 3: la misión representa al Estado acreditante",
+        "url": "https://es.wikisource.org/wiki/Convenci%C3%B3n_de_Viena_sobre_relaciones_diplom%C3%A1ticas"
+      },
+      {
+        "texto": "Convención de Viena sobre Relaciones Consulares (1963), art. 5: pasaportes y ayuda a los nacionales",
+        "url": "https://es.wikisource.org/wiki/Convenci%C3%B3n_de_Viena_sobre_relaciones_consulares"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 12,
+      "centro": [
+        -69,
+        -24.5
+      ],
+      "zoomInicial": 4.3,
+      "zoomFinal": 4.8,
+      "paises": [
+        "Chile",
+        "Bolivia"
+      ],
+      "lineas": [
+        {
+          "id": "viaje",
+          "puntos": [
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -70,
+              -27
+            ],
+            [
+              -69.3,
+              -21
+            ],
+            [
+              -68.15,
+              -16.5
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "viajó",
+          "etiqueta": "OCTUBRE 2026"
+        }
+      ]
+    }
+  }
+}

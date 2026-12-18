@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-18-frontera-arica-tacna-cruce",
+  "canal": "linea-punteada",
+  "titulo": "52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪",
+  "ranura": "2026-12-25T18:00",
+  "ronda": 3,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "200 palabras, ~89,3 s, título 64 chars, schema+fórmula directa+cámara OK",
+    "camara": "22 planos en 89,7 s, 4,08 s/plano, 10 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Fuentes abiertas hoy (rescatadas con curl cuando WebFetch dio 418/403): SISOL 23-04-2024 dice 'más de 52,600 ciudadanos chilenos' en el Hospital de la Solidaridad de Tacna en 2023 y 'casi el 25% del total de las atenciones'; también oftalmología/odontología, 'hasta 11 horas' y la visita de Tal Tal. Andina: ~850.000 chilenos por Santa Rosa en 2024 (Migraciones) y consulta dental 60–70 soles (~15.000 pesos) 'según chilenos entrevistados por BioBío'. Emol/INE: 244.569. ChileAtiende: sin pasaporte, vence en un año, $1.960. Superdesalud 10-10-2005: avisos de dentistas y 'jaladores' con comisión. Minsal: 136 días, primer lugar nacional, mediana país 238, ámbito no GES. La voz atribuye bien las cifras autorreportadas ('se atendieron', 'Según él', 'según chilenos entrevistados').",
+    "IMPRECISIÓN a corregir: 'a octubre de 2024' (voz del giro, ancla 'octubre', descripción) no está en el párrafo dental del Minsal; el único 'con corte a octubre de 2024' aparece en el párrafo de consultas de especialidad, y el dental no declara corte. No es falso con certeza (probable mismo corte), pero tal como está no lo sostiene la fuente. No lo trato como bloqueante porque la cifra, el ranking y la fuente son exactos.",
+    "Cuidado de redacción: 52.600 son ciudadanos chilenos que llegaron (SISOL) y el 25% son 'atenciones'; la voz mezcla 'se atendieron' con 'atenciones' pero es fiel. La comparación 850 mil entradas vs 245 mil habitantes es manzanas con peras (viajes, no personas, y de todo Chile); la voz dice 'entradas', lo que salva el hecho, pero la tarjeta barras 'VS. HABITANTES' insinúa más de lo que prueba.",
+    "Bando: el remate '¿ventaja de la frontera, o una falla de Chile?' es dilema real y la voz no opina; no hay toma de bando Chile–Perú. 'Falla de Chile' es la opción con carga negativa mientras la otra es neutra; el giro (Arica con la espera más corta del país) no la sostiene del todo. No bloquea.",
+    "Sin repetición: ni el largo de Tacna (dom 20) ni el Short del muelle, el de la iglesia Eiffel ni el tráiler Tacna-Arica contienen hospital, salvoconducto, 850 mil, Superintendencia, jaladores ni 136 días; cero frases compartidas. Títulos del api.json 17-12 y bandeja revisados.",
+    "Giro 3: 'la espera más corta de Chile y aun así más de cuatro meses' es un contrapunto con cifra, no una inversión de la tesis; el espectador ya traía el 'es barato/rápido allá' y el giro sólo lo matiza. Gancho 4: lugar, cifra y país en la 1.ª frase, pero sin contradicción explícita ni pregunta. Cámara 5: 14,7 planos/min, 0 errores, 0 avisos. Parecido a Ushuaia 4: misma paradoja práctica Chile+vecino; la rivalidad es suave."
+  ],
+  "cambios": [
+    "Giro (escena 6, voz + ancla 'octubre' + planos + descripción): quitar 'a octubre de 2024' → 'Según el Minsal, en su informe de enero de 2025, Arica tenía la espera dental pública más corta de Chile: 136 días.' (cambiar el ancla del plano 'octubre' por 'enero' o 'Minsal'); añadir 'mediana' no hace falta. Obligatorio antes de subir a contenido/semana.",
+    "Subir el giro a inversión: cerrar con el contraste de la tarjeta, p.ej. 'Y aun así, Tacna le gana: más de cuatro meses de espera contra una consulta de hoy' solo si hay fuente de disponibilidad; si no, mover la 136 días para que choque con el 'once horas' (quien viaja 11 horas prefiere eso a esperar 136 días) — sin afirmar motivos que la fuente no da.",
+    "Tarjeta de barras 'ENTRADAS DE CHILENOS VS. HABITANTES': cambiar el sub a 'ENTRADAS (VIAJES) · HABITANTES' o 'ENTRADAS 2024 / POBLACIÓN CENSO' para que no se lea como personas; en la tarjeta S/ 60–70 añadir 'SEGÚN CHILENOS ENTREVISTADOS' (atribución también en pantalla). Opcional: remate en espejo sin carga ('¿Ventaja de la frontera, o límite del sistema chileno?')."
+  ],
+  "hechos_dudosos": [
+    "Corte 'octubre de 2024' del dato dental Minsal (no declarado en su párrafo).",
+    "Precio 15 mil pesos: testimonio de BioBío vía Andina; la nota original de BioBío no se abrió.",
+    "Cifras 52.600 y 25% autorreportadas por el hospital (SISOL)."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://www.gob.pe/institucion/sisol/noticias/942895-hospital-de-la-solidaridad-recibe-autoridades-de-antofagasta-ante-gran-demanda-de-chilenos",
+    "https://andina.pe/agencia/noticia-how-did-tacna-become-the-favorite-destination-for-chilean-tourism-1027921.aspx",
+    "https://www.minsal.cl/?p=99049",
+    "https://chileatiende.gob.cl/fichas/13915-salvoconducto-arica-tacna",
+    "https://www.superdesalud.gob.cl/noticias/2005/10/atenciones-en-tacna/",
+    "https://www.emol.com/noticias/Nacional/2025/03/27/1161770/censo-primeros-resultados.html"
+  ]
+}

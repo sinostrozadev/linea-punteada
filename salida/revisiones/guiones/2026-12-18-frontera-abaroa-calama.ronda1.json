@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-18-frontera-abaroa-calama",
+  "canal": "linea-punteada",
+  "titulo": "Bolivia honra a Abaroa el día que Calama celebra ser chilena 🇧🇴🇨🇱",
+  "ranura": "2026-12-22T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {
+    "B3": "«unos 135 bolivianos, muchos civiles»: la fuente citada (Correo del Sur 2016) dice 'De los 135, nueve eran civiles y 126 vestían uniforme militar'; Wikipedia en: 'soldiers and local residents', sin cifra. 'Muchos civiles' es premisa engañosa y la fila 9 del informe de verificación la lee mal."
+  },
+  "maquina": {
+    "validar_guion": "194 palabras, ~89,1 s, título 65 chars, schema+fórmula+cámara OK",
+    "camara": "17 planos en 89,5 s, 5,27 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "motivos": [
+    "Bloqueante único: 'muchos civiles' (ver bloqueantes). Todo lo demás central verificado: 23-mar-1879 y 544/554 chilenos vs 135 bolivianos, dos puentes destruidos, Abaroa se queda, dos disparos, sepultado en Calama por los chilenos, 1952 con honores hasta la frontera (Cooperativa/EFE 2007 + Wikipedia es), aniversario de Calama (Radio UChile) y Día del Mar (Emol/EFE).",
+    "Homenaje 2007: Cooperativa/EFE NO menciona la placa ni al ministro chileno (solo al boliviano San Miguel); la placa y los dos ministros (Goñi y San Miguel) sí están en Wikipedia es y en la búsqueda de apoyo (Emol 10-04-2007 'Que se rinda tu abuela, carajo', La Gaceta, armada.cl). Es verdad, pero la tabla de verificación y las fuentes del guion deben citar esas notas, no solo Cooperativa.",
+    "Luksic: Andrónico Luksic Abaroa murió en 2005 (no es persona viva; la nota 'familia con miembros vivos' del informe es imprecisa); su parentesco (bisnieto vía Elena Abaroa Córdoba; nació Antofagasta 5-11-1926; fundó el grupo) cuadra entre Eju.tv (columna de MacLean, que no da 1926 ni Antofagasta) y Wikipedia. Verificado y sin bando. Pertinencia discutible: es un dato curioso que no sostiene el remate y rompe el hilo 1952 → 2007 (la escena 5 queda sin imagen y sin conexión con 'Calama hoy').",
+    "Frase de la abuela: no es repetición bloqueante. El 11-07 fue una cita lateral en el Short de la armada; aquí es la anécdota central del personaje, ya marcada como 'según la tradición' y sin 'carajo'. Riesgo de déjà-vu bajo con 6 semanas de distancia; el largo 'A Bolivia le ofrecieron el mar 5 veces' ya cuenta la muerte de Abaroa en Calama en una escena, pero no como tema.",
+    "Neutralidad correcta ('ocupado', 'tradición', remate que pregunta por el héroe y no por el territorio); título 'ser chilena' es factual pero algo cargado: aceptable. Cámara impecable (0 errores/0 avisos, ~11 cambios/min).",
+    "Debilidad del cierre: la escena 'hoy' usa la foto de la Catedral (CALAMA HOY) que no tiene relación con Abaroa; el único objeto real de memoria (placa/monolito en Topáter, calle Abaroa) no aparece."
+  ],
+  "cambios": [
+    "Escena 2: cambiar 'unos 135 bolivianos, muchos civiles' por 'unos 135 bolivianos, casi todos soldados y milicianos' (o 'entre ellos un puñado de civiles'); corregir la fila 9 del informe (9 civiles y 126 uniformados, Correo del Sur) y el pie 'Abaroa, civil' si existe en otros textos.",
+    "Escena 6 y fuentes: añadir al informe y a `fuentes` Emol 10-04-2007 (emol.com/noticias/nacional/2007/04/10/252202/…) o La Gaceta/armada.cl para la placa y los ministros Goñi y San Miguel; la Cooperativa sola no los respalda. Reemplazar la foto de la Catedral por una de la calle/plaza o el monolito de Topáter (con licencia comprobada), o dejar el mapa vivo.",
+    "Escena 5 (Luksic): o se cuelga del giro de 1952 con una frase que la conecte con el remate (p. ej. 'su bisnieto fundó en Chile uno de los mayores grupos económicos', sin nombrar la fortuna) o se corta y se reinvierten esos ~6 s en el mapa/ruta de los restos; ajustar la nota del informe (murió en 2005, no es persona viva)."
+  ],
+  "hechos_dudosos": [
+    "Fecha exacta del traslado 1952 (Wikipedia es: 21-mar; Eju.tv: 23-mar); la voz solo dice 1952, correcto.",
+    "Si los restos 'descansan en La Paz' en la plaza o en la Basílica de San Francisco: la voz dice solo La Paz, correcto."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://correodelsur.com/ecos/20160320/valentin-navarro-y-los-heroes-de-calama.html",
+    "https://en.wikipedia.org/wiki/Battle_of_Top%C3%A1ter",
+    "https://cooperativa.cl/noticias/pais/relaciones-exteriores/bolivia/bolivia-espera-cerrar-paginas-del-pasado-y-tener-una/2007-04-10/094449.html",
+    "https://es.wikipedia.org/wiki/Eduardo_Abaroa",
+    "https://eju.tv/?p=4928336",
+    "https://en.wikipedia.org/wiki/Andr%C3%B3nico_Luksic_Abaroa",
+    "https://www.emol.com/noticias/nacional/2007/04/10/252202/heroe-boliviano-a-chilenos-que-le-pedian-rendirse-que-se-rinda-tu-abuela-carajo.html"
+  ]
+}

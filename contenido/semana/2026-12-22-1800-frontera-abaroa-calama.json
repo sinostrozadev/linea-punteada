@@ -1,0 +1,615 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-abaroa-calama",
+  "titulo": "Bolivia honra a Abaroa el día que Calama celebra ser chilena 🇧🇴🇨🇱",
+  "descripcion": "Cada 23 de marzo, Calama celebra su aniversario como ciudad chilena y Bolivia conmemora su Día del Mar recordando a Eduardo Abaroa, que murió ese día de 1879 defendiendo el vado de Topáter, cuando Calama era boliviana.\nLo enterraron los chilenos en Calama; en 1952 sus restos volvieron a Bolivia y hoy están en La Paz. En 2007 Chile le rindió homenaje en Calama con una placa en el Regimiento Topáter, y una calle de la ciudad lleva su nombre. La frase «¡Que se rinda su abuela!» es la que la tradición le atribuye. ¿Tú qué dices?\n\nFuentes:\n- Correo del Sur (Bolivia) y Wikipedia: combate de Topáter\n- Cooperativa/EFE (2007): homenaje en Calama y traslado de 1952\n- Eju.tv y Los Tiempos (Bolivia): restos y Día del Mar\n- Radio Universidad de Chile y Calama en Línea: aniversario y plaza 23 de Marzo\n- Emol (10-04-2007): placa en el Regimiento Topáter con los ministros de Defensa de Chile y Bolivia\n\nImágenes de Wikimedia Commons: retrato de Eduardo Avaroa (dominio público); «Abaroa Batalla de Calama» (dominio público); mapa de A. Machuca, 1926 (dominio público); «Afluente del Rio Loa en Calama», José Luis Rojas (CC BY-SA 4.0); «Eduardo Abaroa, La Paz, Bolivia», Camil Mendoza (CC BY-SA 4.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#bolivia",
+    "#chile",
+    "#calama"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-abaroa-calama",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "CALAMA — EL HÉROE DEL TOPÁTER",
+    "acento": "coral",
+    "gancho": {
+      "texto": "Cada 23 de marzo, la ciudad chilena de Calama celebra su aniversario, y Bolivia honra al héroe que murió defendiéndola. Se llamaba Eduardo Abaroa.",
+      "rotulo": "CALAMA",
+      "planos": [
+        {
+          "centro": [
+            -68.7,
+            -21.6
+          ],
+          "zoom": 5.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.93,
+            -22.46
+          ],
+          "zoom": 7.6,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "Bolivia"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -69.9,
+          "lat": -23.4,
+          "mirar": [
+            -68.93,
+            -22.46
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "BO",
+          "lon": -67.4,
+          "lat": -20.6,
+          "mirar": [
+            -68.93,
+            -22.46
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -68.93,
+          "lat": -22.46,
+          "texto": "CALAMA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Eduardo Avaroa. c. 1870–1880.jpg",
+          "buscar": "Eduardo Avaroa c. 1870–1880",
+          "pie": "EDUARDO ABAROA · RETRATO",
+          "aparecerEn": "Abaroa",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "23 de marzo",
+        "Calama",
+        "Bolivia",
+        "Eduardo Abaroa"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "En 1879, Calama era boliviana: un oasis junto al río Loa. Abaroa, nacido en San Pedro de Atacama, tenía ahí una finca.",
+        "rotulo": {
+          "texto": "1879",
+          "dice": "1879"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.93,
+              -22.46
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.6,
+              -22.7
+            ],
+            "zoom": 7.9,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Atacama"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.3,
+            "lat": -22.35,
+            "texto": "RÍO LOA",
+            "tipo": "rio",
+            "aparecerEn": "Loa"
+          },
+          {
+            "lon": -68.2,
+            "lat": -22.91,
+            "texto": "SAN PEDRO DE ATACAMA",
+            "tipo": "pin",
+            "aparecerEn": "Atacama"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Afluente del Rio Loa en Calama, (foto José Rojas).jpg",
+            "buscar": "Afluente del Rio Loa en Calama",
+            "pie": "RÍO LOA · CALAMA HOY",
+            "aparecerEn": "oasis",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1879",
+          "boliviana",
+          "río Loa",
+          "finca"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile ya había ocupado Antofagasta. El 23 de marzo, más de quinientos soldados chilenos llegaron al vado de Topáter. Los esperaban unos 135 bolivianos, casi todos soldados, junto a dos puentes destruidos.",
+        "rotulo": {
+          "texto": "135",
+          "dice": "135"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.6,
+              -23.05
+            ],
+            "zoom": 6.9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.9,
+              -22.46
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Topáter"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.4,
+            "lat": -23.65,
+            "texto": "ANTOFAGASTA",
+            "tipo": "pin",
+            "aparecerEn": "Antofagasta"
+          },
+          {
+            "lon": -68.9,
+            "lat": -22.46,
+            "texto": "TOPÁTER",
+            "tipo": "pin",
+            "aparecerEn": "Topáter"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "+500 vs 135",
+            "sub": "23 DE MARZO DE 1879",
+            "tipo": "cifra",
+            "icono": "⚔️",
+            "aparecerEn": "135",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Mapa toma de calama 1879 (A.Machuca).png",
+            "buscar": "Mapa toma de calama 1879",
+            "pie": "MAPA DE LA TOMA DE CALAMA · 1926",
+            "aparecerEn": "puentes",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Antofagasta",
+          "quinientos",
+          "Topáter",
+          "135"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Casi todos se retiraron. Abaroa se quedó en el puente. Según la tradición, cuando le pidieron rendirse, respondió: ¿Rendirme yo? ¡Que se rinda su abuela! Dos balas lo mataron.",
+        "rotulo": {
+          "texto": "SE QUEDÓ",
+          "dice": "quedó"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.9,
+              -22.46
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.9,
+              -22.46
+            ],
+            "zoom": 10.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "balas"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Abaroa Batalla de Calama.jpg",
+            "buscar": "Abaroa Batalla de Calama",
+            "pie": "LOS DEFENSORES · REPRESENTACIÓN DE 1920",
+            "aparecerEn": "tradición",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "se quedó",
+          "tradición",
+          "Dos balas"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Lo enterraron los chilenos, en Calama. En 1952, soldados chilenos llevaron sus restos con honores hasta la frontera, donde los recibió el Ejército boliviano. Hoy descansan en La Paz.",
+        "rotulo": {
+          "texto": "1952",
+          "dice": "1952"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.93,
+              -22.46
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.4,
+              -19.6
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "frontera"
+          },
+          {
+            "centro": [
+              -68.15,
+              -16.5
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Paz"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.15,
+            "lat": -16.5,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": "Paz"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -69.9,
+            "lat": -21.0,
+            "mirar": [
+              -68.15,
+              -16.5
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "frontera"
+          },
+          {
+            "pais": "BO",
+            "lon": -66.8,
+            "lat": -18.6,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "frontera"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1952",
+            "sub": "VUELVE A BOLIVIA",
+            "tipo": "cifra",
+            "icono": "🕊️",
+            "aparecerEn": "1952",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Eduardo Abaroa, La Paz, Bolivia.jpg",
+            "buscar": "Eduardo Abaroa, La Paz, Bolivia",
+            "pie": "MONUMENTO A ABAROA · LA PAZ HOY",
+            "aparecerEn": "descansan",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "los chilenos",
+          "1952",
+          "con honores",
+          "La Paz"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En 2007, Chile le rindió homenaje en Calama: una placa en el Regimiento Topáter, con los ministros de Defensa de los dos países. Y una calle del centro lleva su nombre, a pocas cuadras de la plaza 23 de Marzo.",
+        "rotulo": {
+          "texto": "PLACA",
+          "dice": "placa"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.93,
+              -22.46
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.93,
+              -22.46
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "calle"
+          },
+          {
+            "centro": [
+              -68.927,
+              -22.464
+            ],
+            "zoom": 11.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "plaza"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.926,
+            "lat": -22.466,
+            "texto": "CALLE ABAROA",
+            "tipo": "pin",
+            "aparecerEn": "calle"
+          },
+          {
+            "lon": -68.927,
+            "lat": -22.4624,
+            "texto": "PLAZA 23 DE MARZO",
+            "tipo": "pin",
+            "aparecerEn": "plaza"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2007",
+            "sub": "HOMENAJE EN CALAMA",
+            "tipo": "cifra",
+            "icono": "🎖️",
+            "aparecerEn": "2007",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "2007",
+          "placa",
+          "Regimiento Topáter",
+          "ministros de Defensa"
+        ]
+      }
+    ],
+    "remate": "¿Abaroa es un héroe solo de Bolivia, o también de Calama?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.7,
+          -21.6
+        ],
+        "zoom": 6.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -67.6,
+        "lat": -20.4,
+        "texto": "¿SOLO DE BOLIVIA?"
+      },
+      {
+        "lon": -69.6,
+        "lat": -22.9,
+        "texto": "¿TAMBIÉN DE CALAMA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Correo del Sur (Bolivia, 2016): 135 defensores bolivianos (9 civiles y 126 de uniforme) frente a 544 soldados chilenos",
+        "url": "https://correodelsur.com/ecos/20160320/valentin-navarro-y-los-heroes-de-calama.html"
+      },
+      {
+        "texto": "Wikipedia: Batalla de Topáter (vado de Topáter, dos puentes destruidos, 554 chilenos y 135 bolivianos; Calama en el Litoral boliviano)",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Top%C3%A1ter"
+      },
+      {
+        "texto": "Wikipedia: Eduardo Abaroa (San Pedro de Atacama; sepultado en Calama; restos repatriados en 1952; placa en el Regimiento Topáter en 2007)",
+        "url": "https://es.wikipedia.org/wiki/Eduardo_Abaroa"
+      },
+      {
+        "texto": "Biografías y Vidas: dos disparos acabaron con su vida; los chilenos lo enterraron en el cementerio de Calama; frase atribuida",
+        "url": "https://www.biografiasyvidas.com/biografia/a/abaroa.htm"
+      },
+      {
+        "texto": "Cooperativa/EFE (10-04-2007): homenaje a Abaroa en Calama organizado por autoridades chilenas; traslado de 1952 con honores hasta la frontera",
+        "url": "https://cooperativa.cl/noticias/pais/relaciones-exteriores/bolivia/bolivia-espera-cerrar-paginas-del-pasado-y-tener-una/2007-04-10/094449.html"
+      },
+      {
+        "texto": "Emol (10-04-2007): placa recordatoria en el Regimiento Topáter; homenaje encabezado por los ministros de Defensa José Goñi y Walker San Miguel",
+        "url": "https://www.emol.com/noticias/nacional/2007/04/10/252202/heroe-boliviano-a-chilenos-que-le-pedian-rendirse-que-se-rinda-tu-abuela-carajo.html"
+      },
+      {
+        "texto": "Eju.tv (Bolivia, 2024): el 23 de marzo de 1952 la familia Abaroa devolvió los restos del héroe a Bolivia",
+        "url": "https://eju.tv/?p=4191246"
+      },
+      {
+        "texto": "Los Tiempos (Bolivia, 2025): Día del Mar; traslado de los restos de Abaroa a la plaza que lleva su nombre en La Paz",
+        "url": "https://www.lostiempos.com/actualidad/pais/20250323/luis-arce-lidera-actos-conmemoracion-al-146deg-aniversario-heroica-defensa"
+      },
+      {
+        "texto": "Emol/EFE (2019): Bolivia conmemora el Día del Mar el 23 de marzo; ocupación de Antofagasta el 14 de febrero de 1879",
+        "url": "https://www.emol.com/noticias/Internacional/2019/03/23/942154/Bolivia-celebra-su-Dia-del-Mar-y-homenajea-a-uno-de-sus-heroes-de-la-Guerra-del-Pacifico-contra-Chile.html"
+      },
+      {
+        "texto": "Radio Universidad de Chile (2013): el 23 de marzo Calama celebra su aniversario desde su anexión a Chile en 1879",
+        "url": "https://radio.uchile.cl/2013/03/17/calama-celebra-aniversario-con-nuevas-movilizaciones-en-demandas-de-mayores-recursos/"
+      },
+      {
+        "texto": "Calama en Línea (2024): la plaza principal de Calama se llama 23 de Marzo",
+        "url": "https://noticias.calamaenlinea.cl/?p=50296"
+      },
+      {
+        "texto": "Codelco, información turística de Calama: Ex-Finca Abaroa, de Eduardo Abaroa Hidalgo",
+        "url": "https://codelco.com/flipbook/innovacion/codelcodigital6/infocalama.html"
+      },
+      {
+        "texto": "OpenStreetMap: calle Abaroa y plaza 23 de Marzo, Calama",
+        "url": "https://www.openstreetmap.org/way/512416044"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 3,
+      "centro": [
+        -68.7,
+        -21.6
+      ],
+      "zoomInicial": 5.4,
+      "zoomFinal": 7.6,
+      "paises": [
+        "Chile",
+        "Bolivia",
+        "Argentina",
+        "Peru"
+      ],
+      "lineas": [
+        {
+          "id": "restos",
+          "puntos": [
+            [
+              -68.93,
+              -22.46
+            ],
+            [
+              -68.6,
+              -21.6
+            ],
+            [
+              -68.3,
+              -20.3
+            ],
+            [
+              -68.2,
+              -18.5
+            ],
+            [
+              -68.15,
+              -16.5
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "frontera",
+          "etiqueta": "1952 · LOS RESTOS"
+        },
+        {
+          "id": "avance",
+          "puntos": [
+            [
+              -70.4,
+              -23.65
+            ],
+            [
+              -69.6,
+              -23.2
+            ],
+            [
+              -69.2,
+              -22.7
+            ],
+            [
+              -68.9,
+              -22.46
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "llegaron",
+          "etiqueta": "AVANCE CHILENO"
+        }
+      ]
+    }
+  }
+}

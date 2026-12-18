@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-18-frontera-todo-cambia-numhauser",
+  "canal": "linea-punteada",
+  "titulo": "Vetaron a Mercedes Sosa en Viña y cantó una canción chilena 🇨🇱🇦🇷",
+  "ranura": "2026-12-24T12:00",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "194 palabras, ~89,8 s, título 64 chars, schema+fórmula+cámara OK",
+    "camara": "14 planos en 90,2 s, 6,44 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 4, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4},
+  "promedio": 4.0,
+  "motivos": [
+    "Fuentes abiertas por el revisor y fieles a la voz: Emol 1993 (Cofré y Bianchi se oponen a 'un extranjero en el jurado'; 'el veto... obliga a rechazar la invitación'; alcalde Rodrigo González 'espectáculo lamentable'; clausura con Heredia y Gieco cantando 'Todo cambia'); Radio UChile (Quilapayún jul-1965; Numhauser grabó en 1982; versión de Sosa 1984); Cancioneros (1965-67, Suecia, Åkarp cerca de Malmö, 2016 con su hijo); Gob. AR (París y Madrid, regreso 18-02-1982); Rolling Stone (≈350 detenidos en La Plata, Teatro Ópera 18–28 feb 1982). La fecha de la detención se omite correctamente (1978/1979 discrepan). Ninguna cifra o fecha falsa.",
+    "Sin bando: el remate es pregunta con ¿SÍ?/¿NO? y la voz atribuye la oposición a nombres concretos y la reacción del alcalde como cita; no hay verso de la letra (solo el título). Sin foto de persona viva. No repite 'Gracias a la vida' (i5XhbhB_nCY): abre en una escena de 1993, no en un error de 2025, y la pregunta es otra. Tema no publicado antes en el canal.",
+    "Está en el umbral (4,0): el gancho tiene dos ideas (veto + canción) y las escenas 1–4 son 'backstory' antes de volver a 1993; la estructura es clara pero la escena del giro llega tarde (≈ 60 % del Short). La escena 'hoy' (2016) es floja como huella."
+  ],
+  "cambios": [
+    "Escena 'giro': 'extranjera juzgando' — Emol dice 'extranjero' en general; mantener el matiz 'no quieren a una extranjera' como paráfrasis, sin implicar que fue por ser argentina específicamente (ya lo hace; no endurecer).",
+    "Cerrar la escena 'hoy' con un dato más fuerte que 'regrabó con su hijo' (p. ej. que Numhauser nunca regresó a vivir a Chile solo si una fuente lo confirma) o recortarla para acercar el remate; hoy cierra sobre un puente de Malmö sin conexión emocional.",
+    "Escena 4: 'muchos todavía creen que la escribió ella' (Billiken, nota periodística) — suavizar a 'a menudo se la atribuyen a ella' o dejar la fuente en descripción; y comprobar en el render que 'Todo cambia' no suene con audio de la canción."
+  ],
+  "hechos_dudosos": [
+    "Fecha de la detención en La Plata (1978 vs feb-1979): omitida a propósito.",
+    "Año de composición de la canción (1975 vs 1982): omitido a propósito.",
+    "Billiken (atribución popular a Sosa) es fuente blanda."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://www.emol.com/especiales/vina2008/historia-1993.asp",
+    "https://radio.uchile.cl/2016/02/01/cambia-todo-cambia-pero-nada-cambia/",
+    "https://www.argentina.gob.ar/node/325785",
+    "https://es.rollingstone.com/mercedes-sosa-y-la-vuelta-de-la-democracia-el-regreso-de-la-voz-mas-importante-del-folklore-argentino",
+    "https://www.cancioneros.com/at/893/0/biografia-de-julio-numhauser"
+  ]
+}

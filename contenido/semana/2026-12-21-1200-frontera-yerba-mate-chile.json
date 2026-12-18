@@ -1,0 +1,655 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-yerba-mate-chile",
+  "titulo": "Chile, 2.º comprador de yerba mate argentina. El 1.º: Siria 🇨🇱🇦🇷",
+  "descripcion": "Chile es el segundo comprador de la yerba mate argentina, con el 13 % de lo exportado entre enero y septiembre de 2025, según la Bolsa de Comercio de Rosario con datos del INDEC. El primero es Siria, con el 64 %.\nEn la colonia la yerba llegaba a Chile en carretas y mulas por Mendoza, y al independizarse era la bebida caliente más tomada del país; desde 1870 el té le ganó. En noviembre de 2026, la Aduana destruyó 25 toneladas de yerba retenida en Los Libertadores. ¿Tú qué dices?\n\nFuentes:\n- Bolsa de Comercio de Rosario (28-11-2025, datos INDEC): ene–sep 2025, Siria 64 %, Chile 13 %, España 6 %: https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/buenas-7\n- Bolsa de Comercio de Rosario (28-03-2025): inmigrantes sirios conocieron el mate en Argentina; 2024: Siria 77 %, Chile 14 %: https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/la-yerba-mate\n- Jeffs Munizaga (2017), Chile en el macrocircuito de la yerba mate, RIVAR (USACH): ruta colonial, 1805, el té desde 1870: https://www.redalyc.org/pdf/4695/469550538009.pdf\n- Argentina.gob.ar: Ley 26.871 (2013), mate infusión nacional; cultivo en Misiones y nordeste de Corrientes: https://www.argentina.gob.ar/pais/mate\n- Servicio Nacional de Aduanas (25-11-2026): 25.035 kg y 46.638 paquetes de yerba destruidos, Los Libertadores: https://www.aduana.cl/aduanas-destruye-mas-de-25-toneladas-de-yerba-mate-en-los-andes/aduana/2026-11-25/103613.html\n- La Tercera (2018): en el sur el mate es una vieja costumbre en torno al fogón: https://www.latercera.com/paula/la-ultima-chupada-del-mate/\n\nImágenes de Wikimedia Commons: «Un mate cebado», Siarhei Besarab (CC BY-SA 4.0); «Yerbal sobre la Ruta Provincial 223 en Ruiz de Montoya», Horacio Cambeiro (CC BY-SA 3.0); «Misiones - Raído de Yerba Mate», Leandro Kibisz (CC BY-SA 4.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#chile",
+    "#argentina",
+    "#yerbamate"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-yerba-mate-chile",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/JdUCY8-PSU8",
+    "cabecera": "CHILE — EL MATE QUE CRUZA LOS ANDES",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Chile es el segundo comprador de la yerba mate argentina: se lleva el 13 por ciento. El primero está a unos doce mil kilómetros: Siria.",
+      "rotulo": "13 %",
+      "planos": [
+        {
+          "centro": [
+            -64.0,
+            -31.0
+          ],
+          "zoom": 4.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -12.0,
+            4.0
+          ],
+          "zoom": 2.0,
+          "entrada": "zoom",
+          "deriva": 0.1,
+          "en": "Siria"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Syria",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": "Siria",
+          "quedarse": 1
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -64.5,
+          "lat": -35.5,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -71.2,
+          "lat": -28.5,
+          "mirar": "camara",
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "2.º",
+          "sub": "COMPRADOR DE YERBA ARGENTINA",
+          "tipo": "ranking",
+          "icono": "🧉",
+          "aparecerEn": "segundo",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "Chile",
+        "segundo comprador",
+        "13 por ciento",
+        "Siria"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Siria se lleva el 64 por ciento. En el siglo veinte, inmigrantes sirios conocieron el mate en Argentina, y el hábito terminó cruzando el océano.",
+        "rotulo": {
+          "texto": "64 %",
+          "dice": "64"
+        },
+        "planos": [
+          {
+            "centro": [
+              36.0,
+              34.0
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -10.0,
+              0.0
+            ],
+            "zoom": 2.0,
+            "entrada": "zoom",
+            "deriva": 0.1,
+            "en": "inmigrantes"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "64 %",
+            "sub": "DESTINOS · ENE–SEP 2025",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "SIRIA",
+                "valor": 64
+              },
+              {
+                "etiqueta": "CHILE",
+                "valor": 13
+              },
+              {
+                "etiqueta": "ESPAÑA",
+                "valor": 6
+              }
+            ],
+            "aparecerEn": "64",
+            "duracionSeg": 4
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": 36.29,
+            "lat": 33.51,
+            "texto": "DAMASCO",
+            "tipo": "pin",
+            "aparecerEn": "Siria"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -30.0,
+            "lat": -5.0,
+            "icono": "🚢",
+            "escala": 1,
+            "aparecerEn": "océano"
+          }
+        ],
+        "clave": [
+          "64 por ciento",
+          "inmigrantes sirios",
+          "océano"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Lo de Chile es más viejo. En la colonia, la yerba bajaba del Paraguay en carretas, pasaba por Mendoza y cruzaba la cordillera a lomo de mula.",
+        "rotulo": {
+          "texto": "LA COLONIA",
+          "dice": "colonia"
+        },
+        "planos": [
+          {
+            "centro": [
+              -62.0,
+              -29.5
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Mendoza"
+          },
+          {
+            "centro": [
+              -69.8,
+              -33.1
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "cordillera"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -57.58,
+            "lat": -25.28,
+            "texto": "ASUNCIÓN",
+            "tipo": "pin",
+            "aparecerEn": "Paraguay"
+          },
+          {
+            "lon": -68.84,
+            "lat": -32.89,
+            "texto": "MENDOZA",
+            "tipo": "pin",
+            "aparecerEn": "Mendoza"
+          },
+          {
+            "lon": -70.0,
+            "lat": -32.4,
+            "texto": "LOS ANDES",
+            "tipo": "region",
+            "aparecerEn": "cordillera"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -61.0,
+            "lat": -30.6,
+            "icono": "🛒",
+            "escala": 1,
+            "aparecerEn": "carretas"
+          },
+          {
+            "lon": -69.9,
+            "lat": -33.4,
+            "icono": "🐴",
+            "escala": 1,
+            "aparecerEn": "mula"
+          }
+        ],
+        "clave": [
+          "colonia",
+          "Paraguay",
+          "Mendoza",
+          "mula"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Hacia la independencia, el mate era la bebida caliente más tomada de Chile, en todas las clases sociales. Solo en ocho meses de 1805 se contaron más de nueve mil zurrones de yerba.",
+        "rotulo": {
+          "texto": "1805",
+          "dice": "1805"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 8.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "zurrones"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Chile"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "9.268",
+            "sub": "ZURRONES DE YERBA · 8 MESES DE 1805",
+            "tipo": "cifra",
+            "icono": "🧉",
+            "aparecerEn": "nueve",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Un mate cebado.jpg",
+            "buscar": "Un mate cebado",
+            "pie": "MATE EN CALABAZA",
+            "aparecerEn": "bebida",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "bebida caliente",
+          "todas las clases",
+          "1805",
+          "zurrones"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Desde 1870, el té le ganó. Comerciantes británicos lo empujaron con avisos en El Mercurio de Valparaíso, y el mate quedó como costumbre del sur, junto al fogón.",
+        "rotulo": {
+          "texto": "EL TÉ",
+          "dice": "té"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.62,
+              -33.05
+            ],
+            "zoom": 8.4,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.5,
+              -41.0
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "sur"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.62,
+            "lat": -33.05,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Valparaíso"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1870",
+            "sub": "EL TÉ LE GANA AL MATE",
+            "tipo": "cifra",
+            "icono": "🫖",
+            "aparecerEn": "1870",
+            "duracionSeg": 3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -73.0,
+            "lat": -38.5,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "sur"
+          },
+          {
+            "pais": "GB",
+            "lon": -69.6,
+            "lat": -37.0,
+            "mirar": [
+              -71.62,
+              -33.05
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "británicos"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -72.8,
+            "lat": -41.5,
+            "icono": "🔥",
+            "escala": 1,
+            "aparecerEn": "fogón"
+          }
+        ],
+        "clave": [
+          "1870",
+          "británicos",
+          "El Mercurio",
+          "fogón"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La planta crece en Misiones y Corrientes. En 2013, una ley argentina declaró al mate infusión nacional. Y su segundo cliente sigue al otro lado de los Andes.",
+        "rotulo": {
+          "texto": "LEY 26.871",
+          "dice": "ley"
+        },
+        "planos": [
+          {
+            "centro": [
+              -63.0,
+              -31.0
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -55.0,
+              -27.0
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Misiones"
+          },
+          {
+            "centro": [
+              -64.0,
+              -31.0
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.1,
+            "en": "Andes"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -55.0,
+            "lat": -27.0,
+            "texto": "MISIONES",
+            "tipo": "region",
+            "aparecerEn": "Misiones"
+          },
+          {
+            "lon": -57.8,
+            "lat": -28.6,
+            "texto": "CORRIENTES",
+            "tipo": "region",
+            "aparecerEn": "Corrientes"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Yerbal sobre la Ruta Provincial 223 en Ruiz de Montoya, Misiones, Argentina.jpg",
+            "buscar": "Yerbal Ruiz de Montoya Misiones",
+            "pie": "YERBAL · MISIONES, HOY",
+            "aparecerEn": "planta",
+            "duracionSeg": 3
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Misiones - Raído de Yerba Mate.jpg",
+            "buscar": "Misiones Raído de Yerba Mate",
+            "pie": "COSECHA EN RAÍDOS · MISIONES",
+            "duracionSeg": 2.5
+          }
+        ],
+        "clave": [
+          "Misiones",
+          "2013",
+          "infusión nacional",
+          "segundo cliente"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Y la yerba sigue cruzando la cordillera. En noviembre, la Aduana chilena destruyó 25 toneladas de yerba retenida sobre todo en Los Libertadores: más de 46 mil paquetes sin papeles sanitarios.",
+        "rotulo": {
+          "texto": "25 TONELADAS",
+          "dice": "25"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.9,
+              -33.0
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.07,
+              -32.83
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Libertadores"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.07,
+            "lat": -32.83,
+            "texto": "LOS LIBERTADORES",
+            "tipo": "pin",
+            "aparecerEn": "Libertadores"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "46.638",
+            "sub": "PAQUETES DESTRUIDOS · NOV 2026",
+            "tipo": "cifra",
+            "icono": "📦",
+            "aparecerEn": "46",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "cordillera",
+          "Aduana",
+          "25 toneladas",
+          "Los Libertadores"
+        ]
+      }
+    ],
+    "remate": "¿El mate ya es también chileno, o sigue siendo argentino?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -66.0,
+          -31.0
+        ],
+        "zoom": 5.0,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -64.0,
+        "lat": -29.0,
+        "texto": "¿ARGENTINO?"
+      },
+      {
+        "lon": -71.5,
+        "lat": -36.0,
+        "texto": "¿O TAMBIÉN CHILENO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Bolsa de Comercio de Rosario (28-11-2025, datos INDEC): ene–sep 2025, Siria 64 %, Chile 13 %, España 6 %",
+        "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/buenas-7"
+      },
+      {
+        "texto": "Bolsa de Comercio de Rosario (28-03-2025): inmigrantes sirios conocieron el mate en Argentina; 2024: Siria 77 %, Chile 14 %",
+        "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/la-yerba-mate"
+      },
+      {
+        "texto": "Jeffs Munizaga (2017), Chile en el macrocircuito de la yerba mate, RIVAR (USACH): ruta colonial, 1805, el té desde 1870",
+        "url": "https://www.redalyc.org/pdf/4695/469550538009.pdf"
+      },
+      {
+        "texto": "Argentina.gob.ar: Ley 26.871 (2013), mate infusión nacional; cultivo en Misiones y nordeste de Corrientes",
+        "url": "https://www.argentina.gob.ar/pais/mate"
+      },
+      {
+        "texto": "Servicio Nacional de Aduanas (25-11-2026): 25.035 kg y 46.638 paquetes de yerba destruidos, Los Libertadores",
+        "url": "https://www.aduana.cl/aduanas-destruye-mas-de-25-toneladas-de-yerba-mate-en-los-andes/aduana/2026-11-25/103613.html"
+      },
+      {
+        "texto": "La Tercera (2018): en el sur el mate es una vieja costumbre en torno al fogón",
+        "url": "https://www.latercera.com/paula/la-ultima-chupada-del-mate/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -64.0,
+        -31.0
+      ],
+      "zoomInicial": 4.6,
+      "zoomFinal": 5.0,
+      "paises": [
+        "Argentina",
+        "Chile",
+        "Syria"
+      ],
+      "lineas": [
+        {
+          "id": "ruta-colonial",
+          "puntos": [
+            [
+              -57.58,
+              -25.28
+            ],
+            [
+              -60.7,
+              -31.63
+            ],
+            [
+              -64.18,
+              -31.42
+            ],
+            [
+              -68.84,
+              -32.89
+            ],
+            [
+              -70.07,
+              -32.83
+            ],
+            [
+              -70.65,
+              -33.45
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "carretas",
+          "etiqueta": "RUTA DE LA YERBA"
+        }
+      ]
+    }
+  }
+}

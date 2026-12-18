@@ -1,0 +1,688 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-arica-tacna-cruce",
+  "titulo": "52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪",
+  "descripcion": "Más de 52 mil chilenos se atendieron en 2023 en un solo hospital de Tacna, según el propio Hospital de la Solidaridad: casi una de cada cuatro de sus atenciones. En 2024, Migraciones del Perú contó unas 850 mil entradas de chilenos por Santa Rosa, más de tres veces la población de la región de Arica. Lo más pedido son ojos y dientes; la Superintendencia de Salud ya lo advertía en 2005. Y según el Minsal, en enero de 2025 Arica tenía la espera dental pública más corta de Chile. ¿Ventaja de la frontera o falla de Chile?\n\nFuentes:\n- Hospital de la Solidaridad (SISOL, Perú), 23-04-2024: 52.600 chilenos en Tacna en 2023, casi 25 % de las atenciones; oftalmología y odontología; hasta 11 horas de viaje; visita de Taltal: https://www.gob.pe/institucion/sisol/noticias/942895-hospital-de-la-solidaridad-recibe-autoridades-de-antofagasta-ante-gran-demanda-de-chilenos\n- Andina (Perú), 01-05-2025: unos 850.000 chilenos entraron por Santa Rosa en 2024 (Migraciones); consulta dental de 60–70 soles según BioBío: https://andina.pe/agencia/noticia-how-did-tacna-become-the-favorite-destination-for-chilean-tourism-1027921.aspx\n- Emol/INE, 27-03-2025: Censo 2024, Arica y Parinacota, 244.569 personas: https://www.emol.com/noticias/Nacional/2025/03/27/1161770/censo-primeros-resultados.html\n- ChileAtiende: salvoconducto Arica–Tacna, sin pasaporte, un año, $1.960: https://chileatiende.gob.cl/fichas/13915-salvoconducto-arica-tacna\n- Diario Oficial, 03-07-2024: salvoconducto del Convenio de 1931 (D.S. 174): https://www.diariooficial.interior.gob.cl/publicaciones/2024/07/03/43890/01/2512703.pdf\n- Superintendencia de Salud, 10-10-2005: letreros y «jaladores» con comisión en Tacna: https://www.superdesalud.gob.cl/noticias/2005/10/atenciones-en-tacna/\n- Minsal, 22-01-2025: Hospital de Arica, mediana de 136 días en consultas odontológicas; el Servicio de Salud Arica, primer lugar del país (Chile: 238): https://www.minsal.cl/?p=99049\n\nFotos de Wikimedia Commons: «CF Chacalluta 01» (CC BY 3.0 CL); «Essalud Tacna - panoramio» (CC BY-SA 3.0); «Av. Bolognesi» (CC0); «Taltal (53612756015)» (CC BY 2.0); «Hospital Juan Noe, Arica,» (CC BY-SA 4.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#fronteras",
+    "#chile",
+    "#peru",
+    "#arica"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-arica-tacna-cruce",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+    "cabecera": "ARICA — TACNA: AL DOCTOR EN PERÚ",
+    "acento": "coral",
+    "gancho": {
+      "texto": "Más de 52 mil chilenos se atendieron en 2023 en un solo hospital de Tacna, en Perú. Son casi una de cada cuatro de sus atenciones.",
+      "rotulo": "TACNA",
+      "planos": [
+        {
+          "centro": [
+            -70.28,
+            -18.25
+          ],
+          "zoom": 8.0,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.25,
+            -18.01
+          ],
+          "zoom": 9.6,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "hospital"
+        },
+        {
+          "centro": [
+            -70.25,
+            -18.01
+          ],
+          "zoom": 10.4,
+          "entrada": "corte",
+          "deriva": 0.2,
+          "en": "cuatro"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "violeta",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -70.0,
+          "lat": -18.62,
+          "mirar": [
+            -70.25,
+            -18.01
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "desaparecerEn": "hospital"
+        },
+        {
+          "pais": "PE",
+          "lon": -70.05,
+          "lat": -17.85,
+          "mirar": [
+            -70.31,
+            -18.48
+          ],
+          "expresion": "normal",
+          "escala": 1.0,
+          "aparecerEn": 0,
+          "desaparecerEn": "hospital"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.31,
+          "lat": -18.48,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": 0
+        },
+        {
+          "lon": -70.25,
+          "lat": -18.01,
+          "texto": "TACNA",
+          "tipo": "pin",
+          "aparecerEn": 0
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "+52.600",
+          "sub": "CHILENOS EN UN HOSPITAL · 2023",
+          "tipo": "cifra",
+          "icono": "🏥",
+          "aparecerEn": "52",
+          "duracionSeg": 3.2
+        }
+      ],
+      "clave": [
+        "52 mil chilenos",
+        "Tacna",
+        "una de cada cuatro"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "En 2024, Migraciones del Perú contó unas 850 mil entradas de chilenos por Santa Rosa. El censo de ese año halló menos de 245 mil personas en toda la región de Arica.",
+        "rotulo": {
+          "texto": "850 MIL",
+          "dice": "850"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.33,
+              -18.32
+            ],
+            "zoom": 10.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.33,
+              -18.32
+            ],
+            "zoom": 10.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Rosa"
+          },
+          {
+            "centro": [
+              -70.0,
+              -18.45
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "región"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.33,
+            "lat": -18.32,
+            "texto": "CHACALLUTA · SANTA ROSA",
+            "tipo": "pin",
+            "aparecerEn": "Santa"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:CF Chacalluta 01.jpg",
+            "buscar": "CF Chacalluta",
+            "pie": "COMPLEJO CHACALLUTA · CHILE",
+            "aparecerEn": "Rosa",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "850 MIL",
+            "sub": "ENTRADAS (VIAJES) · POBLACIÓN CENSO",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "ENTRADAS 2024",
+                "valor": 850000
+              },
+              {
+                "etiqueta": "REGIÓN ARICA",
+                "valor": 244569
+              }
+            ],
+            "aparecerEn": "región",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "850 mil",
+          "Santa Rosa",
+          "245 mil"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El Registro Civil chileno emite un salvoconducto para ir a Tacna sin pasaporte, por menos de dos mil pesos. Viene de un convenio de 1931.",
+        "rotulo": {
+          "texto": "SIN PASAPORTE",
+          "dice": "pasaporte"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.28,
+              -18.25
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.28,
+              -18.25
+            ],
+            "zoom": 9.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "pasaporte"
+          },
+          {
+            "centro": [
+              -70.28,
+              -18.25
+            ],
+            "zoom": 9.6,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "1931"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.31,
+            "lat": -18.4,
+            "icono": "📄",
+            "escala": 1.1,
+            "aparecerEn": "salvoconducto"
+          },
+          {
+            "lon": -70.27,
+            "lat": -18.1,
+            "icono": "🚌",
+            "escala": 1.0,
+            "aparecerEn": "Tacna"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "$1.960",
+            "sub": "SALVOCONDUCTO · VALE UN AÑO",
+            "tipo": "cifra",
+            "icono": "📄",
+            "aparecerEn": "pesos",
+            "duracionSeg": 3.2
+          }
+        ],
+        "clave": [
+          "salvoconducto",
+          "sin pasaporte",
+          "1931"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "¿A qué van? Sobre todo, a oftalmología y odontología. Según chilenos entrevistados por BioBío, una consulta dental costaba unos 15 mil pesos.",
+        "rotulo": {
+          "texto": "OJOS Y DIENTES",
+          "dice": "odontología"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.25,
+              -18.01
+            ],
+            "zoom": 10.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.25,
+              -18.01
+            ],
+            "zoom": 11.0,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "BioBío"
+          },
+          {
+            "centro": [
+              -70.25,
+              -18.01
+            ],
+            "zoom": 11.4,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "costaba"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Essalud Tacna - panoramio.jpg",
+            "buscar": "Essalud Tacna",
+            "pie": "ESSALUD · UN HOSPITAL DE TACNA",
+            "aparecerEn": "oftalmología",
+            "duracionSeg": 4
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.28,
+            "lat": -17.97,
+            "icono": "👓",
+            "escala": 1.0,
+            "aparecerEn": "oftalmología"
+          },
+          {
+            "lon": -70.22,
+            "lat": -17.97,
+            "icono": "🦷",
+            "escala": 1.0,
+            "aparecerEn": "odontología"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "S/ 60–70",
+            "sub": "SEGÚN CHILENOS ENTREVISTADOS",
+            "tipo": "cifra",
+            "icono": "🦷",
+            "aparecerEn": "costaba",
+            "duracionSeg": 3.2
+          }
+        ],
+        "clave": [
+          "oftalmología",
+          "odontología",
+          "15 mil pesos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "No es nuevo. En 2005, la Superintendencia de Salud de Chile ya describía los letreros de dentistas de Tacna, y jaladores que cobraban comisión por cada paciente.",
+        "rotulo": {
+          "texto": "2005",
+          "dice": "2005"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.25,
+              -18.01
+            ],
+            "zoom": 11.6,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.252,
+              -18.012
+            ],
+            "zoom": 12.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "letreros"
+          },
+          {
+            "centro": [
+              -70.252,
+              -18.012
+            ],
+            "zoom": 12.5,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "comisión"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Av. Bolognesi.jpg",
+            "buscar": "Av. Bolognesi Tacna",
+            "pie": "AVENIDA BOLOGNESI · TACNA HOY",
+            "aparecerEn": "jaladores",
+            "duracionSeg": 4
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.25,
+            "lat": -17.995,
+            "icono": "🪧",
+            "escala": 1.0,
+            "aparecerEn": "letreros"
+          }
+        ],
+        "clave": [
+          "Superintendencia de Salud",
+          "jaladores",
+          "comisión"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 2024, el hospital anunció una visita de autoridades de Taltal, en Antofagasta, a ver por qué lo buscan tantos chilenos. Según él, algunos viajan hasta once horas.",
+        "rotulo": {
+          "texto": "TALTAL",
+          "dice": "Taltal"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -21.7
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.485,
+              -25.405
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Taltal"
+          },
+          {
+            "centro": [
+              -70.4,
+              -21.7
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Según"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.485,
+            "lat": -25.405,
+            "texto": "TALTAL",
+            "tipo": "pin",
+            "aparecerEn": "Taltal"
+          },
+          {
+            "lon": -70.25,
+            "lat": -18.01,
+            "texto": "TACNA",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Taltal (53612756015).jpg",
+            "buscar": "Taltal",
+            "pie": "COSTA DE TALTAL",
+            "aparecerEn": "buscan",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "11 HORAS",
+            "sub": "DE VIAJE PARA ATENDERSE",
+            "tipo": "cifra",
+            "icono": "🚌",
+            "aparecerEn": "once",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Taltal",
+          "Antofagasta",
+          "once horas"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y según el Minsal, en enero de 2025 Arica tenía la espera dental pública más corta de Chile: 136 días. Aun así, más de cuatro meses.",
+        "rotulo": {
+          "texto": "136 DÍAS",
+          "dice": "136"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -20.0
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.31,
+              -18.48
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "enero"
+          },
+          {
+            "centro": [
+              -70.31,
+              -18.48
+            ],
+            "zoom": 10.8,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "meses"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Hospital Juan Noe, Arica,.jpg",
+            "buscar": "Hospital Juan Noe Arica",
+            "pie": "HOSPITAL DE ARICA · 2022",
+            "aparecerEn": "Arica",
+            "duracionSeg": 4
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -70.05,
+            "lat": -18.7,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "136"
+          },
+          {
+            "pais": "PE",
+            "lon": -70.05,
+            "lat": -18.15,
+            "mirar": [
+              -70.31,
+              -18.48
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "136"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "136 DÍAS",
+            "sub": "ESPERA DENTAL · ARICA VS. CHILE",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "ARICA",
+                "valor": 136
+              },
+              {
+                "etiqueta": "CHILE",
+                "valor": 238
+              }
+            ],
+            "aparecerEn": "136",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Minsal",
+          "más corta de Chile",
+          "cuatro meses"
+        ]
+      }
+    ],
+    "remate": "¿Atenderse en Tacna es una ventaja de la frontera, o una falla de Chile?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70.28,
+          -18.25
+        ],
+        "zoom": 8.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.05,
+        "lat": -17.85,
+        "texto": "¿VENTAJA DE FRONTERA?"
+      },
+      {
+        "lon": -70.0,
+        "lat": -18.75,
+        "texto": "¿O FALLA DE CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Hospital de la Solidaridad (SISOL, Perú), 23-04-2024: 52.600 chilenos en Tacna en 2023, casi 25 % de las atenciones; oftalmología y odontología; hasta 11 horas de viaje; visita de Taltal",
+        "url": "https://www.gob.pe/institucion/sisol/noticias/942895-hospital-de-la-solidaridad-recibe-autoridades-de-antofagasta-ante-gran-demanda-de-chilenos"
+      },
+      {
+        "texto": "Andina (Perú), 01-05-2025: unos 850.000 chilenos entraron por Santa Rosa en 2024 (Migraciones); consulta dental de 60–70 soles según BioBío",
+        "url": "https://andina.pe/agencia/noticia-how-did-tacna-become-the-favorite-destination-for-chilean-tourism-1027921.aspx"
+      },
+      {
+        "texto": "Emol/INE, 27-03-2025: Censo 2024, Arica y Parinacota, 244.569 personas",
+        "url": "https://www.emol.com/noticias/Nacional/2025/03/27/1161770/censo-primeros-resultados.html"
+      },
+      {
+        "texto": "ChileAtiende: salvoconducto Arica–Tacna, sin pasaporte, un año, $1.960",
+        "url": "https://chileatiende.gob.cl/fichas/13915-salvoconducto-arica-tacna"
+      },
+      {
+        "texto": "Diario Oficial, 03-07-2024: salvoconducto del Convenio de 1931 (D.S. 174)",
+        "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/07/03/43890/01/2512703.pdf"
+      },
+      {
+        "texto": "Superintendencia de Salud, 10-10-2005: letreros y «jaladores» con comisión en Tacna",
+        "url": "https://www.superdesalud.gob.cl/noticias/2005/10/atenciones-en-tacna/"
+      },
+      {
+        "texto": "Minsal, 22-01-2025: Hospital de Arica, mediana de 136 días en consultas odontológicas; el Servicio de Salud Arica, primer lugar del país (Chile: 238)",
+        "url": "https://www.minsal.cl/?p=99049"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -70.28,
+        -18.25
+      ],
+      "zoomInicial": 8.0,
+      "zoomFinal": 8.6,
+      "paises": [
+        "Peru",
+        "Chile",
+        "Bolivia"
+      ],
+      "lineas": [
+        {
+          "id": "frontera",
+          "fronteraEntre": [
+            "Chile",
+            "Peru"
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 1,
+          "dice": "Santa",
+          "etiqueta": "FRONTERA"
+        }
+      ]
+    }
+  }
+}

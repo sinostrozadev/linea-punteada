@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-18-frontera-antofagasta-boliviana",
+  "canal": "linea-punteada",
+  "titulo": "Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱",
+  "ranura": "2026-12-27T12:00",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "225 palabras, título 58 chars, schema+fórmula OK (estimador del validador: 107 s; ver nota de duración)",
+    "camara": "15 planos en 107,7 s estimados, 7,18 s/plano (≈ 11 planos/min a la duración real), 1 corte, 0 errores, 0 avisos",
+    "duracion_real_estimada": "El estimador por palabras sobreestima: bandeja 2026-12-15-frontera-hora-chile-argentina = 326 palabras → 114,1 s reales a +4 % (0,35 s/palabra). 225 palabras ≈ 79 s a +4 % y ≈ 70 s a +18 %: dentro de 62–95 s, pero a ~195 palabras/min."
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos verificados abriendo las fuentes: ley boliviana 23-02-1878 (Lexivox) 'a condicion de hacer efectivo, como mínimun, un impuesto de diez centavos en quintal de salitre exportado'; Tratado 1874 art. IV (25 años, sin más contribuciones a capitales chilenos); La Tercera 12-02-2022 (censo de la autoridad boliviana: 6.554 chilenos = 77,03 %; remate el 14-02; Zapata 'solo contaba con 40 efectivos'; salida por tierra a Cobija; vítores); es.wikipedia Ocupación de Antofagasta (Cochrane y O'Higgins llegan 6:10 del 14-02, Blanco Encalada en la bahía desde el 26-12; guarnición 35-40 retirada a Cobija; sin contratiempos; la compañía se negó a pagar; remate fijado 14-02-1879); Memoria Chilena (López 1866 reconocido como fundador; ocupación con Blanco Encalada, Cochrane y O'Higgins). El censo lo abrí en el PDF de González Pizarro (UdeC 2023, p. 19): 'total de 8.507 habitantes… Chilenos: 6.554; bolivianos: 1.226…' y el desglose cuadra con 8.507. SERMIG: el PDF solo me dejó leer gráficos (40,2 % = 49.813 personas de 124.006 extranjeros, consistente con la cita del informe); no pude leer la frase que lo asigna a Bolivia, la tomo del informe de verificación. Remate, 'sin resistencia', 'unos 40 hombres', 'la guarnición se retiró por tierra' están bien atribuidos (Zapata ya no se mueve en el guion).",
+    "Sin bando: Bolivia decía / Chile respondía con el mismo peso y su documento; la guerra se cuenta sin decir quién declaró primero. 'La compañía no pagó' va seguido de las dos posturas, no sesga. Tema no repetido (títulos de api.json 17-12 y bandeja: Armada, Arica, Haya, salitre pueblos fantasma; nada de Antofagasta/censo 1878).",
+    "Gancho 4: lugar + paradoja + 6.554 dentro de las primeras ~25 palabras, rótulo y mapa desde el cuadro 0; la primera frase mide ~29 palabras (la fórmula pide ≤ 24), podría partirse tras 'chilenos'. Giro 4: la coincidencia del remate del 14-02 con tres barcos de guerra es una inversión real con fecha y cifra, contada sin anunciarla. Cierre 4: 'hoy' con foto y tarjeta, remate de una palabra. Ritmo 4: 0 errores/0 avisos y ~11 cambios por minuto, pero 225 palabras con cifras largas ('6.554', '1.226', 'cuatro de cada diez') a +18 % (~195 p/min) cansa.",
+    "Duración: el 107 s del validador no es la duración real (ver maquina); con la voz real saldrá ~70 s a +18 % o ~79 s a +4 %, ambos dentro de 62–95 s. El largo en palabras no rompe el ritmo por sí mismo; el riesgo es la velocidad de la voz con números."
+  ],
+  "cambios": [
+    "Escena 'hoy': 'Hoy la cuenta se dio vuelta' compara cosas distintas (77 % de la población del distrito en 1878 vs 40,2 % de los EXTRANJEROS de la región en 2024). Los hechos son ciertos, pero 'se dio vuelta' sugiere una inversión de mayorías. Mejor: 'Hoy el flujo va al revés: según el Censo 2024, la mayor comunidad extranjera de la región de Antofagasta es la boliviana, cuatro de cada diez extranjeros.' y la tarjeta ya dice 'EXTRANJEROS', mantenerla.",
+    "Mapa con fronteras de hoy: en el cuadro 0 el pin de Antofagasta cae dentro del azul de Chile mientras la voz dice 'puerto de Bolivia', y el límite de 1874 recién aparece en la escena 3. Poner un pie 'FRONTERAS DE HOY' (o tarjeta chica) en el gancho, o dibujar el paralelo 24 punteado desde el cuadro 0, para que quede claro que Antofagasta estaba al norte del límite de 1874.",
+    "Bajar vozRitmo de +18 % a ~+10 % (≈ 74 s) o recortar ~15 palabras (p. ej. 'Con el salitre llegaron miles de peones' o la frase de Cobija) y partir la primera frase del gancho en dos, para que las cifras se entiendan. Verificar la duración real tras la síntesis (62–95 s). Menor: 'unos 8.500 habitantes' cubre el DISTRITO (incluye Salar del Carmen, etc.), y la tarjeta ya dice 'CENSO MUNICIPAL 1878': OK."
+  ],
+  "hechos_dudosos": [
+    "'Capitales chilenos y británicos' de la compañía: respaldado por Melbourne Clark (34 % británico) y literatura, no leí la fuente primaria de la composición accionaria.",
+    "Frase SERMIG 'Bolivia 40,2 %': leí solo las cifras del gráfico del PDF, no el párrafo; consistente con el informe de verificación."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://www.lexivox.org/norms/BO-L-18780223-3.xhtml",
+    "https://es.wikisource.org/wiki/Tratado_de_l%C3%ADmites_de_1874_entre_Bolivia_y_Chile",
+    "https://www.latercera.com/culto/2022/02/12/sangre-y-salitre-la-migracion-chilena-que-formo-antofagasta-y-la-crisis-que-detono-la-guerra-del-pacifico/",
+    "https://es.wikipedia.org/wiki/Ocupaci%C3%B3n_de_Antofagasta",
+    "https://www.memoriachilena.gob.cl/602/w3-article-3296.html",
+    "https://revistas.udec.cl/index.php/historia/article/view/11163/10153",
+    "https://serviciomigraciones.cl/wp-content/uploads/estudios/Minutas-Region/Antofagasta.pdf"
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-todo-cambia-numhauser",
+  "titulo": "Vetaron a Mercedes Sosa en Viña y cantó una canción chilena 🇨🇱🇦🇷",
+  "descripcion": "En el Festival de Viña del Mar de 1993, músicos chilenos se opusieron a que la argentina Mercedes Sosa fuera jurado de la competencia folclórica, y ella rechazó la invitación. La noche de cierre, con Víctor Heredia y León Gieco, cantó Todo cambia en la Quinta Vergara. La canción es del chileno Julio Numhauser, cofundador de Quilapayún, que tras el golpe de 1973 se exilió y se radicó en Suecia; la grabó en 1982. Sosa, que había vuelto de su propio exilio ese mismo año, la grabó en 1984 en ¿Será posible el sur? y la llevó por el continente. ¿Tú qué dices?\n\nFuentes:\n- Emol, Festival de Viña 1993: el veto a Mercedes Sosa como jurado de folclor y su recital de cierre con Todo cambia: https://www.emol.com/especiales/vina2008/historia-1993.asp\n- Radio Universidad de Chile (2016): Numhauser, fundador de Quilapayún en 1965, grabó Todo cambia en 1982; la versión de Mercedes Sosa es de 1984: https://radio.uchile.cl/2016/02/01/cambia-todo-cambia-pero-nada-cambia/\n- Cancioneros.com: biografía de Julio Numhauser (Quilapayún 1965-1967, exilio en Suecia, Somos, Åkarp cerca de Malmö, regrabación 2016 con su hijo): https://www.cancioneros.com/at/893/0/biografia-de-julio-numhauser\n- Emol (2009): Numhauser, autor de Cambia, todo cambia, radicado en Suecia: https://www.emol.com/noticias/magazine/2009/11/19/385084/quisimos-mostrar-quienes-somos.html\n- Gobierno de Argentina: Mercedes Sosa, detenida con su público en La Plata, exilio entre París y Madrid, regreso el 18-02-1982: https://www.argentina.gob.ar/node/325785\n- Rolling Stone en Español: los 350 espectadores detenidos y el regreso al Teatro Ópera en febrero de 1982: https://es.rollingstone.com/mercedes-sosa-y-la-vuelta-de-la-democracia-el-regreso-de-la-voz-mas-importante-del-folklore-argentino\n- MusicBrainz: ¿Será posible el sur? (1984), tema 5 Todo cambia: https://musicbrainz.org/release-group/73b965d4-e496-414d-b58b-569b2c32b917\n- Billiken: muchas personas todavía creen que la escribió Mercedes Sosa; ella siempre reconoció a Numhauser: https://billiken.lat/saber-mas/todo-cambia-quien-es-el-autor-de-la-famosa-cancion-que-inmortalizo-mercedes-sosa/\n\nFotos: Wikimedia Commons. Anfiteatro de la Quinta Vergara (2025): Soulreaper, CC BY-SA 4.0. Mercedes Sosa (1973): dominio público. Teatro Ópera, Buenos Aires: Horacio Cambeiro, CC BY 3.0. Puente de Øresund desde Malmö: AVDLCZ, CC0.\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#chile",
+    "#argentina",
+    "#mercedessosa",
+    "#mapas"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-todo-cambia-numhauser",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/i5XhbhB_nCY",
+    "cabecera": "VIÑA DEL MAR — TODO CAMBIA",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Viña del Mar, 1993: vetan a Mercedes Sosa como jurado del folclor por extranjera, y la noche de cierre canta una canción chilena. Todo cambia, de un chileno exiliado en Suecia.",
+      "rotulo": "VIÑA 1993",
+      "planos": [
+        {
+          "centro": [
+            -65.5,
+            -33.5
+          ],
+          "zoom": 4.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -71.55,
+            -33.03
+          ],
+          "zoom": 8.2,
+          "entrada": "zoom",
+          "en": "cierre",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.2,
+          "lat": -30.5,
+          "mirar": [
+            -64.5,
+            -29.5
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -64.5,
+          "lat": -29.5,
+          "mirar": [
+            -71.2,
+            -30.5
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -71.55,
+          "lat": -33.03,
+          "texto": "VIÑA DEL MAR",
+          "tipo": "pin",
+          "aparecerEn": "cierre",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Anfiteatro de la Quinta Vergara - 2025 (1).jpg",
+          "buscar": "Anfiteatro Quinta Vergara",
+          "pie": "QUINTA VERGARA · HOY",
+          "aparecerEn": "Todo",
+          "duracionSeg": 3.5
+        }
+      ],
+      "clave": [
+        "1993",
+        "extranjera",
+        "chilena",
+        "Suecia"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Julio Numhauser funda Quilapayún en 1965 y deja el grupo en 1967. Tras el golpe de 1973 parte al exilio y termina en Suecia, cerca de Malmö.",
+        "rotulo": {
+          "texto": "QUILAPAYÚN",
+          "dice": "Quilapayún"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -25,
+              5
+            ],
+            "zoom": 2.2,
+            "entrada": "zoom",
+            "en": "exilio",
+            "deriva": 0.1
+          },
+          {
+            "centro": [
+              13.0,
+              55.6
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "en": "Suecia",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "pais": "Sweden",
+            "color": "amarillo",
+            "trama": "solida",
+            "aparecerEn": "Suecia"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Numhauser"
+          },
+          {
+            "lon": 13.0,
+            "lat": 55.6,
+            "texto": "MALMÖ",
+            "tipo": "pin",
+            "aparecerEn": "Malmö"
+          }
+        ],
+        "clave": [
+          "1965",
+          "1973",
+          "Suecia"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En Argentina, a Mercedes Sosa la detienen en pleno recital en La Plata, con unos 350 espectadores. Pasa tres años exiliada entre París y Madrid.",
+        "rotulo": {
+          "texto": "350 DETENIDOS",
+          "dice": "350"
+        },
+        "planos": [
+          {
+            "centro": [
+              -57.95,
+              -34.92
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -1.0,
+              45.0
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "en": "París",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -57.95,
+            "lat": -34.92,
+            "texto": "LA PLATA",
+            "tipo": "pin",
+            "aparecerEn": "Plata"
+          },
+          {
+            "lon": 2.35,
+            "lat": 48.86,
+            "texto": "PARÍS",
+            "tipo": "pin",
+            "aparecerEn": "París"
+          },
+          {
+            "lon": -3.7,
+            "lat": 40.42,
+            "texto": "MADRID",
+            "tipo": "pin",
+            "aparecerEn": "Madrid"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Mercedes Sosa.jpg",
+            "buscar": "Mercedes Sosa",
+            "pie": "MERCEDES SOSA · 1973",
+            "aparecerEn": "Sosa",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "La Plata",
+          "350",
+          "París y Madrid"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En febrero de 1982, aún en dictadura, vuelve a cantar en el Teatro Ópera de Buenos Aires. Ese mismo año, Numhauser, exiliado en Suecia, graba Todo cambia.",
+        "rotulo": {
+          "texto": "1982",
+          "dice": "1982"
+        },
+        "planos": [
+          {
+            "centro": [
+              -58.38,
+              -34.6
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              13.0,
+              55.6
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "en": "Suecia",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Teatro Ópera (teatro de Ciudad de Buenos Aires, Argentina).jpg",
+            "buscar": "Teatro Opera Buenos Aires",
+            "pie": "TEATRO ÓPERA · HOY",
+            "aparecerEn": "Ópera",
+            "duracionSeg": 3.5
+          }
+        ],
+        "clave": [
+          "1982",
+          "Teatro Ópera",
+          "Todo cambia"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1984 Sosa la graba en ¿Será posible el sur?, tema cinco. Recorre el continente, y a menudo se la atribuyen a ella.",
+        "rotulo": {
+          "texto": "1984",
+          "dice": "1984"
+        },
+        "planos": [
+          {
+            "centro": [
+              -62,
+              -22
+            ],
+            "zoom": 3.4,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -58.38,
+            "lat": -31.0,
+            "icono": "💿",
+            "escala": 1,
+            "aparecerEn": "sur"
+          }
+        ],
+        "clave": [
+          "1984",
+          "tema cinco",
+          "la escribió ella"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "En Viña, Charo Cofré y Vicente Bianchi no quieren a una extranjera juzgando el folclor chileno. Ella rechaza el jurado; el alcalde lo llama espectáculo lamentable. Pero el cierre es suyo: con Víctor Heredia y León Gieco, canta Todo cambia.",
+        "rotulo": {
+          "texto": "EL CIERRE",
+          "dice": "cierre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.55,
+              -33.03
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.55,
+              -33.03
+            ],
+            "zoom": 10.2,
+            "entrada": "corte",
+            "en": "cierre",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -71.9,
+            "lat": -33.3,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "Heredia"
+          },
+          {
+            "pais": "AR",
+            "lon": -71.2,
+            "lat": -32.8,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "Heredia"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.55,
+            "lat": -33.03,
+            "texto": "QUINTA VERGARA",
+            "tipo": "pin",
+            "aparecerEn": "cierre"
+          }
+        ],
+        "clave": [
+          "extranjera",
+          "lamentable",
+          "Todo cambia"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Numhauser se quedó en Suecia. En 2016 regrabó su canción con su hijo.",
+        "rotulo": {
+          "texto": "2016",
+          "dice": "2016"
+        },
+        "planos": [
+          {
+            "centro": [
+              13.0,
+              55.6
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Öresundsbron 2018-08-27.jpg",
+            "buscar": "Oresund bridge Malmo",
+            "pie": "MALMÖ · HOY",
+            "aparecerEn": "Suecia",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Suecia",
+          "2016",
+          "su hijo"
+        ]
+      }
+    ],
+    "remate": "¿Una argentina podía ser jurado del folclor chileno?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -65.5,
+          -33.5
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.6,
+        "lat": -37,
+        "texto": "¿SÍ?"
+      },
+      {
+        "lon": -63,
+        "lat": -28,
+        "texto": "¿NO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Emol, Festival de Viña 1993: el veto a Mercedes Sosa como jurado de folclor y su recital de cierre con Todo cambia",
+        "url": "https://www.emol.com/especiales/vina2008/historia-1993.asp"
+      },
+      {
+        "texto": "Radio Universidad de Chile (2016): Numhauser, fundador de Quilapayún en 1965, grabó Todo cambia en 1982; la versión de Mercedes Sosa es de 1984",
+        "url": "https://radio.uchile.cl/2016/02/01/cambia-todo-cambia-pero-nada-cambia/"
+      },
+      {
+        "texto": "Cancioneros.com: biografía de Julio Numhauser (Quilapayún 1965-1967, exilio en Suecia, Somos, Åkarp cerca de Malmö, regrabación 2016 con su hijo)",
+        "url": "https://www.cancioneros.com/at/893/0/biografia-de-julio-numhauser"
+      },
+      {
+        "texto": "Emol (2009): Numhauser, autor de Cambia, todo cambia, radicado en Suecia",
+        "url": "https://www.emol.com/noticias/magazine/2009/11/19/385084/quisimos-mostrar-quienes-somos.html"
+      },
+      {
+        "texto": "Gobierno de Argentina: Mercedes Sosa, detenida con su público en La Plata, exilio entre París y Madrid, regreso el 18-02-1982",
+        "url": "https://www.argentina.gob.ar/node/325785"
+      },
+      {
+        "texto": "Rolling Stone en Español: los 350 espectadores detenidos y el regreso al Teatro Ópera en febrero de 1982",
+        "url": "https://es.rollingstone.com/mercedes-sosa-y-la-vuelta-de-la-democracia-el-regreso-de-la-voz-mas-importante-del-folklore-argentino"
+      },
+      {
+        "texto": "MusicBrainz: ¿Será posible el sur? (1984), tema 5 Todo cambia",
+        "url": "https://musicbrainz.org/release-group/73b965d4-e496-414d-b58b-569b2c32b917"
+      },
+      {
+        "texto": "Billiken: muchas personas todavía creen que la escribió Mercedes Sosa; ella siempre reconoció a Numhauser",
+        "url": "https://billiken.lat/saber-mas/todo-cambia-quien-es-el-autor-de-la-famosa-cancion-que-inmortalizo-mercedes-sosa/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 2,
+      "centro": [
+        -65.5,
+        -33.5
+      ],
+      "zoomInicial": 4.6,
+      "zoomFinal": 4.8,
+      "paises": [
+        "Chile",
+        "Argentina",
+        "Sweden"
+      ],
+      "lineas": [
+        {
+          "id": "exilio",
+          "puntos": [
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -30,
+              10
+            ],
+            [
+              13.0,
+              55.6
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "exilio"
+        }
+      ]
+    }
+  }
+}

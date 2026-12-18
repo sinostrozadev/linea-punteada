@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-18-frontera-chile-bolivia-sin-embajadores",
+  "canal": "linea-punteada",
+  "titulo": "Chile y Bolivia no tienen embajadores desde 1978. ¿Por qué? 🇨🇱🇧🇴",
+  "ranura": "2026-12-26T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "191 palabras, ~89,7 s, título 64 chars, schema+fórmula+cámara OK",
+    "camara": "16 planos en 90,1 s, 5,63 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos reabiertos en la web: Pauta 26-05 (Ruiz ascendido al grado de embajador, cónsul general en La Paz); EJU 10-03 (vocera Faval: 'Se va a restablecer a los embajadores') y EJU 17-03 (aclaró error de comunicación); BioBioChile 16-10 (Kast 'destacó' primera visita oficial a La Paz desde 1955; acordaron avanzar hacia la normalización; Paz invitado en 2027); El Deber 21-11 (consulados generales; 1962 con breve restablecimiento 1975-78; sin fecha de embajadores); EJU 22-11 (reunión del 20-11 en Santiago, ruta hacia embajadores, visita de Paz 1.er semestre 2027). Todo coincide con la voz. Sin bloqueantes. Ronda 1 corregida: quitada la renuncia (insinuación de causa), 1955 atribuido a Kast, cónsul/embajador definidos, gancho con el cónsul de grado embajador.",
+    "Sin toma de bando: causas sin culpables, banderas neutras, remate que recoge las dos posturas. Tema no publicado (ningún título sobre embajadores/relaciones en api.json 17-12 ni bandeja/semana). Charaña solo media frase, no repite la reserva.",
+    "Claridad 4: la definición cónsul/embajador al inicio y 'No es la primera ruptura' evitan la confusión 1962/1978; sigue densa (1962, 1975, 1978, marzo, octubre, noviembre, 2027) pero se sigue. Ritmo 5: 10,7 planos/min, 0 errores y 0 avisos. Giro 4: 'Embajadores, todavía no' invierte la promesa, sin cifra dura. Cierre 4: huella 'hoy' (noviembre/2027) y pregunta de dos posturas, pero no es remate espejo.",
+    "Parecido viral 3: tema diplomático procedimental, sin objeto físico ni paradoja visual fuerte; el gancho ya no iguala al Beagle de Ñerd en impacto, aunque la paradoja del cónsul con grado de embajador es sólida. Es el criterio que sostiene el promedio justo en 4,0 (umbral cumplido, sin margen).",
+    "Aprobado condicionado a vigencia: reconfirmar la víspera (25-12) que no se anunció intercambio de embajadores; si se anuncia, el guion queda falso."
+  ],
+  "cambios": [
+    "Vigencia: la víspera del 26-12 buscar noticias de 'embajadores Chile Bolivia'; si hay anuncio, retirar la pieza (plan B en reserva).",
+    "Opcional, sube el parecido viral: en el gancho añadir una cifra ('48 años') tras 'Desde 1978' para anclar la rareza en un número.",
+    "Opcional: en la escena 1 'Un embajador representa a su país ante el otro gobierno' es simplificación de la Convención de Viena (art. 3, la misión); si cabe, 'encabeza la representación' es más exacto."
+  ],
+  "hechos_dudosos": [
+    "Vigencia al 26-12-2026: sin noticia posterior al 11-12 sobre embajadores.",
+    "El Deber ubica el origen de la ausencia en 1962 con breve restablecimiento 1975-78: el 'desde 1978' es correcto solo con la frase 'No es la primera ruptura' (presente)."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://eldeber.com.bo/pais/bolivia-chile-avanzan-normalizacion-diplomatica-agenda-ocho-puntos_1795311037",
+    "https://eju.tv/2026/11/bolivia-y-chile-abren-una-nueva-era-en-sus-relaciones-en-diciembre-revisaran-en-la-paz-la-situacion-del-libre-transito/",
+    "https://eju.tv/?p=4915488",
+    "https://eju.tv/?p=4921801",
+    "https://www.pauta.cl/actualidad/2026/05/26/kast-nombra-nuevos-embajadores-y-consul-en-bolivia-quienes-asumiran-en-china-mexico-espana-suecia-y-belgica.html",
+    "https://www.biobiochile.cl/noticias/nacional/chile/2026/10/16/kast-y-paz-acuerdan-avanzar-en-reestablecer-relaciones-diplomaticas-entre-chile-y-bolivia.shtml"
+  ]
+}

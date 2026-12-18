@@ -1,0 +1,635 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-antofagasta-boliviana",
+  "titulo": "Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱",
+  "descripcion": "En noviembre de 1878, el municipio boliviano de Antofagasta censó su distrito: 8.507 habitantes, de los cuales 6.554 eran chilenos y 1.226 bolivianos.\nLa ciudad creció con el salitre. En 1878, la Asamblea boliviana aprobó el contrato de la Compañía de Salitres y Ferrocarril de Antofagasta a condición de un impuesto de 10 centavos por quintal exportado; Chile sostuvo que el tratado de 1874 prohibía nuevas contribuciones a los capitales chilenos por 25 años. El remate de la compañía estaba fijado para el 14 de febrero de 1879, el día en que desembarcaron las tropas chilenas. Hoy, según el Censo 2024, Bolivia es el primer país de origen de los extranjeros de la región de Antofagasta: 4 de cada 10. ¿Quién tenía razón con los 10 centavos?\n\nFuentes:\n- José Antonio González Pizarro, «La migración chilena al desierto de Atacama, 1870-1880», Revista de Historia (UdeC) n.º 30, 2023: censo municipal del 10-11-1878\n- La Tercera, 12-02-2022: censo boliviano de 1878, remate y desembarco\n- Memoria Chilena (Biblioteca Nacional): Antofagasta (1845-2006)\n- Ley boliviana del 23-02-1878 (Lexivox) y Tratado de 1874 (Wikisource)\n- Servicio Nacional de Migraciones: minuta regional de Antofagasta con datos del Censo 2024 (INE)\n\nImágenes de Wikimedia Commons: «Muelle Salitrero de la ex Compañía Melbourne Clark», Vessna (CC BY-SA 3.0); «Ficha de la CSFA», Hisder (CC BY-SA 4.0); «Blindado Almirante Cochrane» (dominio público); «Comercio 28-feb-1879», reedición de 1973 (dominio público); «Ejercito chileno en Antofagasta (1879)» (dominio público); «Antofagasta desde Avenida Grecia», Javier Jofre (CC BY-SA 2.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#bolivia",
+    "#chile",
+    "#antofagasta"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-antofagasta-boliviana",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "ANTOFAGASTA — 1878",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Antofagasta era un puerto de Bolivia. Pero en 1878, su municipio contó 8.507 habitantes: 6.554 eran chilenos. Los bolivianos, 1.226.",
+      "rotulo": "ANTOFAGASTA",
+      "planos": [
+        {
+          "centro": [
+            -69.6,
+            -22.6
+          ],
+          "zoom": 5.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.4,
+            -23.65
+          ],
+          "zoom": 7.0,
+          "entrada": "zoom",
+          "en": "municipio",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -66.5,
+          "lat": -20.5,
+          "mirar": [
+            -70.4,
+            -23.65
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -72.6,
+          "lat": -26.2,
+          "mirar": [
+            -70.4,
+            -23.65
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.4,
+          "lat": -23.65,
+          "texto": "ANTOFAGASTA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "6.554 DE 8.507",
+          "sub": "CHILENOS · CENSO MUNICIPAL 1878",
+          "tipo": "cifra",
+          "icono": "👥",
+          "aparecerEn": "chilenos",
+          "duracionSeg": 3.2
+        }
+      ],
+      "clave": [
+        "Antofagasta",
+        "Bolivia",
+        "1878",
+        "6.554",
+        "chilenos",
+        "1.226"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Al chileno Juan López, que en 1866 se instaló en la caleta, se le reconoce como fundador. Con el salitre llegaron miles de peones, la mayoría chilenos.",
+        "rotulo": {
+          "texto": "JUAN LÓPEZ",
+          "dice": "López"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -23.65
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.3,
+              -23.62
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "en": "salitre",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.22,
+            "lat": -23.58,
+            "texto": "SALAR DEL CARMEN",
+            "tipo": "pin",
+            "aparecerEn": "peones"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Muelle Salitrero de la ex Compañía Melbourne Clark.JPG",
+            "buscar": "Muelle Salitrero Compañía Melbourne Clark",
+            "pie": "MUELLE SALITRERO · HOY",
+            "aparecerEn": "salitre",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "Juan López",
+          "1866",
+          "salitre",
+          "chilenos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1878, la Asamblea boliviana le puso a la gran salitrera, de capitales chilenos y británicos, un impuesto de 10 centavos por quintal exportado. La compañía no pagó.",
+        "rotulo": {
+          "texto": "10 CENTAVOS",
+          "dice": "centavos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.35,
+              -23.65
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Bruno Rodríguez Carapelle - Ficha de la CSFA.jpg",
+            "buscar": "Ficha de la CSFA",
+            "pie": "FICHA DE LA COMPAÑÍA SALITRERA",
+            "aparecerEn": "salitrera",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "10 CENTAVOS",
+            "sub": "POR QUINTAL DE SALITRE · 1878",
+            "tipo": "cifra",
+            "icono": "💰",
+            "aparecerEn": "impuesto",
+            "duracionSeg": 3.2
+          }
+        ],
+        "clave": [
+          "1878",
+          "británicos",
+          "10 centavos",
+          "no pagó"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Bolivia decía que el impuesto era la condición para aprobar su contrato. Chile respondía que el tratado de 1874 prohibía cobrarles más impuestos a los capitales chilenos por 25 años.",
+        "rotulo": {
+          "texto": "TRATADO DE 1874",
+          "dice": "1874"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.5,
+              -20.5
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.6,
+              -23.8
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "en": "1874",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -66.5,
+            "lat": -19.5,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "decía"
+          },
+          {
+            "pais": "CL",
+            "lon": -72.6,
+            "lat": -26.5,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.9,
+            "aparecerEn": "respondía"
+          }
+        ],
+        "clave": [
+          "condición",
+          "contrato",
+          "1874",
+          "25 años"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Bolivia ordenó rematar la compañía el 14 de febrero de 1879. Esa mañana, frente al puerto, había tres barcos de guerra chilenos.",
+        "rotulo": {
+          "texto": "14 DE FEBRERO",
+          "dice": "febrero"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -23.65
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.5,
+              -23.65
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "en": "barcos",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.6,
+            "lat": -23.55,
+            "icono": "🚢",
+            "escala": 1,
+            "aparecerEn": "tres"
+          },
+          {
+            "lon": -70.62,
+            "lat": -23.66,
+            "icono": "🚢",
+            "escala": 1,
+            "aparecerEn": "tres"
+          },
+          {
+            "lon": -70.58,
+            "lat": -23.77,
+            "icono": "🚢",
+            "escala": 1,
+            "aparecerEn": "tres"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -69.6,
+            "lat": -23.3,
+            "mirar": [
+              -70.6,
+              -23.65
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "barcos"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Blindado Almirante Cochrane.JPG",
+            "buscar": "Blindado Almirante Cochrane",
+            "pie": "BLINDADO COCHRANE (FOTO DE 1903)",
+            "aparecerEn": "guerra",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "rematar",
+          "14 de febrero",
+          "1879",
+          "tres barcos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Las tropas bajaron sin resistencia. El prefecto boliviano, Severino Zapata, tenía unos 40 hombres, y su guarnición se retiró por tierra a Cobija. Buena parte del puerto recibió a los chilenos con vítores.",
+        "rotulo": {
+          "texto": "SIN RESISTENCIA",
+          "dice": "resistencia"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -23.65
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.3,
+              -23.1
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "en": "Cobija",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.25,
+            "lat": -22.55,
+            "texto": "COBIJA",
+            "tipo": "pin",
+            "aparecerEn": "Cobija"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Comercio 28-feb-1879.jpg",
+            "buscar": "El Comercio La Paz 28 febrero 1879",
+            "pie": "EL COMERCIO, LA PAZ, 1879 (REEDICIÓN)",
+            "aparecerEn": "Zapata",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "sin resistencia",
+          "Severino Zapata",
+          "40 hombres",
+          "Cobija",
+          "vítores"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En abril, Chile, Bolivia y Perú ya estaban en guerra. Cuando terminó la Guerra del Pacífico, Bolivia había perdido toda su costa.",
+        "rotulo": {
+          "texto": "GUERRA DEL PACÍFICO",
+          "dice": "Pacífico"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70,
+              -19.5
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "areas": [
+          {
+            "pais": "Peru",
+            "color": "rojo",
+            "trama": "plena",
+            "aparecerEn": "Perú",
+            "quedarse": "siempre"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Ejercito chileno en Antofagasta (1879).jpg",
+            "buscar": "Ejercito chileno en Antofagasta 1879",
+            "pie": "TROPAS CHILENAS EN ANTOFAGASTA · 1879",
+            "aparecerEn": "guerra",
+            "duracionSeg": 4
+          }
+        ],
+        "clave": [
+          "abril",
+          "guerra",
+          "Guerra del Pacífico",
+          "costa"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hoy el flujo va al revés: según el censo chileno de 2024, cuatro de cada diez extranjeros de la región son bolivianos.",
+        "fuenteEnVoz": true,
+        "rotulo": {
+          "texto": "AL REVÉS",
+          "dice": "revés"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -23.65
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.4,
+              -23.2
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "en": "región",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Antofagasta desde Avenida Grecia (9492184712).jpg",
+            "buscar": "Antofagasta desde Avenida Grecia",
+            "pie": "ANTOFAGASTA HOY",
+            "aparecerEn": "Hoy",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4 DE CADA 10",
+            "sub": "EXTRANJEROS · BOLIVIA · CENSO 2024",
+            "tipo": "cifra",
+            "icono": "👥",
+            "aparecerEn": "bolivianos",
+            "duracionSeg": 3.2
+          }
+        ],
+        "fuente": {
+          "texto": "INE, Censo 2024 · Servicio Nacional de Migraciones",
+          "dice": "censo"
+        },
+        "clave": [
+          "revés",
+          "censo",
+          "2024",
+          "cuatro de cada diez",
+          "bolivianos"
+        ]
+      }
+    ],
+    "remate": "¿Quién tenía razón con los 10 centavos: Bolivia o Chile?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.5,
+          -21
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -65.5,
+        "lat": -18.5,
+        "texto": "¿BOLIVIA?"
+      },
+      {
+        "lon": -72.8,
+        "lat": -27.5,
+        "texto": "¿CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "González Pizarro, «La migración chilena al desierto de Atacama, 1870-1880», Revista de Historia (UdeC) n.º 30, 2023: censo municipal de Antofagasta del 10-11-1878 (8.507 hab.; 6.554 chilenos; 1.226 bolivianos)",
+        "url": "https://revistas.udec.cl/index.php/historia/article/view/11163/10153"
+      },
+      {
+        "texto": "La Tercera, 12-02-2022: «Sangre y salitre»: censo de la autoridad boliviana de 1878, remate del 14-02-1879, unos 40 efectivos de Zapata, vítores",
+        "url": "https://www.latercera.com/culto/2022/02/12/sangre-y-salitre-la-migracion-chilena-que-formo-antofagasta-y-la-crisis-que-detono-la-guerra-del-pacifico/"
+      },
+      {
+        "texto": "Memoria Chilena (Biblioteca Nacional de Chile): Antofagasta (1845-2006): Juan López, salitre, ocupación del 14-02-1879",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-3296.html"
+      },
+      {
+        "texto": "Ley boliviana del 23-02-1878 (sancionada el 14-02): aprueba la transacción con la compañía a condición de 10 centavos por quintal",
+        "url": "https://www.lexivox.org/norms/BO-L-18780223-3.xhtml"
+      },
+      {
+        "texto": "Tratado de límites de 1874 entre Bolivia y Chile, arts. I y IV (paralelo 24; 25 años sin nuevas contribuciones)",
+        "url": "https://es.wikisource.org/wiki/Tratado_de_l%C3%ADmites_de_1874_entre_Bolivia_y_Chile"
+      },
+      {
+        "texto": "Wikipedia: Ocupación de Antofagasta (guarnición de 35-40 hombres, retiro a Cobija, apoyo de la población)",
+        "url": "https://es.wikipedia.org/wiki/Ocupaci%C3%B3n_de_Antofagasta"
+      },
+      {
+        "texto": "Memoria Chilena: Guerra del Pacífico (declaración del 5-04-1879)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-96541.html"
+      },
+      {
+        "texto": "Tratado de Paz y Amistad de 1904 (FRUS 1905): territorio reconocido de dominio absoluto y perpetuo de Chile",
+        "url": "https://history.state.gov/historicaldocuments/frus1905/d128"
+      },
+      {
+        "texto": "Servicio Nacional de Migraciones, minuta regional de Antofagasta (oct. 2026): Censo 2024, Bolivia 40,2 % de los extranjeros",
+        "url": "https://serviciomigraciones.cl/wp-content/uploads/estudios/Minutas-Region/Antofagasta.pdf"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 2,
+      "centro": [
+        -69.6,
+        -22.6
+      ],
+      "zoomInicial": 5.6,
+      "zoomFinal": 5.8,
+      "paises": [
+        "Bolivia",
+        "Chile",
+        "Peru"
+      ],
+      "lineas": [
+        {
+          "id": "paralelo24",
+          "puntos": [
+            [
+              -70.55,
+              -24
+            ],
+            [
+              -67.3,
+              -24
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "etiqueta": "LÍMITE DE 1874"
+        },
+        {
+          "id": "retiro",
+          "puntos": [
+            [
+              -70.4,
+              -23.65
+            ],
+            [
+              -70.3,
+              -23.1
+            ],
+            [
+              -70.25,
+              -22.55
+            ]
+          ],
+          "color": "coral",
+          "estilo": "punteada",
+          "dibujarEn": 5,
+          "dice": "Cobija",
+          "etiqueta": "RETIRO A COBIJA"
+        }
+      ]
+    }
+  }
+}

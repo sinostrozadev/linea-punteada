@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-18-frontera-carrera-fusilado-mendoza",
+  "canal": "linea-punteada",
+  "titulo": "José Miguel Carrera: prócer en Chile, fusilado en Mendoza 🇨🇱🇦🇷",
+  "ranura": "2026-12-26T12:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "200 palabras, ~85,5 s, título 62 chars, schema+fórmula+cámara OK",
+    "camara": "16 planos en 85,9 s, 5,37 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Hechos verificados abriendo las fuentes: Memoria Chilena (Rancagua 1814 huye a Mendoza; fusilado en Mendoza 4-09-1821), BCN efeméride 8-04-1818 (Juan José y Luis juzgados por conspiración contra el gobierno de Chile), Lamas en Wikisource (Luis pide morir a la vez; José Miguel rechaza la venda, pide mandar la ejecución, 'Muero por la libertad de la América'), Biografías y Vidas (Río Cuarto, Morón muerto, Médano, traición), Los Andes ('forajidos chilenos', plaza Pedro del Castillo), BioBio 2009 (Javiera, Catedral) y BioBio 2024 (4-09-1821, frase). Río Cuarto/Morón corroborado además por búsqueda secundaria (23-06-1821, Morón muerto; mandaba fuerzas de San Juan y Mendoza). Sin bloqueantes: ningún hecho falso; las fechas en conflicto (Médano 21/30/31 ago; Lamas 'sentenciado el 4, notificado el 5') quedan fuera de la voz salvo el 4-09, que sostienen tres fuentes. Sin bando: cargos en boca de la BCN, 'forajidos' atribuido a una crónica, remate como pregunta. Tema no publicado.",
+    "No aprueba por el GIRO (3): la escena 'giro' (el fusilamiento y las últimas palabras) es consecuencia previsible, porque el gancho ya dijo que lo fusilaron en Mendoza. La inversión real del guion (el 'forajido' mendocino frente al prócer de la Catedral) llega en la última escena sin cifra y casi como dato suelto. Faltan además una pregunta o cifra que sostenga la tensión entre los segundos 30 y 70.",
+    "Claridad 4: muchos nombres para un Short (Juan José, Luis, Morón, Médano, Punta del Médano) y el tramo Río Cuarto→Médano se oye como lista; Morón aparece sin decir quién era. Sobriedad bien resuelta (sin sangre, sin cabeza expuesta, sin remate de Luis). Observación fina: 'trajo sus restos de vuelta' sobreentiende todos, y BioBio 2009 dice 'salvo el cráneo'."
+  ],
+  "cambios": [
+    "GIRO: mover el contraste al clímax. Reescribir la escena 5 para que cierre con la inversión: el hombre que gritó 'Muero por la libertad de la América' fue 'forajido' para una crónica de Mendoza y 'prócer' en la Catedral de Santiago, y darle una cifra (p. ej. 'siete años desde Rancagua 1814 hasta 1821' o 'tres hermanos, una plaza'). La escena 'hoy' queda solo con Javiera y la Catedral.",
+    "CLARIDAD: en la escena 3 reemplazar 'murió su jefe, Morón' por 'murió el jefe mendocino' (o quitar el nombre) y fundir Médano en una sola frase corta; dejar como máximo 3 nombres propios por escena. Opcional pero útil al gancho: terminar el gancho en pregunta ('¿Qué hacía un prócer chileno fusilado en Mendoza?') para cumplir ≤ 30 palabras con pregunta.",
+    "EXACTITUD/BALANCE: en 'hoy' decir 'casi todos sus restos' (BioBio 2009: 'salvo el cráneo') y fechar la crónica ('en 2019') para que no se oiga como voz oficial de Argentina; sumar en la escena 1 la versión chilena de los cargos tal como la da la BCN (conspirar contra el gobierno de O'Higgins y San Martín) o dejar 'contra el gobierno de Chile' sin más, pero no insinuar quién ordenó. En la descripción, cambiar '¿Prócer o forajido? Tú decides.' por una pregunta neutra si se quiere evitar la pelea carrerinos/o'higginistas en comentarios."
+  ],
+  "hechos_dudosos": [
+    "Fecha exacta del fusilamiento: Memoria Chilena/Biografías/BioBio 2024 dan 4-09-1821; Lamas dice sentencia el 4 y notificación el 5 por la mañana (relato interno inconsistente). La voz usa el 4.",
+    "Rango de Morón (coronel según Biografías, general según Lamas) y bando exacto de sus tropas (San Juan y Mendoza según fuentes secundarias): conviene 'jefe mendocino' o no nombrarlo.",
+    "'Forajidos chilenos' proviene de una sola crónica de 2019 (Los Andes), no de una fuente histórica de la época."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://www.memoriachilena.gob.cl/602/w3-article-3480.html",
+    "https://www.bcn.cl/historiapolitica/efemerides/index.html?dia=8&mes=Abril",
+    "https://es.wikisource.org/wiki/Fusilamiento_de_los_Carrera,_referidos_por_el_fray_Benito_Lamas",
+    "https://www.biografiasyvidas.com/biografia/c/carrera_jose.htm",
+    "https://www.losandes.com.ar/de-paseo-a-la-muerte-la-plaza-de-los-fantasmas-y-la-tumba-de-merceditas",
+    "https://www.biobiochile.cl/noticias/2009/10/16/familia-de-jose-miguel-carrera-entrego-craneo-del-procer-al-sml-para-estudios-en-austria.shtml",
+    "https://www.biobiochile.cl/noticias/opinion/columnas-bbcl/2024/09/13/las-sombras-de-la-independencia-por-que-murio-fusilado-jose-miguel-carrera.shtml"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-18-frontera-abaroa-calama",
+  "canal": "linea-punteada",
+  "titulo": "Bolivia honra a Abaroa el día que Calama celebra ser chilena 🇧🇴🇨🇱",
+  "ranura": "2026-12-22T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "187 palabras, ~84,8 s, título 65 chars, schema+fórmula+cámara OK",
+    "camara": "15 planos en 85,2 s, 5,68 s/plano, 3 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "motivos": [
+    "Bloqueante de ronda 1 resuelto: la voz dice 'unos 135 bolivianos, casi todos soldados'; Correo del Sur: 9 civiles y 126 de uniforme (abierto de nuevo). Informe fila 9 corregida.",
+    "Verificado abriendo fuentes: 23-mar-1879; 544 (Correo del Sur) / 554 (Wikipedia en) chilenos vs 135 (la voz dice 'más de quinientos'); dos puentes destruidos (Wikipedia en; Correo del Sur no lo menciona); Abaroa se queda y muere; Emol 10-04-2007: placa en Regimiento Topáter con los ministros Goñi y San Miguel; Cooperativa/EFE: homenaje en Calama organizado por autoridades chilenas, traslado de 1952 con honores militares hasta la frontera donde lo recibió el Ejército boliviano; Radio UChile: aniversario de Calama el 23-mar desde la anexión de 1879.",
+    "Matiz: la frase de la abuela NO aparece en Correo del Sur (solo como título bibliográfico); la voz la presenta como 'según la tradición', correcto. El detalle de 1952 descansa en el dicho de un general boliviano citado por EFE (Emol corrobora honores chilenos en 1952): aceptable, dicho en voz sin atribución pero sin controversia.",
+    "Neutralidad correcta ('ocupado', tradición, remate sobre el héroe y no el territorio). Tema no publicado antes; la frase de la abuela fue cita lateral en un Short anterior, no repetición.",
+    "Luksic retirado: el hilo 1952 → 2007 → hoy queda limpio. Escena final sin foto propia (mapa con pines calle Abaroa/plaza), aceptable aunque algo menos visual."
+  ],
+  "cambios": [
+    "Opcional: en la escena 4 atribuir a la fuente ('según el Ejército boliviano / EFE') o decir 'con honores militares' como Cooperativa, para no afirmar como hecho propio un dato citado.",
+    "Opcional: gancho de 27 palabras; recortar 'la ciudad chilena de' o 'Se llamaba' para llegar a la contradicción antes.",
+    "Opcional: añadir una imagen real en la escena 'hoy' (calle/placa) si aparece con licencia; hoy solo hay mapa."
+  ],
+  "hechos_dudosos": [
+    "Fecha exacta del traslado de 1952 (la voz solo dice 1952).",
+    "Dos puentes destruidos: solo Wikipedia en lo respalda entre las fuentes abiertas."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://correodelsur.com/ecos/20160320/valentin-navarro-y-los-heroes-de-calama.html",
+    "https://www.emol.com/noticias/nacional/2007/04/10/252202/heroe-boliviano-a-chilenos-que-le-pedian-rendirse-que-se-rinda-tu-abuela-carajo.html",
+    "https://cooperativa.cl/noticias/pais/relaciones-exteriores/bolivia/bolivia-espera-cerrar-paginas-del-pasado-y-tener-una/2007-04-10/094449.html",
+    "https://en.wikipedia.org/wiki/Battle_of_Top%C3%A1ter",
+    "https://radio.uchile.cl/2013/03/17/calama-celebra-aniversario-con-nuevas-movilizaciones-en-demandas-de-mayores-recursos/"
+  ]
+}

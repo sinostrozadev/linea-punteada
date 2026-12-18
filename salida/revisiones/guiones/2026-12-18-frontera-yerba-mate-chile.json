@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-18-frontera-yerba-mate-chile",
+  "canal": "linea-punteada",
+  "titulo": "Chile, 2.º comprador de yerba mate argentina. El 1.º: Siria 🇨🇱🇦🇷",
+  "ranura": "2026-12-21T12:00",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "206 palabras, ~88,7 s, título 64 chars, schema+fórmula+cámara OK",
+    "camara": "17 planos en 89,1 s, 5,24 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Abiertas con la web y fieles al guion: BCR 28-11-2025 (ene–sep 2025, Siria 64 %, Chile 13 %, España 6 %, 'de acuerdo con datos del INDEC'; el texto NO aclara si es volumen o valor, y la voz dice solo 'por ciento': correcto); BCR 28-03-2025 (inmigrantes sirios conocieron el mate en el siglo XX; 2024 Siria 77 %, Chile 14 %); Aduana 25-11-2026 (25.035 kg, 46.638 paquetes, mayoría en Los Libertadores, sin vistos buenos sanitarios, NO indica origen); argentina.gob.ar (Ley 26.871 del 3-jul-2013, cultivo en Misiones y nordeste de Corrientes).",
+    "Jeffs Munizaga 2017 (carretas/mula/Mendoza, 'bebida caliente más consumida', 9.268 zurrones en 8 meses de 1805, té desde 1870, El Mercurio de Valparaíso): el PDF de Redalyc me llegó como binario y no pude re-abrirlo; no lo contradice nada de lo que encontré y el informe de verificación cita pasajes textuales concretos. Queda como único punto no re-verificado por mí.",
+    "'Unos doce mil kilómetros' es cálculo propio defendible (Misiones–Damasco ≈ 11.830 km; Buenos Aires–Damasco ≈ 12.420): redondeo honesto y con 'unos'. Tema ya publicado: ningún título con yerba/mate en api.json del 17-12 ni en la bandeja. Sin toma de bando: el remate es un dilema con dos polos.",
+    "Gancho 4: paradoja (2.º cliente de la yerba argentina es Chile; el 1.º, Siria) con cifra y lugar en el cuadro 0, ≈ 24 palabras; no es 5 porque la rivalidad Chile–Argentina es suave y 'a doce mil km' aporta distancia, no tensión. Giro 4: Siria primero y luego el té que desplaza al mate desde 1870 (inversión real con fecha). Ritmo 4: ~11 planos/min, 0 errores y 0 avisos.",
+    "Fotos: 'Un mate cebado' y el yerbal de Ruta 223 no ponen riesgo; la de 'Raído de Yerba Mate' (Kibisz, CC BY-SA 4.0) es de raídos (lienzos plásticos con yerba) y Commons no dice si salen personas: revisar el fotograma."
+  ],
+  "cambios": [
+    "Escena 'hoy': 'Por ese mismo camino sigue pasando' insinúa que la yerba destruida venía de Argentina por la ruta colonial; la Aduana no dice el origen. Cambiar a algo como 'Y por ese paso la yerba sigue entrando: en noviembre la Aduana chilena destruyó 25 toneladas retenidas sobre todo en Los Libertadores…', o quitar 'mismo camino'. Y mantener la línea de la descripción sin decir 'argentina' ahí.",
+    "Foto 'COSECHA EN RAÍDOS' (2,5 s): mirar el fotograma renderizado; si aparece una persona identificable, cambiarla por el yerbal o por el mapa. Considerar acortar el pie a 'RAÍDOS DE YERBA · MISIONES'.",
+    "Descripción/voz: dejar explícito en la descripción que el % de la BCR no precisa si es volumen o valor ('del total exportado'), y que 'unos doce mil km' es distancia aproximada propia (Misiones–Damasco); en la nube, confirmar que el fotograma de la barra 'DESTINOS · ENE–SEP 2025' no se lea como cifra de año completo."
+  ],
+  "hechos_dudosos": [
+    "Jeffs 2017: cifras de zurrones/1805 y 1870 tomadas del informe de verificación; no re-abiertas por el revisor (PDF binario).",
+    "Los % de la BCR: volumen vs valor no especificado por la fuente."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/buenas-7",
+    "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal/noticias-informativo-semanal/la-yerba-mate",
+    "https://www.aduana.cl/aduanas-destruye-mas-de-25-toneladas-de-yerba-mate-en-los-andes/aduana/2026-11-25/103613.html",
+    "https://www.argentina.gob.ar/pais/mate",
+    "https://commons.wikimedia.org/wiki/File:Misiones_-_Ra%C3%ADdo_de_Yerba_Mate.jpg",
+    "https://www.redalyc.org/pdf/4695/469550538009.pdf (no legible)"
+  ]
+}

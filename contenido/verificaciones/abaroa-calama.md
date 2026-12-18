@@ -1,0 +1,51 @@
+# Verificación — 2026-12-18-frontera-abaroa-calama (ranura mar 22-12-2026 18:00, fórmula directa)
+
+Fuentes abiertas el 2026-12-18. Bolivia: Correo del Sur, Los Tiempos, Eju.tv (2). Chile: Emol (2007), Cooperativa/EFE, Radio Universidad de Chile,
+Calama en Línea, Codelco, Emol/EFE. Secundarias de apoyo: Wikipedia (es/en), Biografías y Vidas. Mapa: OpenStreetMap (Nominatim).
+
+| # | Afirmación en la voz | Fuente (URL) | Qué dice exactamente |
+|---|---|---|---|
+| 1 | "Cada 23 de marzo, la ciudad chilena de Calama celebra su aniversario" | https://radio.uchile.cl/2013/03/17/calama-celebra-aniversario-con-nuevas-movilizaciones-en-demandas-de-mayores-recursos/ | "Este 23 de marzo la comuna de Calama celebra un nuevo aniversario desde su anexión a nuestro país … en el marco de la Guerra de Pacifico, en 1879". (Además: la Municipalidad convocó en 2025 al certamen por el "146° Aniversario de Calama", municipalidadcalama.cl, BASES_EMBAJADORA_PARA_CALAMA_2025.pdf, visto en el buscador.) |
+| 2 | "y Bolivia honra al héroe que murió defendiéndola" (Día del Mar, 23 de marzo) | https://www.emol.com/noticias/Internacional/2019/03/23/942154/Bolivia-celebra-su-Dia-del-Mar-y-homenajea-a-uno-de-sus-heroes-de-la-Guerra-del-Pacifico-contra-Chile.html ; https://www.lostiempos.com/actualidad/pais/20250323/luis-arce-lidera-actos-conmemoracion-al-146deg-aniversario-heroica-defensa | Emol/EFE: "Bolivia conmemora el Día del Mar el 23 de marzo, porque en esa fecha en 1879 se produjo la primera resistencia"; homenaje a Eduardo Abaroa. Los Tiempos (23-03-2025): actos por el "146° aniversario de la Heroica Defensa de Calama" y "traslado solemne de los restos de Eduardo Abaroa". |
+| 3 | "En 1879, Calama era boliviana" | https://en.wikipedia.org/wiki/Battle_of_Top%C3%A1ter ; https://radio.uchile.cl/… (fila 1) | Wikipedia: Calama estaba en la provincia del Litoral (Antofagasta), boliviana. Radio UChile: el aniversario es "desde su anexión" a Chile en 1879. |
+| 4 | "un oasis junto al río Loa" | https://codelco.com/flipbook/innovacion/codelcodigital6/infocalama.html ; Commons "Afluente del Rio Loa en Calama" | Codelco describe Topáter en la periferia oriente con "vestigios de población preincaica"; la foto de Commons muestra "el Rio Loa desde los margenes de la ciudad de Calama". (Que Calama es oasis del Loa es geografía básica; no lleva cifra.) |
+| 5 | "Abaroa, nacido en San Pedro de Atacama" | https://www.biografiasyvidas.com/biografia/a/abaroa.htm ; https://es.wikipedia.org/wiki/Eduardo_Abaroa | "(Eduardo Abaroa Hidalgo; San Pedro de Atacama, 1838 - Calama, 1879)". Wikipedia: nació en San Pedro de Atacama (año 1837/1838/1839 según la fuente: por eso la voz NO da el año de nacimiento). |
+| 6 | "tenía ahí una finca" (en Calama) | https://codelco.com/flipbook/innovacion/codelcodigital6/infocalama.html | "Ex-Finca Abaroa: Ubicada tras el Cementerio Municipal, aún conserva construcciones de fines del siglo XIX pertenecientes a don Eduardo Abaroa Hidalgo, héroe calameño que luchó por Bolivia". |
+| 7 | "Chile ya había ocupado Antofagasta" | Emol/EFE (fila 2) | El avance chileno "comenzó el 14 de febrero de 1879" (las autoridades bolivianas lo llaman "invasión"; la voz dice "ocupado", término neutro). |
+| 8 | "El 23 de marzo, más de quinientos soldados chilenos llegaron al vado de Topáter" | https://correodelsur.com/ecos/20160320/valentin-navarro-y-los-heroes-de-calama.html ; https://en.wikipedia.org/wiki/Battle_of_Top%C3%A1ter | Correo del Sur: "Al frente tenían 544 soldados chilenos". Wikipedia: Chile 554 soldados; "near the Topáter ford". Por la diferencia (544/554) la voz dice "más de quinientos". |
+| 9 | "Los esperaban unos 135 bolivianos, casi todos soldados" | Correo del Sur (fila 8); Wikipedia (fila 8) | Correo del Sur (citando a Querejazu): "De los 135, nueve eran civiles y 126 vestían uniforme militar." (Ronda 1 del revisor: la versión anterior decía "muchos civiles", lectura errónea; corregido.) Wikipedia: Bolivia "135 militia and soldiers". |
+| 10 | "junto a dos puentes destruidos" | https://en.wikipedia.org/wiki/Battle_of_Top%C3%A1ter | "Cabrera's men dug in at two destroyed bridges". |
+| 11 | "Casi todos se retiraron. Abaroa se quedó en el puente." | Wikipedia en (fila 10); https://es.wikipedia.org/wiki/Eduardo_Abaroa | "most of the Bolivian force eventually withdrew except for a small group of civilians, led by … Eduardo Abaroa, that fought to the end". Wikipedia es: combate en el puente del Topáter sobre el Loa. |
+| 12 | "Según la tradición, cuando le pidieron rendirse, respondió: ¿Rendirme yo? ¡Que se rinda su abuela!" | Biografías y Vidas; Los Tiempos; Wikipedia es | La frase aparece en las tres ("¡Que se rinda su abuela, carajo!"); ninguna fuente primaria de 1879 la documenta → la voz la presenta como TRADICIÓN, no como hecho. Se omite "carajo". |
+| 13 | "Dos balas lo mataron." | Biografías y Vidas; Wikipedia es | "Dos disparos enemigos acabaron con su vida." / "Two shots hit him". |
+| 14 | "Lo enterraron los chilenos, en Calama." | Biografías y Vidas; Wikipedia es | "Los chilenos, en un acto de reconocimiento a su valor, enterraron su cuerpo en el cementerio de Calama." Wikipedia es: sepultado en el cementerio de Calama con honores militares. (Detalle de la bandera chilena y las salvas: solo en Wikipedia → NO entra.) |
+| 15 | "En 1952, soldados chilenos llevaron sus restos con honores hasta la frontera, donde los recibió el Ejército boliviano" | https://cooperativa.cl/noticias/pais/relaciones-exteriores/bolivia/bolivia-espera-cerrar-paginas-del-pasado-y-tener-una/2007-04-10/094449.html ; https://eju.tv/?p=4191246 | Cooperativa/EFE cita al director de la Academia de Historia Militar de Bolivia, Gral. Luis Fernando Sánchez: Chile "ya lo hizo en 1952. Los chilenos trasladaron los restos de Abaroa con honores militares a la frontera, donde los recibió nuestro Ejército". Eju.tv: "El 23 de marzo de 1952, Maruja acompañó a la delegación de la familia Abaroa que devolvió los restos del héroe a Bolivia." |
+| 16 | "y hoy descansan en La Paz" | Los Tiempos (fila 2); Wikipedia es | Traslado anual de los restos "desde la Basílica Menor de San Francisco" a la plaza Abaroa (La Paz). |
+| 18 | "En 2007, Chile le rindió homenaje en Calama: una placa en el Regimiento Topáter, con los ministros de Defensa de los dos países." | https://www.emol.com/noticias/nacional/2007/04/10/252202/heroe-boliviano-a-chilenos-que-le-pedian-rendirse-que-se-rinda-tu-abuela-carajo.html ; Cooperativa/EFE (fila 15); Wikipedia es | Emol (El Mercurio Online, 10-04-2007 11:48): "descubrirán una placa recordatoria en el Regimiento Topater"; "el homenaje será encabezado por ministros de Defensa de Chile y Bolivia, José Goñi y Walker San Miguel", "acompañados por los comandantes en jefe de los ejércitos de ambos países, Óscar Izurieta y Freddy Bersatti". Cooperativa/EFE (10-04-2007): "el homenaje que este martes se realizará en Calama a Eduardo Abaroa", "que organizaron las autoridades chilenas". Wikipedia es: placa en el Regimiento Topáter de Calama, 10-04-2007. |
+| 19 | "Una calle del centro lleva su nombre, a pocas cuadras de la plaza 23 de Marzo." | OpenStreetMap (Nominatim): https://www.openstreetmap.org/way/512416044 y https://www.openstreetmap.org/way/567103798 ; https://noticias.calamaenlinea.cl/?p=50296 | OSM: vía "Abaroa", Calama (-22.4675, -68.9258); "Plaza 23 de Marzo", Calama (-22.4624, -68.9272): ~500 m. Calama en Línea (09-12-2024): "La plaza principal de Calama se llama '23 de marzo', en honor a la fecha en la que se efectuó la batalla de Topater". Wikipedia es: "una calle principal de Calama lleva su nombre". |
+
+## Lo que se quitó por no poder confirmarlo con dos fuentes (o por decisión de la ronda 1)
+- Andrónico Luksic Abaroa, bisnieto del héroe (Eju.tv, columna de Ronald MacLean Abaroa, 24-03-2026; Wikipedia: nació en Antofagasta el 5-11-1926 y murió en Santiago el 18-08-2005; fundó el grupo Luksic). Verificado, pero se cortó en la ronda 1: no sostenía el remate y rompía el hilo 1952 → 2007; esos segundos van a la ruta de los restos en el mapa. (Corrección: la nota anterior decía "familia con miembros vivos" como si él lo fuera; él murió en 2005.)
+- Que lo envolvieron en una bandera chilena y le dispararon 21 salvas (solo Wikipedia).
+- El año exacto de nacimiento (1837, 1838 o 1839 según la fuente).
+- El "Memorial Topáter" (portalminero 2019 dice que las obras empezarían; no se pudo confirmar que exista hoy).
+- "Soy boliviano, esto es Bolivia y aquí me quedo" (Wikipedia advierte que otra versión la sitúa en Antofagasta).
+
+## Memoriales que existen hoy en Calama (lo que se pudo verificar)
+- Placa de 2007 en el Regimiento Topáter (Emol 10-04-2007 + Cooperativa/EFE + Wikipedia es).
+- Calle Abaroa en el centro (OSM; Wikipedia es).
+- Ex-Finca Abaroa tras el Cementerio Municipal (Codelco).
+- La plaza principal se llama 23 de Marzo, por la fecha de Topáter (Calama en Línea) — no es un homenaje a Abaroa: la voz solo la usa como referencia de lugar.
+
+## Imágenes (Commons, licencia comprobada por API el 2026-12-18)
+- File:Eduardo Avaroa. c. 1870–1880.jpg — dominio público (autor desconocido).
+- File:Afluente del Rio Loa en Calama, (foto José Rojas).jpg — CC BY-SA 4.0, Jose luis Rojas.
+- File:Mapa toma de calama 1879 (A.Machuca).png — dominio público (Antonio Machuca, 1926).
+- File:Abaroa Batalla de Calama.jpg — dominio público ("representación histórica de 1920"; el pie lo dice).
+- File:Eduardo Abaroa, La Paz, Bolivia.jpg — CC BY-SA 4.0, Camil Mendoza (monumento; pie "LA PAZ HOY").
+- (Quitada en la ronda 1: foto de la Catedral de Calama, sin relación con Abaroa. Commons no tiene fotos de la calle Abaroa ni de la placa/monolito de Topáter (búsqueda por API y categoría «Calama» el 2026-12-18), así que la escena final queda con el mapa vivo: pines de la calle Abaroa y la plaza 23 de Marzo, más la tarjeta 2007.)
+
+## Disputa y neutralidad
+- Se usan "ocupado" y "anexión" (términos de las dos prensas), nunca "invasión" ni "conquista" en la voz.
+- Remate: "¿Abaroa es un héroe solo de Bolivia, o también de Calama?" — no pregunta de quién debería ser el territorio; divide opiniones sin posición del canal.
+- La frase de la abuela ya se usó como cita en el Short de la armada boliviana (2026-11-07); aquí va marcada como tradición y es la anécdota central del personaje.

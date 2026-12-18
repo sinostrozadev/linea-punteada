@@ -1,0 +1,636 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-carrera-fusilado-mendoza",
+  "titulo": "José Miguel Carrera: prócer en Chile, fusilado en Mendoza 🇨🇱🇦🇷",
+  "descripcion": "José Miguel Carrera es prócer de la independencia de Chile, pero murió fusilado en Mendoza, Argentina, el 4 de septiembre de 1821. Tres años antes, en la misma plaza, habían fusilado a sus hermanos Juan José y Luis, juzgados por conspirar contra el gobierno de Chile; Luis pidió esperar a que su hermano terminara de confesarse para morir juntos.\nJosé Miguel se metió en las guerras civiles argentinas y en Río Cuarto derrotó a las tropas de Mendoza. Vencido en Punta del Médano y entregado por sus propios oficiales, pidió que no le vendaran los ojos y gritó «¡Muero por la libertad de la América!», según el fraile que lo acompañó. En 2019, una crónica del diario Los Andes de Mendoza llamó a los Carrera «forajidos chilenos»; en Chile, casi todos sus restos (salvo el cráneo, según la prensa chilena) volvieron por gestión de su hermana Javiera y reposan en la Catedral de Santiago. ¿Cómo lo recuerdas tú?\n\nFuentes:\n- Memoria Chilena (Biblioteca Nacional de Chile): José Miguel Carrera Verdugo (1785-1821)\n- Biblioteca del Congreso Nacional de Chile: efeméride del 8 de abril de 1818\n- Relato de fray Benito Lamas, confesor de los Carrera (Wikisource)\n- Biografías y Vidas: José Miguel Carrera (Río Cuarto, El Médano, juicio en Mendoza)\n- Diario Los Andes (Mendoza, 2019): la plaza Pedro del Castillo\n- BioBioChile (2009) y El Mercurio/Emol (2009): restos en la Catedral Metropolitana\n\nImágenes de Wikimedia Commons: «Fusilamiento de los hermanos Carrera» (grabado de 1857, dominio público); retrato de José Miguel Carrera por Ezequiel Plaza (dominio público); «Mendoza - Plaza Pedro del Castillo», Leandro Kibisz (CC BY-SA 4.0); «Tumba de los Carrera, Catedral Metropolitana», Carlos Figueroa Rojas (CC BY-SA 4.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#chile",
+    "#argentina",
+    "#mendoza",
+    "#josemiguelcarrera"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-carrera-fusilado-mendoza",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "MENDOZA — EL PRÓCER FUSILADO",
+    "acento": "coral",
+    "gancho": {
+      "texto": "Chile lo tiene como prócer, pero a José Miguel Carrera lo fusilaron en Mendoza, Argentina, en 1821. Tres años antes, en la misma plaza, cayeron sus dos hermanos.",
+      "rotulo": "MENDOZA",
+      "planos": [
+        {
+          "centro": [
+            -69.6,
+            -33.2
+          ],
+          "zoom": 6.9,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.84,
+            -32.89
+          ],
+          "zoom": 8.4,
+          "entrada": "zoom",
+          "en": "Tres",
+          "deriva": 0.3
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.1,
+          "lat": -34.0,
+          "mirar": [
+            -68.84,
+            -32.89
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -68.2,
+          "lat": -33.7,
+          "mirar": [
+            -68.84,
+            -32.89
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -68.84,
+          "lat": -32.89,
+          "texto": "MENDOZA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Mendoza - Plaza Pedro del Castillo.JPG",
+          "buscar": "Mendoza Plaza Pedro del Castillo",
+          "pie": "PLAZA PEDRO DEL CASTILLO · MENDOZA HOY",
+          "aparecerEn": "plaza",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "prócer",
+        "Mendoza",
+        "1821",
+        "hermanos"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Tras la derrota de Rancagua, en 1814, José Miguel cruzó a Mendoza. En abril de 1818 juzgaron ahí a sus dos hermanos por conspirar contra el gobierno chileno.",
+        "rotulo": {
+          "texto": "1818",
+          "dice": "1818"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.74,
+              -34.17
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.8,
+              -33.5
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "en": "cruzó",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "en": "1818",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.74,
+            "lat": -34.17,
+            "texto": "RANCAGUA",
+            "tipo": "pin",
+            "aparecerEn": "Rancagua"
+          },
+          {
+            "lon": -70.0,
+            "lat": -32.9,
+            "texto": "LOS ANDES",
+            "tipo": "region",
+            "aparecerEn": "cruzó"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "ABRIL 1818",
+            "sub": "JUAN JOSÉ Y LUIS, JUZGADOS",
+            "tipo": "cifra",
+            "icono": "⚖️",
+            "aparecerEn": "juzgaron",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Rancagua",
+          "1814",
+          "1818",
+          "conspirar"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Luis, el menor, pidió que no lo fusilaran hasta que Juan José terminara de confesarse. Quería morir con él, a la vez. Así fue.",
+        "rotulo": {
+          "texto": "A LA VEZ",
+          "dice": "vez"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 11.0,
+            "entrada": "zoom",
+            "en": "Quería",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Fusilamiento de los hermanos Carrera.jpg",
+            "buscar": "Fusilamiento de los hermanos Carrera",
+            "pie": "LOS HERMANOS CARRERA · GRABADO DE 1857",
+            "aparecerEn": "confesarse",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.84,
+            "lat": -32.95,
+            "icono": "🤝",
+            "escala": 1,
+            "aparecerEn": "morir"
+          }
+        ],
+        "clave": [
+          "Luis",
+          "Juan José",
+          "a la vez"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "José Miguel se metió en las guerras civiles argentinas. En Río Cuarto derrotó a las tropas de Mendoza, y murió el jefe mendocino. Mendoza mandó otro ejército.",
+        "rotulo": {
+          "texto": "RÍO CUARTO",
+          "dice": "Cuarto"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.6,
+              -32.9
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "en": "Mendoza",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.6,
+            "lat": -33.1,
+            "icono": "⚔️",
+            "escala": 1,
+            "aparecerEn": "ejército"
+          }
+        ],
+        "clave": [
+          "guerras civiles",
+          "Río Cuarto",
+          "jefe mendocino",
+          "ejército"
+        ],
+        "etiquetas": [
+          {
+            "lon": -64.35,
+            "lat": -33.13,
+            "texto": "RÍO CUARTO",
+            "tipo": "pin",
+            "aparecerEn": "derrotó"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En agosto de 1821 cayó en Punta del Médano: sus propios oficiales lo entregaron.",
+        "rotulo": {
+          "texto": "ENTREGADO",
+          "dice": "entregaron"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.6,
+              -32.4
+            ],
+            "zoom": 8.2,
+            "entrada": "paneo",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 8.6,
+            "entrada": "paneo",
+            "en": "propios",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "AGOSTO 1821",
+            "sub": "PUNTA DEL MÉDANO",
+            "tipo": "cifra",
+            "icono": "🏳️",
+            "aparecerEn": "agosto",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.6,
+            "lat": -32.55,
+            "icono": "⛓️",
+            "escala": 1,
+            "aparecerEn": "entregaron"
+          }
+        ],
+        "clave": [
+          "1821",
+          "Punta del Médano",
+          "propios oficiales"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Lo fusilaron el 4 de septiembre. Pidió que no le vendaran los ojos y mandar él mismo al pelotón. Se lo negaron. Gritó: «¡Muero por la libertad de la América!»",
+        "rotulo": {
+          "texto": "LIBERTAD",
+          "dice": "libertad"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 10.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 11.2,
+            "entrada": "zoom",
+            "en": "Gritó",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:José Miguel Carrera por Ezequiel Plaza.jpg",
+            "buscar": "José Miguel Carrera por Ezequiel Plaza",
+            "pie": "JOSÉ MIGUEL CARRERA · RETRATO DE E. PLAZA",
+            "aparecerEn": "vendaran",
+            "duracionSeg": 3
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4 SEPT. 1821",
+            "sub": "MENDOZA",
+            "tipo": "cifra",
+            "icono": "📅",
+            "aparecerEn": "septiembre",
+            "duracionSeg": 2.5
+          }
+        ],
+        "clave": [
+          "4 de septiembre",
+          "ojos",
+          "pelotón",
+          "libertad de la América"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Tres hermanos, una plaza, tres años. En Chile, José Miguel es prócer. En 2019, una crónica del diario mendocino Los Andes los llamó «forajidos chilenos».",
+        "rotulo": {
+          "texto": "FORAJIDOS",
+          "dice": "forajidos"
+        },
+        "fuenteEnVoz": true,
+        "planos": [
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.7,
+              -33.2
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "en": "Chile",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "en": "2019",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "3 HERMANOS",
+            "sub": "1 PLAZA · 1818 Y 1821",
+            "tipo": "cifra",
+            "icono": "⚖️",
+            "aparecerEn": "hermanos",
+            "duracionSeg": 3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -71.0,
+            "lat": -33.9,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "prócer"
+          },
+          {
+            "pais": "AR",
+            "lon": -68.3,
+            "lat": -33.5,
+            "mirar": [
+              -70.65,
+              -33.45
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "forajidos"
+          }
+        ],
+        "clave": [
+          "tres hermanos",
+          "prócer",
+          "2019",
+          "forajidos chilenos"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Su hermana Javiera trajo casi todos sus restos de vuelta. Hoy reposan en la Catedral de Santiago.",
+        "rotulo": {
+          "texto": "CATEDRAL",
+          "dice": "Catedral"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 10.6,
+            "entrada": "zoom",
+            "en": "Catedral",
+            "deriva": 0.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.44,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Javiera"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Tumba de los Carrera, Catedral Metropolitana, Santiago 20240503 07.jpg",
+            "buscar": "Tumba de los Carrera Catedral Metropolitana",
+            "pie": "TUMBA DE LOS CARRERA · CATEDRAL DE SANTIAGO",
+            "aparecerEn": "reposan",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Javiera",
+          "casi todos",
+          "Catedral de Santiago"
+        ]
+      }
+    ],
+    "remate": "Para ti, ¿Carrera fue un prócer o un forajido?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.7,
+          -33.2
+        ],
+        "zoom": 7.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.0,
+        "lat": -33.9,
+        "texto": "¿PRÓCER?"
+      },
+      {
+        "lon": -68.4,
+        "lat": -32.6,
+        "texto": "¿FORAJIDO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena (Biblioteca Nacional): José Miguel Carrera Verdugo (1785-1821); huye a Mendoza tras Rancagua, fusilado en Mendoza el 4-09-1821 a las 11:15",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-3480.html"
+      },
+      {
+        "texto": "Biblioteca del Congreso Nacional: efeméride del 8 de abril de 1818, Juan José y Luis Carrera ajusticiados en Mendoza por conspiración contra el gobierno de Chile",
+        "url": "https://www.bcn.cl/historiapolitica/efemerides/index.html?dia=8&mes=Abril"
+      },
+      {
+        "texto": "Fray Benito Lamas: Fusilamiento de los Carrera (relato de su confesor; Wikisource)",
+        "url": "https://es.wikisource.org/wiki/Fusilamiento_de_los_Carrera,_referidos_por_el_fray_Benito_Lamas"
+      },
+      {
+        "texto": "Biografías y Vidas: José Miguel Carrera; en Río Cuarto derrota a las tropas mendocinas y muere Morón; vencido en El Médano, traicionado y apresado; tribunal militar en Mendoza; fusilado el 4-09-1821",
+        "url": "https://www.biografiasyvidas.com/biografia/c/carrera_jose.htm"
+      },
+      {
+        "texto": "Diario Los Andes (Mendoza, 2019): los tres hermanos Carrera fusilados en la actual plaza Pedro del Castillo",
+        "url": "https://www.losandes.com.ar/de-paseo-a-la-muerte-la-plaza-de-los-fantasmas-y-la-tumba-de-merceditas"
+      },
+      {
+        "texto": "BioBioChile (2009): los restos, repatriados por su hermana Javiera, reposan en la Catedral Metropolitana",
+        "url": "https://www.biobiochile.cl/noticias/2009/10/16/familia-de-jose-miguel-carrera-entrego-craneo-del-procer-al-sml-para-estudios-en-austria.shtml"
+      },
+      {
+        "texto": "El Mercurio/Emol (2009): la Catedral de Santiago, donde yacen los demás restos de José Miguel Carrera",
+        "url": "https://www.emol.com/noticias/nacional/2009/10/15/380312/el-doloroso-periplo-del-craneo-de-jose-miguel-carrera.html"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 9,
+      "centro": [
+        -69.6,
+        -33.2
+      ],
+      "zoomInicial": 6.9,
+      "zoomFinal": 8.4,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "huida",
+          "puntos": [
+            [
+              -70.74,
+              -34.17
+            ],
+            [
+              -70.3,
+              -33.6
+            ],
+            [
+              -69.9,
+              -32.85
+            ],
+            [
+              -69.3,
+              -32.75
+            ],
+            [
+              -68.84,
+              -32.89
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "cruzó",
+          "etiqueta": "1814"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-18-frontera-carrera-fusilado-mendoza",
+  "canal": "linea-punteada",
+  "titulo": "José Miguel Carrera: prócer en Chile, fusilado en Mendoza 🇨🇱🇦🇷",
+  "ranura": "2026-12-26T12:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "202 palabras, ~89,0 s, título 62 chars, schema+fórmula+cámara OK",
+    "camara": "19 planos en 89,4 s, 4,70 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 5, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4},
+  "promedio": 4.14,
+  "motivos": [
+    "Fuentes reabiertas en ronda 2: Los Andes (29-09-2019: 'Los Carrera fueron forajidos chilenos capturados en nuestra provincia'; tres hermanos fusilados en la actual plaza Pedro del Castillo), Lamas/Wikisource (Luis 'el menor'; pide morir a la vez; venda, mando del pelotón negados; 'Muero por la libertad de la América'), BioBioChile 2009 (Javiera repatrió los restos salvo el cráneo; Catedral Metropolitana), BCN 8-04-1818 (juzgados y condenados por conspiración, Juan José y Luis, Mendoza), Biografías y Vidas (Río Cuarto, Morón muerto, Médano, traición, fusilado 4-09-1821). Todo coincide con la voz; sin bloqueantes; sin bando (forajido atribuido a una crónica de 2019 y fechada; cargos en boca de la BCN; remate como pregunta). Tema no publicado.",
+    "Las tres correcciones de la ronda 1 se aplicaron: 'jefe mendocino' sin nombre, 'casi todos sus restos', crónica fechada en 2019, y el contraste prócer/forajido ahora está en la escena giro con la cifra 'tres hermanos, una plaza, tres años'. Giro sube a 4, no a 5: la inversión sigue apoyándose en una sola crónica y el fusilamiento ya estaba adelantado en el gancho.",
+    "Gancho 4: lugar señalado y contradicción, pero 28 palabras sin pregunta. Claridad 4: aún quedan Rancagua, Río Cuarto y Punta del Médano en tramo corto. Cámara 5: 12,8 planos/min, 0 errores, 0 avisos."
+  ],
+  "cambios": [
+    "GANCHO (opcional): cerrar con pregunta breve tras 'sus dos hermanos' (p. ej. '¿Prócer o forajido?') o recortar la última frase para dejar pregunta ≤ 30 palabras.",
+    "CLARIDAD: escena 3–4, fundir 'Punta del Médano' como solo 'El Médano' en la voz o quitar el nombre y dejar 'cayó, sus propios oficiales lo entregaron' (la tarjeta ya lo nombra).",
+    "REMATE: considerar una pregunta que no polarice carrerinos/o'higginistas, p. ej. '¿Cómo lo recuerdas tú?' (ya usada en la descripción), para evitar pelea en comentarios."
+  ],
+  "hechos_dudosos": [
+    "'Forajidos chilenos' proviene de una sola crónica de 2019; la voz la atribuye y fecha correctamente.",
+    "Fecha del fusilamiento 4-09-1821: sostenida por Memoria Chilena, Biografías y Vidas y BioBio 2024; Lamas discrepa (notificación el 5)."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18"
+}
