@@ -1,38 +1,36 @@
-# Revisión 2026-12-17 · ritual del jueves en la nube (semana 21 → 27-12) · BLOQUEADO POR RED
+# Revisión 2026-12-18 · sesión local (con web) · semana 21 → 27-12 escrita, revisada y en la nube
 
 ## Detectado
-- **La sesión en la nube no tiene acceso a la web.** El proxy rechaza con HTTP 403 ("this session's network settings don't allow this
-  host") memoriachilena.gob.cl, commons.wikimedia.org, es.wikipedia.org, bcn.cl, icj-cij.org, latercera.com, inym.org.ar, bcr.com.ar,
-  google.com. WebFetch da ENOTFOUND. Solo responden GitHub (api.github.com, raw.githubusercontent.com) y los resúmenes de WebSearch.
-- Sin abrir fuentes no se cumple "cada hecho verificado con fuente primaria" ni la comprobación de fotos en Commons, y el revisor
-  independiente tampoco puede verificar. Regla del ritual: "Sin web o una fuente caída: esa afirmación no entra" → **0 guiones aprobados**.
-- Se lanzaron 15 autores (13 Shorts, tráiler y largo); el primero en terminar reportó el bloqueo y se detuvieron todos sin dejar archivos.
-- Métricas (api.json 17-12): 201 suscriptores (meta 1.000), 5 h de largos en 365 días (meta 4.000), 136.910 vistas de Shorts en 90 días.
-  Últimos 7 días publicados: Gracias a la vida 11.003 (12:00, D) · Perú muelle en Arica 2.711 a 1 día (18:00) · Grau y Prat 1.776 ·
-  Eiffel en Arica 1.456 · Copa América 1.410 · Libros de Lima 1.333 (58,7 % visto) · Covadonga 43 (recién publicado).
-  Mejor: Gracias a la vida (obra chilena que hizo famosa una argentina: el patrón "objeto de un país en manos del otro", 36 comentarios).
-  Peor de los maduros: Libros de Lima (tema de devolución ya cerrado, sin dilema vivo).
-- **Lectura del A/B de duración (pre-registrada para hoy, DECISIONES 07-12):** semana 07 → 14-12, ≥ 72 h. Mediana 12:00 directa = 1.496
-  (8 piezas); 18:00 clásica = 1.568 (7 piezas, sin el tráiler). Razón 1,05×, bajo el umbral de 1,3× → **los Shorts quedan en directa**.
+- El ritual en la nube del jue 17-12 no tenía acceso a la web, así que dejó 0 guiones. Esta sesión escribió los 15 desde aquí: un agente Opus o Sonnet por guion, con fuentes abiertas y revisor independiente.
+- Huáscar `IG41qTodIoA` (largo): a ~5 h del estreno, Studio mostraba 3 impresiones, CTR 0 %, 0 vistas. En cambio, su tráiler `SWR-tOLjGls` va en 11.107 vistas. Los largos siguen sin recibir impresiones.
+- Tacna v2 `vuF0hcjN88M`: el retrato de Basadre salía cortado (sin rostro). La v3 `_aVNqadN5X4` corrige el encuadre. La hoja de contacto de la v3, hecha en la nube, no muestra caras cortadas ni tramos largos de mapa casi idénticos (≤ 8 s).
+- El estimador de `validar-guion` no aplica `vozRitmo`. En el largo del Beagle, la voz real duró 536 s frente a 575 s estimados. Para estar seguro de pasar los 8:00 hay que medir la voz real.
+- Una caída de red dejó colgado un `git pull` por ssh y cortó a un revisor. Se reanudaron ambos.
 
 ## Mejorado
-- Nada publicado. Se dejó escrita la lectura del A/B y el plan de temas de la semana (abajo) para que la sesión que retome no lo rehaga.
+- La regla del retrato vertical (`ajusteEfectivo` en Medios.tsx y la rama vertical en Largo.tsx) quedó en main.
+- `scripts/revisar-antes-de-subir.mts` corta la subida si el guion corre riesgo de cara cortada o si el mp4 falta o está vacío.
+- `fotogramas.yml` genera hojas de contacto de un largo en la nube, sin descargar el mp4.
+- Tras el estreno de Huáscar: comentario fijado, pantalla final y Related video de los 4 Shorts → largo.
 
 ## Herramientas exploradas
-- Prueba de red de la sesión (curl a 9 dominios): solo GitHub pasa.
+- `herramientas/navegador/lectura-studio.mjs`: lectura de analytics por pestaña en Studio.
+- Voz real con `generarVoz` (msedge-tts), sin render, para medir la duración de un largo.
 
 ## Agregado
-- `docs/DECISIONES.md`: lectura del A/B (directa en todos los Shorts) y el bloqueo de red del ritual en la nube.
-- `docs/PLAN-SEMANAL.md`: sección de la semana 21 → 27-12 con las 15 ranuras **vacías** y los temas propuestos.
+- Semana 21→27 completa en `contenido/semana/`: 13 Shorts directa, el tráiler y el largo Beagle 1978. Todos con revisor ≥ 4,0 y sin bloqueantes.
+- 11 Shorts ya programados y verificados por API. Detalle en `docs/PLAN-SEMANAL.md`, que se regenera con `salida/tmp/plan-2127.py`.
 
 ## Pendiente
-- **URGENTE (Santiago):** la semana 21 → 27-12 no tiene ningún guion. Hay que correr el ritual en una sesión con web: local, o cambiar
-  la política de red del entorno de la rutina "LP · ritual del jueves" a acceso completo (o permitir al menos memoriachilena.gob.cl,
-  bcn.cl, commons.wikimedia.org, upload.wikimedia.org, *.wikipedia.org, icj-cij.org, gob.cl, gob.pe, argentina.gob.ar, la prensa de
-  Chile, Perú, Argentina y Bolivia). Plazo: los Shorts del lun 21-12 12:00 necesitan estar en `contenido/semana/` con ≥ 150 min de
-  margen para el render (idealmente antes del dom 20-12).
-- Carátula del largo: no se pidió (no hay largo aprobado).
-- Plan B: no existe ninguna pieza aprobada sin fecha en reserva (todas las aprobadas del 14-12 ya están programadas).
+- Carátula GPT del Beagle «A HORAS DE GUERRA»: pedida en entender-chile. El largo espera a que llegue a `contenido/caratulas/2026-12-27-1900-largo-beagle-1978.png`.
+- Verificar el publishAt de Alberdi, Expedición, el tráiler y el largo cuando terminen sus runs.
+- 25-12: reconfirmar que no se anunciaron embajadores entre Chile y Bolivia antes del sáb 26 18:00. Si hay anuncio, desprogramar.
+- Bariloche: el traspaso sigue siendo noticia antes del 23-12.
+- Yerba: revisar si la foto de cosecha muestra rostros.
+- Plan B fechado para el largo del 27: no hay largo aprobado en reserva. Si el Beagle falla, el dom 27 19:00 queda vacío y se avisa.
 
 ## Cumplimiento
-- No se produjo ni subió nada; no hay guiones sin verificar en el repo. Ninguna afirmación de hecho entró sin fuente abierta.
+- Ideas distintas a todo lo publicado. Beagle ya salió como Short el 09-12; el largo es texto 100 % nuevo y el tráiler tiene otro ángulo (dos soldados).
+- Fuente nombrada en la voz y en la descripción. Fotos de Commons con autor y licencia.
+- Voz sintética declarada. Sin toma de bando (revisado en Huáscar, La Haya y Beagle).
+- Largo ≥ 8 min (8:56 real) con 5 capítulos.

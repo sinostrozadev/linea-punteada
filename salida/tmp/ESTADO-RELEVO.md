@@ -1,3 +1,33 @@
+# ESTADO-RELEVO · Línea Punteada · semana 21→27-12 (escrito vie 18-12 ~01:00 CL) — MANDA SOBRE LO DE ABAJO
+
+## Semana 21→27: 15/15 aprobadas y en `contenido/semana/` (la nube renderiza, sube y verifica)
+- Ids y estado: `docs/PLAN-SEMANAL.md`. Para regenerarlo: `python3 salida/tmp/plan-2127.py`, lee `salida/subidas/`.
+- Verificados por API (private + publishAt + succeeded):
+  - yerba `8GhdOE9f3bw`, Alcedo `q5byGc6rtjk`
+  - Abaroa `JouFpulcgtc`
+  - La Haya `r0CClRwoeXM`, Bariloche `E1m5sCWDh3U`
+  - Todo cambia `bV8ucrM0Sak`
+  - Vera `w-waVjphZUg`, Arica–Tacna `F8-herEBgac`
+  - Carrera `HK4ADvmj76o`, sin embajadores `1fmV1mc4Q-g`
+  - Antofagasta `NoU3aiv9HB8`
+- Faltaban al escribir esto:
+  - mar 22 12:00 Alberdi y jue 24 18:00 Expedición: runs en cola.
+  - dom 27 18:00 tráiler Beagle: run recién encolado.
+  - dom 27 19:00 largo Beagle: espera la carátula.
+- Carátula Beagle: pedido `contenido/urgente/PEDIDO-linea-punteada-beagle-1978.md` en entender-chile.
+  - Salida: `contenido/caratulas/externos/linea-punteada/2026-12-27-beagle-1978.png`.
+  - Al llegar: comprobar que es PNG completo (termina en IEND) y pesa ≤ 2 MB.
+  - Copiarla a `contenido/caratulas/2026-12-27-1900-largo-beagle-1978.png` y hacer push. `semana.yml` sube el largo con ella.
+  - Si no llega antes del sáb 26: pedirla de nuevo con el texto «3 ISLAS, CASI GUERRA» (recomendación del revisor).
+- Después de subir el largo: correr `fotogramas.yml` con el run de producir-largo y revisar caras cortadas y mapas repetidos.
+- Fechas a vigilar:
+  - 25-12: reconfirmar que Chile y Bolivia no anunciaron embajadores. Si los anuncian, desprogramar `1fmV1mc4Q-g` con `"desprogramar"` en su registro.
+  - Antes del 23-12: Bariloche (traspaso).
+  - Yerba: revisar la foto de cosecha por rostros.
+- Tacna: v3 `_aVNqadN5X4` programado dom 20 19:00; hoja de contacto OK. `vuF0hcjN88M` queda «(versión anterior)», sin fecha.
+- Huáscar `IG41qTodIoA`: trabajo del piloto hecho. Studio a las ~5 h: 3 impresiones, 0 vistas.
+- Sin plan B de largo para el dom 27. No hay largo aprobado en reserva.
+
 # ESTADO-RELEVO · Línea Punteada · semana 14→20-12 (escrito 2026-12-14 ~01:55 UTC = dom 13 22:55 CL)
 
 ## 1. Ranuras 14→20 (D = 12:00 directa 70–90 s · C = 18:00 clásica 110–140 s)
@@ -92,3 +122,11 @@ Reserva esta semana (contenido/reserva/): tren-arica-la-paz, sag-manzana, tren-t
 - Short hora Chile–Argentina **2IuwuozGc2o** hoy 18:00 (21:00Z), processed.
 - Tacna **vuF0hcjN88M** dom 20 19:00 (22:00Z); tráiler **ZI1qRUH4TQw** dom 20 11:00 (14:00Z; su voz dice "hoy a las siete"); no choca con LZKuM6BMoQQ 12:00.
 - Tras-estreno: lo de API va en la NUBE (tras-estreno.yml cada hora :07 → salida/tmp/tras-estreno-api.mts con salida/tras-estreno/<largo>.json: línea en 4 Shorts, comentario por tema en 4 Shorts, pregunta y créditos en el largo; Covadonga se comenta cuando esté pública). Lo de PILOTO (fijar, Related video, pantalla final) tras las 19:00: `setsid nohup bash salida/tmp/tras-estreno.sh <largoId> > salida/tmp/tras-estreno.log 2>&1 &` (reanudable).
+
+## ☁ NUBE (agente de nube, jue 2026-12-17 ~01:40) — leer antes de subir nada
+- **Lo que está en `contenido/semana/` lo sube SOLO la nube** (semana.yml → producir*.yml → subir-nube.mts, privado +
+  publishAt + verificado; registro en `salida/subidas/`). Las sesiones locales NO lo suben por Studio. Interruptor: LINEA_SUBIR_API=prueba
+  (`prueba` = 1 pieza hasta la 1.ª subida verificada; luego normal). Regla completa en `CLAUDE.md` del repo.
+- **Nada queda "listo para programar"**: lo aprobado va a `contenido/semana/` con su ranura en el acto, con plan B fechado.
+- Vigía diario 09:00 (`vigia.yml`) → issue si una ranura de las próximas 48 h no tiene video, no está processed o hay un
+  privado reciente sin fecha. Compuerta opcional antes de subir: `scripts/revisar-antes-de-subir.mts --mp4 --guion` (exit≠0 = no sube).
