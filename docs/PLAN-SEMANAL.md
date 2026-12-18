@@ -78,8 +78,8 @@ Fórmula: Chile + vecino, paradoja práctica + remate-dilema, escena humana al a
 | 2026-12-19 | 12:00 | D | Neruda cruza los Andes | `cDGv9O4T6XM` | programado |
 | 2026-12-19 | 18:00 | C | O'Higgins murió en Lima | `3oS4mSQkoKM` | programado |
 | 2026-12-20 | 12:00 | D | La Bandera de los Andes | `LZKuM6BMoQQ` | programado |
-| 2026-12-20 | 18:00 | C | Tráiler Tacna | `ZI1qRUH4TQw` | privado-sin-fecha |
-| 2026-12-20 | 19:00 | largo | LARGO: Tacna volvió al Perú y Arica no (si no sale el 15) | `vuF0hcjN88M` | privado-sin-fecha |
+| 2026-12-20 | 11:00 | C | Tráiler Tacna (movido a 11:00: no choca con el largo de las 19:00) | `ZI1qRUH4TQw` | programado |
+| 2026-12-20 | 19:00 | largo | LARGO: Tacna volvió al Perú y Arica no (v3, retratos enteros; `vuF0hcjN88M` = versión anterior sin fecha) | `_aVNqadN5X4` | programado |
 
 Semana 21 → 27-12: se arma en el hito del jue 17-12 17:00 (guiones lun → dom).
 
@@ -1924,14 +1924,14 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
   },
   {
    "fecha": "2026-12-20",
-   "hora": "18:00",
+   "hora": "11:00",
    "formato": "short",
    "plantilla": "frontera",
    "tema": "Tráiler Tacna",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "privado-sin-fecha",
+   "estado": "programado",
    "guion": null,
    "videoId": "ZI1qRUH4TQw",
    "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
@@ -1943,13 +1943,13 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "19:00",
    "formato": "largo",
    "plantilla": "largo",
-   "tema": "LARGO: Tacna volvió al Perú y Arica no (si no sale el 15)",
+   "tema": "LARGO: Tacna volvió al Perú y Arica no (v3)",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "privado-sin-fecha",
+   "estado": "programado",
    "guion": null,
-   "videoId": "vuF0hcjN88M",
+   "videoId": "_aVNqadN5X4",
    "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
    "porQue": "largo semanal",
    "bloqueo": null

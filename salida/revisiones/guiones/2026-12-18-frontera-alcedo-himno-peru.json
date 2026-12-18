@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-18-frontera-alcedo-himno-peru",
+  "canal": "linea-punteada",
+  "titulo": "Compuso el himno del Perú y vivió 40 años en Chile. ¿Por qué? 🇵🇪🇨🇱",
+  "ranura": "2026-12-21T18:00",
+  "ronda": 2,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "212 palabras, ~91,4 s, título 66 chars, schema+fórmula+cámara OK",
+    "camara": "17 planos en 91,8 s, 5,40 s/plano, 4 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos reabiertos en fuente: Memoria Chilena (MC1) confirma nacido en Lima, Batallón N.º 4 de Chile como músico mayor/subteniente, hacia 1823 decide quedarse, profesor de música, 1835 voz baja con 168 pesos anuales, 1846 maestro de capilla, 1864 el Perú lo llama (Conservatorio / Director General de Bandas), matrimonio con Juana Rojas y Cea, cerca de treinta obras en el Archivo de la Catedral. Palma (Wikisource) confirma seis autores, la exclamación de San Martín, batallón 4 de Chile, 'cuarenta años pasó en la capital chilena', conservatorio 'que no llegó a establecerse' y sueldo de doscientos soles al mes hasta su muerte. Sin hecho falso, sin bando, sin bloqueantes.",
+    "Los cambios de la ronda 1 están aplicados: lo que solo sostiene Palma (exclamación, conservatorio que no abrió, 200 soles) va atribuido en la voz ('Según Ricardo Palma', 'Según Palma'); se quitaron Torata/Moquegua, canto llano y 'el gobierno chileno lo contrató'; el '¿por qué?' se responde en la escena 2 (se alistó en un batallón chileno); la línea del mapa es una flecha estilizada y la escena 'hoy' lleva foto. El giro ahora es inversión con cifra (conservatorio nunca abierto, pero 200 soles al mes hasta morir), sube a 4.",
+    "Gancho 4: lugar señalado en el cuadro 0 (Perú/Chile, Lima/Santiago) y contradicción en ~27 palabras, pero la pregunta vive en el título, no en la voz. Parecido a viral 3: paradoja suave y sin rivalidad; 'Alcedo' es un nombre desconocido; el techo es el de un dato curioso, no un viral. Es el criterio más bajo y deja el promedio justo en el umbral.",
+    "Tema no publicado (sin Alcedo en api.json del 17-12 ni en bandeja). El Short hermano de himnos (Vera y Pintado) sale vie 25, 4 días después: separación suficiente."
+  ],
+  "cambios": [
+    "Gancho: terminar la voz con la pregunta explícita, p. ej. '…Se llamaba José Bernardo Alcedo. ¿Por qué se quedó?', para que la promesa esté dicha y no solo en el título.",
+    "Giro/escena 5: 'el Perú le pagó… hasta su muerte' deja ambiguo si cobraba viviendo en Chile; Palma lo afirma, MC1 solo habla de la oferta del cargo. Mantener 'Según Palma' pegado a la frase del sueldo (hoy está en la frase anterior) o decir 'según Palma, el Perú le pagó…'.",
+    "Escena 5: MC1 dice que se casó con Juana Rojas y Cea en el contexto del regreso; la voz 'antes de partir' es una lectura razonable, pero confirmar que no sugiere que viajó a Lima en 1864 si la ficha no lo dice (el plano de Lima en 'Lima' y luego 'casó' en Santiago ayuda)."
+  ],
+  "hechos_dudosos": [
+    "Sueldo de 200 soles y que el conservatorio no abrió: solo Palma (atribuido en voz, aceptable).",
+    "'Cuarenta años en Santiago': Palma; MC1 da ~41 por aritmética (1823→1864). Aceptable en gancho."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://es.wikisource.org/wiki/La_tradici%C3%B3n_del_himno_nacional",
+    "https://www.memoriachilena.gob.cl/602/w3-article-94802.html"
+  ]
+}

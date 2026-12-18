@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-18-frontera-alcedo-himno-peru",
+  "canal": "linea-punteada",
+  "titulo": "Compuso el himno del Perú y vivió 40 años en Chile. ¿Por qué? 🇵🇪🇨🇱",
+  "ranura": "2026-12-21T18:00",
+  "ronda": 1,
+  "aprobado": false,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "208 palabras, ~89,2 s, título 66 chars, schema+fórmula+cámara OK",
+    "camara": "16 planos en 89,6 s, 5,60 s/plano, 3 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "Hechos: verificados abriendo Memoria Chilena (MC1: nace en Lima, gana el concurso 1821, Batallón N.º 4 como músico mayor/subteniente, 1823 se queda en Chile, maestro de capilla 1846, 1864 Perú lo llama, casa con Juana Rojas y Cea, ~30 obras en el Archivo de la Catedral) y Palma en Wikisource (seis autores, exclamación de San Martín, Batallón 4, Torata y Moquegua, canto llano a franciscanos/dominicos/agustinos, 40 años, bandas militares, conservatorio que no se estableció, sueldo hasta la muerte). Los hechos centrales (gancho, 1821, 1823, 1846–1864, 1864, matrimonio, 30 obras) tienen respaldo en Memoria Chilena; 'cuarenta años' además cuadra con Wikipedia (1824–1864). Sin hecho falso ni bando: sin bloqueantes.",
+    "Palma: Wikisource lo confirma como relato secundario (Palma 'extracta' a otro autor) dentro de un género que mezcla historia y anécdota. La voz atribuye a Palma solo la exclamación de San Martín ('Según Ricardo Palma'): eso es correcto y aceptable. En cambio presenta como hecho, sin atribución y SOLO con Palma: 'todos los cuerpos del ejército lo querían', Torata y Moquegua (las batallas son reales, 19–21-1-1823; que él estuviera ahí es Palma), canto llano a tres órdenes, 'el gobierno chileno lo contrató para dirigir sus bandas militares' (MC1 no habla de bandas chilenas; solo de la dirección de bandas del Ejército en el Perú) y 'igual le pagaron hasta su muerte' (200 soles, Palma; MC1 ubica ese cargo en el Perú). Veredicto: aceptable según CRITERIOS por ser detalle biográfico y no la premisa, pero la tradición debe quedar a la vista en la voz para lo que descansa solo en Palma, sobre todo en la escena 'giro'.",
+    "Giro 3: el 'giro' es la consecuencia de la bandas/catedral; la inversión real (el conservatorio que nunca abrió pero sigue cobrando hasta morir) queda enterrada en la escena 'hoy' y sin cifra en voz. Además el título promete '¿Por qué?' y el guion nunca lo responde de forma explícita: se deduce (eligió el batallón, siguió con él, lo contrataron), no se dice. Parecido a viral 3: paradoja suave, sin rivalidad ni cifra pintoresca; el nombre 'Alcedo' no es conocido.",
+    "Repetición de tanda: la misma fecha hay otro guion de himno (vera-y-pintado-himno, himno de Chile compuesto por argentino); dos Shorts de 'himno de un país hecho por extranjero' cerca uno del otro. No es duplicado de lo publicado (no hay Alcedo en api.json ni bandeja), pero conviene separarlos varios días."
+  ],
+  "cambios": [
+    "Escena 4 (giro, 'En 1846…'): agregar atribución de la tradición a lo que solo está en Palma, p. ej. 'Y, según Palma, el gobierno chileno lo contrató además para dirigir sus bandas militares.' (±5 palabras; hay holgura hasta 230). Hacer lo mismo con 'canto llano' (escena 3) o quitarlo, y con 'todos los cuerpos del ejército lo querían' (escena 2: 'según Palma, todos…'). Así la voz presenta tradición como tradición.",
+    "Responder el '¿por qué?' del título con una frase del gancho o de la escena 3: p. ej. 'Se quedó porque lo contrataron: coros, catedral y bandas' (o equivalente fiel a MC1/Palma) y llevar el giro a la escena 'hoy': 'el conservatorio nunca se abrió, pero el Perú le pagó como director de bandas hasta su muerte: 200 soles al mes (según Palma)'. Con esto el giro gana inversión + cifra y sube a 4. Aclarar quién pagó (Perú), hoy ambiguo.",
+    "Mapa: la línea 'regreso-1823' Moquegua→Santiago recorre la costa por tierra por el desierto; no hay fuente de la ruta. Hacerla recta/estilizada o marcarla como 'viaje' sin trazado detallado; y dejar una foto/medio en la escena 'hoy' (hoy cierra solo con tarjeta ≈ 30). Separar este Short varios días del de Vera y Pintado."
+  ],
+  "hechos_dudosos": [
+    "Palma-solo: estancia en Torata/Moquegua, bandas militares chilenas, canto llano a tres órdenes, sueldo de 200 soles hasta su muerte, conservatorio 'nunca se abrió'.",
+    "Fuentes divergen en la permanencia: Wikipedia 1824–1864; un documento peruano habla de un intento de establecerse en Lima en 1829. No contradice 'cuarenta años', pero no hay 'vivió seguido'. La voz solo dice 'vivió cuarenta años en Santiago'; aceptable."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://es.wikisource.org/wiki/La_tradici%C3%B3n_del_himno_nacional",
+    "https://www.memoriachilena.gob.cl/602/w3-article-94802.html",
+    "https://es.wikipedia.org/wiki/Jos%C3%A9_Bernardo_Alcedo"
+  ]
+}

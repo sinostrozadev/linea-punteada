@@ -1,0 +1,566 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-18-frontera-alcedo-himno-peru",
+  "titulo": "Compuso el himno del Perú y vivió 40 años en Chile. ¿Por qué? 🇵🇪🇨🇱",
+  "descripcion": "La música del himno nacional del Perú es de José Bernardo Alcedo (o Alzedo), un limeño que vivió unos cuarenta años en Santiago de Chile y fue maestro de capilla de su catedral.\nEn 1821 ganó el concurso del himno convocado por San Martín (la letra es de José de la Torre Ugarte). Después se alistó como músico mayor en el Batallón N.º 4 de Chile y hacia 1823 decidió quedarse en Santiago: fue profesor de música, voz baja del coro de la catedral desde 1835 y su maestro de capilla de 1846 a 1864. En 1864 el Perú lo llamó para organizar un conservatorio en Lima; según Ricardo Palma, nunca llegó a abrirse, pero cobró hasta su muerte como director general de bandas. En el archivo de la catedral de Santiago quedan cerca de treinta obras suyas. ¿Tú qué dices?\n\nFuentes:\n- Memoria Chilena (Biblioteca Nacional de Chile): José Bernardo Alzedo (1788-1878)\n- Memoria Chilena: maestros de capilla de la Catedral de Santiago\n- Ricardo Palma, Tradiciones peruanas, séptima serie: «La tradición del himno nacional»\n\nImágenes de Wikimedia Commons: «Bernardo Alcedo en Chile», retrato anónimo del Álbum de Isidora Zegers, Colección Andrés Bello, Universidad de Chile (dominio público); «Catedral Metropolitana de Santiago I», Rjcastillo (CC BY-SA 4.0).\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#mapas",
+    "#peru",
+    "#chile",
+    "#himnonacional"
+  ],
+  "props": {
+    "id": "2026-12-18-frontera-alcedo-himno-peru",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "SANTIAGO — EL HIMNO DEL PERÚ",
+    "acento": "cian",
+    "gancho": {
+      "texto": "La música del himno del Perú es de un limeño que vivió cuarenta años en Santiago y dirigió la música de su catedral. Se llamaba José Bernardo Alcedo.",
+      "rotulo": "40 AÑOS",
+      "planos": [
+        {
+          "centro": [
+            -73.8,
+            -22.8
+          ],
+          "zoom": 4.3,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.65,
+            -33.45
+          ],
+          "zoom": 5.6,
+          "entrada": "zoom",
+          "en": "Santiago",
+          "deriva": 0.2
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -75.0,
+          "lat": -10.5,
+          "mirar": [
+            -70.65,
+            -33.45
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -69.6,
+          "lat": -27.0,
+          "mirar": "camara",
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -77.04,
+          "lat": -12.05,
+          "texto": "LIMA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.65,
+          "lat": -33.45,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Bernardo Alcedo en Chile.jpg",
+          "buscar": "Bernardo Alcedo en Chile",
+          "pie": "JOSÉ BERNARDO ALCEDO · RETRATO EN CHILE",
+          "aparecerEn": "Alcedo",
+          "duracionSeg": 4
+        }
+      ],
+      "clave": [
+        "himno del Perú",
+        "cuarenta años",
+        "Santiago",
+        "catedral"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "fuenteEnVoz": true,
+        "texto": "En 1821, San Martín llamó a concurso para el himno: seis composiciones. Según Ricardo Palma, al oír la de Alcedo exclamó: «¡He aquí el himno nacional del Perú!»",
+        "rotulo": {
+          "texto": "1821",
+          "dice": "1821"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.04,
+              -12.05
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.04,
+              -12.05
+            ],
+            "zoom": 6.2,
+            "entrada": "corte",
+            "en": "exclamó",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "6",
+            "sub": "COMPOSICIONES EN EL CONCURSO",
+            "tipo": "cifra",
+            "icono": "🎼",
+            "aparecerEn": "seis",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -77.04,
+            "lat": -12.6,
+            "icono": "🎺",
+            "escala": 1,
+            "aparecerEn": "exclamó"
+          }
+        ],
+        "clave": [
+          "1821",
+          "San Martín",
+          "seis",
+          "Ricardo Palma"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "¿Y por qué terminó en Chile? Porque se alistó como músico mayor en un batallón chileno: el número 4 de Chile, con grado de subteniente.",
+        "rotulo": {
+          "texto": "BATALLÓN N.º 4",
+          "dice": "batallón"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.04,
+              -12.05
+            ],
+            "zoom": 6.6,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.8,
+              -22.8
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "en": "número",
+            "deriva": 0.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -69.6,
+            "lat": -27.0,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "chileno"
+          }
+        ],
+        "clave": [
+          "por qué",
+          "músico mayor",
+          "batallón chileno",
+          "subteniente"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Hacia 1823 decidió quedarse en Chile. Dejó el ejército y se hizo profesor de música. En 1835 quedó fijo en el coro de la catedral de Santiago como voz baja, por 168 pesos al año.",
+        "rotulo": {
+          "texto": "168 PESOS",
+          "dice": "168"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "en": "coro",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "168 PESOS",
+            "sub": "AL AÑO · VOZ BAJA DEL CORO (1835)",
+            "tipo": "cifra",
+            "icono": "🎶",
+            "aparecerEn": "168",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1823",
+          "profesor de música",
+          "voz baja",
+          "168 pesos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1846, la Catedral de Santiago lo nombró maestro de capilla, su cargo musical más alto. Lo ocupó dieciocho años.",
+        "rotulo": {
+          "texto": "MAESTRO DE CAPILLA",
+          "dice": "capilla"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1846–1864",
+            "sub": "MAESTRO DE CAPILLA EN SANTIAGO",
+            "tipo": "cifra",
+            "icono": "⛪",
+            "aparecerEn": "dieciocho",
+            "duracionSeg": 3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -71.3,
+            "lat": -33.1,
+            "mirar": [
+              -70.65,
+              -33.44
+            ],
+            "expresion": "sorpresa",
+            "escala": 0.8,
+            "aparecerEn": "maestro"
+          }
+        ],
+        "clave": [
+          "1846",
+          "maestro de capilla",
+          "dieciocho años"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1864, el Perú lo llamó de vuelta para organizar un conservatorio en Lima. Antes de partir, se casó con una chilena: Juana Rojas y Cea.",
+        "rotulo": {
+          "texto": "1864",
+          "dice": "1864"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.8,
+              -22.8
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.04,
+              -12.05
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "en": "Lima",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "en": "casó",
+            "deriva": 0.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.9,
+            "icono": "💍",
+            "escala": 1,
+            "aparecerEn": "casó"
+          }
+        ],
+        "clave": [
+          "1864",
+          "conservatorio",
+          "Juana Rojas y Cea"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Según Palma, el conservatorio no llegó a abrirse, pero el Perú le pagó igual doscientos soles al mes como director de bandas, hasta su muerte.",
+        "rotulo": {
+          "texto": "200 SOLES",
+          "dice": "doscientos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.04,
+              -12.05
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.04,
+              -12.05
+            ],
+            "zoom": 7.0,
+            "entrada": "corte",
+            "en": "doscientos",
+            "deriva": 0.2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "200 SOLES",
+            "sub": "AL MES · HASTA SU MUERTE",
+            "tipo": "cifra",
+            "icono": "💰",
+            "aparecerEn": "doscientos",
+            "duracionSeg": 3
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -75.0,
+            "lat": -10.5,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "Pero"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -77.04,
+            "lat": -12.6,
+            "icono": "🏛️",
+            "escala": 1,
+            "aparecerEn": "conservatorio"
+          }
+        ],
+        "clave": [
+          "según Palma",
+          "no llegó a abrirse",
+          "doscientos soles",
+          "hasta su muerte"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Y en el archivo de la catedral de Santiago quedan cerca de treinta obras suyas.",
+        "rotulo": {
+          "texto": "30 OBRAS",
+          "dice": "treinta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.8,
+              -22.8
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.44
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "en": "Santiago",
+            "deriva": 0.2
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Catedral Metropolitana de Santiago I.jpg",
+            "buscar": "Catedral Metropolitana de Santiago",
+            "pie": "CATEDRAL DE SANTIAGO · HOY",
+            "aparecerEn": "catedral",
+            "duracionSeg": 4
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "≈ 30",
+            "sub": "OBRAS EN LA CATEDRAL DE SANTIAGO",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "obras",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "archivo",
+          "catedral de Santiago",
+          "treinta obras"
+        ]
+      }
+    ],
+    "remate": "¿Alcedo es solo del Perú, o también un poco de Chile?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -73.8,
+          -22.8
+        ],
+        "zoom": 4.3,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -76.0,
+        "lat": -11.0,
+        "texto": "¿SOLO DEL PERÚ?"
+      },
+      {
+        "lon": -70.0,
+        "lat": -31.0,
+        "texto": "¿O TAMBIÉN DE CHILE?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena (Biblioteca Nacional de Chile): José Bernardo Alzedo (1788-1878); concurso del himno, Batallón N.º 4 de Chile como músico mayor con grado de subteniente, hacia 1823 decide quedarse en Chile y es profesor de música, voz baja de la Catedral (1835, 168 pesos anuales), maestro de capilla en 1846, regreso al Perú en 1864 (Conservatorio y Director General de Bandas), matrimonio con Juana Rojas y Cea, cerca de treinta obras en el Archivo de la Catedral",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-94802.html"
+      },
+      {
+        "texto": "Memoria Chilena: maestros de capilla de la Catedral de Santiago (José Bernardo Alzedo, 1846-1864; José Zapiola, 1864-1874)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-96279.html"
+      },
+      {
+        "texto": "Ricardo Palma, Tradiciones peruanas (séptima serie): «La tradición del himno nacional» (concurso de seis composiciones, exclamación de San Martín, cuarenta años en Santiago, conservatorio de 1864 que no llegó a establecerse, sueldo de doscientos soles al mes hasta su muerte)",
+        "url": "https://es.wikisource.org/wiki/La_tradici%C3%B3n_del_himno_nacional"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -73.8,
+        -22.8
+      ],
+      "zoomInicial": 4.3,
+      "zoomFinal": 5.6,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "a-chile",
+          "puntos": [
+            [
+              -77.04,
+              -12.05
+            ],
+            [
+              -74.5,
+              -22.5
+            ],
+            [
+              -70.65,
+              -33.45
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "chileno",
+          "etiqueta": "A CHILE"
+        }
+      ]
+    }
+  }
+}
