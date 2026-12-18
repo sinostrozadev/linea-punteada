@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-18-frontera-bariloche-chileno",
+  "canal": "linea-punteada",
+  "titulo": "Bariloche empezó como el almacén de un chileno de Osorno 🇦🇷🇨🇱",
+  "ranura": "2026-12-23T18:00",
+  "ronda": 4,
+  "aprobado": true,
+  "bloqueantes": {},
+  "maquina": {
+    "validar_guion": "206 palabras, ~90,0 s, título 61 chars, schema+fórmula+cámara OK",
+    "camara": "17 planos en 90,4 s, 5,32 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Hechos centrales verificados en la web: ANB 12-02-2026 (almacén La Alemana en 1895, 'San Carlos' dio nombre a la ciudad, sepultura en Cementerio General, trámites, mausoleo en el Cementerio Municipal); ANB 2013 (llegada 1895, decreto 3-05-1902 'el paraje conocido como San Carlos', circuito Puerto Montt–Bariloche–Hamburgo); ANB 2022 (carta Don/San Carlos: 'no hay un documento histórico'); ANB 28-07-2026 (nació en Osorno en 1867, hijo de colonos alemanes); Río Negro (tren en mayo de 1934); Wikipedia ES (muerte 29-07-1935 en Santiago, Cementerio General; vapor Cóndor desarmado, cruzado por mula). Búsqueda de dic-2026: sin noticia de traslado consumado; la voz no lo afirma. Los dos errores de la ronda 3 (remate 'dio nombre a Bariloche' y 'preparó un mausoleo') quedaron corregidos. Sin bloqueantes; tema no publicado en el canal (api.json 17-12 y bandeja sin Bariloche); sin toma de bando (remate es dilema, hechos de ambos lados).",
+    "Giro 4: la inversión (pionero de una ciudad argentina, 91 años enterrado en Chile) ahora llega con cifra y antes del remate; con la bandera en 'sorpresa'. No es 5: la cifra es una resta evidente, no un dato que sorprenda por sí mismo.",
+    "Gancho 4: paradoja completa, lugar, año y chileno de Osorno en 17 palabras, rótulo BARILOCHE. Falta la escena humana del referente (Huáscar) y 'empezó como el almacén' simplifica: ANB 2013 sitúa el origen del pueblo 'junto al aserradero y a La Alemana' (había pobladores antes). Atribuido a la Municipalidad en el resto del guion, no bloquea.",
+    "Ritmo: 17 planos/90 s (~11 por minuto), 0 errores, 0 avisos, medios de 4 s con pie. 4 y no 5 porque el 2.º y 3.º acto dependen de mapas casi estáticos (misma zona, zoom 9,8 → 10,2) y la escena del decreto es sobre todo tarjeta.",
+    "Promedio 4,0, ningún criterio < 3, sin bloqueantes: aprobado en el umbral exacto; no hay margen."
+  ],
+  "cambios": [
+    "Escena 4: 'el vino llegaba de Chile'. La Memoria Consular de 1907 lista vino, harina, azúcar, etc. como intercambio Puerto Montt–Bariloche pero NO fija la dirección de cada flujo. Cambiar por algo que sí está en la fuente ('la lana salía por Puerto Montt y Chile era su puerta al mundo') o quitar el vino y su icono 🍷.",
+    "Gancho: matizar 'Bariloche empezó como el almacén' → 'el pueblo nació alrededor del almacén de un chileno de Osorno' (ANB 2013 menciona también el aserradero). El título puede quedar; la voz es lo que se escucha.",
+    "Escena 2 (San Carlos): mapa casi quieto durante la carta; poner la foto de Wiederhold antes (aparecerEn 'Carlos' en vez de 'almacén') o abrir plano para dar un cambio visual. Y reconfirmar en ANB el día de la subida que no hubo traslado de restos (a 18-12 no hay noticia)."
+  ],
+  "hechos_dudosos": [
+    "Dirección de los flujos comerciales (vino de Chile) según la memoria consular de 1907.",
+    "Estado del traslado de restos a dic-2026 (ausencia de evidencia; último dato: obras del mausoleo en etapa final, jul-2026)."
+  ],
+  "revisor": "claude",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://www.anbariloche.com.ar/noticias/2026/02/12/102371-bariloche-inicio-en-chile-los-tramites-para-repatriar-los-restos-de-carlos-wiederhold-",
+    "https://www.anbariloche.com.ar/noticias/2013/05/03/35329-las-tres-fundaciones-de-bariloche",
+    "https://www.anbariloche.com.ar/noticias/2022/05/03/84866-el-nombre-de-san-carlos-de-bariloche-un-error",
+    "https://www.anbariloche.com.ar/noticias/2026/07/28/112374-video-puerto-montt-rinde-homenaje-al-fundador-de-bariloche-con-una-placa-conmemorativa",
+    "https://www.rionegro.com.ar/los-anos-bisagra-de-la-historia-local-EH4922530/",
+    "https://www.chile.gob.cl/bariloche/antecedentes-historicos-de-bariloche-y-el-consulado-de-chile-en-la-ciudad",
+    "https://es.wikipedia.org/wiki/Carlos_Wiederhold"
+  ]
+}
