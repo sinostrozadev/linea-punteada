@@ -1,0 +1,2999 @@
+{
+  "plantilla": "largo",
+  "id": "largo-beagle-1978",
+  "titulo": "Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra",
+  "descripcion": "En diciembre de 1978, Chile y Argentina estuvieron a horas de una guerra por tres islas del canal Beagle: Picton, Nueva y Lennox. Seguimos la historia en el mapa: el tratado de 1881 y sus dos lecturas, el arbitraje de 1977 con más de cuatrocientos mapas, la declaración de nulidad, la Operación Soberanía, el temporal del Cabo de Hornos, el enviado de Juan Pablo II y el Tratado de Paz y Amistad de 1984. Con testimonios de soldados de los dos países y fuentes chilenas, argentinas y del Vaticano; donde no coinciden, van las dos versiones.\n\n¿Qué frenó la guerra: el temporal o el papa? Te leo en los comentarios.\n\nMapa propio; contornos de las islas aproximados. Voz sintetizada (contenido sintético). Las fotos de lugares dicen en pantalla si son actuales.",
+  "hashtags": [
+    "#beagle",
+    "#historia",
+    "#chile",
+    "#argentina",
+    "#geografia",
+    "#1978"
+  ],
+  "props": {
+    "id": "largo-beagle-1978",
+    "formula": "directa",
+    "vozRitmo": "+4%",
+    "acento": "cian",
+    "mapa": {
+      "proyeccion": "globo",
+      "fondo": "relieve",
+      "color": "amarillo",
+      "escala": 1.1,
+      "mostrarContador": false,
+      "mes": 12,
+      "puntos": [
+        {
+          "lon": -66.55,
+          "lat": -55.22,
+          "etiqueta": "ISLA NUEVA"
+        },
+        {
+          "lon": -65.41,
+          "lat": -24.78,
+          "etiqueta": "SALTA",
+          "fecha": "1971-07-22"
+        },
+        {
+          "lon": -40,
+          "lat": 0
+        },
+        {
+          "lon": -15,
+          "lat": 30
+        },
+        {
+          "lon": -0.13,
+          "lat": 51.5,
+          "etiqueta": "LONDRES",
+          "fecha": "1977-05-02"
+        },
+        {
+          "lon": -20,
+          "lat": 15
+        },
+        {
+          "lon": -45,
+          "lat": -20
+        },
+        {
+          "lon": -58.38,
+          "lat": -34.6,
+          "etiqueta": "BUENOS AIRES",
+          "fecha": "1978-01-25"
+        },
+        {
+          "lon": -72.94,
+          "lat": -41.47,
+          "etiqueta": "PUERTO MONTT",
+          "fecha": "1978-02-20"
+        },
+        {
+          "lon": -71,
+          "lat": -50
+        },
+        {
+          "lon": -67.27,
+          "lat": -55.98,
+          "etiqueta": "CABO DE HORNOS",
+          "fecha": "1978-12-21"
+        },
+        {
+          "lon": -40,
+          "lat": -30
+        },
+        {
+          "lon": -15,
+          "lat": 10
+        },
+        {
+          "lon": 12.45,
+          "lat": 41.9,
+          "etiqueta": "VATICANO",
+          "fecha": "1978-12-22"
+        },
+        {
+          "lon": -15,
+          "lat": 12
+        },
+        {
+          "lon": -40,
+          "lat": -22
+        },
+        {
+          "lon": -56.16,
+          "lat": -34.9,
+          "etiqueta": "MONTEVIDEO",
+          "fecha": "1979-01-08"
+        },
+        {
+          "lon": -35,
+          "lat": -15
+        },
+        {
+          "lon": -10,
+          "lat": 20
+        },
+        {
+          "lon": 12.45,
+          "lat": 41.9,
+          "hito": true,
+          "fecha": "1984-11-29"
+        },
+        {
+          "lon": -20,
+          "lat": 0
+        },
+        {
+          "lon": -50,
+          "lat": -40
+        },
+        {
+          "lon": -66.93,
+          "lat": -55.05,
+          "etiqueta": "LAS TRES ISLAS"
+        }
+      ]
+    },
+    "apertura": {
+      "texto": "Diciembre de 1978. Chile y Argentina, a horas de una guerra por tres islas. Algo la frenó. ¿Qué? En Neuquén, un teniente argentino de veintitrés años tiene que suspender su matrimonio. En isla Nueva, un cabo chileno de veintinueve la defiende.",
+      "tramo": [
+        0,
+        0
+      ],
+      "planos": [
+        {
+          "centro": [
+            -67.4,
+            -54.7
+          ],
+          "zoom": 6.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.37,
+            -38.53
+          ],
+          "zoom": 6.4,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Neuquén"
+        },
+        {
+          "centro": [
+            -66.55,
+            -55.22
+          ],
+          "zoom": 8.4,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Nueva"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "etiqueta": "CHILE",
+          "etiquetaEn": [
+            -71.6,
+            -52.2
+          ]
+        },
+        {
+          "pais": "Argentina",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "etiqueta": "ARGENTINA",
+          "etiquetaEn": [
+            -68.6,
+            -51.2
+          ]
+        },
+        {
+          "poligono": [
+            [
+              -67.08,
+              -54.98
+            ],
+            [
+              -66.85,
+              -54.97
+            ],
+            [
+              -66.8,
+              -55.08
+            ],
+            [
+              -67,
+              -55.12
+            ]
+          ],
+          "color": "amarillo",
+          "trama": "plena",
+          "aparecerEn": "islas",
+          "etiqueta": "PICTON",
+          "etiquetaEn": [
+            -66.95,
+            -54.93
+          ]
+        },
+        {
+          "poligono": [
+            [
+              -66.7,
+              -55.17
+            ],
+            [
+              -66.45,
+              -55.15
+            ],
+            [
+              -66.38,
+              -55.25
+            ],
+            [
+              -66.62,
+              -55.3
+            ]
+          ],
+          "color": "amarillo",
+          "trama": "plena",
+          "aparecerEn": "islas",
+          "etiqueta": "NUEVA",
+          "etiquetaEn": [
+            -66.5,
+            -55.11
+          ]
+        },
+        {
+          "poligono": [
+            [
+              -67,
+              -55.25
+            ],
+            [
+              -66.78,
+              -55.24
+            ],
+            [
+              -66.72,
+              -55.36
+            ],
+            [
+              -66.95,
+              -55.38
+            ]
+          ],
+          "color": "amarillo",
+          "trama": "plena",
+          "aparecerEn": "islas",
+          "etiqueta": "LENNOX",
+          "etiquetaEn": [
+            -66.88,
+            -55.43
+          ]
+        }
+      ],
+      "tarjetas": [
+        {
+          "texto": "3 ISLAS",
+          "sub": "PICTON · NUEVA · LENNOX",
+          "tipo": "cifra",
+          "aparecerEn": 0,
+          "duracionSeg": 5
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "buscar": "Plaza Damas Centinelas Argentinas Gesta 1978, Ushuaia",
+          "archivo": "File:Plaza Damas Centinelas Argentinas Gesta 1978, Ushuaia.JPG",
+          "pie": "USHUAIA · HOMENAJE A 1978 · HOY",
+          "aparecerEn": "teniente",
+          "duracionSeg": 4
+        },
+        {
+          "tipo": "foto",
+          "buscar": "Monumento a los Héroes Anónimos del 78, La Florida, Santiago",
+          "archivo": "File:Monumento a los Héroes Anónimos del 78, La Florida, Santiago 20260807.jpg",
+          "pie": "SANTIAGO · MONUMENTO A LOS DEL 78",
+          "aparecerEn": "isla",
+          "duracionSeg": 4
+        }
+      ],
+      "contexto": {
+        "texto": "¿QUÉ LA FRENÓ?",
+        "dice": "frenó"
+      }
+    },
+    "tarjetaTitulo": {
+      "texto": "BEAGLE 1978: LA NAVIDAD AL BORDE DE LA GUERRA",
+      "clave": "NAVIDAD"
+    },
+    "capitulos": [
+      {
+        "titulo": "TRES ISLAS, DOS LECTURAS",
+        "bloques": [
+          {
+            "texto": "Esta es la punta de Sudamérica. Arriba, Tierra del Fuego, partida entre los dos países. Abajo, el canal Beagle. Y en su boca oriental, tres islas: Picton, Nueva y Lennox.",
+            "tramo": [
+              0,
+              0
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -68.2,
+                  -54.4
+                ],
+                "zoom": 5.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -67.6,
+                  -54.88
+                ],
+                "zoom": 7.4,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Beagle"
+              },
+              {
+                "centro": [
+                  -66.8,
+                  -55.15
+                ],
+                "zoom": 8.6,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "oriental"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -68.6,
+                "lat": -53.9,
+                "texto": "TIERRA DEL FUEGO",
+                "tipo": "region",
+                "aparecerEn": "Fuego"
+              },
+              {
+                "lon": -68.1,
+                "lat": -54.9,
+                "texto": "CANAL BEAGLE",
+                "tipo": "rio",
+                "aparecerEn": "Beagle",
+                "rotacion": -4
+              }
+            ],
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -67.08,
+                    -54.98
+                  ],
+                  [
+                    -66.85,
+                    -54.97
+                  ],
+                  [
+                    -66.8,
+                    -55.08
+                  ],
+                  [
+                    -67,
+                    -55.12
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "solida",
+                "aparecerEn": "Picton",
+                "etiqueta": "PICTON",
+                "etiquetaEn": [
+                  -66.95,
+                  -54.93
+                ]
+              },
+              {
+                "poligono": [
+                  [
+                    -66.7,
+                    -55.17
+                  ],
+                  [
+                    -66.45,
+                    -55.15
+                  ],
+                  [
+                    -66.38,
+                    -55.25
+                  ],
+                  [
+                    -66.62,
+                    -55.3
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "solida",
+                "aparecerEn": "Picton",
+                "etiqueta": "NUEVA",
+                "etiquetaEn": [
+                  -66.5,
+                  -55.11
+                ]
+              },
+              {
+                "poligono": [
+                  [
+                    -67,
+                    -55.25
+                  ],
+                  [
+                    -66.78,
+                    -55.24
+                  ],
+                  [
+                    -66.72,
+                    -55.36
+                  ],
+                  [
+                    -66.95,
+                    -55.38
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "solida",
+                "aparecerEn": "Picton",
+                "etiqueta": "LENNOX",
+                "etiquetaEn": [
+                  -66.88,
+                  -55.43
+                ]
+              }
+            ]
+          },
+          {
+            "texto": "Un tratado de 1881 lo dice así: son de Chile todas las islas al sur del canal Beagle hasta el Cabo de Hornos. El problema: cada país lo lee a su manera.",
+            "tramo": [
+              0,
+              0
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -67.4,
+                  -55.3
+                ],
+                "zoom": 8.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -67.27,
+                  -55.98
+                ],
+                "zoom": 8.8,
+                "entrada": "paneo",
+                "deriva": 0.2,
+                "en": "Hornos"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "1881",
+                "sub": "TRATADO DE LÍMITES · ARTÍCULO 3",
+                "tipo": "cifra",
+                "aparecerEn": "1881",
+                "duracionSeg": 3.6
+              }
+            ],
+            "fuente": {
+              "texto": "Tratado de Límites de 1881, artículo 3",
+              "dice": "tratado"
+            },
+            "etiquetas": [
+              {
+                "lon": -67.27,
+                "lat": -55.98,
+                "texto": "CABO DE HORNOS",
+                "tipo": "pin",
+                "aparecerEn": "Hornos"
+              }
+            ]
+          },
+          {
+            "texto": "Argentina dice que esas islas están sobre el Atlántico, y que el Atlántico le toca a ella. Chile dice que están al sur del canal, y que el sur le toca a Chile.",
+            "tramo": [
+              0,
+              0
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -65.6,
+                  -54.9
+                ],
+                "zoom": 5.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -67.4,
+                  -55.6
+                ],
+                "zoom": 5.8,
+                "entrada": "paneo",
+                "deriva": 0.2,
+                "en": "Chile"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -64.6,
+                "lat": -54.6,
+                "texto": "ATLÁNTICO",
+                "tipo": "mar",
+                "aparecerEn": "Atlántico"
+              },
+              {
+                "lon": -67.6,
+                "lat": -55.6,
+                "texto": "AL SUR DEL CANAL",
+                "tipo": "region",
+                "aparecerEn": "sur"
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -66.2,
+                "lat": -54.6,
+                "icono": "bandera",
+                "aparecerEn": "Argentina",
+                "duracionSeg": 4,
+                "escala": 1
+              }
+            ],
+            "contexto": {
+              "texto": "DOS LECTURAS DEL MISMO TEXTO",
+              "dice": "dice"
+            }
+          },
+          {
+            "texto": "En 1971, en Salta, los presidentes Allende y Lanusse firman un compromiso: que decida un arbitraje, y que lo entregue el gobierno británico.",
+            "tramo": [
+              0,
+              1
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -62,
+                  -38
+                ],
+                "zoom": 4.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -65.41,
+                  -24.78
+                ],
+                "zoom": 6.2,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Salta"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "1971",
+                "sub": "COMPROMISO DE ARBITRAJE · 22 DE JULIO",
+                "tipo": "cifra",
+                "aparecerEn": "1971",
+                "duracionSeg": 3.4
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -64.61,
+                "lat": -25.380000000000003,
+                "icono": "tratado",
+                "aparecerEn": "compromiso",
+                "duracionSeg": 4,
+                "escala": 1.1
+              }
+            ]
+          },
+          {
+            "texto": "La regla es rara: los jueces deciden, y Londres solo puede aprobar o rechazar el fallo, sin cambiarle nada.",
+            "tramo": [
+              1,
+              1
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -65.41,
+                  -24.78
+                ],
+                "zoom": 6.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -65.41,
+                  -24.78
+                ],
+                "zoom": 7.2,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "aprobar"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "SÍ O NO",
+                "sub": "LONDRES NO PUEDE CAMBIAR EL FALLO",
+                "tipo": "cifra",
+                "aparecerEn": "aprobar",
+                "duracionSeg": 3.6
+              }
+            ],
+            "contexto": {
+              "texto": "SIN CAMBIARLE NADA",
+              "dice": "cambiarle"
+            }
+          },
+          {
+            "texto": "Chile pide las islas que caen dentro de una figura de seis puntos, con forma de L acostada. Le dicen el martillo.",
+            "tramo": [
+              1,
+              1
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -50,
+                  -45
+                ],
+                "zoom": 3.2,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -66.8,
+                  -55.55
+                ],
+                "zoom": 7,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "figura"
+              }
+            ],
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -67.7,
+                    -54.95
+                  ],
+                  [
+                    -66.4,
+                    -54.95
+                  ],
+                  [
+                    -66.4,
+                    -55.45
+                  ],
+                  [
+                    -67.2,
+                    -55.45
+                  ],
+                  [
+                    -67.2,
+                    -55.75
+                  ],
+                  [
+                    -67.7,
+                    -55.75
+                  ]
+                ],
+                "color": "azul",
+                "trama": "rayas",
+                "aparecerEn": "figura",
+                "etiqueta": "EL MARTILLO",
+                "etiquetaEn": [
+                  -67.45,
+                  -55.6
+                ]
+              }
+            ],
+            "fuente": {
+              "texto": "Historia de las RR. II., UNC",
+              "dice": "Chile"
+            }
+          },
+          {
+            "texto": "Lo estudian cinco jueces de la Corte Internacional de Justicia. Uno de ellos es británico.",
+            "tramo": [
+              1,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -10,
+                  35
+                ],
+                "zoom": 3.2,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -0.13,
+                  51.5
+                ],
+                "zoom": 5.2,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "británico"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "5 JUECES",
+                "sub": "DE LA CORTE INTERNACIONAL DE JUSTICIA",
+                "tipo": "cifra",
+                "aparecerEn": "cinco",
+                "duracionSeg": 3.6,
+                "pictos": {
+                  "icono": "tribunal",
+                  "n": 5
+                }
+              }
+            ]
+          },
+          {
+            "texto": "Chile entrega catorce volúmenes, con doscientos trece mapas. Argentina, doce volúmenes, con ciento noventa y cinco. Más de cuatrocientos mapas para tres islas.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -0.13,
+                  51.5
+                ],
+                "zoom": 5.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -0.13,
+                  51.5
+                ],
+                "zoom": 6.2,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "cuatrocientos"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "213 VS 195",
+                "sub": "MAPAS AL TRIBUNAL",
+                "tipo": "barras",
+                "aparecerEn": "catorce",
+                "duracionSeg": 4.4,
+                "barras": [
+                  {
+                    "etiqueta": "CHILE",
+                    "valor": 213
+                  },
+                  {
+                    "etiqueta": "ARGENTINA",
+                    "valor": 195
+                  }
+                ]
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Mapa Canal del Beagle, 1888",
+                "archivo": "File:Mapa Canal del Beagle, 1888.jpg",
+                "pie": "MAPA ARGENTINO DEL BEAGLE · 1888",
+                "aparecerEn": "Argentina",
+                "duracionSeg": 4
+              }
+            ]
+          },
+          {
+            "texto": "El 2 de mayo de 1977 se conoce el fallo. La frontera va más o menos por el medio del canal, en general por la línea que pedía Argentina, con navegación para los dos. Y las tres islas, para Chile.",
+            "tramo": [
+              4,
+              4
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -67.6,
+                  -54.88
+                ],
+                "zoom": 7.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -66.8,
+                  -55.15
+                ],
+                "zoom": 8.6,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "islas"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "2/5/1977",
+                "sub": "SE CONOCE EL LAUDO",
+                "tipo": "cifra",
+                "aparecerEn": "mayo",
+                "duracionSeg": 3.2
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Laudo arbitral de 1977",
+                "archivo": "File:Laudo arbitral de 1977.svg",
+                "pie": "EL LAUDO DE 1977 · ESQUEMA",
+                "aparecerEn": "frontera",
+                "duracionSeg": 3.6,
+                "ajuste": "contenido"
+              }
+            ],
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -67.08,
+                    -54.98
+                  ],
+                  [
+                    -66.85,
+                    -54.97
+                  ],
+                  [
+                    -66.8,
+                    -55.08
+                  ],
+                  [
+                    -67,
+                    -55.12
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "plena",
+                "aparecerEn": "islas",
+                "etiqueta": "PICTON",
+                "etiquetaEn": [
+                  -66.95,
+                  -54.93
+                ]
+              },
+              {
+                "poligono": [
+                  [
+                    -66.7,
+                    -55.17
+                  ],
+                  [
+                    -66.45,
+                    -55.15
+                  ],
+                  [
+                    -66.38,
+                    -55.25
+                  ],
+                  [
+                    -66.62,
+                    -55.3
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "plena",
+                "aparecerEn": "islas",
+                "etiqueta": "NUEVA",
+                "etiquetaEn": [
+                  -66.5,
+                  -55.11
+                ]
+              },
+              {
+                "poligono": [
+                  [
+                    -67,
+                    -55.25
+                  ],
+                  [
+                    -66.78,
+                    -55.24
+                  ],
+                  [
+                    -66.72,
+                    -55.36
+                  ],
+                  [
+                    -66.95,
+                    -55.38
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "plena",
+                "aparecerEn": "islas",
+                "etiqueta": "LENNOX",
+                "etiquetaEn": [
+                  -66.88,
+                  -55.43
+                ]
+              }
+            ]
+          }
+        ],
+        "siguiente": {
+          "texto": "Buenos Aires tarda casi nueve meses en contestar. Y su respuesta cabe en una palabra.",
+          "tramo": [
+            4,
+            7
+          ],
+          "planos": [
+            {
+              "centro": [
+                -30,
+                -5
+              ],
+              "zoom": 3,
+              "entrada": "zoom",
+              "deriva": 0.2
+            },
+            {
+              "centro": [
+                -58.38,
+                -34.6
+              ],
+              "zoom": 6,
+              "entrada": "zoom",
+              "deriva": 0.2,
+              "en": "palabra"
+            }
+          ],
+          "contexto": {
+            "texto": "¿QUÉ PALABRA?",
+            "dice": "palabra"
+          }
+        }
+      },
+      {
+        "titulo": "NULO",
+        "bloques": [
+          {
+            "texto": "Veinticinco de enero de 1978, Buenos Aires. El canciller argentino le comunica al embajador chileno que su gobierno declara nulo el laudo. Al día siguiente, Chile rechaza esa nulidad.",
+            "tramo": [
+              7,
+              7
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -58.38,
+                  -34.6
+                ],
+                "zoom": 9,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -58.38,
+                  -34.6
+                ],
+                "zoom": 9.6,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "canciller"
+              },
+              {
+                "centro": [
+                  -58.38,
+                  -34.6
+                ],
+                "zoom": 10.2,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "embajador"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -58.38,
+                "lat": -34.6,
+                "texto": "BUENOS AIRES",
+                "tipo": "pin",
+                "aparecerEn": "Aires"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "NULO",
+                "sub": "25 DE ENERO DE 1978",
+                "tipo": "cifra",
+                "aparecerEn": "nulo",
+                "duracionSeg": 3.4
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Laudo arbitral de 1977",
+                "archivo": "File:Laudo arbitral de 1977.svg",
+                "pie": "EL LAUDO QUE ARGENTINA DECLARA NULO",
+                "aparecerEn": "gobierno",
+                "duracionSeg": 4,
+                "ajuste": "contenido"
+              }
+            ]
+          },
+          {
+            "texto": "Memoria Chilena, la biblioteca digital del Estado chileno, lo resume así: Argentina mueve tropas hacia la zona, y Chile responde con preparativos parecidos.",
+            "tramo": [
+              7,
+              7
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -66,
+                  -45
+                ],
+                "zoom": 4.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -69,
+                  -52
+                ],
+                "zoom": 5.6,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "tropas"
+              }
+            ],
+            "fuente": {
+              "texto": "Memoria Chilena, «Canal Beagle»",
+              "dice": "Memoria"
+            },
+            "iconos": [
+              {
+                "lon": -67.5,
+                "lat": -50.5,
+                "icono": "guerra",
+                "aparecerEn": "tropas",
+                "duracionSeg": 4,
+                "escala": 1.1
+              },
+              {
+                "lon": -71.5,
+                "lat": -51.5,
+                "icono": "guerra",
+                "aparecerEn": "preparativos",
+                "duracionSeg": 3,
+                "escala": 1.1
+              }
+            ]
+          },
+          {
+            "texto": "En febrero, los dos gobiernos firman en Puerto Montt un acuerdo para negociar. Las conversaciones siguen todo el año. Las tropas, también.",
+            "tramo": [
+              7,
+              8
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -66,
+                  -38
+                ],
+                "zoom": 5.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -72.94,
+                  -41.47
+                ],
+                "zoom": 7,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Montt"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -72.94,
+                "lat": -41.47,
+                "texto": "PUERTO MONTT",
+                "tipo": "pin",
+                "aparecerEn": "Montt"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "20/2/1978",
+                "sub": "ACUERDO DE PUERTO MONTT",
+                "tipo": "cifra",
+                "aparecerEn": "febrero",
+                "duracionSeg": 3.2
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -71.53999999999999,
+                "lat": -42.07,
+                "icono": "🤝",
+                "aparecerEn": "acuerdo",
+                "duracionSeg": 3.4,
+                "escala": 1.2
+              }
+            ]
+          },
+          {
+            "texto": "En noviembre, a un cabo de la Infantería de Marina chilena, Rodolfo Guajardo, su oficial le dice: «viejo, no hagas preguntas, anda a equiparte, que en cuarenta y cinco minutos más zarpamos». Lo mandan a isla Nueva. Allá, cuenta, el frío pesaba, pero la comida era rica y calentita.",
+            "tramo": [
+              8,
+              8
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -71,
+                  -47
+                ],
+                "zoom": 7,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -66.55,
+                  -55.22
+                ],
+                "zoom": 8.6,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Nueva"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "45 MIN",
+                "sub": "PARA EQUIPARSE Y ZARPAR",
+                "tipo": "cifra",
+                "aparecerEn": "cuarenta",
+                "duracionSeg": 3.2
+              }
+            ],
+            "fuente": {
+              "texto": "Testimonio de Rodolfo Guajardo a Emol (2018)",
+              "dice": "Guajardo"
+            },
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Bateria Robalo, Puerto Williams",
+                "archivo": "File:Bateria Robalo, Puerto Williams.jpg",
+                "pie": "ARMA DEL CONFLICTO · PUERTO WILLIAMS · HOY",
+                "aparecerEn": "frío",
+                "duracionSeg": 4
+              }
+            ]
+          },
+          {
+            "texto": "Al norte, en Las Lajas, el teniente argentino Hugo Bruera tiene, dice, «más mulas que soldados». Sus conscriptos vienen de Buenos Aires, Córdoba y Tucumán, y duermen al aire libre con el casco de almohada. Él tiene matrimonio el 29 de diciembre.",
+            "tramo": [
+              8,
+              8
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.6,
+                  -39.2
+                ],
+                "zoom": 6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.37,
+                  -38.53
+                ],
+                "zoom": 8,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "mulas"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -70.37,
+                "lat": -38.53,
+                "texto": "LAS LAJAS",
+                "tipo": "pin",
+                "aparecerEn": "Lajas"
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -69.87,
+                "lat": -38.78,
+                "icono": "🫏",
+                "aparecerEn": "mulas",
+                "duracionSeg": 3.6,
+                "escala": 1.2
+              }
+            ],
+            "fuente": {
+              "texto": "Testimonio de Hugo Bruera a Infobae (2018)",
+              "dice": "Bruera"
+            },
+            "contexto": {
+              "texto": "EL CASCO DE ALMOHADA",
+              "dice": "casco"
+            }
+          },
+          {
+            "texto": "En Colina, cerca de Santiago, el conscripto chileno Gerardo Marchant cuida antenas de transmisión. Pasa treinta días sin ninguna comunicación con el exterior. Y a veces, dice, comen un puro pan en todo el día.",
+            "tramo": [
+              8,
+              8
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.68,
+                  -33.2
+                ],
+                "zoom": 8,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.68,
+                  -33.2
+                ],
+                "zoom": 8.6,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "treinta"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -70.68,
+                "lat": -33.2,
+                "texto": "COLINA",
+                "tipo": "pin",
+                "aparecerEn": "Colina"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "30 DÍAS",
+                "sub": "SIN COMUNICACIÓN",
+                "tipo": "cifra",
+                "aparecerEn": "treinta",
+                "duracionSeg": 3.6
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -70.43,
+                "lat": -33.300000000000004,
+                "icono": "🍞",
+                "aparecerEn": "pan",
+                "duracionSeg": 3,
+                "escala": 1.2
+              }
+            ]
+          },
+          {
+            "texto": "El 12 de diciembre, los cancilleres se reúnen en Buenos Aires. Antes, el papa les escribe a los dos presidentes: «el diálogo no prejuzga los derechos». No alcanza.",
+            "tramo": [
+              8,
+              8
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -64,
+                  -34
+                ],
+                "zoom": 5,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -58.38,
+                  -34.6
+                ],
+                "zoom": 7.2,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Aires"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "12/12/1978",
+                "sub": "REUNIÓN DE CANCILLERES",
+                "tipo": "cifra",
+                "aparecerEn": "diciembre",
+                "duracionSeg": 3.2
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Habemus papam Ioannes Paulus II",
+                "archivo": "File:Habemus papam Ioannes Paulus II.jpg",
+                "pie": "JUAN PABLO II · OCTUBRE DE 1978",
+                "aparecerEn": "papa",
+                "duracionSeg": 4
+              }
+            ],
+            "fuente": {
+              "texto": "Mensaje papal, 12-12-1978",
+              "dice": "escribe"
+            }
+          }
+        ],
+        "siguiente": {
+          "texto": "Nueve días después, la flota argentina está en el mar.",
+          "tramo": [
+            8,
+            9
+          ],
+          "planos": [
+            {
+              "centro": [
+                -66,
+                -48
+              ],
+              "zoom": 4.6,
+              "entrada": "zoom",
+              "deriva": 0.2
+            },
+            {
+              "centro": [
+                -66.5,
+                -54
+              ],
+              "zoom": 6,
+              "entrada": "zoom",
+              "deriva": 0.2,
+              "en": "mar"
+            }
+          ],
+          "iconos": [
+            {
+              "lon": -64,
+              "lat": -50,
+              "icono": "barco",
+              "aparecerEn": "flota",
+              "duracionSeg": 4,
+              "escala": 1.1,
+              "ruta": [
+                [
+                  -64,
+                  -50
+                ],
+                [
+                  -65.2,
+                  -53.2
+                ]
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "titulo": "OPERACIÓN SOBERANÍA",
+        "bloques": [
+          {
+            "texto": "El plan se llama Operación Soberanía. Según el diario La Gaceta, de Tucumán, el Quinto Cuerpo atacaría desde la Patagonia para tomar Punta Arenas, y el Tercero avanzaría desde Cuyo hacia Santiago. El Segundo se quedaría en el noreste, por si Brasil apoyaba a Chile.",
+            "tramo": [
+              9,
+              9
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -69,
+                  -50
+                ],
+                "zoom": 6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.91,
+                  -53.16
+                ],
+                "zoom": 6.8,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Arenas"
+              },
+              {
+                "centro": [
+                  -69.5,
+                  -33.5
+                ],
+                "zoom": 5.4,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Cuyo"
+              },
+              {
+                "centro": [
+                  -58,
+                  -29
+                ],
+                "zoom": 4.6,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "noreste"
+              }
+            ],
+            "fuente": {
+              "texto": "La Gaceta (Tucumán), 29-11-2024",
+              "dice": "Gaceta"
+            },
+            "cotas": [
+              {
+                "desde": [
+                  -69.2,
+                  -51.6
+                ],
+                "hasta": [
+                  -70.8,
+                  -53
+                ],
+                "texto": "V CUERPO",
+                "aparecerEn": "Quinto"
+              },
+              {
+                "desde": [
+                  -68.8,
+                  -32.9
+                ],
+                "hasta": [
+                  -70.5,
+                  -33.4
+                ],
+                "texto": "III CUERPO",
+                "aparecerEn": "Tercero"
+              }
+            ],
+            "contexto": {
+              "texto": "SEGÚN FUENTES ARGENTINAS",
+              "dice": "plan"
+            }
+          },
+          {
+            "texto": "La Armada iría en dos grupos, con el portaaviones Veinticinco de Mayo y el crucero Belgrano: controlar el Beagle y el estrecho de Magallanes y, si hacía falta, atacar Puerto Williams.",
+            "tramo": [
+              9,
+              9
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -68,
+                  -54
+                ],
+                "zoom": 6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -67.62,
+                  -54.93
+                ],
+                "zoom": 8.4,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Williams"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "ARA25mayo 1979 DN-SN-82-09623",
+                "archivo": "File:ARA25mayo 1979 DN-SN-82-09623.jpg",
+                "pie": "PORTAAVIONES VEINTICINCO DE MAYO · 1979",
+                "aparecerEn": "portaaviones",
+                "duracionSeg": 3.6
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -67.62,
+                "lat": -54.93,
+                "texto": "PUERTO WILLIAMS",
+                "tipo": "pin",
+                "aparecerEn": "Williams"
+              },
+              {
+                "lon": -70.6,
+                "lat": -53.4,
+                "texto": "ESTRECHO DE MAGALLANES",
+                "tipo": "mar",
+                "aparecerEn": "estrecho"
+              }
+            ]
+          },
+          {
+            "texto": "Y la infantería de marina desembarcaría en las islas. El día cambia según quién lo cuente: La Gaceta dice el veintiuno de diciembre; Infobae, el veintidós a las ocho de la noche.",
+            "tramo": [
+              9,
+              9
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -66.8,
+                  -55.15
+                ],
+                "zoom": 8.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -66.8,
+                  -55.15
+                ],
+                "zoom": 9,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "cuente"
+              }
+            ],
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -67.08,
+                    -54.98
+                  ],
+                  [
+                    -66.85,
+                    -54.97
+                  ],
+                  [
+                    -66.8,
+                    -55.08
+                  ],
+                  [
+                    -67,
+                    -55.12
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "rayas",
+                "aparecerEn": "islas",
+                "etiqueta": "PICTON",
+                "etiquetaEn": [
+                  -66.95,
+                  -54.93
+                ]
+              },
+              {
+                "poligono": [
+                  [
+                    -66.7,
+                    -55.17
+                  ],
+                  [
+                    -66.45,
+                    -55.15
+                  ],
+                  [
+                    -66.38,
+                    -55.25
+                  ],
+                  [
+                    -66.62,
+                    -55.3
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "rayas",
+                "aparecerEn": "islas",
+                "etiqueta": "NUEVA",
+                "etiquetaEn": [
+                  -66.5,
+                  -55.11
+                ]
+              },
+              {
+                "poligono": [
+                  [
+                    -67,
+                    -55.25
+                  ],
+                  [
+                    -66.78,
+                    -55.24
+                  ],
+                  [
+                    -66.72,
+                    -55.36
+                  ],
+                  [
+                    -66.95,
+                    -55.38
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "rayas",
+                "aparecerEn": "islas",
+                "etiqueta": "LENNOX",
+                "etiquetaEn": [
+                  -66.88,
+                  -55.43
+                ]
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -65.8,
+                "lat": -55,
+                "icono": "🚣",
+                "aparecerEn": "desembarcaría",
+                "duracionSeg": 4,
+                "escala": 1,
+                "ruta": [
+                  [
+                    -65.8,
+                    -55
+                  ],
+                  [
+                    -66.5,
+                    -55.18
+                  ]
+                ]
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "¿21 O 22?",
+                "sub": "EL DÍA D CAMBIA SEGÚN LA FUENTE",
+                "tipo": "cifra",
+                "aparecerEn": "veintiuno",
+                "duracionSeg": 4.2
+              }
+            ]
+          },
+          {
+            "texto": "Del lado chileno, según el relato de Infobae, la orden era responder a una ocupación, no atacar a los barcos argentinos en sus aguas. En Colina, una noche de esas semanas, suena la alarma antiaérea a las tres de la mañana: dicen que vienen la flota y la aviación argentinas. Marchant y los suyos toman posiciones.",
+            "tramo": [
+              9,
+              9
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -69,
+                  -50
+                ],
+                "zoom": 5,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.68,
+                  -33.2
+                ],
+                "zoom": 8.2,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Colina"
+              },
+              {
+                "centro": [
+                  -70.68,
+                  -33.2
+                ],
+                "zoom": 8.8,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "posiciones"
+              }
+            ],
+            "contexto": {
+              "texto": "CHILE: RESPONDER, NO ATACAR",
+              "dice": "responder"
+            },
+            "tarjetas": [
+              {
+                "texto": "3:00 AM",
+                "sub": "ALARMA ANTIAÉREA EN COLINA",
+                "tipo": "cifra",
+                "aparecerEn": "tres",
+                "duracionSeg": 3.4
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -70.38000000000001,
+                "lat": -33.1,
+                "icono": "⚠️",
+                "aparecerEn": "alarma",
+                "duracionSeg": 3.4,
+                "escala": 1.2
+              }
+            ]
+          },
+          {
+            "texto": "Entonces llega el temporal. En la zona del Cabo de Hornos, el viento y la mala visibilidad retrasan las maniobras de la flota. Las olas, según Infobae, llegan a unos doce metros.",
+            "tramo": [
+              9,
+              10
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -67.6,
+                  -55.4
+                ],
+                "zoom": 6.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -67.27,
+                  -55.98
+                ],
+                "zoom": 7.8,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Hornos"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "video",
+                "buscar": "bomb cyclone Tierra del Fuego",
+                "archivo": "File:A \"bomb cyclone\" impacts Tierra del Fuego (CIRA 2019-04-12).webm",
+                "pie": "UN TEMPORAL EN TIERRA DEL FUEGO · 2019",
+                "aparecerEn": "temporal",
+                "duracionSeg": 4
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "12 M",
+                "sub": "OLAS",
+                "tipo": "cifra",
+                "aparecerEn": "olas",
+                "duracionSeg": 3.6
+              }
+            ]
+          },
+          {
+            "texto": "Los helicópteros no pueden despegar de los barcos. Los buzos no llegan en sus botes de goma. Infobae lo resume así: «la tormenta evitó el primer paso de la guerra».",
+            "tramo": [
+              10,
+              10
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -67.27,
+                  -55.98
+                ],
+                "zoom": 7.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -66.9,
+                  -55.4
+                ],
+                "zoom": 8,
+                "entrada": "paneo",
+                "deriva": 0.2,
+                "en": "tormenta"
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -66.4,
+                "lat": -55.6,
+                "icono": "🚁",
+                "aparecerEn": "helicópteros",
+                "duracionSeg": 3.4,
+                "escala": 1.1,
+                "tachado": true
+              }
+            ],
+            "fuente": {
+              "texto": "Infobae, 2018",
+              "dice": "helicópteros"
+            },
+            "contexto": {
+              "texto": "LA TORMENTA, PRIMERO",
+              "dice": "tormenta"
+            }
+          }
+        ],
+        "siguiente": {
+          "texto": "Mientras el mar los detiene, en Roma se mueve otra pieza.",
+          "tramo": [
+            10,
+            13
+          ],
+          "planos": [
+            {
+              "centro": [
+                -20,
+                0
+              ],
+              "zoom": 2.6,
+              "entrada": "zoom",
+              "deriva": 0.2
+            },
+            {
+              "centro": [
+                12.45,
+                41.9
+              ],
+              "zoom": 6,
+              "entrada": "zoom",
+              "deriva": 0.2,
+              "en": "Roma"
+            }
+          ],
+          "etiquetas": [
+            {
+              "lon": 12.45,
+              "lat": 41.9,
+              "texto": "VATICANO",
+              "tipo": "pin",
+              "aparecerEn": "Roma"
+            }
+          ]
+        }
+      },
+      {
+        "titulo": "EL ENVIADO",
+        "bloques": [
+          {
+            "texto": "Juan Pablo II lleva dos meses de papa. El 21 de diciembre, con noticias cada vez más alarmantes, ofrece mandar un representante personal a las dos capitales, para informarse de primera mano y buscar una salida pacífica.",
+            "tramo": [
+              13,
+              13
+            ],
+            "planos": [
+              {
+                "centro": [
+                  12.45,
+                  41.9
+                ],
+                "zoom": 9,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  12.45,
+                  41.9
+                ],
+                "zoom": 9.6,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "representante"
+              }
+            ],
+            "contexto": {
+              "texto": "UNA SALIDA PACÍFICA",
+              "dice": "pacífica"
+            },
+            "tarjetas": [
+              {
+                "texto": "21/12/1978",
+                "sub": "EL PAPA OFRECE UN ENVIADO",
+                "tipo": "cifra",
+                "aparecerEn": "diciembre",
+                "duracionSeg": 3.4
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Imposition of pallium to Pope John Paul II",
+                "archivo": "File:Imposition of pallium to Pope John Paul II.jpg",
+                "pie": "JUAN PABLO II · OCTUBRE DE 1978",
+                "aparecerEn": "Juan",
+                "duracionSeg": 4
+              }
+            ]
+          },
+          {
+            "texto": "Él mismo cuenta que, en esos días, los dos gobiernos habían aceptado en principio una mediación de la Santa Sede, pero se trabaron en los detalles prácticos.",
+            "tramo": [
+              13,
+              13
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -30,
+                  -10
+                ],
+                "zoom": 2.8,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -64,
+                  -34
+                ],
+                "zoom": 5,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "gobiernos"
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -58.38,
+                "lat": -34.6,
+                "texto": "BUENOS AIRES",
+                "tipo": "pin",
+                "aparecerEn": "gobiernos"
+              },
+              {
+                "lon": -70.65,
+                "lat": -33.45,
+                "texto": "SANTIAGO",
+                "tipo": "pin",
+                "aparecerEn": "aceptado"
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -64.5,
+                "lat": -33.8,
+                "icono": "🤝",
+                "aparecerEn": "mediación",
+                "duracionSeg": 3,
+                "escala": 1.2,
+                "tachado": true
+              }
+            ],
+            "contexto": {
+              "texto": "SÍ A MEDIAR, NO AL CÓMO",
+              "dice": "trabaron"
+            }
+          },
+          {
+            "texto": "Al día siguiente lo anuncia en el Vaticano: los dos gobiernos aceptaron. Y pide rezar para que «la violencia de las armas no prevalga sobre la paz».",
+            "tramo": [
+              13,
+              13
+            ],
+            "planos": [
+              {
+                "centro": [
+                  12.45,
+                  41.9
+                ],
+                "zoom": 10,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  12.45,
+                  41.9
+                ],
+                "zoom": 10.6,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "violencia"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "video",
+                "buscar": "St. Peter square Vatican",
+                "archivo": "File:St. Peter square, Vatican 20250117 091435.webm",
+                "pie": "PLAZA DE SAN PEDRO · HOY",
+                "aparecerEn": "Vaticano",
+                "duracionSeg": 4
+              }
+            ],
+            "fuente": {
+              "texto": "Discurso papal, 22-12-1978",
+              "dice": "anuncia"
+            },
+            "contexto": {
+              "texto": "LOS DOS ACEPTAN",
+              "dice": "aceptaron"
+            }
+          },
+          {
+            "texto": "Esa misma jornada, cuenta La Gaceta, la misión argentina pasa a «compás de espera». Después llega la orden de abortarla.",
+            "tramo": [
+              13,
+              13
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -20,
+                  -10
+                ],
+                "zoom": 2.8,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -66.8,
+                  -55
+                ],
+                "zoom": 7,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "misión"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "EN ESPERA",
+                "sub": "LA OPERACIÓN SE DETIENE",
+                "tipo": "cifra",
+                "aparecerEn": "compás",
+                "duracionSeg": 3.4
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -66.4,
+                "lat": -55,
+                "icono": "guerra",
+                "aparecerEn": "abortarla",
+                "duracionSeg": 3.2,
+                "escala": 1.2,
+                "tachado": true
+              }
+            ]
+          },
+          {
+            "texto": "El enviado es un cardenal italiano, Antonio Samoré. Llega a Sudamérica el día de Navidad y habla con Videla y con Pinochet.",
+            "tramo": [
+              13,
+              15
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -30,
+                  -10
+                ],
+                "zoom": 2.8,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -64,
+                  -34
+                ],
+                "zoom": 5.2,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Navidad"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Antonio Samoré-LN 1981 06 08",
+                "archivo": "File:Antonio Samoré-LN 1981 06 08.jpg",
+                "pie": "CARDENAL ANTONIO SAMORÉ · 1981",
+                "aparecerEn": "Samoré",
+                "duracionSeg": 3.6
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "25/12/1978",
+                "sub": "SAMORÉ LLEGA A SUDAMÉRICA",
+                "tipo": "cifra",
+                "aparecerEn": "Navidad",
+                "duracionSeg": 3.2
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -58.38,
+                "lat": -34.6,
+                "texto": "BUENOS AIRES",
+                "tipo": "pin",
+                "aparecerEn": "Videla"
+              },
+              {
+                "lon": -70.65,
+                "lat": -33.45,
+                "texto": "SANTIAGO",
+                "tipo": "pin",
+                "aparecerEn": "Pinochet"
+              }
+            ]
+          },
+          {
+            "texto": "En Neuquén, al teniente Bruera se le escapa el caballo, Pajarito, hacia Chile. Un baqueano, Crisóstomo, cruza vestido de civil y lo trae de vuelta.",
+            "tramo": [
+              15,
+              15
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -70.6,
+                  -38.8
+                ],
+                "zoom": 7,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -70.9,
+                  -38.6
+                ],
+                "zoom": 7.6,
+                "entrada": "paneo",
+                "deriva": 0.2,
+                "en": "Chile"
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -70.4,
+                "lat": -38.6,
+                "icono": "🐎",
+                "aparecerEn": "caballo",
+                "duracionSeg": 4,
+                "escala": 1.2,
+                "ruta": [
+                  [
+                    -70.4,
+                    -38.6
+                  ],
+                  [
+                    -71.1,
+                    -38.7
+                  ]
+                ]
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -71.5,
+                "lat": -38.9,
+                "texto": "CHILE",
+                "tipo": "pais",
+                "aparecerEn": "Chile"
+              },
+              {
+                "lon": -69.8,
+                "lat": -38.9,
+                "texto": "ARGENTINA",
+                "tipo": "pais",
+                "aparecerEn": "caballo"
+              }
+            ],
+            "contexto": {
+              "texto": "UN CABALLO CRUZA LA FRONTERA",
+              "dice": "escapa"
+            }
+          },
+          {
+            "texto": "Para avisarle a su novia en persona que la boda no va, maneja unos novecientos kilómetros en un Fiat seiscientos. Pasa el Año Nuevo con la tropa. Se casa en Rosario el 2 de febrero de 1979.",
+            "tramo": [
+              15,
+              15
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -66,
+                  -36
+                ],
+                "zoom": 4.8,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -60.65,
+                  -32.95
+                ],
+                "zoom": 7,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Rosario"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "900 KM",
+                "sub": "EN UN FIAT 600, PARA AVISAR EN PERSONA",
+                "tipo": "cifra",
+                "aparecerEn": "novecientos",
+                "duracionSeg": 3.6
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -60.65,
+                "lat": -32.95,
+                "texto": "ROSARIO",
+                "tipo": "pin",
+                "aparecerEn": "Rosario"
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -67,
+                "lat": -37.5,
+                "icono": "🚙",
+                "aparecerEn": "maneja",
+                "duracionSeg": 4,
+                "escala": 1,
+                "ruta": [
+                  [
+                    -67,
+                    -37.5
+                  ],
+                  [
+                    -61.2,
+                    -33.3
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "texto": "Antes de eso, el 8 de enero de 1979, en Montevideo, los dos países le piden a la Santa Sede que actúe como mediadora.",
+            "tramo": [
+              15,
+              16
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -58,
+                  -34.6
+                ],
+                "zoom": 7,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -56.16,
+                  -34.9
+                ],
+                "zoom": 7.6,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Montevideo"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "8/1/1979",
+                "sub": "ACTA DE MONTEVIDEO",
+                "tipo": "cifra",
+                "aparecerEn": "enero",
+                "duracionSeg": 3.2
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -56.16,
+                "lat": -34.9,
+                "texto": "MONTEVIDEO",
+                "tipo": "pin",
+                "aparecerEn": "Montevideo"
+              }
+            ],
+            "iconos": [
+              {
+                "lon": -54.959999999999994,
+                "lat": -35.3,
+                "icono": "tratado",
+                "aparecerEn": "mediadora",
+                "duracionSeg": 3,
+                "escala": 1.1
+              }
+            ]
+          }
+        ],
+        "siguiente": {
+          "texto": "La mediación empieza ahí. Va a durar seis años.",
+          "tramo": [
+            16,
+            16
+          ],
+          "planos": [
+            {
+              "centro": [
+                -56.16,
+                -34.9
+              ],
+              "zoom": 7.6,
+              "entrada": "zoom",
+              "deriva": 0.2
+            },
+            {
+              "centro": [
+                -56.16,
+                -34.9
+              ],
+              "zoom": 8.2,
+              "entrada": "corte",
+              "deriva": 0.2,
+              "en": "seis"
+            }
+          ],
+          "tarjetas": [
+            {
+              "texto": "6 AÑOS",
+              "sub": "DE MEDIACIÓN",
+              "tipo": "cifra",
+              "aparecerEn": "seis",
+              "duracionSeg": 3
+            }
+          ]
+        }
+      },
+      {
+        "titulo": "LA PAZ, POR ESCRITO",
+        "bloques": [
+          {
+            "texto": "Mientras tanto, el papa recibe a las dos delegaciones en el Vaticano en diciembre de 1980, y otra vez en abril de 1982. Samoré no ve el final. Muere en febrero de 1983, y el papa preside su funeral. Casi un año después, en enero de 1984, los dos países firman en el Vaticano una declaración conjunta de paz y amistad.",
+            "tramo": [
+              16,
+              19
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -20,
+                  10
+                ],
+                "zoom": 2.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  12.45,
+                  41.9
+                ],
+                "zoom": 7,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Vaticano"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "1983",
+                "sub": "MUERE SAMORÉ",
+                "tipo": "cifra",
+                "aparecerEn": "1983",
+                "duracionSeg": 3
+              }
+            ],
+            "fuente": {
+              "texto": "Homilía papal, 5-2-1983",
+              "dice": "funeral"
+            },
+            "iconos": [
+              {
+                "lon": 13.95,
+                "lat": 41.3,
+                "icono": "🤝",
+                "aparecerEn": "declaración",
+                "duracionSeg": 3.4,
+                "escala": 1.2
+              }
+            ]
+          },
+          {
+            "texto": "En Argentina, el 25 de noviembre de 1984 se vota una consulta popular sobre el acuerdo. Gana el sí, con más de ocho de cada diez votos.",
+            "tramo": [
+              19,
+              19
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -40,
+                  -20
+                ],
+                "zoom": 3,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -58.38,
+                  -34.6
+                ],
+                "zoom": 6.4,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "consulta"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Referéndum sobre el conflicto del Canal Beagle - SI",
+                "archivo": "File:Referéndum sobre el conflicto del Canal Beagle - SI.jpg",
+                "pie": "BOLETA DEL SÍ · 1984",
+                "aparecerEn": "noviembre",
+                "duracionSeg": 4
+              },
+              {
+                "tipo": "foto",
+                "buscar": "Referéndum sobre el conflicto del Canal Beagle - NO",
+                "archivo": "File:Referéndum sobre el conflicto del Canal Beagle - NO.jpg",
+                "pie": "BOLETA DEL NO · 1984",
+                "aparecerEn": "acuerdo",
+                "duracionSeg": 4
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "+80 %",
+                "sub": "VOTÓ SÍ",
+                "tipo": "cifra",
+                "aparecerEn": "Gana",
+                "duracionSeg": 3.6
+              }
+            ]
+          },
+          {
+            "texto": "Cuatro días después, el 29 de noviembre, se firma en el Vaticano el Tratado de Paz y Amistad. El primer artículo promete «paz inalterable y amistad perpetua». El segundo, abstenerse de «toda forma de amenaza o uso de la fuerza». Son diecinueve artículos, y un anexo de cuarenta y uno solo para resolver peleas futuras.",
+            "tramo": [
+              19,
+              19
+            ],
+            "planos": [
+              {
+                "centro": [
+                  12.45,
+                  41.9
+                ],
+                "zoom": 8.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  12.45,
+                  41.9
+                ],
+                "zoom": 9.2,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "diecinueve"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Tratado Argentina Chile 1984",
+                "archivo": "File:Tratado Argentina Chile 1984.jpg",
+                "pie": "FIRMA DEL TRATADO · VATICANO, 1984",
+                "aparecerEn": "firma",
+                "duracionSeg": 3.6
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "19 + 41",
+                "sub": "ARTÍCULOS + ANEXO DE CONCILIACIÓN",
+                "tipo": "cifra",
+                "aparecerEn": "diecinueve",
+                "duracionSeg": 3.8
+              }
+            ],
+            "fuente": {
+              "texto": "Tratado de 1984",
+              "dice": "Tratado"
+            },
+            "contexto": {
+              "texto": "«AMISTAD PERPETUA»",
+              "dice": "perpetua"
+            }
+          },
+          {
+            "texto": "La mayor parte de las islas, para Chile. La mayor parte del mar, para Argentina. Y el límite baja hasta más allá del Cabo de Hornos.",
+            "tramo": [
+              19,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -66.8,
+                  -55.15
+                ],
+                "zoom": 8,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -67,
+                  -56.2
+                ],
+                "zoom": 6.4,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "límite"
+              }
+            ],
+            "areas": [
+              {
+                "poligono": [
+                  [
+                    -67.08,
+                    -54.98
+                  ],
+                  [
+                    -66.85,
+                    -54.97
+                  ],
+                  [
+                    -66.8,
+                    -55.08
+                  ],
+                  [
+                    -67,
+                    -55.12
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "plena",
+                "aparecerEn": "islas",
+                "etiqueta": "PICTON",
+                "etiquetaEn": [
+                  -66.95,
+                  -54.93
+                ]
+              },
+              {
+                "poligono": [
+                  [
+                    -66.7,
+                    -55.17
+                  ],
+                  [
+                    -66.45,
+                    -55.15
+                  ],
+                  [
+                    -66.38,
+                    -55.25
+                  ],
+                  [
+                    -66.62,
+                    -55.3
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "plena",
+                "aparecerEn": "islas",
+                "etiqueta": "NUEVA",
+                "etiquetaEn": [
+                  -66.5,
+                  -55.11
+                ]
+              },
+              {
+                "poligono": [
+                  [
+                    -67,
+                    -55.25
+                  ],
+                  [
+                    -66.78,
+                    -55.24
+                  ],
+                  [
+                    -66.72,
+                    -55.36
+                  ],
+                  [
+                    -66.95,
+                    -55.38
+                  ]
+                ],
+                "color": "amarillo",
+                "trama": "plena",
+                "aparecerEn": "islas",
+                "etiqueta": "LENNOX",
+                "etiquetaEn": [
+                  -66.88,
+                  -55.43
+                ]
+              },
+              {
+                "poligono": [
+                  [
+                    -66.3,
+                    -55
+                  ],
+                  [
+                    -63,
+                    -54.8
+                  ],
+                  [
+                    -63,
+                    -58.35
+                  ],
+                  [
+                    -67.27,
+                    -58.35
+                  ],
+                  [
+                    -67.27,
+                    -56.4
+                  ],
+                  [
+                    -66.4,
+                    -55.6
+                  ]
+                ],
+                "color": "rojo",
+                "trama": "rayas",
+                "aparecerEn": "mar",
+                "etiqueta": "MAR ARGENTINO",
+                "etiquetaEn": [
+                  -64.8,
+                  -56.8
+                ]
+              }
+            ],
+            "cotas": [
+              {
+                "desde": [
+                  -67.27,
+                  -56
+                ],
+                "hasta": [
+                  -67.27,
+                  -58.35
+                ],
+                "texto": "LÍMITE 1984",
+                "aparecerEn": "baja"
+              }
+            ]
+          },
+          {
+            "texto": "El canje de ratificaciones se hace el 2 de mayo de 1985. Ocho años exactos después de que se conoció el laudo.",
+            "tramo": [
+              22,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -66.8,
+                  -55.15
+                ],
+                "zoom": 8.4,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -66.8,
+                  -55.15
+                ],
+                "zoom": 9,
+                "entrada": "corte",
+                "deriva": 0.2,
+                "en": "exactos"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "8 AÑOS",
+                "sub": "2/5/1977 → 2/5/1985",
+                "tipo": "linea-tiempo",
+                "aparecerEn": "Ocho",
+                "duracionSeg": 4,
+                "desde": "1977",
+                "hasta": "1985"
+              }
+            ],
+            "contexto": {
+              "texto": "MISMO DÍA, 8 AÑOS DESPUÉS",
+              "dice": "exactos"
+            }
+          },
+          {
+            "texto": "Guajardo recuerda el día en que llegó la noticia: «muchos saltaban de júbilo, y lo entiendo; otros dijimos… bueno, nos quedamos con las ganas». Marchant lo resume en una palabra: decepcionados. Y Bruera, ya general retirado, conversa un día con un general chileno, Hernán Mardones. Coinciden en algo: «si se armaba la guerra, nos matábamos».",
+            "tramo": [
+              22,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -68.5,
+                  -50
+                ],
+                "zoom": 5,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -69.5,
+                  -45
+                ],
+                "zoom": 4.6,
+                "entrada": "paneo",
+                "deriva": 0.2,
+                "en": "Mardones"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Beagle Channel, Chile 2025",
+                "archivo": "File:Beagle Channel, Chile 2025.jpg",
+                "pie": "CANAL BEAGLE · HOY",
+                "aparecerEn": "júbilo",
+                "duracionSeg": 4
+              },
+              {
+                "tipo": "foto",
+                "buscar": "-00 2289 Puerto Williams - Chile",
+                "archivo": "File:-00 2289 Puerto Williams - Chile.jpg",
+                "pie": "PUERTO WILLIAMS · CHILE",
+                "aparecerEn": "general",
+                "duracionSeg": 3.4
+              }
+            ],
+            "contexto": {
+              "texto": "«NOS MATÁBAMOS»",
+              "dice": "matábamos"
+            }
+          },
+          {
+            "texto": "Y en la cordillera, el paso que une Villa La Angostura con Osorno se llama hoy Cardenal Samoré. Está a unos mil trescientos metros de altura.",
+            "tramo": [
+              22,
+              22
+            ],
+            "planos": [
+              {
+                "centro": [
+                  -71,
+                  -45
+                ],
+                "zoom": 4.6,
+                "entrada": "zoom",
+                "deriva": 0.2
+              },
+              {
+                "centro": [
+                  -71.85,
+                  -40.71
+                ],
+                "zoom": 8.4,
+                "entrada": "zoom",
+                "deriva": 0.2,
+                "en": "Angostura"
+              }
+            ],
+            "medios": [
+              {
+                "tipo": "foto",
+                "buscar": "Carteles Paso Cardenal Samoré",
+                "archivo": "File:Carteles Paso Cardenal Samoré.jpg",
+                "pie": "PASO CARDENAL SAMORÉ · HOY",
+                "aparecerEn": "Samoré",
+                "duracionSeg": 4
+              }
+            ],
+            "etiquetas": [
+              {
+                "lon": -71.65,
+                "lat": -40.76,
+                "texto": "VILLA LA ANGOSTURA",
+                "tipo": "pin",
+                "aparecerEn": "Angostura"
+              },
+              {
+                "lon": -73.13,
+                "lat": -40.57,
+                "texto": "OSORNO",
+                "tipo": "pin",
+                "aparecerEn": "Osorno"
+              }
+            ],
+            "tarjetas": [
+              {
+                "texto": "1.305 M",
+                "sub": "DE ALTURA",
+                "tipo": "cifra",
+                "aparecerEn": "trescientos",
+                "duracionSeg": 3.2
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "cierre": {
+      "texto": "Tres islas, más de cuatrocientos mapas y una guerra que no empezó. ¿Qué la frenó de verdad: el temporal del Cabo de Hornos, o el enviado del papa?",
+      "planos": [
+        {
+          "centro": [
+            -66.8,
+            -55.15
+          ],
+          "zoom": 8,
+          "entrada": "zoom",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -67,
+            -50
+          ],
+          "zoom": 4.4,
+          "entrada": "zoom",
+          "deriva": 0.2
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -66.6,
+          "lat": -55,
+          "texto": "PICTON · NUEVA · LENNOX"
+        },
+        {
+          "lon": -67.27,
+          "lat": -56.2,
+          "texto": "CABO DE HORNOS"
+        }
+      ],
+      "serie": "CHILE Y SUS VECINOS EN EL MAPA",
+      "pie": "¿El temporal o el papa? Te leo abajo",
+      "segundosFinales": 14
+    },
+    "fuentes": [
+      {
+        "texto": "Tratado de Límites de 1881, art. 3 (Ley argentina 1116, CONICET)",
+        "url": "https://www.conicet.gov.ar/wp-content/uploads/Ley-N%C2%BA-1116-Tratado.pdf"
+      },
+      {
+        "texto": "Tratado de Límites de 1881 (Biblioteca del Congreso Nacional de Chile)",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=400050"
+      },
+      {
+        "texto": "M. L. Brito, «A 40 años del Laudo Arbitral por las islas del canal de Beagle», Red Federal de Historia de las RR. II. (UNC, Argentina)",
+        "url": "https://cea2.unc.edu.ar/boletin/39/docs/Efemerides/mayo-2017/LaudoArbitral.docx"
+      },
+      {
+        "texto": "Memoria Chilena (Biblioteca Nacional de Chile): Canal Beagle",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-92401.html"
+      },
+      {
+        "texto": "Mensaje de Juan Pablo II a los presidentes de Argentina y Chile, 12-12-1978",
+        "url": "https://www.vatican.va/content/john-paul-ii/es/messages/pont_messages/1978/documents/hf_jp-ii_mes_19781212_presidenti.html"
+      },
+      {
+        "texto": "Discurso de Juan Pablo II a la Curia Romana, 22-12-1978",
+        "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1978/documents/hf_jp-ii_spe_19781222_auguri-curia.html"
+      },
+      {
+        "texto": "Homilía de Juan Pablo II en las exequias del cardenal Samoré, 5-2-1983",
+        "url": "https://www.vatican.va/content/john-paul-ii/it/homilies/1983/documents/hf_jp-ii_hom_19830205_esequie-card-samore.html"
+      },
+      {
+        "texto": "Discurso de Juan Pablo II en el canje de ratificaciones, 2-5-1985",
+        "url": "https://www.vatican.va/content/john-paul-ii/es/speeches/1985/may/documents/hf_jp-ii_spe_19850502_argentina-cile.html"
+      },
+      {
+        "texto": "Ley argentina 23.172: Tratado de Paz y Amistad (Vaticano, 29-11-1984)",
+        "url": "https://www.argentina.gob.ar/normativa/nacional/26322/texto"
+      },
+      {
+        "texto": "Naciones Unidas, Treaty Series vol. 1399: Tratado de Paz y Amistad",
+        "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201399/volume-1399-I-23392-Other.pdf"
+      },
+      {
+        "texto": "La Gaceta (Tucumán): Operación Soberanía, el plan para la guerra con Chile que no fue (2024)",
+        "url": "https://www.lagaceta.com.ar/nota/1061767/opinion/operacion-soberania-plan-para-guerra-chile-no-fue.html"
+      },
+      {
+        "texto": "Infobae: un general cuenta los preparativos para la guerra de 1978 (2018)",
+        "url": "https://www.infobae.com/historia/2018/09/17/un-general-cuenta-como-fueron-los-preparativos-secretos-para-ir-a-la-guerra-por-el-canal-de-beagle-e-invadir-chile-en-1978/"
+      },
+      {
+        "texto": "Emol: relatos de veteranos chilenos del Beagle (2018)",
+        "url": "https://www.emol.com/noticias/Nacional/2018/12/08/930072/Conflicto-del-Beagle-Relatos-de-veteranos-chilenos-de-la-casi-guerra-que-hace-40-anos-enfrento-al-pais-con-Argentina.html"
+      },
+      {
+        "texto": "Meganoticias: cronología de la crisis de 1978 y la mediación",
+        "url": "https://www.meganoticias.cl/nacional/530272-chile-argentina-guerra-beagle-1978-operacion-soberania-juan-pablo-ii-mediacion-papal.html"
+      },
+      {
+        "texto": "Los Andes (Mendoza): a 40 años del Tratado de Paz y Amistad con Chile",
+        "url": "https://www.losandes.com.ar/opinion/a-40-anos-del-tratado-de-paz-y-amistad-con-chile"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "largo-beagle-1978",
+  "canal": "linea-punteada",
+  "titulo": "Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra",
+  "ranura": "2026-12-27T19:00",
+  "ronda": 1,
+  "aprobado": true,
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "B8": true,
+    "B9": true,
+    "B10": true,
+    "B11": true,
+    "B-legal": true
+  },
+  "maquina": {
+    "validar_guion": "largo · ~545 s estimados · título 69 chars · schema + cámara + cuadro 0 OK",
+    "camara": "92 planos en 519,8 s (estimado), 5,65 s/plano (~10,6 cambios/min), 13 cortes, 0 errores, 7 avisos R3 (diente de sierra de zoom en escenas[1],[2],[12],[13],[18],[32],[33]; no bloquean)",
+    "duracion_calibrada": "1.227 palabras habladas a +6 %. Calibrado con Iquique (1.339 palabras a +4 % → 502,6 s de voz, 8:48 total) y Perú 1975 (1.357 → 8:57), corrigiendo por 20 cifras leídas: ~470 s de voz + ~25 s de tarjeta/pausas/14 s finales ≈ 8:10–8:20 reales. Pasa, pero con 10–20 s de margen: NO es margen seguro (Bushby bajó 14 s del estimado al real). preparar-largo no se corrió (no se lanza en revisión)."
+  },
+  "puntajes": {
+    "gancho": {
+      "nota": 4,
+      "motivo": "En ~6 s están la apuesta y la promesa ('a horas de una guerra por tres islas. Algo la frenó. ¿Qué?') y en 18 s dos personas reales, una de cada lado, con edad y lugar. Falta una contradicción propiamente dicha para el 5; además la foto de Ushuaia entra en 'Neuquén' (lugar que no coincide)."
+    },
+    "claridad": {
+      "nota": 4,
+      "motivo": "Mapa primero (punta de Sudamérica → Beagle → tres islas) y las dos lecturas del tratado en una frase cada una: se sigue sin saber nada. El cap. 1 es denso (arbitraje, regla de Londres, jueces, martillo, mapas) pero cada dato tiene tarjeta."
+    },
+    "ritmo": {
+      "nota": 4,
+      "motivo": "0 errores y ~10,6 cambios de imagen/min con fotos, videos y tarjetas; pero 7 avisos R3 (el 5 pide ≤ 3). Caps. 4 y 5 quedan cortos (~80–85 s frente a 90–150)."
+    },
+    "giro": {
+      "nota": 4,
+      "motivo": "Inversiones reales: el laudo va por la línea que pedía Argentina pero da las tres islas a Chile; el día D lo frena un temporal de olas de 12 m; el día después el papa anuncia la aceptación; el canje cae ocho años exactos después del laudo (2-5-1977 → 2-5-1985)."
+    },
+    "variedad": {
+      "nota": 4,
+      "motivo": "Texto 100 % nuevo frente al Short del 09-12 y forma propia: hilo de tres soldados (Bruera, Guajardo, Marchant) cruzado por capítulos, discrepancia del día D dicha en voz. Pero el esqueleto repite el del Short (nulo → temporal → plan → papa → Samoré → tratado → paso Samoré → '¿papa o temporal?')."
+    },
+    "cierre": {
+      "nota": 4,
+      "motivo": "Huella de hoy (paso Cardenal Samoré, canal hoy), espejo con la apertura y dilema honesto. El texto del cierre tiene ~145 caracteres (> 100) y la pregunta final es casi la del Short."
+    },
+    "referente": {
+      "nota": 4,
+      "motivo": "Frente al Beagle de Ñerd: más fuentes de los dos países, testimonios con nombre y el plan por cuerpos; arranque comparable (no lo supera en imagen del cuadro 0)."
+    }
+  },
+  "promedio": 4.0,
+  "motivos": [
+    "Fuentes reabiertas por el revisor (18-12): La Gaceta (Monti, 29-11-2024: día D 21-12; V Cuerpo → Punta Arenas, III → Santiago, II inmovilizado por Brasil; dos grupos con 25 de Mayo y Belgrano, 'de ser necesario, atacar Puerto Williams'; 22-12 'compás de espera' y orden de abortar). Infobae 2018: 'El día D era el 22 de diciembre a las ocho de la noche'; Bruera 23 años, Las Lajas, boda 29-12 → Rosario 2-2-1979, mulas, casco, 900 km en Fiat 600, Pajarito y Crisóstomo, olas de 12 m, helicópteros, gomones, 'la tormenta evitó el primer paso de la guerra', orden chilena de responder a una ocupación, Mardones 'si se armaba la guerra nos matábamos'. Discrepancia del día D confirmada: la voz da las dos, correcto.",
+    "Memoria Chilena: literal 'la mayor parte de las islas a Chile y la mayor parte del territorio marítimo a Argentina' (la voz dice 'del mar': paráfrasis fiel); 'insubsanablemente nulo', movimiento de tropas y 'similares preparativos de guerra'; laudo conocido el 2-5-1977; compromiso Allende–Lanusse 22-7-1971.",
+    "UNC (Brito, docx abierto y extraído): '14 volúmenes por Chile, entre los cuales había 213 mapas, y 12 volúmenes por la Argentina con 195 mapas'; polígono de seis puntos en 'L' acostada, 'el martillo del laudo'; cinco jueces de la CIJ, uno británico; el gobierno británico 'lo aprobaría o rechazaría sin modificarlo'; nulidad comunicada el 25-1-1978 al embajador chileno y rechazada al día siguiente; Puerto Montt 20-2-1978.",
+    "vatican.va 22-12-1978: mensaje antes del encuentro de cancilleres del 12-12 en Buenos Aires; aceptación en principio de la mediación frustrada 'por las concretas dificultades'; el 21-12, ante noticias más alarmantes, ofrece enviar 'a las dos Capitales un representante mío especial'; ambos gobiernos aceptan; 'para que la violencia de las armas no prevalga sobre la paz'. Todo coincide.",
+    "Ley 23.172: art. 1 'paz inalterable y amistad perpetua', 19 artículos, anexo 1 de 41 artículos, Vaticano 29-11-1984, pedido a la Santa Sede el 8-1-1979. Emol 2018: Guajardo 29 años, cabo primero, cita de los 45 minutos, isla Nueva, frío y comida; Marchant en Colina, antenas, 30 días, 'un puro pan', alarma a las 03:00.",
+    "Único desajuste factual menor: 5.6 'Guajardo cuenta que el final fue un alivio para unos y una decepción para otros'. Emol no dice 'alivio': Guajardo dice 'Muchos saltaban de júbilo, y lo entiendo, otros dijimos... bueno, nos quedamos con las ganas'; la palabra 'decepcionados' es de Marchant. Paráfrasis aceptable, pero mejor la cita (y suma palabras que hacen falta).",
+    "Neutralidad: cumple. Las dos lecturas del tratado, laudo con la línea argentina y las islas chilenas, preparativos de los dos lados atribuidos a Memoria Chilena, soldados de ambos países, discrepancias atribuidas y cierre sin respuesta.",
+    "Créditos: los 17 medios están fijados por 'archivo' de Commons; autor y licencia los resuelve scripts/imagenes.mts al preparar y Superposiciones.tsx los pinta ('autor · licencia') — por diseño no van en el guion. Comprobados por API: todos existen y son PD, CC0, CC BY o CC BY-SA (autores: G. Cuello, C. Figueroa Rojas, M. F. Paz Soldán, Janitoalevic, Mat Austro, J. Vinson/USN, CIRA/NOAA, O Bom Católico, Quahadi, La Nación, BCN, W. Bulach, D. Alpern). Ojo: 'Imposition of pallium…' es CC BY 2.0 de un tercero (Flickr) sobre foto de 1978: procedencia débil, aceptable.",
+    "Solapamiento con el Short del 09-12: B11 cumple (ninguna frase repetida; hechos nuevos: 408 mapas, regla de Londres, martillo, Puerto Montt, plan por cuerpos, día D en disputa, discurso del 22-12, compás de espera, consulta, texto del tratado, 2 de mayo, testimonios). Baja la variedad por el mismo esqueleto y la misma pregunta final.",
+    "Aprobado con promedio 4,0 justo, sin criterio bajo 3 y sin bloqueantes; los cambios 1 y 2 son OBLIGATORIOS antes de render por el margen de duración."
+  ],
+  "cambios": [
+    "OBLIGATORIO (duración): props.vozRitmo \"+6%\" → \"+4%\" (el de los largos que ya midieron 8:48–8:57).",
+    "OBLIGATORIO (duración + fidelidad), cap. 5 bloque 6: reemplazar 'Guajardo cuenta que el final fue un alivio para unos y una decepción para otros.' por 'Guajardo recuerda el día en que llegó la noticia: «muchos saltaban de júbilo, y lo entiendo; otros dijimos… bueno, nos quedamos con las ganas». Marchant lo resume en una palabra: decepcionados.' (Emol 2018). Luego correr preparar-largo y exigir ≥ 8:20 reales; si da menos, sumar texto verificado en los caps. 4 y 5 (hoy ~80–85 s cada uno).",
+    "Cap. 4 bloque 1: 'ofrece mandar un representante personal a las dos capitales.' → 'ofrece mandar un representante personal a las dos capitales, para informarse de primera mano y buscar una salida pacífica.' (vatican.va 22-12-1978).",
+    "Apertura: la foto 'Plaza Damas Centinelas… Ushuaia' entra en 'Neuquén' (el espectador oye Neuquén y ve Ushuaia). Cambiar aparecerEn a 'teniente' y el pie a 'USHUAIA · HOMENAJE A LA GESTA DE 1978 · HOY'.",
+    "Cámara: aplanar los 7 dientes de sierra R3 (escenas[1],[2],[12],[13],[18],[32],[33]): mantener el zoom (|Δ| < 0,5) o hacer un salto ≥ 3."
+  ],
+  "caratula": {
+    "propuesta_original": "A HORAS DE GUERRA",
+    "juicio": "Neutral, pero repite casi literal el título del Short del 09-12 ('a horas de la guerra') y queda cortado (falta 'la'). No dice qué estaba en juego.",
+    "recomendada": "3 ISLAS, CASI GUERRA",
+    "alternativa": "LA GUERRA QUE NO FUE"
+  },
+  "hechos_dudosos": [
+    "'Nueve días después, la flota argentina está en el mar' (cierre del cap. 2): verdadero el 21-12, pero la flota ya había zarpado antes; no engaña.",
+    "Día D 21 vs 22-12 (20:00): dos fuentes argentinas de prensa discrepan; bien resuelto diciendo las dos.",
+    "Llegada de Samoré: Montevideo (Infobae) vs Buenos Aires (Meganoticias); 'Sudamérica' lo resuelve."
+  ],
+  "revisor": "opus",
+  "fecha": "2026-12-18",
+  "fuentes_revisor": [
+    "https://www.lagaceta.com.ar/nota/1061767/opinion/operacion-soberania-plan-para-guerra-chile-no-fue.html",
+    "https://www.infobae.com/historia/2018/09/17/un-general-cuenta-como-fueron-los-preparativos-secretos-para-ir-a-la-guerra-por-el-canal-de-beagle-e-invadir-chile-en-1978/",
+    "https://www.memoriachilena.gob.cl/602/w3-article-92401.html",
+    "https://cea2.unc.edu.ar/boletin/39/docs/Efemerides/mayo-2017/LaudoArbitral.docx",
+    "https://www.vatican.va/content/john-paul-ii/es/speeches/1978/documents/hf_jp-ii_spe_19781222_auguri-curia.html",
+    "https://www.argentina.gob.ar/normativa/nacional/26322/texto",
+    "https://www.emol.com/noticias/Nacional/2018/12/08/930072/Conflicto-del-Beagle-Relatos-de-veteranos-chilenos-de-la-casi-guerra-que-hace-40-anos-enfrento-al-pais-con-Argentina.html",
+    "https://commons.wikimedia.org/w/api.php (extmetadata de los 17 archivos)"
+  ]
+}
