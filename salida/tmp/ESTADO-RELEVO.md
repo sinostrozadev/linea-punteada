@@ -26,6 +26,15 @@
   - Yerba: revisar la foto de cosecha por rostros.
 - Tacna: v3 `_aVNqadN5X4` programado dom 20 19:00; hoja de contacto OK. `vuF0hcjN88M` queda «(versión anterior)», sin fecha.
 - Huáscar `IG41qTodIoA`: trabajo del piloto hecho. Studio a las ~5 h: 3 impresiones, 0 vistas.
+- **Actualización 18-12 ~02:00 CL:**
+  - El tráiler Beagle `G7v5MmT0DSk` está verificado por API: private, publishAt 2026-12-27T21:00Z, succeeded, 1:18.
+  - La yerba usa la foto «Raído de Yerba Mate», que no muestra rostros. No hay que cambiar nada.
+  - La carátula del 1.er pedido no llegó en 40 min, aunque el run «Pedido a GPT» terminó en success.
+  - Re-pedida con «3 ISLAS, CASI GUERRA». El pedido es `contenido/urgente/PEDIDO-linea-punteada-beagle-1978-b.md` y la salida será `contenido/caratulas/externos/linea-punteada/2026-12-27-beagle-1978-b.png`. Sirve cualquiera de las dos que llegue.
+  - **Si el sáb 26 sigue sin carátula, el largo se sube con carátula PROVISIONAL.** Para eso:
+    1. Sacar un fotograma 1280×720 de la escena de apertura (mapa con las 3 islas y la tarjeta «3 ISLAS») del mp4 de producir-largo, o hacer un PNG con Remotion (still de la composición del largo).
+    2. Commitearlo como `contenido/caratulas/2026-12-27-1900-largo-beagle-1978.png` y hacer push.
+    3. Cuando llegue la carátula GPT, ponerla con `scripts/miniatura.mts`.
 - Sin plan B de largo para el dom 27. No hay largo aprobado en reserva.
 
 # ESTADO-RELEVO · Línea Punteada · semana 14→20-12 (escrito 2026-12-14 ~01:55 UTC = dom 13 22:55 CL)
