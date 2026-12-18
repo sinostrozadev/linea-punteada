@@ -35,7 +35,7 @@
     1. Sacar un fotograma 1280×720 de la escena de apertura (mapa con las 3 islas y la tarjeta «3 ISLAS») del mp4 de producir-largo, o hacer un PNG con Remotion (still de la composición del largo).
     2. Commitearlo como `contenido/caratulas/2026-12-27-1900-largo-beagle-1978.png` y hacer push.
     3. Cuando llegue la carátula GPT, ponerla con `scripts/miniatura.mts`.
-- Sin plan B de largo para el dom 27. No hay largo aprobado en reserva.
+- Largo Beagle SUBIDO `RrEzIyM2fiE` (private, publishAt 2026-12-27T22:00Z, processed, 8:57) con carátula GPT «A HORAS DE GUERRA». El pedido -b de reintento quedó de más: ignorar su PNG si llega. Pendiente: correr fotogramas.yml con el run 50252318279 y revisar la hoja.
 
 # ESTADO-RELEVO · Línea Punteada · semana 14→20-12 (escrito 2026-12-14 ~01:55 UTC = dom 13 22:55 CL)
 
