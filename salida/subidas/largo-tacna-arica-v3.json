@@ -1,0 +1,24 @@
+{
+  "clave": "largo-tacna-arica-v3",
+  "videoId": "_aVNqadN5X4",
+  "titulo": "Tacna volvió al Perú y Arica no. ¿Qué pasó?",
+  "publishAt": "2026-12-20T22:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-18T03:19:28.799Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/50214617812",
+  "subidoAqui": true,
+  "comentario": "Tacna volvió al Perú y Arica no. ¿Qué pasó? 👇",
+  "hoja": "salida/revisiones/hojas/largo-tacna-arica.jpg",
+  "verificado": {
+    "videoId": "_aVNqadN5X4",
+    "titulo": "Tacna volvió al Perú y Arica no. ¿Qué pasó?",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-20T22:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT9M3S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-18T03:19:28.798Z"
+  }
+}
