@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-25-1800-frontera-arica-tacna-cruce",
+  "videoId": "F8-herEBgac",
+  "titulo": "52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪",
+  "publishAt": "2026-12-25T21:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-18T03:48:57.109Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/50217132014",
+  "subidoAqui": true,
+  "comentario": null,
+  "hoja": "salida/revisiones/hojas/2026-12-18-frontera-arica-tacna-cruce-2.jpg",
+  "verificado": {
+    "videoId": "F8-herEBgac",
+    "titulo": "52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-25T21:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M15S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-18T03:48:57.109Z"
+  }
+}
