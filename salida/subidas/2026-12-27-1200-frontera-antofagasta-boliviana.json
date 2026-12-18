@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-27-1200-frontera-antofagasta-boliviana",
+  "videoId": "NoU3aiv9HB8",
+  "titulo": "Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱",
+  "publishAt": "2026-12-27T15:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-18T03:47:23.988Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/50217158608",
+  "subidoAqui": true,
+  "comentario": null,
+  "hoja": "salida/revisiones/hojas/2026-12-18-frontera-antofagasta-boliviana-2.jpg",
+  "verificado": {
+    "videoId": "NoU3aiv9HB8",
+    "titulo": "Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-27T15:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M27S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-18T03:47:23.988Z"
+  }
+}
