@@ -1,0 +1,39 @@
+name: Fotogramas de un largo
+# Revisa un largo ya renderizado SIN bajar el mp4 al PC: saca un cuadro cada N s y arma hojas de 5x6 (jpg chicos).
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: run id de producir-largo con el artifact largo-*
+        required: true
+      cada:
+        description: segundos entre cuadros
+        default: '2'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  hojas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Bajar el mp4 del run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          nombre=$(gh api repos/${{ github.repository }}/actions/runs/${{ inputs.run }}/artifacts --jq '.artifacts[]|select(.name|startswith("largo-"))|.name' | head -1)
+          gh run download ${{ inputs.run }} -R ${{ github.repository }} -n "$nombre" -D video
+          ls -la video
+      - name: Hojas
+        run: |
+          mp4=$(ls video/*.mp4 | head -1)
+          mkdir -p hojas
+          ffmpeg -loglevel error -i "$mp4" -vf "fps=1/${{ inputs.cada }},scale=384:-2,tile=5x6" -q:v 4 hojas/hoja-%02d.jpg
+          ls -la hojas
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hojas-${{ inputs.run }}
+          path: hojas/
+          retention-days: 7
