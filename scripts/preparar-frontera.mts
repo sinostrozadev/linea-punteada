@@ -27,6 +27,7 @@ import { DURACION_TRAZO_SEG, gradosPorPx } from '../src/plantillas/frontera/mapa
 import { FRAMES_CIERRE_V2, resolverVisual, tTitulo } from '../src/plantillas/frontera/visual';
 import { planificar, type Evento } from '../src/plantillas/comun/plan';
 import { DURACION_DIRECTA, palabrasDelGuion } from '../src/plantillas/comun/guion';
+import { eventosDuelo } from '../src/plantillas/comun/duelo';
 import { FORMATO, RITMO } from '../src/marca/tokens';
 
 const ruta = process.argv[2];
@@ -70,6 +71,7 @@ const crudos: Evento[] = [
   ...vis.contextos.map((a) => ({ t: a.desde, tipo: 'pop' as const, fuerza: 0.5 })),
   ...(vis.indice?.items ?? []).map((a) => ({ t: a.desde, tipo: 'pop' as const, fuerza: 0.65 })),
   ...vis.remateEtiquetas.map((a) => ({ t: a.desde, tipo: 'pop' as const, fuerza: 0.6 })),
+  ...eventosDuelo(guion, plan),
 ].sort((a, b) => a.t - b.t);
 // Dos SFX a menos de 0,12 s se pisan: queda el más fuerte.
 const eventos: Evento[] = [];

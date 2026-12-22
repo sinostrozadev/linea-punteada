@@ -14,6 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { VOZ_POR_DEFECTO, type GuionBase } from '../src/plantillas/comun/guion';
+import { vocesPorLinea, type Duelo } from '../src/plantillas/comun/duelo';
 import { habladasDe, alinearHabladas, VERSION_ALINEACION, type Limite } from './lib/alinear.mjs';
 import { armarTiempos, textosDelGuion, type Palabra, type Tiempos, type TipoLinea } from '../src/plantillas/comun/plan';
 
@@ -62,8 +63,11 @@ const sintetizar = async (tts: MsEdgeTTS, texto: string, prosodia = PROSODIA): P
  * `lineas` por defecto = textosDelGuion(guion) (gancho, escenas, remate); una plantilla con otra
  * estructura puede pasar las suyas.
  */
-export const generarVoz = async (id: string, guion: Pick<GuionBase, 'voz' | 'gancho' | 'escenas' | 'remate'> & { vozRitmo?: string }, lineas: LineaVoz[] = textosDelGuion(guion)): Promise<Tiempos> => {
-  const voz = guion.voz ?? VOZ_POR_DEFECTO;
+export const generarVoz = async (id: string, guion: Pick<GuionBase, 'voz' | 'gancho' | 'escenas' | 'remate'> & { vozRitmo?: string; duelo?: Duelo }, lineas: LineaVoz[] = textosDelGuion(guion)): Promise<Tiempos> => {
+  const narrador = guion.voz ?? VOZ_POR_DEFECTO;
+  // Duelo: las líneas con `habla` las dice la bandera de ese país con otra voz sintética.
+  const voces = vocesPorLinea(guion as Parameters<typeof vocesPorLinea>[0]);
+  let vozAbierta = '';
   // Velocidad por guion (`vozRitmo`); sin ella, la de siempre (mismo hash: la caché de los guiones viejos sigue valiendo).
   const prosodia = guion.vozRitmo ? { rate: guion.vozRitmo } : PROSODIA;
   const dir = path.join(RAIZ, 'public/voz', id);
@@ -73,6 +77,7 @@ export const generarVoz = async (id: string, guion: Pick<GuionBase, 'voz' | 'gan
   try {
     for (let i = 0; i < lineas.length; i++) {
       const { tipo, texto } = lineas[i];
+      const voz = voces[i] ?? narrador;
       const mp3 = path.join(dir, `${i}.mp3`);
       const sidecarRuta = path.join(dir, `${i}.json`);
       const hash = hashDe(texto, voz, prosodia);
@@ -94,7 +99,8 @@ export const generarVoz = async (id: string, guion: Pick<GuionBase, 'voz' | 'gan
         let ultimoError: unknown = null;
         for (let intento = 1; intento <= REINTENTOS && !sidecar; intento++) {
           try {
-            if (!tts) { tts = new MsEdgeTTS({ connectionTimeoutMs: 15000, synthesisTimeoutMs: 30000 }); await tts.setMetadata(voz, FORMATO_AUDIO, { wordBoundaryEnabled: true }); }
+            if (tts && vozAbierta !== voz) { tts.close(); tts = null; }
+            if (!tts) { vozAbierta = voz; tts = new MsEdgeTTS({ connectionTimeoutMs: 15000, synthesisTimeoutMs: 30000 }); await tts.setMetadata(voz, FORMATO_AUDIO, { wordBoundaryEnabled: true }); }
             const { audio, limites } = await sintetizar(tts, texto, prosodia);
             const tmp = `${mp3}.tmp.mp3`;
             fs.writeFileSync(tmp, audio);
@@ -124,7 +130,7 @@ export const generarVoz = async (id: string, guion: Pick<GuionBase, 'voz' | 'gan
   } finally {
     try { tts?.close(); } catch { /* nada */ }
   }
-  const tiempos = armarTiempos(id, voz, medidas);
+  const tiempos = armarTiempos(id, narrador, medidas);
   fs.writeFileSync(path.join(dir, 'tiempos.json'), JSON.stringify(tiempos, null, 2) + '\n');
   console.log(`tiempos.json: ${tiempos.lineas.length} líneas, ${tiempos.total.toFixed(2)}s de voz, límites ${tiempos.limitesReales ? 'reales' : 'estimados'}`);
   return tiempos;

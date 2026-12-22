@@ -126,7 +126,7 @@ export const buscarPalabra = (palabras: Palabra[], objetivo: string, desde = 0) 
   return -1;
 };
 
-export type TipoEvento = 'whoosh' | 'golpe' | 'tic' | 'trazo' | 'pop' | 'riser' | 'cierre';
+export type TipoEvento = 'whoosh' | 'golpe' | 'tic' | 'trazo' | 'pop' | 'riser' | 'cierre' | 'punto' | 'campana';
 export type Evento = { t: number; tipo: TipoEvento; fuerza: number; dur?: number };
 
 export type Bloque = {

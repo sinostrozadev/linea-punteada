@@ -13,6 +13,7 @@
  */
 import { z } from 'zod';
 import { VOCES } from '../comun/guion';
+import { Duelo, problemasDuelo } from '../comun/duelo';
 import { validarCamara } from '../comun/camara';
 import { AcentoVideo } from '../comun/direccion';
 import { Plano } from '../frontera/guion';
@@ -58,6 +59,8 @@ export const CamposLargo = z.object({
   acento: AcentoVideo.optional(),
   /** "directa": lo que la apertura pide en el momento 0 (foto, área, tarjeta) ya está en el cuadro 0 (sin el piso de 0,9 s). */
   formula: z.enum(['clasica', 'directa']).optional(),
+  /** Duelo por rounds (docs/DUELO.md): cada capítulo es un round. */
+  duelo: Duelo.optional(),
   mapa: MapaLargo,
   /** Cold open ≤ 20 s de voz: imperativo visual sobre el mapa + lo raro + LA pregunta. Debe declarar ≥ 1 plano. */
   apertura: BloqueLargo.extend({ planos: z.array(Plano).min(1).max(8) }),
@@ -97,6 +100,7 @@ export type Aplanado = {
   acento?: GuionLargo['acento'];
   formula?: GuionLargo['formula'];
   cabecera: string;
+  duelo?: Duelo;
   mapa: MapaLargo;
   gancho: GuionLargo['apertura'] & { rotulo: string };
   escenas: (BloqueLargo & { tipo: 'acto' | 'mapa-de-ruta' })[];
@@ -128,8 +132,9 @@ export const aplanar = (g: GuionLargo): Aplanado => ({
   formula: g.formula,
   cabecera: g.tarjetaTitulo.texto.slice(0, 44),
   mapa: g.mapa,
+  duelo: g.duelo,
   gancho: { ...g.apertura, rotulo: g.tarjetaTitulo.texto.slice(0, 28) },
-  escenas: g.capitulos.flatMap((c) => bloquesDe(c).map((b) => ({ ...b, tipo: (b.indice ? 'mapa-de-ruta' : 'acto') as 'acto' | 'mapa-de-ruta' }))),
+  escenas: g.capitulos.flatMap((c) => bloquesDe(c).map((b, j) => ({ ...b, ...(g.duelo && j === 0 ? { round: c.titulo.slice(0, 22) } : {}), tipo: (b.indice ? 'mapa-de-ruta' : 'acto') as 'acto' | 'mapa-de-ruta' }))),
   remate: g.cierre.texto,
   rematePlanos: g.cierre.planos,
   remateEtiquetas: g.cierre.etiquetas,
@@ -162,11 +167,12 @@ export const RE_MILES = /\d\.\d{3}/;
 export const validarLargo = (g: GuionLargo, ctx: z.RefinementCtx) => {
   const flat = aplanar(g);
   const sub = ctxTraducido(g, ctx);
+  for (const m of problemasDuelo(flat)) ctx.addIssue({ code: 'custom', path: ['duelo'], message: m });
   validarDireccionV2(flat, sub);
   // Gramática de cámara R1–R5 (docs/DIRECCION-VISUAL.md §1b), con los tiempos estimados de la voz.
   validarCamara(flat, sub, { continua: false });
   g.capitulos.forEach((c, i) => {
-    if (i < g.capitulos.length - 1 && !c.siguiente) ctx.addIssue({ code: 'custom', path: ['capitulos', i, 'siguiente'], message: 'falta el gancho al siguiente capítulo (`siguiente`)' });
+    if (!g.duelo && i < g.capitulos.length - 1 && !c.siguiente) ctx.addIssue({ code: 'custom', path: ['capitulos', i, 'siguiente'], message: 'falta el gancho al siguiente capítulo (`siguiente`)' });
   });
   textosHablados(g).forEach((t, k) => {
     if (/suscr[ií]b/i.test(t)) ctx.addIssue({ code: 'custom', path: k === 0 ? ['apertura', 'texto'] : ['cierre', 'texto'], message: 'nada de "suscríbete" en la voz' });

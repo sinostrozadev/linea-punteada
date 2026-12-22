@@ -31,7 +31,8 @@ import { hitosDe } from '../src/plantillas/ruta/modelo';
 import { limitesEscala, vistaGeneral } from '../src/plantillas/ruta/camara';
 import { momentoDePunto } from '../src/plantillas/ruta/trazado';
 import { EnvoltorioLargo, GuionLargoValidado, aplanar, pathOriginal, textosHablados, type GuionLargo } from '../src/plantillas/largo/guion';
-import { DURACION_MAX, DURACION_MIN, LARGO, ajustarTiempos, capitulosEn, marcaTiempo, modeloLargo, planLargo, problemasDeRitmo, trazadoLargo } from '../src/plantillas/largo/modelo';
+import { eventosDuelo } from '../src/plantillas/comun/duelo';
+import { DURACION_MAX, DURACION_MIN, DURACION_MIN_DUELO, LARGO, ajustarTiempos, capitulosEn, marcaTiempo, modeloLargo, planLargo, problemasDeRitmo, trazadoLargo } from '../src/plantillas/largo/modelo';
 import { contarPalabras } from '../src/plantillas/comun/guion';
 
 const args = process.argv.slice(2);
@@ -58,7 +59,7 @@ const plan = planLargo(guion, tiempos);
 
 // 3) Rechazos.
 const problemas: string[] = [];
-const minimo = prueba ? 30 : DURACION_MIN;
+const minimo = prueba ? 30 : guion.duelo ? DURACION_MIN_DUELO : DURACION_MIN;
 if (plan.duracionSeg < minimo || plan.duracionSeg > DURACION_MAX) {
   problemas.push(`duración ${marcaTiempo(plan.duracionSeg)} fuera de ${marcaTiempo(minimo)}–${marcaTiempo(DURACION_MAX)} (${palabras} palabras; ≈ ${Math.round(palabras / (tiempos.total / 60))} palabras/min)`);
 }
@@ -97,6 +98,7 @@ const propios: Evento[] = [
   ...m.rec.movimientos.filter((x) => x.hasta > x.desde).map((x) => ({ t: x.t0, tipo: 'trazo' as const, fuerza: 0.9, dur: Math.min(1.6, x.t1 - x.t0) })),
   ...hitosDe(guion.mapa).filter((i) => i > 0).map((i) => ({ t: momentoDePunto(m.rec, i), tipo: 'tic' as const, fuerza: 0.7 })).filter((e) => Number.isFinite(e.t)),
   ...caps.filter((c) => c.n >= 1).map((c) => ({ t: c.desde, tipo: 'whoosh' as const, fuerza: 0.9 })),
+  ...eventosDuelo(flat, plan),
 ];
 generarSonido(guion.id, plan.duracionSeg, eventosV2(m.vis, plan, propios));
 

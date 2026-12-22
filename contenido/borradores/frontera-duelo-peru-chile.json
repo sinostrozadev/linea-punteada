@@ -1,0 +1,430 @@
+{
+ "plantilla": "frontera",
+ "id": "frontera-duelo-peru-chile",
+ "titulo": "Perú vs Chile: 5 rounds. ¿Quién se lleva el último? 🇵🇪🇨🇱",
+ "descripcion": "Perú contra Chile en cinco rounds: la primera papa, la papa del mundo, el baile, la expedición de 1820 y el pisco. Van dos a dos, y el punto del pisco lo pones tú.\nLas banderas que hablan son personajes: resumen lo que sostiene cada país.\n\nVoces sintetizadas (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+ "hashtags": [
+  "#shorts",
+  "#peru",
+  "#chile",
+  "#historia",
+  "#pisco"
+ ],
+ "comentario": "¿Qué comida o baile de tu casa también lo reclama el país de al lado?",
+ "props": {
+  "id": "frontera-duelo-peru-chile",
+  "formula": "directa",
+  "vozRitmo": "+14%",
+  "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+  "cabecera": "PERÚ VS CHILE",
+  "acento": "amarillo",
+  "duelo": {
+   "a": {
+    "pais": "PE",
+    "nombre": "PERÚ"
+   },
+   "b": {
+    "pais": "CL",
+    "nombre": "CHILE"
+   }
+  },
+  "gancho": {
+   "texto": "Perú contra Chile, en cinco rounds. Aquí no gana el que grita más: gana el que tiene el documento.",
+   "rotulo": "PERÚ VS CHILE",
+   "planos": [
+    {
+     "centro": [
+      -71.5,
+      -27
+     ],
+     "zoom": 3.9,
+     "entrada": "corte",
+     "deriva": 0.2
+    }
+   ],
+   "areas": [
+    {
+     "pais": "Peru",
+     "color": "rojo",
+     "trama": "plena",
+     "aparecerEn": 0,
+     "quedarse": "siempre"
+    },
+    {
+     "pais": "Chile",
+     "color": "azul",
+     "trama": "plena",
+     "aparecerEn": 0,
+     "quedarse": "siempre"
+    }
+   ]
+  },
+  "escenas": [
+   {
+    "tipo": "acto",
+    "round": "LA PRIMERA PAPA",
+    "habla": "a",
+    "texto": "La papa es mía. La domesticaron junto al Titicaca, hace unos ocho mil años. Hasta la FAO lo dice.",
+    "planos": [
+     {
+      "centro": [
+       -71,
+       -15
+      ],
+      "zoom": 5.2,
+      "entrada": "zoom",
+      "deriva": 0.2
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Labeled native potato varieties in Santa Teresa, Cusco, Peru.jpg",
+      "buscar": "Labeled native potato varieties in Santa Teresa, Cusco, Peru",
+      "pie": "PAPAS NATIVAS · CUSCO",
+      "aparecerEn": "domesticaron",
+      "duracionSeg": 3
+     }
+    ],
+    "punto": {
+     "para": "a",
+     "en": "FAO",
+     "texto": "JUNTO AL TITICACA"
+    }
+   },
+   {
+    "tipo": "acto",
+    "round": "LA PAPA DEL MUNDO",
+    "habla": "b",
+    "texto": "Pero la que comen en Europa es, en su genética, chilena. Para confirmarlo usaron papas que Darwin recogió en mi tierra.",
+    "planos": [
+     {
+      "centro": [
+       -73.5,
+       -41.5
+      ],
+      "zoom": 5.8,
+      "entrada": "zoom",
+      "deriva": 0.2
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Papas de colores de Chiloe.jpg",
+      "buscar": "Papas de colores de Chiloe",
+      "pie": "PAPAS DE CHILOÉ",
+      "aparecerEn": "genética",
+      "duracionSeg": 2.6
+     }
+    ],
+    "punto": {
+     "para": "b",
+     "en": "Darwin",
+     "texto": "LA PAPA EUROPEA"
+    }
+   },
+   {
+    "tipo": "acto",
+    "round": "EL BAILE",
+    "texto": "La cueca y la marinera vienen de la zamacueca, y la tradición la pone en la costa peruana. Un músico chileno la ayuda sin querer: contó que se fue de Chile y nadie conocía ese baile. Volvió al año siguiente, y era la novedad.",
+    "planos": [
+     {
+      "centro": [
+       -75.5,
+       -13
+      ],
+      "zoom": 5.4,
+      "entrada": "zoom",
+      "deriva": 0.2
+     },
+     {
+      "centro": [
+       -71.5,
+       -27
+      ],
+      "zoom": 4.2,
+      "entrada": "zoom",
+      "deriva": 0.2,
+      "en": "chileno"
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "video",
+      "archivo": "File:Marinera y caballo de paso Perú.webm",
+      "buscar": "Marinera y caballo de paso Perú",
+      "pie": "MARINERA Y CABALLO DE PASO · PERÚ",
+      "aparecerEn": "marinera",
+      "duracionSeg": 2.4,
+      "desdeSeg": 0
+     },
+     {
+      "tipo": "foto",
+      "archivo": "File:Samacueca - Pancho Fierro.jpg",
+      "buscar": "Samacueca - Pancho Fierro",
+      "pie": "ZAMACUECA · PANCHO FIERRO",
+      "aparecerEn": "tradición",
+      "duracionSeg": 3.2,
+      "ajuste": "contenido"
+     }
+    ],
+    "punto": {
+     "para": "a",
+     "en": "novedad",
+     "texto": "LA ZAMACUECA"
+    }
+   },
+   {
+    "tipo": "acto",
+    "round": "EL VIAJE",
+    "texto": "En 1820, Perú todavía era de España. La expedición que fue a liberarlo salió de Valparaíso, y la pagó Chile. O'Higgins escribió que empeñaba hasta su propio crédito.",
+    "planos": [
+     {
+      "centro": [
+       -72.5,
+       -31
+      ],
+      "zoom": 5.2,
+      "entrada": "zoom",
+      "deriva": 0.2
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -71.63,
+      "lat": -33.05,
+      "texto": "VALPARAÍSO",
+      "tipo": "pin",
+      "aparecerEn": "Valparaíso"
+     }
+    ],
+    "punto": {
+     "para": "b",
+     "en": "O'Higgins",
+     "texto": "LA EXPEDICIÓN DE 1820"
+    }
+   },
+   {
+    "tipo": "acto",
+    "round": "EL PISCO",
+    "habla": "a",
+    "texto": "Dos a dos. Entonces hablemos del pisco. Pisco es una ciudad mía. Listo, gané.",
+    "planos": [
+     {
+      "centro": [
+       -76,
+       -13.7
+      ],
+      "zoom": 6,
+      "entrada": "zoom",
+      "deriva": 0.2
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -76.2,
+      "lat": -13.71,
+      "texto": "PISCO",
+      "tipo": "pin",
+      "aparecerEn": "ciudad"
+     }
+    ]
+   },
+   {
+    "tipo": "giro",
+    "habla": "b",
+    "texto": "Espera. Yo tengo un inventario de 1733, del valle de Elqui, con tres botijas de pisco.",
+    "planos": [
+     {
+      "centro": [
+       -71,
+       -30.1
+      ],
+      "zoom": 6,
+      "entrada": "zoom",
+      "deriva": 0.2
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Viñedos en Pisco Elqui, Chile.jpg",
+      "buscar": "Viñedos en Pisco Elqui, Chile",
+      "pie": "VIÑEDOS · VALLE DE ELQUI",
+      "aparecerEn": "valle",
+      "duracionSeg": 3
+     }
+    ]
+   },
+   {
+    "tipo": "hoy",
+    "texto": "Hoy, ni los jueces ayudan. India le dio el nombre solo a Perú, y después un tribunal de Delhi dejó que lo usaran los dos, si la etiqueta dice de dónde viene. Yo no me meto: este punto es tuyo.",
+    "planos": [
+     {
+      "centro": [
+       -71.5,
+       -27
+      ],
+      "zoom": 3.9,
+      "entrada": "zoom",
+      "deriva": 0.2
+     }
+    ],
+    "punto": {
+     "para": "publico",
+     "en": "punto"
+    }
+   }
+  ],
+  "remate": "Van dos a dos. ¿Le das el pisco a Perú, o a Chile?",
+  "rematePlanos": [
+   {
+    "centro": [
+     -71.5,
+     -27
+    ],
+    "zoom": 3.9,
+    "entrada": "corte",
+    "deriva": 0.2
+   }
+  ],
+  "fuentes": [
+   {
+    "texto": "FAO: El viaje de la papa a través de las eras y los continentes (Titicaca, unos 8.000 años; variedades emparentadas con las chilenas)",
+    "url": "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es"
+   },
+   {
+    "texto": "Spooner et al. 2005, PNAS: A single domestication for potato",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1253605"
+   },
+   {
+    "texto": "USDA-ARS, 2008: ARS scientists settle spud debate (Ames y Spooner, American Journal of Botany)",
+    "url": "https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/"
+   },
+   {
+    "texto": "Science News, 2008: Traveling tubers",
+    "url": "https://www.sciencenews.org/article/traveling-tubers"
+   },
+   {
+    "texto": "IPS, 04-08-2008: Hornkohl (99 %) y Juan Risi, INIA Perú",
+    "url": "https://www.ipsnews.net/?p=30735"
+   },
+   {
+    "texto": "Max Planck, 2019: Origins of the European potato (Gutaker et al., Nature Ecology & Evolution; muestras de Darwin, 1834)",
+    "url": "https://www.mpg.de/13618613/origins-of-the-european-potato"
+   },
+   {
+    "texto": "Natural History Museum, 2019: How did potatoes adapt to Europe? (incluye el herbario de Darwin)",
+    "url": "https://www.nhm.ac.uk/discover/news/2019/august/how-did-potatoes-adapt-to-europe.html"
+   },
+   {
+    "texto": "A. Gamarra, «No más chilenas», El Nacional (Lima), 8-03-1879 (transcripción)",
+    "url": "http://folcloremusicalperuano.blogspot.com/2013/03/la-marinera-nacio-el-8-de-marzo-de-1879.html"
+   },
+   {
+    "texto": "Holzmann (1966), Tompkins (Garland, 1998), León (Bloomsbury): la «chilena» rebautizada marinera en 1879",
+    "url": "https://es.wikipedia.org/wiki/Marinera"
+   },
+   {
+    "texto": "J. Zapiola, Recuerdos de treinta años (1872), citado por Vicuña Mackenna (1882)",
+    "url": "https://es.wikipedia.org/wiki/Cueca"
+   },
+   {
+    "texto": "BCN: Decreto con Fuerza de Ley 181 (15-05-1931), zona productora de pisco",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1040923"
+   },
+   {
+    "texto": "BCN: Decreto 36 de 2009, Día Nacional del Pisco (15 de mayo)",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1002182"
+   },
+   {
+    "texto": "Wikipedia: Pisco Elqui (Ley 5.798 de 1936; antes La Unión)",
+    "url": "https://en.wikipedia.org/wiki/Pisco_Elqui"
+   },
+   {
+    "texto": "EcuRed: Pisco Elqui (ley publicada en 1936)",
+    "url": "https://www.ecured.cu/Pisco_Elqui"
+   },
+   {
+    "texto": "Embajada del Perú en Suiza: Gonzalo Gutiérrez, \"Pisco Elqui, el nombre engañoso\"",
+    "url": "https://www.embaperu.ch/wp-content/uploads/2020/07/PISCO-ELQUI-EL-NOMBRE-ENGANOSO.pdf"
+   },
+   {
+    "texto": "BioBioChile, 11-02-2016: Pablo Lacoste y el inventario de La Torre (1733)",
+    "url": "https://www.biobiochile.cl/noticias/2016/02/11/argentinian-historian-proves-that-the-pisco-belongs-to-chile.shtml"
+   },
+   {
+    "texto": "Repositorio U. de Chile: \"El amanecer del pisco en Chile\" (Lacoste et al.)",
+    "url": "https://repositorio.uchile.cl/handle/2250/155307"
+   },
+   {
+    "texto": "Andina: India reconoce la denominación de origen Pisco a Perú (2018-2019)",
+    "url": "https://andina.pe/agencia/noticia-peru-logra-reconocimiento-de-india-a-denominacion-origen-pisco-738851.aspx"
+   },
+   {
+    "texto": "Emol, 11-07-2025: la Alta Corte de Delhi permite el pisco chileno",
+    "url": "https://www.emol.com/noticias/Economia/2025/07/11/1171894/pisco-chileno-denominacion-india.html"
+   },
+   {
+    "texto": "El Peruano: Día Nacional del Pisco, cuarto domingo de julio",
+    "url": "https://elperuano.pe/noticia/172333-dia-nacional-del-pisco-conozca-como-comprar-y-reconocer-un-autentico-pisco"
+   },
+   {
+    "texto": "Memoria Chilena: Escuadra Libertadora (20-08-1820, más de 4.000 hombres, Cochrane y San Martín, desembarco en Paracas el 8-09)",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-93423.html"
+   },
+   {
+    "texto": "Memoria Chilena: El Ejército Libertador (zarpó desde Valparaíso con bandera chilena)",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3383.html"
+   },
+   {
+    "texto": "Memoria Chilena: Lord Thomas Alexander Cochrane, nacido en Annsfield, Escocia",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-726.html"
+   },
+   {
+    "texto": "Kukurelo, Revista de la Escuela Superior de Guerra Naval del Perú (2019): 8 buques de guerra, 17 transportes, 4.118 soldados y ~1.600 marinos",
+    "url": "https://portal.amelica.org/ameli/journal/262/2621457002/html/"
+   },
+   {
+    "texto": "Gobierno de Mendoza: cronología de San Martín en 1820 (Acta de Rancagua, empréstito de 300 mil pesos, cartas de O'Higgins)",
+    "url": "https://provinciademendoza.ar/MENU=Mendoza&INFO=Jos%C3%A9%20de%20San%20Mart%C3%ADn&ITEM=1820"
+   },
+   {
+    "texto": "RPP (Perú): ejército financiado por el Gobierno de Chile; desembarco en Paracas el 8-09-1820",
+    "url": "https://rpp.pe/politica/historia/bicentenario-soldados-del-sur-breve-mirada-al-ejercito-que-llego-en-1820-para-contribuir-con-la-independencia-del-peru-noticia-1349039"
+   },
+   {
+    "texto": "El Peruano (2024): decreto de la primera bandera, Pisco, 21-10-1820",
+    "url": "https://elperuano.pe/noticia/248697-de-san-martin-a-odria-la-bandera-peruana-a-traves-de-los-tiempos"
+   },
+   {
+    "texto": "El Peruano (2024): proclamación del 28-07-1821 en la Plaza de Armas",
+    "url": "https://elperuano.pe/noticia/248542"
+   },
+   {
+    "texto": "El Peruano (2024): Ayacucho, Sucre y dos tercios de tropa peruana (Roberto Mendoza)",
+    "url": "https://www.elperuano.pe/noticia/259607-batalla-de-ayacucho-tropa-peruana-del-ejercito-libertador-fue-decisiva-para-lograr-la-victoria"
+   },
+   {
+    "texto": "El Peruano (2025): el 9 de diciembre, aniversario de Ayacucho, es el Día del Ejército del Perú",
+    "url": "https://elperuano.pe/noticia/284646-presidente-jeri-lidero-ceremonia-por-201-aniversario-de-la-batalla-de-ayacucho-y-dia-del-ejercito-del-peru"
+   }
+  ],
+  "mapa": {
+   "fondo": "satelite",
+   "mes": 3,
+   "centro": [
+    -71.5,
+    -27
+   ],
+   "zoomInicial": 3.9,
+   "zoomFinal": 4.1,
+   "paises": [
+    "Peru",
+    "Chile"
+   ],
+   "lineas": []
+  }
+ }
+}

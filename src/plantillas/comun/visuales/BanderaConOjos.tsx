@@ -70,7 +70,9 @@ export const BanderaConOjos: React.FC<{
   mirada?: [number, number];
   expresion?: Expresion;
   semilla?: number;
-}> = ({ pais, t, ancho, mirada = [0, 0], expresion = 'normal', semilla = 0 }) => {
+  /** Mueve la boca (la bandera dice la línea). */
+  hablando?: boolean;
+}> = ({ pais, t, ancho, mirada = [0, 0], expresion = 'normal', semilla = 0, hablando = false }) => {
   const id = `ban-${pais}-${semilla}`;
   // Ondeo: la tela se deforma con una onda suave (clipPath con borde ondulado).
   const fase = t * 4.2 + semilla;
@@ -92,7 +94,8 @@ export const BanderaConOjos: React.FC<{
     return <path d={`M${cx - 26} ${y - inclin} L${cx + 26} ${y + inclin}`} stroke="#111" strokeWidth={8} strokeLinecap="round" />;
   };
   const bocaY = H * 0.78;
-  const boca = expresion === 'sorpresa' ? <ellipse cx={W / 2} cy={bocaY} rx={11} ry={15} fill="#3a0d0d" stroke="#111" strokeWidth={4} />
+  const abre = Math.abs(Math.sin(t * 13) * Math.sin(t * 5.3 + 1));
+  const boca = hablando ? <ellipse cx={W / 2} cy={bocaY} rx={20} ry={4 + 15 * abre} fill="#3a0d0d" stroke="#111" strokeWidth={4} /> : expresion === 'sorpresa' ? <ellipse cx={W / 2} cy={bocaY} rx={11} ry={15} fill="#3a0d0d" stroke="#111" strokeWidth={4} />
     : expresion === 'triste' ? <path d={`M${W / 2 - 22} ${bocaY + 8} Q ${W / 2} ${bocaY - 12} ${W / 2 + 22} ${bocaY + 8}`} stroke="#111" strokeWidth={6} fill="none" strokeLinecap="round" />
     : expresion === 'enojo' ? <path d={`M${W / 2 - 20} ${bocaY} L${W / 2 + 20} ${bocaY}`} stroke="#111" strokeWidth={6} strokeLinecap="round" />
     : <path d={`M${W / 2 - 24} ${bocaY - 6} Q ${W / 2} ${bocaY + 16} ${W / 2 + 24} ${bocaY - 6}`} stroke="#111" strokeWidth={6} fill="none" strokeLinecap="round" />;

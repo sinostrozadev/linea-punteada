@@ -109,6 +109,14 @@ const sfx = (duracion: number, eventos: Evento[], semilla: number) => {
         barrido(pista, e.t, 90, 360, 0.9, 0.16, 'triangulo');
         whoosh(pista, e.t, 0.95, 0.45, s);
         break;
+      case 'punto':
+        // Marcador del duelo: tres notas que suben rápido.
+        [67, 71, 76].forEach((m, k) => nota(pista, { inicio: e.t + k * 0.07, hz: midiAHz(m), duracion: 0.07, volumen: 0.55 * e.fuerza, timbre: 'triangulo', ataque: 0.003, caida: 0.1, sostenido: 0.5, liberacion: 0.35 }));
+        break;
+      case 'campana':
+        // Campana de round: parciales inarmónicos.
+        [880, 1318, 2110].forEach((hz, k) => nota(pista, { inicio: e.t, hz, duracion: 0.05, volumen: (0.5 / (k + 1)) * e.fuerza, timbre: 'seno', ataque: 0.002, caida: 0.2, sostenido: 0.4, liberacion: 1.2 }));
+        break;
       case 'cierre':
         // Dos notas limpias (quinta) que suben: firma del canal.
         nota(pista, { inicio: e.t + 0.05, hz: midiAHz(74), duracion: 0.08, volumen: 0.45, timbre: 'seno', ataque: 0.003, caida: 0.2, sostenido: 0.4, liberacion: 1.1 });

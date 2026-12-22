@@ -1,0 +1,180 @@
+{
+  "id": "largo-duelo-peru-chile",
+  "generado": "2026-12-22T04:36:43.900Z",
+  "nota": "Evidencia de licencia de cada extracto de video usado (metadatos de la fuente al momento de la descarga).",
+  "clips": {
+    "2-0": {
+      "clave": "[\"Lake Titicaca time-lapse\",\"File:Lake Titicaca time-lapse.webm\",\"\",2,3.8,\"centro\",\"horizontal\"]",
+      "pedido": {
+        "buscar": "Lake Titicaca time-lapse",
+        "archivo": "File:Lake Titicaca time-lapse.webm",
+        "pie": "LAGO TITICACA · HOY",
+        "aparecerEn": "Titicaca",
+        "duracionSeg": 3.4,
+        "desdeSeg": 2,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/largo-duelo-peru-chile/2-0.mp4",
+        "ancho": 1280,
+        "alto": 720,
+        "duracion": 3.8,
+        "titulo": "Lake Titicaca time-lapse",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Lake_Titicaca_time-lapse.webm",
+        "autor": "Jemma Saunders",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Lake Titicaca time-lapse.webm",
+        "titulo": "Lake Titicaca time-lapse",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Lake_Titicaca_time-lapse.webm",
+        "autor": "Jemma Saunders",
+        "licencia": "CC BY 3.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+        "clase": "atribucion",
+        "ancho": 1920,
+        "alto": 1080,
+        "duracion": 22.61,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/Lake_Titicaca_time-lapse.webm/Lake_Titicaca_time-lapse.webm.1080p.vp9.webm",
+        "anchoDescarga": 1920,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3ALake+Titicaca+time-lapse.webm",
+        "consultado": "2026-12-22T04:34:26.142Z",
+        "extmetadata": {
+          "DateTime": "2016-05-14 22:53:51",
+          "ObjectName": "Lake Titicaca time-lapse",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Lake Titicaca|WebM videos|Media of the day|Videos from Peru|Uploaded with video2commons|Videos from Vimeo|Video display resolution 1920 x 1080|Time-lapse videos of clouds",
+          "Assessments": "",
+          "ImageDescription": "Time-lapse of the evening light at Lake Titicaca, viewed from Casa Andina near Puno, Peru, April 2015.",
+          "DateTimeOriginal": "2016-05-05",
+          "Credit": "Vimeo : Lake Titicaca Timelapse ( view archived source )",
+          "Artist": "Jemma Saunders",
+          "LicenseShortName": "CC BY 3.0",
+          "UsageTerms": "Creative Commons Attribution 3.0",
+          "AttributionRequired": "true",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-3.0"
+        },
+        "categorias": [
+          "Category:CC-BY-3.0",
+          "Category:Lake Titicaca",
+          "Category:Media of the day",
+          "Category:Time-lapse videos of clouds",
+          "Category:Uploaded with video2commons",
+          "Category:Video display resolution 1920 x 1080",
+          "Category:Videos from Peru",
+          "Category:Videos from Vimeo",
+          "Category:WebM videos"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/Lake_Titicaca_time-lapse.webm/Lake_Titicaca_time-lapse.webm.1080p.vp9.webm",
+        "bytes": 11859590,
+        "sha256": "f7c96f88b4c6c7ce8523b52ab11e100ed0b510462516807ec71ab14201b23a07"
+      },
+      "extracto": {
+        "desdeSeg": 2,
+        "duracionSeg": 3.8,
+        "formato": "horizontal"
+      }
+    },
+    "12-0": {
+      "clave": "[\"Marinera y caballo de paso Perú\",\"File:Marinera y caballo de paso Perú.webm\",\"\",0,4.4,\"centro\",\"horizontal\"]",
+      "pedido": {
+        "buscar": "Marinera y caballo de paso Perú",
+        "archivo": "File:Marinera y caballo de paso Perú.webm",
+        "pie": "MARINERA Y CABALLO DE PASO · PERÚ",
+        "aparecerEn": "pañuelos",
+        "duracionSeg": 4,
+        "desdeSeg": 0,
+        "tipo": "video"
+      },
+      "video": {
+        "tipo": "video",
+        "src": "videos/largo-duelo-peru-chile/12-0.mp4",
+        "ancho": 1280,
+        "alto": 720,
+        "duracion": 4.4,
+        "titulo": "Marinera y caballo de paso Perú",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Marinera_y_caballo_de_paso_Per%C3%BA.webm",
+        "autor": "Voka Kamer van Koophandel Limburg",
+        "licencia": "CC BY 2.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+        "fuente": "Wikimedia Commons"
+      },
+      "candidato": {
+        "fuente": "commons",
+        "archivo": "File:Marinera y caballo de paso Perú.webm",
+        "titulo": "Marinera y caballo de paso Perú",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Marinera_y_caballo_de_paso_Per%C3%BA.webm",
+        "autor": "Voka Kamer van Koophandel Limburg",
+        "licencia": "CC BY 2.0",
+        "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+        "clase": "atribucion",
+        "ancho": 1920,
+        "alto": 1080,
+        "duracion": 57.44,
+        "descarga": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/Marinera_y_caballo_de_paso_Per%C3%BA.webm/Marinera_y_caballo_de_paso_Per%C3%BA.webm.1080p.vp9.webm",
+        "anchoDescarga": 1920,
+        "altoDescarga": 1080
+      },
+      "evidencia": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=1&prop=videoinfo%7Ccategories&cllimit=max&viprop=url%7Csize%7Cmime%7Cextmetadata%7Cderivatives&viextmetadatafilter=LicenseShortName%7CLicenseUrl%7CArtist%7CCredit%7CObjectName%7CRestrictions%7CImageDescription%7CDateTimeOriginal&titles=File%3AMarinera+y+caballo+de+paso+Per%C3%BA.webm",
+        "consultado": "2026-12-22T04:34:39.233Z",
+        "extmetadata": {
+          "DateTime": "2018-10-30 15:47:19",
+          "ObjectName": "Marinera y caballo de paso Perú",
+          "CommonsMetadataExtension": 1.2,
+          "Categories": "Songs of Peru|Peruvian Paso|Chalan|Videos from Peru|Flickr images missing SDC creator|Flickr images missing SDC source of file|Videos of 2014|Horse riding in Peru|Uploaded with video2commons|Videos from Flickr|Flickr videos reviewed by trusted users|Marinera with Peruvian Paso",
+          "Assessments": "",
+          "ImageDescription": "Tondero La Mellicera, en marinera.",
+          "DateTimeOriginal": "2014-09-10",
+          "Credit": "peru (491 van 510) - Flickr",
+          "Artist": "Voka Kamer van Koophandel Limburg",
+          "LicenseShortName": "CC BY 2.0",
+          "UsageTerms": "Creative Commons Attribution 2.0",
+          "AttributionRequired": "true",
+          "Attribution": "Voka Kamer van Koophandel Limburg",
+          "LicenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "Copyrighted": "True",
+          "Restrictions": "",
+          "License": "cc-by-2.0"
+        },
+        "categorias": [
+          "Category:CC-BY-2.0",
+          "Category:Chalan",
+          "Category:Flickr images missing SDC creator",
+          "Category:Flickr images missing SDC source of file",
+          "Category:Flickr videos reviewed by trusted users",
+          "Category:Horse riding in Peru",
+          "Category:Marinera with Peruvian Paso",
+          "Category:Peruvian Paso",
+          "Category:Songs of Peru",
+          "Category:Uploaded with video2commons",
+          "Category:Videos from Flickr",
+          "Category:Videos from Peru",
+          "Category:Videos of 2014"
+        ]
+      },
+      "crudo": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a8/Marinera_y_caballo_de_paso_Per%C3%BA.webm/Marinera_y_caballo_de_paso_Per%C3%BA.webm.1080p.vp9.webm",
+        "bytes": 36541178,
+        "sha256": "46e887e1cbd51abe7056dc6fff9c829167ab21ab477180a9917d2d6d1803a6f2"
+      },
+      "extracto": {
+        "desdeSeg": 0,
+        "duracionSeg": 4.4,
+        "formato": "horizontal"
+      }
+    }
+  }
+}

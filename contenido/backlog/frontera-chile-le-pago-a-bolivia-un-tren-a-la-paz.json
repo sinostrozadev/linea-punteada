@@ -1,0 +1,629 @@
+{
+  "plantilla": "frontera",
+  "id": "pendiente-frontera-chile-le-pago-a-bolivia-un-tren-a-la-paz",
+  "titulo": "Chile le pagó a Bolivia un tren a La Paz. ¿A cambio de qué? 🇨🇱🇧🇴",
+  "descripcion": "El Tratado de 1904 entre Chile y Bolivia dejó por escrito que la costa perdida por Bolivia en la guerra era chilena. A cambio, Chile se comprometió, entre otras cosas, a entregar 300.000 libras esterlinas y a construir por su cuenta un ferrocarril de Arica a La Paz.\nEl tren, de unos 440 km, cruzó la cordillera a más de 4.200 metros con un tramo de cremallera y se inauguró en 1913. Quince años después, Chile entregó a Bolivia la sección boliviana, como decía el tratado. ¿Fue un pago justo?\n\nFuentes:\n- Tratado de Paz y Amistad de 1904: https://es.wikipedia.org/wiki/Tratado_de_Paz_y_Amistad_de_1904\n- Ferrocarril Arica-La Paz: https://es.wikipedia.org/wiki/Ferrocarril_Arica-La_Paz\n\nVoz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#geografia",
+    "#mapas",
+    "#chile",
+    "#bolivia",
+    "#trenes"
+  ],
+  "comentario": "¿Por tu ciudad pasaba un tren que ya no existe? ¿Hasta dónde llegaba?",
+  "props": {
+    "id": "pendiente-frontera-chile-le-pago-a-bolivia-un-tren-a-la-paz",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "cabecera": "ARICA–LA PAZ — EL TREN DEL TRATADO",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Chile le construyó a Bolivia un tren de 440 kilómetros hasta La Paz, y lo pagó entero. A cambio, Bolivia firmó que su costa era de Chile.",
+      "rotulo": "440 KM",
+      "planos": [
+        {
+          "centro": [
+            -69.2,
+            -17.5
+          ],
+          "zoom": 7.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.2,
+            -17.5
+          ],
+          "zoom": 8.5,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "440"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "etiqueta": "CHILE",
+          "etiquetaEn": [
+            -69.75,
+            -18.9
+          ],
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "etiqueta": "BOLIVIA",
+          "etiquetaEn": [
+            -68.1,
+            -17.6
+          ],
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.32,
+          "lat": -18.48,
+          "texto": "ARICA",
+          "tipo": "pin",
+          "aparecerEn": 0
+        },
+        {
+          "lon": -68.15,
+          "lat": -16.5,
+          "texto": "LA PAZ",
+          "tipo": "pin",
+          "aparecerEn": 0
+        }
+      ],
+      "iconos": [
+        {
+          "lon": -70.32,
+          "lat": -18.48,
+          "icono": "🚂",
+          "ruta": [
+            [
+              -70.32,
+              -18.48
+            ],
+            [
+              -70.07,
+              -18.44
+            ],
+            [
+              -69.85,
+              -18.3
+            ],
+            [
+              -69.7,
+              -18.15
+            ],
+            [
+              -69.6,
+              -17.8
+            ],
+            [
+              -69.45,
+              -17.6
+            ],
+            [
+              -69,
+              -17.25
+            ],
+            [
+              -68.3,
+              -16.65
+            ],
+            [
+              -68.15,
+              -16.5
+            ]
+          ],
+          "duracionSeg": 5,
+          "escala": 1.1,
+          "aparecerEn": "tren"
+        }
+      ],
+      "clave": [
+        "Chile",
+        "Bolivia",
+        "440 kilómetros",
+        "costa"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Era el Tratado de 1904. Bolivia había perdido su costa en la guerra, y Chile la quería por escrito. Por eso ofreció plata y un ferrocarril desde Arica hasta los altos de La Paz.",
+        "rotulo": {
+          "texto": "1904",
+          "dice": "1904"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69,
+              -21
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.2,
+              -17.5
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "ferrocarril"
+          }
+        ],
+        "areas": [
+          {
+            "poligono": [
+              [
+                -70.07,
+                -21.43
+              ],
+              [
+                -70.2,
+                -22.5
+              ],
+              [
+                -70.5,
+                -23.1
+              ],
+              [
+                -70.5,
+                -24
+              ],
+              [
+                -67.3,
+                -24
+              ],
+              [
+                -67.9,
+                -22.8
+              ],
+              [
+                -68.2,
+                -21.5
+              ]
+            ],
+            "color": "amarillo",
+            "trama": "rayas",
+            "etiqueta": "COSTA QUE FUE BOLIVIANA",
+            "aparecerEn": "costa",
+            "quedarse": 0
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "£300.000",
+            "sub": "ADEMÁS DEL TREN",
+            "tipo": "cifra",
+            "icono": "💰",
+            "aparecerEn": "plata",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1904",
+          "costa",
+          "por escrito",
+          "ferrocarril"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El problema era la subida. El tren salía de la playa y tenía que pasar la cordillera a más de 4.200 metros. Una locomotora normal no podía con esa cuesta.",
+        "rotulo": {
+          "texto": "LA SUBIDA",
+          "dice": "subida"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.1,
+              -18.35
+            ],
+            "zoom": 9.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.6,
+              -17.9
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "cordillera"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4.200 M",
+            "sub": "Y UN POCO MÁS, DESDE EL NIVEL DEL MAR",
+            "tipo": "cifra",
+            "icono": "montana",
+            "aparecerEn": "4.200",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "buscar": "Lluta Valley Chile",
+            "pie": "VALLE DE LLUTA, ARICA · HOY",
+            "aparecerEn": "playa",
+            "duracionSeg": 2.2
+          }
+        ],
+        "clave": [
+          "playa",
+          "cordillera",
+          "4.200 metros"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Entonces le pusieron dientes. En el tramo más empinado, una rueda dentada se enganchaba a un riel con muescas, y la máquina trepaba como por una escalera.",
+        "rotulo": {
+          "texto": "CON DIENTES",
+          "dice": "dientes"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.8,
+              -18.25
+            ],
+            "zoom": 10.3,
+            "entrada": "zoom",
+            "deriva": 0.3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.75,
+            "lat": -18.17,
+            "icono": "⚙️",
+            "escala": 1.3,
+            "aparecerEn": "rueda"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "buscar": "Arica La Paz railway locomotive",
+            "pie": "LOCOMOTORA DEL FERROCARRIL ARICA–LA PAZ",
+            "aparecerEn": "máquina",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "dientes",
+          "rueda dentada",
+          "muescas",
+          "escalera"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El tren llegó a La Paz en 1913. Pero Bolivia todavía no era dueña de su mitad: el tratado decía que Chile se la entregaría quince años después. Y se la entregó.",
+        "rotulo": {
+          "texto": "1913",
+          "dice": "1913"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.5,
+              -16.9
+            ],
+            "zoom": 9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.2,
+              -17.5
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "tratado"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.45,
+            "lat": -17.6,
+            "texto": "CHARAÑA",
+            "tipo": "pin",
+            "aparecerEn": "mitad"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1928",
+            "sub": "CHILE ENTREGA LA MITAD BOLIVIANA",
+            "tipo": "cifra",
+            "icono": "tratado",
+            "aparecerEn": "quince",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "1913",
+          "su mitad",
+          "quince años",
+          "entregó"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Así, el mismo tren quedó con dos dueños. Para Bolivia era parte del precio de su mar. Para Chile, una promesa cumplida. Y siguió bajando minerales hasta el puerto de Arica.",
+        "rotulo": {
+          "texto": "DOS DUEÑOS",
+          "dice": "dueños"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.2,
+              -17.5
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.3,
+              -18.48
+            ],
+            "zoom": 10.5,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "minerales"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "buscar": "Port of Arica Chile",
+            "pie": "PUERTO DE ARICA · HOY",
+            "aparecerEn": "puerto",
+            "duracionSeg": 2.2
+          }
+        ],
+        "clave": [
+          "dos dueños",
+          "precio",
+          "promesa cumplida",
+          "Arica"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Hasta que quebró la empresa que lo operaba en Chile, y el tren se detuvo. Chile arregló su vía, pero la carga boliviana sigue bajando a Arica casi toda en camión.",
+        "rotulo": {
+          "texto": "EN CAMIÓN",
+          "dice": "camión"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.3,
+              -18.48
+            ],
+            "zoom": 11,
+            "entrada": "corte",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.2,
+              -17.6
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "carga"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "2005",
+            "sub": "QUIEBRA EL OPERADOR CHILENO",
+            "tipo": "cifra",
+            "icono": "tren",
+            "aparecerEn": "quebró",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.15,
+            "lat": -16.6,
+            "icono": "🚛",
+            "ruta": [
+              [
+                -68.15,
+                -16.6
+              ],
+              [
+                -68.5,
+                -17.3
+              ],
+              [
+                -69.05,
+                -18.2
+              ],
+              [
+                -69.6,
+                -18.25
+              ],
+              [
+                -70.3,
+                -18.45
+              ]
+            ],
+            "duracionSeg": 4,
+            "escala": 1.1,
+            "aparecerEn": "carga"
+          }
+        ],
+        "clave": [
+          "quebró",
+          "se detuvo",
+          "carga boliviana",
+          "camión"
+        ]
+      }
+    ],
+    "remate": "¿Un tren y plata eran un pago justo por la costa?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.3,
+          -18
+        ],
+        "zoom": 7.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -68.4,
+        "lat": -16.9,
+        "texto": "¿PAGO JUSTO?"
+      },
+      {
+        "lon": -69.6,
+        "lat": -20.2,
+        "texto": "¿O MAL NEGOCIO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Tratado de Paz y Amistad de 1904 entre Chile y Bolivia (costa, ferrocarril Arica–La Paz y 300.000 libras)",
+        "url": "https://es.wikipedia.org/wiki/Tratado_de_Paz_y_Amistad_de_1904"
+      },
+      {
+        "texto": "Ferrocarril Arica-La Paz (trazado, cremallera, inauguración de 1913 y traspaso de la sección boliviana)",
+        "url": "https://es.wikipedia.org/wiki/Ferrocarril_Arica-La_Paz"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 8,
+      "centro": [
+        -69.2,
+        -17.5
+      ],
+      "zoomInicial": 7.2,
+      "zoomFinal": 8.4,
+      "paises": [
+        "Chile",
+        "Bolivia"
+      ],
+      "lineas": [
+        {
+          "id": "via",
+          "puntos": [
+            [
+              -70.32,
+              -18.48
+            ],
+            [
+              -70.07,
+              -18.44
+            ],
+            [
+              -69.85,
+              -18.3
+            ],
+            [
+              -69.7,
+              -18.15
+            ],
+            [
+              -69.6,
+              -17.8
+            ],
+            [
+              -69.45,
+              -17.6
+            ],
+            [
+              -69,
+              -17.25
+            ],
+            [
+              -68.3,
+              -16.65
+            ],
+            [
+              -68.15,
+              -16.5
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": -1,
+          "dice": "tren",
+          "etiqueta": "LA VÍA"
+        },
+        {
+          "id": "cremallera",
+          "puntos": [
+            [
+              -69.85,
+              -18.3
+            ],
+            [
+              -69.77,
+              -18.22
+            ],
+            [
+              -69.7,
+              -18.15
+            ]
+          ],
+          "color": "coral",
+          "estilo": "solida",
+          "dibujarEn": 2,
+          "dice": "empinado",
+          "etiqueta": "CREMALLERA"
+        },
+        {
+          "id": "frontera",
+          "fronteraEntre": [
+            "Chile",
+            "Bolivia"
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 3,
+          "dice": "mitad"
+        }
+      ]
+    }
+  }
+}

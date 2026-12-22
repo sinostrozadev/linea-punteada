@@ -9,6 +9,7 @@
 import { z } from 'zod';
 import { CamposBase, Escena, envoltorioDe, validarFormula } from '../comun/guion';
 import { AcentoVideo, DireccionComun, IconoNombre, ItemIndice, Momento, Quedarse } from '../comun/direccion';
+import { Duelo, problemasDuelo } from '../comun/duelo';
 import { validarCamara } from '../comun/camara';
 
 const LonLat = z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)]);
@@ -257,6 +258,8 @@ export const CamposFrontera = CamposBase.extend({
   /** v2: acento del video (amarillo por defecto; cian o coral para variar entre videos). */
   acento: AcentoVideo.optional(),
   tarjetaTitulo: TarjetaTitulo.optional(),
+  /** Duelo por rounds: marcador, puntos y banderas que hablan (docs/DUELO.md). */
+  duelo: Duelo.optional(),
   /** v2: las dos etiquetas del remate sobre el mapa (1.ª al empezar el remate, 2.ª en su segunda mitad). */
   remateEtiquetas: z.array(z.object({ lon: z.number(), lat: z.number(), texto: z.string().max(28) })).max(2).optional(),
   /** v2: plano(s) del remate (si faltan, hereda el último). */
@@ -266,6 +269,7 @@ export const CamposFrontera = CamposBase.extend({
 /** Props de la plantilla `frontera` (lo que viaja en `props` del envoltorio). */
 export const GuionFrontera = CamposFrontera.superRefine((g, ctx) => {
   validarFormula(g, ctx);
+  for (const m of problemasDuelo(g)) ctx.addIssue({ code: 'custom', path: ['duelo'], message: m });
   // Gramática de cámara (docs/DIRECCION-VISUAL.md §1b): en frontera la cámara es continua (una línea sin planos hereda el último).
   validarCamara(g, ctx, { continua: true });
   const n = g.escenas.length;
@@ -295,7 +299,7 @@ export const GuionFrontera = CamposFrontera.superRefine((g, ctx) => {
     if (sinMapa.length) ctx.addIssue({ code: 'custom', path: [...base, 'etiquetas'], message: 'las etiquetas (salvo contexto) necesitan lon y lat' });
     const texto = k === 0 ? g.gancho.texto : g.escenas[k - 1].texto;
     const palabras = [
-      e.contexto?.dice, e.fuente?.dice, e.foto?.aparecerEn, e.polaroid?.aparecerEn, ...(e.medios ?? []).map((m) => m.aparecerEn),
+      e.punto?.en, e.contexto?.dice, e.fuente?.dice, e.foto?.aparecerEn, e.polaroid?.aparecerEn, ...(e.medios ?? []).map((m) => m.aparecerEn),
       ...(e.planos ?? []).map((p) => p.en), ...(e.areas ?? []).flatMap((a) => [a.aparecerEn, a.desaparecerEn]),
       ...(e.etiquetas ?? []).flatMap((a) => [a.aparecerEn, a.desaparecerEn]), ...(e.cotas ?? []).flatMap((a) => [a.aparecerEn, a.desaparecerEn]),
       ...(e.iconos ?? []).flatMap((a) => [a.aparecerEn, a.desaparecerEn]), ...(e.tarjetas ?? []).map((t) => t.aparecerEn),

@@ -18,6 +18,8 @@ import { cabezaEn, type Trazado } from '../ruta/trazado';
 import { CamposLargo, type GuionLargo } from './guion';
 import { FotoMedioCompleta, MediosCompletos, type MediosResueltos } from '../comun/visuales/Medios';
 import type { ImagenResuelta } from '../comun/guion';
+import { resolverDuelo } from '../comun/duelo';
+import { BanderaHabla, DecidesTu, GolpePunto, Marcador, Versus } from '../comun/visuales/Marcador';
 import { LARGO, TITULO_SEG, capitulosEn, modeloLargo, planLargo, tiemposEstimadosLargo, trazadoLargo } from './modelo';
 import { BarraCapitulo, Cierre16x9, CreditoFoto, Mover, Subtitulos16x9, TarjetaCapitulo, TarjetaTituloLargo } from './Capas16x9';
 
@@ -67,6 +69,7 @@ export const Largo: React.FC<PropsLargo> = (props) => {
   const m = useMemo(() => modeloLargo(g, plan, tr), [g, plan, tr]);
   const caps = useMemo(() => capitulosEn(g, plan), [g, plan]);
   const { vis } = m;
+  const duelo = useMemo(() => resolverDuelo(m.flat, plan), [m, plan]);
   // En el cierre las capas del mapa (etiquetas del remate…) se funden en 0,5 s: no se cruzan con el nombre de la serie.
   const acento = ACENTOS[props.acento ?? 'amarillo'];
   const fin = plan.cierreDesde / fps;
@@ -94,12 +97,14 @@ export const Largo: React.FC<PropsLargo> = (props) => {
     props.mapa.proyeccion === 'globo' && geoDistance(p, camRef.centro) > Math.PI / 2 - 0.1 ? null : ((proyRef(p) as [number, number] | null) ?? null);
   const foto = fotoEn(vis, t);
   const tarjetaActiva = vis.tarjetas.find((x) => t >= x.desde && t < x.hasta);
-  const topContexto = tarjetaActiva ? ARRIBA_TARJETA - 140 + altoTarjeta(tarjetaActiva.d) + 20 : 150;
+  const topTarjeta = ARRIBA_TARJETA - 140 + (duelo ? 60 : 0);
+  const topContexto = tarjetaActiva ? topTarjeta + altoTarjeta(tarjetaActiva.d) + 20 : duelo ? 200 : 150;
   const reservas: Caja[] = [
     { x0: 0, y0: LARGO.franjaSub[0], x1: W, y1: LARGO.franjaSub[1] },
-    { x0: 40, y0: 20, x1: 900, y1: 100 },
+    ...(duelo ? [{ x0: 580, y0: 20, x1: 1340, y1: 180 }] : [{ x0: 40, y0: 20, x1: 900, y1: 100 }]),
+    ...(duelo?.habla.filter((h) => t >= h.desde - 0.1 && t < h.hasta + 0.15).map((h) => (h.lado === 'a' ? { x0: 60, y0: 440, x1: 560, y1: 820 } : { x0: W - 560, y0: 440, x1: W - 60, y1: 820 })) ?? []),
     ...(verContador > 0 ? [{ x0: DX_CONTADOR + 40, y0: 20, x1: W - 40, y1: 30 + ALTO_CONTADOR + 10 }] : []),
-    ...(tarjetaActiva && !foto ? [{ x0: 300, y0: ARRIBA_TARJETA - 140, x1: W - 300, y1: ARRIBA_TARJETA - 140 + altoTarjeta(tarjetaActiva.d) }] : []),
+    ...(tarjetaActiva && !foto ? [{ x0: 300, y0: topTarjeta, x1: W - 300, y1: topTarjeta + altoTarjeta(tarjetaActiva.d) }] : []),
     ...vis.polaroids.filter((p) => t >= p.desde && t < p.hasta).map((p) => ((p.d.lado ?? 'derecha') === 'derecha' ? { x0: W - 560, y0: 60, x1: W - 40, y1: 800 } : { x0: 40, y0: 60, x1: 560, y1: 800 })),
   ];
 
@@ -144,7 +149,7 @@ export const Largo: React.FC<PropsLargo> = (props) => {
         const img = props.polaroids?.[String(p.k)];
         return img ? <PolaroidMapa key={p.id} imagen={img} pie={p.d.pie} anio={p.d.anio} forma={p.d.forma} lado={p.d.lado} t={t} desde={p.desde} hasta={p.hasta} acento={acento} bajar={p.d.anio ? -300 : -360} /> : null;
       })}
-      {!foto && vis.tarjetas.map((x) => <TarjetaCifra key={x.id} tarjeta={x.d} t={t} desde={x.desde} hasta={x.hasta} acento={acento} top={ARRIBA_TARJETA - 140} />)}
+      {!foto && vis.tarjetas.map((x) => <TarjetaCifra key={x.id} tarjeta={x.d} t={t} desde={x.desde} hasta={x.hasta} acento={acento} top={topTarjeta} />)}
       {!foto && vis.contextos.map((c) => <EtiquetaContexto key={c.id} texto={c.d.texto} t={t} desde={c.desde} hasta={c.hasta} acento={acento} top={topContexto} />)}
       {!foto && ind && <IndiceEnumeracion items={ind.items} activo={activo} t={t} hasta={ind.hasta} acento={acento} ancla={null} />}
       {vis.fotos.map((f) => {
@@ -173,8 +178,17 @@ export const Largo: React.FC<PropsLargo> = (props) => {
       </Mover>
 
       <TarjetaTituloLargo texto={g.tarjetaTitulo.texto} clave={g.tarjetaTitulo.clave} acento={acento} t={t} desde={finApertura} hasta={finApertura + TITULO_SEG} />
-      {caps.map((c) => <TarjetaCapitulo key={c.n} cap={c} total={g.capitulos.length} acento={acento} t={t} />)}
-      <BarraCapitulo caps={caps} acento={acento} t={t} desde={finApertura + TITULO_SEG} hasta={fin} />
+      {caps.map((c) => <TarjetaCapitulo key={c.n} cap={c} total={g.capitulos.length} acento={acento} t={t} rotulo={duelo ? 'ROUND' : 'CAPÍTULO'} />)}
+      {duelo && g.duelo && (
+        <>
+          <Versus duelo={g.duelo} t={t} hasta={finApertura} ancho={W} y={330} escala={0.9} />
+          {!enCarton && <BanderaHabla duelo={g.duelo} d={duelo} t={t} ancho={W} y={800} tam={440} margen={90} />}
+          <GolpePunto duelo={g.duelo} d={duelo} t={t} ancho={W} y={500} />
+          <DecidesTu duelo={g.duelo} d={duelo} t={t} ancho={W} y={500} hasta={fin} />
+          {!enCarton && t >= finApertura + TITULO_SEG && t < fin && <Marcador duelo={g.duelo} d={duelo} t={t} top={26} ancho={W} escala={0.84} />}
+        </>
+      )}
+      {!duelo && <BarraCapitulo caps={caps} acento={acento} t={t} desde={finApertura + TITULO_SEG} hasta={fin} />}
       {!enCarton && t < fin && <Subtitulos16x9 linea={b.linea} frameLocal={frame - b.desde} claves={vis.claves[b.indice] ?? []} acento={acento} />}
       <Cierre16x9 t={t} desde={fin} hasta={finVideo} acento={acento} serie={g.cierre.serie} pie={g.cierre.pie} />
     </AbsoluteFill>

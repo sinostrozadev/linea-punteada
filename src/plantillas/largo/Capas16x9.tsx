@@ -45,7 +45,7 @@ export const TarjetaTituloLargo: React.FC<{ texto: string; clave?: string; acent
 };
 
 /** Tarjeta de capítulo (PAUSA_CAPITULO, sin voz): "CAPÍTULO 2" + nombre, a la izquierda, sobre el mapa velado. */
-export const TarjetaCapitulo: React.FC<{ cap: CapituloEnTiempo; total: number; acento: string; t: number }> = ({ cap, total, acento, t }) => {
+export const TarjetaCapitulo: React.FC<{ cap: CapituloEnTiempo; total: number; acento: string; t: number; rotulo?: string }> = ({ cap, total, acento, t, rotulo = 'CAPÍTULO' }) => {
   if (cap.n < 2 || t < cap.desde || t >= cap.voz + 0.25) return null;
   const o = ventana(t, cap.desde, cap.voz + 0.25, 0.3, 0.45);
   const e = resorte(t, cap.desde);
@@ -53,7 +53,7 @@ export const TarjetaCapitulo: React.FC<{ cap: CapituloEnTiempo; total: number; a
     <div style={{ position: 'absolute', inset: 0, opacity: o }}>
       <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(90deg, rgba(11,29,46,0.9) 0%, rgba(11,29,46,0.55) 55%, rgba(11,29,46,0.2) 100%)' }} />
       <div style={{ position: 'absolute', left: 160, top: 360, transform: `translateX(${(1 - e) * -60}px)` }}>
-        <div style={{ fontFamily: TIPO.condensada, fontSize: 52, letterSpacing: 6, color: acento, textShadow: sombra }}>CAPÍTULO {cap.n} DE {total}</div>
+        <div style={{ fontFamily: TIPO.condensada, fontSize: 52, letterSpacing: 6, color: acento, textShadow: sombra }}>{rotulo} {cap.n} DE {total}</div>
         <div style={{ fontFamily: TIPO.condensadaPeso, fontWeight: 700, fontSize: 150, lineHeight: 1, color: PALETA.tinta, textShadow: sombra, textTransform: 'uppercase', marginTop: 6 }}>{cap.titulo}</div>
         <div style={{ marginTop: 26, width: 360 * Math.min(1, e), height: 8, borderRadius: 4, background: acento }} />
       </div>

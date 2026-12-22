@@ -15,7 +15,9 @@ import { modeloLargo, planLargo, problemasDeRitmo, tiemposEstimadosLargo, trazad
 /** docs/GUION.md §3b. `comentario` es error; cifras y frases vetadas son avisos (el conteo es por palabras). */
 const CIFRA = /^(\d[\d.,]*|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieci\p{L}+|veint\p{L}+|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa|cien|ciento|\p{L}*cientos|\p{L}*cientas|quinientos|quinientas|mil|miles|mill[oó]n|millones)$/iu;
 /** Cuenta grupos de palabras numéricas seguidas ("mil novecientos setenta y ocho" = 1 cifra). */
-const contarCifras = (texto: string) => {
+const contarCifras = (crudo: string) => {
+  // El marcador del duelo ("dos a uno") no es una cifra que haya que recordar.
+  const texto = crudo.replace(/\b(cero|uno|dos|tres|cuatro) a (cero|uno|dos|tres|cuatro)\b/gi, '');
   let n = 0, dentro = false;
   for (const w of texto.split(/\s+/)) {
     const limpia = w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');

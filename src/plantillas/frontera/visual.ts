@@ -8,6 +8,7 @@ import type { Plan, Palabra } from '../comun/plan';
 import { normalizar } from '../comun/plan';
 import type { Contexto, Foto, FuentePantalla, ItemIndice, Momento, Polaroid, Quedarse, Tarjeta } from '../comun/direccion';
 import type { Area, BanderaMapa, Cota, EtiquetaMapa, GuionFrontera, IconoMapa, Plano } from './guion';
+import { buscarPalabraN } from '../comun/momento';
 import { gradosPorPx, type LonLat } from './mapa';
 
 /** Duración de la tarjeta de título del frame 0 (s). Después, corte al satélite. */
@@ -53,18 +54,7 @@ type Dir = Partial<GuionFrontera['escenas'][number]> & { texto: string };
 
 const ease = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
 
-/** Busca la n-ésima aparición de una palabra ("Hito#2") en las palabras de la línea (palabra completa normalizada). */
-export const buscarPalabraN = (palabras: Palabra[], palabra: string): number => {
-  const m = /^(.*?)#(\d+)$/.exec(palabra.trim());
-  const w = normalizar(m ? m[1] : palabra);
-  let veces = m ? Number(m[2]) : 1;
-  if (!w) return -1;
-  for (let i = 0; i < palabras.length; i++) {
-    const n = normalizar(palabras[i].texto);
-    if (n === w && --veces === 0) return i; // palabra completa: "Según" no calza con "Segundo"
-  }
-  return -1;
-};
+export { buscarPalabraN };
 
 /** Resolver de momentos de una línea de voz. */
 const resolverDeBase = (plan: Plan, k: number, titulo = T_TITULO) => {

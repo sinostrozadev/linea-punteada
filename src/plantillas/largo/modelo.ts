@@ -5,6 +5,7 @@
  * capítulo), los capítulos con su minuto, y el validador de ritmo.
  */
 import { estimarTiempos, planificar, type Plan, type Tiempos } from '../comun/plan';
+import { resolverDuelo } from '../comun/duelo';
 import { contarPalabras } from '../comun/guion';
 import { tTitulo, type Visual } from '../frontera/visual';
 import { lineasConPlanos } from '../lugar/compartido/visualV2';
@@ -44,6 +45,8 @@ export const FINALES_SEG = 12;
 /** Duración total aceptada (s). */
 export const DURACION_MIN = 480;
 export const DURACION_MAX = 630;
+/** Duelo por rounds: puede ser más corto (los referentes con mecánica duran 6–8 min). */
+export const DURACION_MIN_DUELO = 330;
 
 /** Índice de línea de voz del primer bloque de cada capítulo (0 = apertura). */
 export const lineasInicioCapitulo = (g: Pick<GuionLargo, 'capitulos'>) => mapaEscenas(g).primera.map((k) => k + 1);
@@ -134,6 +137,7 @@ export const FOTO_MIN_SEG = 3;
 export const problemasDeRitmo = (g: GuionLargo, plan: Plan, m: ModeloLargo): ProblemaRitmo[] => {
   const out: ProblemaRitmo[] = [];
   const caps = capitulosEn(g, plan);
+  const duelo = resolverDuelo(m.flat, plan);
   const donde = (t: number) => {
     const c = [...caps].reverse().find((x) => t >= x.desde) ?? caps[0];
     return `${c.n === 0 ? 'introducción' : `cap. ${c.n} "${c.titulo}"`} @ ${marcaTiempo(t)}`;
@@ -148,6 +152,8 @@ export const problemasDeRitmo = (g: GuionLargo, plan: Plan, m: ModeloLargo): Pro
   (vis.indice?.items ?? []).forEach((i) => cambios.push(i.desde));
   vis.remateEtiquetas.forEach((e) => cambios.push(e.desde));
   caps.forEach((c) => cambios.push(c.desde, c.voz));
+  duelo?.puntos.forEach((p) => cambios.push(p.t));
+  duelo?.habla.forEach((h) => cambios.push(h.desde, h.hasta));
   // La línea que avanza es movimiento continuo: se muestrea cada 2 s mientras se dibuja.
   m.rec.movimientos.filter((x) => x.hasta > x.desde).forEach((x) => { for (let t = x.t0; t <= x.t1; t += 2) cambios.push(t); cambios.push(x.t1); });
   // Líneas sin planos propios: la cámara sigue la cabeza (si la cabeza se mueve, ya está muestreado arriba).

@@ -12,6 +12,8 @@ import { CamposFrontera, FondoCapa, FondoResuelto, type GeoRecortado } from './g
 import { Mapa, type Fondo } from './Mapa';
 import { TarjetaTitulo } from './TarjetaTitulo';
 import { MediosCompletos, type MediosResueltos } from '../comun/visuales/Medios';
+import { resolverDuelo } from '../comun/duelo';
+import { ALTO_MARCADOR, ANCHO_MARCADOR, BanderaHabla, DecidesTu, GolpePunto, Marcador, Versus } from '../comun/visuales/Marcador';
 import { proyeccion } from './mapa';
 import { FRAMES_CIERRE_V2, camaraEn, fotoEn, resolverVisual, tTitulo, type Visual } from './visual';
 
@@ -68,6 +70,7 @@ export const Frontera: React.FC<PropsFrontera> = (props) => {
   const tiempos: Tiempos = props.tiempos ?? estimarTiempos(props);
   const plan: Plan = useMemo(() => planificar(props, tiempos, FPS, FRAMES_CIERRE_V2), [props, tiempos]);
   const vis: Visual = useMemo(() => resolverVisual(props, plan), [props, plan]);
+  const duelo = useMemo(() => resolverDuelo(props, plan), [props, plan]);
   const acento = ACENTOS[props.acento ?? 'amarillo'];
   const fondos: Fondo[] = props.fondos?.length ? props.fondos : props.fondoMapa ? [props.fondoMapa] : [];
   const geo = props.geo as GeoRecortado | undefined;
@@ -102,7 +105,10 @@ export const Frontera: React.FC<PropsFrontera> = (props) => {
 
   // Con el índice en fila arriba, tarjeta, contexto y polaroid bajan para no pisarlo.
   const indiceArriba = !!ind && ind.posicion === 'fila' && t >= (ind.items[0]?.desde ?? Infinity) && t < ind.hasta;
-  const bajar = indiceArriba ? ALTO_INDICE : 0;
+  // El marcador del duelo queda fijo arriba desde el primer round: lo demás baja.
+  const inicioDuelo = duelo?.rounds[0]?.desde ?? Infinity;
+  const verMarcador = !!duelo && t >= inicioDuelo && frame < plan.cierreDesde;
+  const bajar = (indiceArriba ? ALTO_INDICE : 0) + (verMarcador ? 130 : 0);
   // El contexto va bajo la tarjeta (según su alto real: con pictos o barras es más alta) y nunca bajo el índice.
   const topTarjeta = ARRIBA_TARJETA + bajar;
   const topContexto = tarjetaActiva ? topTarjeta + altoTarjeta(tarjetaActiva.d) + 24 : 330 + bajar + (tituloArriba ? 170 : 0);
@@ -126,6 +132,10 @@ export const Frontera: React.FC<PropsFrontera> = (props) => {
     const top = (pol.d.anio ? 380 : 470) + bajar, der = (pol.d.lado ?? 'derecha') === 'derecha';
     reservas.push({ x0: der ? W - 66 - 500 : 40, y0: top, x1: der ? W - 40 : 66 + 500, y1: top + (pol.d.anio ? 140 : 0) + 560 });
   }
+  if (verMarcador) reservas.push({ x0: (W - ANCHO_MARCADOR) / 2, y0: ARRIBA_MARCADOR, x1: (W + ANCHO_MARCADOR) / 2, y1: ARRIBA_MARCADOR + ALTO_MARCADOR });
+  if (duelo && t < inicioDuelo) reservas.push({ x0: 40, y0: 640, x1: W - 40, y1: 980 });
+  const hablaAhora = duelo?.habla.find((h) => t >= h.desde - 0.1 && t < h.hasta + 0.15);
+  if (hablaAhora) reservas.push(hablaAhora.lado === 'a' ? { x0: 40, y0: Y_HABLA - 320, x1: 480, y1: Y_HABLA } : { x0: W - 480, y0: Y_HABLA - 320, x1: W - 40, y1: Y_HABLA });
   if (tituloArriba) reservas.push({ x0: 40, y0: ARRIBA_TITULO - 10, x1: W - 40, y1: ARRIBA_TITULO + 150 });
   if (fuenteActiva) reservas.push({ x0: FORMATO.seguro.lados, y0: 1372, x1: FORMATO.seguro.lados + 920, y1: 1372 + 84 });
   if (oCredito > 0) reservas.push({ x0: W - 30 - ANCHO_CREDITO, y0: ARRIBA_CREDITO - 4, x1: W - 20, y1: ARRIBA_CREDITO + 32 });
@@ -163,6 +173,15 @@ export const Frontera: React.FC<PropsFrontera> = (props) => {
           {credito}
         </div>
       )}
+      {duelo && props.duelo && !enCierre && (
+        <>
+          <Versus duelo={props.duelo} t={t} hasta={inicioDuelo} ancho={W} y={800} />
+          <BanderaHabla duelo={props.duelo} d={duelo} t={t} ancho={W} y={Y_HABLA} tam={400} margen={60} />
+          <GolpePunto duelo={props.duelo} d={duelo} t={t} ancho={W} y={820} />
+          <DecidesTu duelo={props.duelo} d={duelo} t={t} ancho={W} y={820} hasta={plan.cierreDesde / FPS} />
+          {verMarcador && <Marcador duelo={props.duelo} d={duelo} t={t} top={ARRIBA_MARCADOR} ancho={W} />}
+        </>
+      )}
       {tituloArriba && <TituloArriba texto={props.gancho.rotulo} t={t} hasta={finGancho} />}
       {enTitulo && (
         <TarjetaTitulo texto={tt?.texto ?? props.gancho.rotulo} clave={tt?.clave} cam={camTitulo} t={t} mapa={props.mapa} fondos={fondos} geo={geo} vis={vis}
@@ -176,6 +195,9 @@ export const Frontera: React.FC<PropsFrontera> = (props) => {
 };
 
 const ARRIBA_TITULO = 250;
+/** Duelo: marcador bajo la zona segura y borde de abajo de la bandera que habla (sobre el subtítulo). */
+const ARRIBA_MARCADOR = 215;
+const Y_HABLA = 1180;
 
 /** Rótulo enorme del frame 0 en la fórmula directa: blanco, borde negro grueso, sin caja (estilo de los referentes). */
 const TituloArriba: React.FC<{ texto: string; t: number; hasta: number }> = ({ texto, t, hasta }) => {

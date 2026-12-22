@@ -12,10 +12,10 @@
  */
 import { z } from 'zod';
 import { ACENTOS } from '../../marca/tokens';
+import { CamposDueloLinea } from './duelo';
+import { Momento } from './momento';
 
-/** Palabra exacta de la escena ("1929", "Hito#2") o segundos desde su inicio. */
-export const Momento = z.union([z.string().min(1), z.number().min(0)]);
-export type Momento = z.infer<typeof Momento>;
+export { Momento } from './momento';
 
 /** Cuántas escenas extra sigue visible (0 = solo esta) o "siempre" (hasta el remate incluido). */
 export const Quedarse = z.union([z.number().int().min(0).max(9), z.literal('siempre')]);
@@ -182,4 +182,6 @@ export const DireccionComun = {
   medios: z.array(Medio).max(4).optional(),
   polaroid: Polaroid.optional(),
   fuente: FuentePantalla.optional(),
+  /** Duelo por rounds (comun/duelo.ts): round, punto, habla. */
+  ...CamposDueloLinea,
 };
