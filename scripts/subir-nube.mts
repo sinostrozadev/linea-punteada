@@ -553,6 +553,11 @@ const vigia = async () => {
     if (v.status?.privacyStatus === 'private' && !v.status?.publishAt && ahora - subido < 7 * 86400_000 && !/\((versi[oó]n anterior|revisar|prueba)/i.test(v.snippet?.title ?? ''))
       problemas.push(`- **Privado sin fecha** (subido ${fmt(new Date(subido))}): ${v.id} «${v.snippet?.title}» → ¿programarlo o marcarlo "(versión anterior)"?`);
   }
+  // Sin pregunta, tras-estreno no comenta nada y nadie se entera (pasó del 19 al 21-12-2026 con 4 Shorts).
+  for (const { r } of leerRegistros()) {
+    const t = +new Date(r.publishAt);
+    if (r.subidoAqui && !r.comentario && !r.comentadoEn && !r.desprogramar && t > ahora && t <= hasta) problemas.push(`- **Sin pregunta para comentar**: ${r.videoId} (${r.clave}) para ${fmt(new Date(t))} → escribir "comentario" en salida/subidas/${r.clave}.json`);
+  }
   if (vacias.length) problemas.push(`- **${vacias.length} ranura(s) declaradas VACÍAS en los próximos 7 días** (no saldrá nada): ${vacias.slice(0, 15).join(' · ')}${vacias.length > 15 ? ' …' : ''}`);
   if (!planLeido) problemas.push('- **docs/PLAN-SEMANAL.md sin bloque JSON de ranuras legible**: la vigía no puede comparar contra el plan (revisa el bloque ```json).');
   const titulo = process.env.VIGIA_CANAL ?? canal;

@@ -7,7 +7,7 @@
   "subidoEn": "2026-12-18T03:47:38.983Z",
   "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/50217104385",
   "subidoAqui": true,
-  "comentario": null,
+  "comentario": "¿En tu casa se toma mate? ¿De qué ciudad eres?",
   "hoja": "salida/revisiones/hojas/2026-12-18-frontera-yerba-mate-chile-2.jpg",
   "verificado": {
     "videoId": "8GhdOE9f3bw",
@@ -20,5 +20,7 @@
     "duracion": "PT1M13S",
     "regionRestriction": null,
     "verificadoEn": "2026-12-18T03:47:38.983Z"
-  }
+  },
+  "comentadoEn": "2026-12-22T03:51:50.372Z",
+  "comentarioId": "Ugzc-_HvBTB9vn9vpsh4AaABAg"
 }
