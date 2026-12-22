@@ -312,7 +312,7 @@ const subirEntrada = async (cliente: OAuth2Client | null, e: EntradaConRuta, pub
   const meta = metadatosDe(e);
   const cuerpo = {
     snippet: { title: meta.title, description: meta.description, tags: meta.tags, categoryId: meta.categoryId, defaultLanguage: 'es', defaultAudioLanguage: 'es' },
-    status: { privacyStatus: 'private', publishAt: publicarEn.toISOString(), selfDeclaredMadeForKids: false, embeddable: true },
+    status: { privacyStatus: 'private', publishAt: publicarEn.toISOString(), selfDeclaredMadeForKids: false, embeddable: true, publicStatsViewable: true },
   };
   const tam = fs.existsSync(e.rutaMp4) ? (fs.statSync(e.rutaMp4).size / 1048576).toFixed(1) : '?';
   console.log(`\n▶ ${e.id}  (${e.tipo === 'largo' ? 'largo' : e.plantilla}, ${formatoDuracion(e.duracionSeg)}, ${tam} MB)`);

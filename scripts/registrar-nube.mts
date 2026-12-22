@@ -29,6 +29,7 @@ for (const s of shorts) {
     const duracionSeg = Math.round((await duracionVideo(destino)) * 10) / 10;
     escribirJson(path.join(DIR_BANDEJA, `${id}.json`), {
       id, plantilla: g.plantilla, titulo: g.titulo, descripcion: descNube && !creditos ? descNube : agregarCreditos(g.descripcion, creditos), hashtags: g.hashtags,
+      comentario: g.comentario ?? g.props?.remate,
       duracionSeg, estado: 'listo', tipo: 'short', artefacto: path.basename(s),
     });
     // El guion: de backlog (pendiente-…) a guiones (<fecha>-…), como haría el diario.

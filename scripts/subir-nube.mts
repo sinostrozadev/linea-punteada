@@ -214,6 +214,7 @@ const cuerpoDe = (m: Meta, tipo: 'short' | 'largo', publicarEn: Date): youtube_v
       publishAt: publicarEn.toISOString(),
       selfDeclaredMadeForKids: false,
       embeddable: true,
+      publicStatsViewable: true,
       containsSyntheticMedia: m.contieneSintetico === true,
     },
   };
@@ -361,6 +362,7 @@ const verificar = async (yt: youtube_v3.Youtube, videoId: string, esperado?: Dat
   if (esperado && (!st.publishAt || Math.abs(new Date(st.publishAt).getTime() - esperado.getTime()) > 60_000)) problemas.push(`publishAt=${st.publishAt ?? '(vacío)'} ≠ ${esperado.toISOString()}`);
   if (st.uploadStatus === 'rejected' || st.uploadStatus === 'failed') problemas.push(`uploadStatus=${st.uploadStatus} ${st.rejectionReason ?? st.failureReason ?? ''}`);
   if (st.madeForKids) problemas.push('madeForKids=true');
+  if (st.embeddable === false || st.publicStatsViewable === false) avisar(`${videoId}: inserción=${st.embeddable} estadísticas públicas=${st.publicStatsViewable} (deben ir en true; corregir ANTES de que sea público)`);
   if (cd.contentRating?.ytRating === 'ytAgeRestricted') problemas.push('restringido por edad');
   if (cd.regionRestriction) problemas.push(`restricción de región ${JSON.stringify(cd.regionRestriction)}`);
   if (res.processingStatus === 'failed' || res.processingStatus === 'terminated') problemas.push(`processingStatus=${res.processingStatus}`);
@@ -558,6 +560,23 @@ const vigia = async () => {
     const t = +new Date(r.publishAt);
     if (r.subidoAqui && !r.comentario && !r.comentadoEn && !r.desprogramar && t > ahora && t <= hasta) problemas.push(`- **Sin pregunta para comentar**: ${r.videoId} (${r.clave}) para ${fmt(new Date(t))} → escribir "comentario" en salida/subidas/${r.clave}.json`);
   }
+  // Privados que van a salir sin inserción o sin estadísticas: se corrigen ahora; después de estrenar no se editan (DECISIONES 22-12-2026).
+  for (const v of videos) if (v.status?.publishAt && (v.status.embeddable === false || v.status.publicStatsViewable === false))
+    problemas.push(`- **Sin inserción o sin estadísticas**: ${v.id} «${v.snippet?.title}» → corregir mientras sigue privado`);
+  // Comentarios retenidos por el filtro Strict desde la última revisión (solo el número: el issue es público).
+  const maxRet = Number(process.env.VIGIA_MAX_RETENIDOS ?? 10);
+  const marca = 'contenido/comentarios-revisados.json';
+  const desde = fs.existsSync(marca) ? +new Date(JSON.parse(fs.readFileSync(marca, 'utf8')).hasta) : 0;
+  try {
+    let ret = 0, pagina: string | undefined;
+    do {
+      const r = await yt.commentThreads.list({ part: ['snippet'], allThreadsRelatedToChannelId: canal, moderationStatus: 'heldForReview', maxResults: 100, pageToken: pagina });
+      ret += (r.data.items ?? []).filter((c) => +new Date(c.snippet?.topLevelComment?.snippet?.publishedAt ?? 0) > desde).length;
+      pagina = r.data.nextPageToken ?? undefined;
+    } while (pagina);
+    console.log(`comentarios retenidos sin revisar: ${ret}`);
+    if (ret > maxRet) problemas.push(`- **${ret} comentarios retenidos sin revisar** (tope ${maxRet}): leerlos, publicar los legítimos (operacion-diaria §3b) y mover "hasta" en ${marca}`);
+  } catch (e) { avisar(`no pude leer los retenidos (${errorApi(e)})`); }
   if (vacias.length) problemas.push(`- **${vacias.length} ranura(s) declaradas VACÍAS en los próximos 7 días** (no saldrá nada): ${vacias.slice(0, 15).join(' · ')}${vacias.length > 15 ? ' …' : ''}`);
   if (!planLeido) problemas.push('- **docs/PLAN-SEMANAL.md sin bloque JSON de ranuras legible**: la vigía no puede comparar contra el plan (revisa el bloque ```json).');
   const titulo = process.env.VIGIA_CANAL ?? canal;

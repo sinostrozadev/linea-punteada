@@ -194,6 +194,7 @@ if (!muestra) {
     titulo: envoltorio?.titulo ?? id,
     descripcion: [envoltorio?.descripcion ?? '', '', caps.creditos].join('\n').trim(),
     hashtags: envoltorio?.hashtags ?? [],
+    ...(envoltorio?.comentario ? { comentario: envoltorio.comentario } : {}),
     duracionSeg: +(D / fps).toFixed(2),
     estado: 'listo',
     tipo: 'largo',

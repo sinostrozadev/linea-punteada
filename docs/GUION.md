@@ -95,6 +95,22 @@ cuenta una historia; más de 480 no entra en un Short. Escenas: 5–9. Cada esce
   evitan. Nada de "experto" de IA en salud, finanzas, legal o política.
 - Humor: seco y breve, nunca burla de un país o un pueblo.
 
+## 3b. Para que suene a persona (vigente desde 2026-12-22; manda sobre §2 y §3 si chocan)
+1. **Seis cifras habladas por Short, como máximo, y una por frase.** Las demás van en pantalla o se borran.
+   Mal: "En 2014, La Haya fijó 80 millas y Perú ganó 50 mil km²". Bien: "La Haya cortó la línea por la mitad. Los dos celebraron".
+   "Un hecho nuevo cada 5–8 s" (§2.2) no significa una cifra: un gesto, una reacción o una consecuencia también son hechos.
+2. **Un solo protagonista conocido, presente de la primera a la última frase** (persona, objeto o lugar). Quien no vuelve a
+   aparecer va por su cargo: "un cronista", no nombre y apellido.
+3. **Prohibidos los aforismos de cierre, las tríadas y las frases bisagra**: "cabe en una palabra", "se mueve otra pieza",
+   "y la cuentan distinto", "A, B y una C que no…". Si se puede borrar la frase y no se pierde un hecho, se borra.
+4. **Causa y reacción, no cronología.** Cada frase se une a la anterior con "por eso", "pero" o "entonces", no con otra fecha.
+   Una vez por guion se reconoce una duda ("no hay documento que lo pruebe") o se dice algo con humor. No más de dos frases
+   seguidas de largo parecido.
+5. **Remates distintos.** Máximo 2 de cada 14 con la forma "¿es de A o también de B?". El envoltorio lleva `comentario`,
+   obligatorio y distinto del remate: una pregunta que alguien conteste desde su propia vida ("¿en tu casa se dice manjar?").
+Medición: % visto promedio de los 14 Shorts que las usen contra los 14 anteriores; umbral +5 puntos (docs/DECISIONES.md 2026-12-22).
+`scripts/validar-guion.mts` rechaza si falta `comentario` o repite el remate, y avisa si cuenta más de 6 cifras o una frase vetada.
+
 ## 4. Rótulos, cabecera e imágenes (lo que ve el espectador)
 - `cabecera`: lugar en mayúsculas con guion largo: "EL PASO — EL RÍO QUE SE MOVIÓ". ≤ 40 caracteres.
 - `rotulo` por escena: 1–3 palabras ENORMES, la palabra clave de esa escena ("1864", "437 ACRES", "CONCRETO", "TRATADO").
@@ -210,6 +226,7 @@ primarias; cámara sin errores. Lo de abajo es la lista de la fórmula clásica 
   "titulo": "El río se movió y se llevó un pedazo de México a Texas",
   "descripcion": "Un río que cambia de cauce, 437 acres que cruzan de país sin moverse y un tratado que tardó un siglo. ... Fuentes: ... Voz sintetizada. Mapas propios con datos de Natural Earth (dominio público) y NASA.",
   "hashtags": ["#shorts", "#geografia", "#mapas", "#fronteras", "#mexico"],
+  "comentario": "¿Hay algún río que haya cambiado el mapa de tu ciudad?",
   "props": {
     "id": "2026-11-06-frontera-chamizal",
     "cabecera": "EL PASO — EL RÍO QUE SE MOVIÓ",

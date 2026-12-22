@@ -100,6 +100,9 @@ const REGLAS_DIRECTA = `REGLAS DURAS — FÓRMULA DIRECTA (docs/GUION.md §2; si
 - Escenas: solo "acto" (+ 1 "giro" y 1 "hoy" opcionales, sin frase de anuncio). PROHIBIDO: mito, mapa-de-ruta, "la explicación
   fácil", "la verdad es más rara/simple/peor", "todo se explica con", "y al final", "dicen que", "y aquí está el giro", índices.
 - Un hecho nuevo cada 5–8 s y al menos 2 anécdotas concretas (una cita corta, una cifra pintoresca, un nombre con gesto).
+- Máximo 6 cifras HABLADAS en todo el guion y una por frase (las demás, en pantalla). Un solo protagonista conocido de principio a fin.
+- Sin aforismos de cierre, tríadas ni frases bisagra; las frases se unen por causa ("por eso", "pero", "entonces"), no por fechas (GUION.md §3b).
+- "comentario" (envoltorio): pregunta para el comentario fijado, DISTINTA del remate, que se conteste desde la propia vida.
 - El remate es una PREGUNTA que divida opiniones y se pueda contestar en los comentarios ("¿Mendoza debería haber sido chilena?",
   "¿Quién tenía razón?"), sin engaño ni clickbait que el video no cumpla. ≤ 110 caracteres.
 - Sin tarjetaTitulo. El gancho declara planos y pinta el sujeto en el frame 0: área con "trama": "plena" del país/territorio y/o
@@ -134,7 +137,7 @@ ${schema}
 \`\`\`
 
 === FORMA DEL GUION (envoltorio) ===
-{ "plantilla": "${plantilla}", "id": "pendiente-${plantilla}-<slug>", "titulo": "...", "descripcion": "...", "hashtags": ["#shorts", ...], "props": { ...según el schema... } }
+{ "plantilla": "${plantilla}", "id": "pendiente-${plantilla}-<slug>", "titulo": "...", "descripcion": "...", "hashtags": ["#shorts", ...], "comentario": "pregunta distinta del remate, para fijar", "props": { ...según el schema... } }
 props.id lleva el mismo valor que el id del envoltorio. No incluyas campos que calcula el pipeline (duracionFrames, tiempos, imagenes, fondoMapa, creditos).
 
 === EJEMPLOS DE GUIONES EXISTENTES (${ejemplos.length}) ===

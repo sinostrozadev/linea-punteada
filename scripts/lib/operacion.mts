@@ -59,6 +59,8 @@ export const GuionSchema = z.object({
   titulo: z.string().min(1),
   descripcion: z.string(),
   hashtags: z.array(z.string()),
+  /** Pregunta para el comentario fijado (GUION.md §3b.5). */
+  comentario: z.string().optional(),
   props: z.record(z.unknown()),
 });
 export type Guion = z.infer<typeof GuionSchema>;
@@ -76,6 +78,8 @@ export const EntradaBandejaSchema = z.object({
   duracionSeg: z.number().nonnegative().default(0),
   estado: z.enum(ESTADOS),
   tipo: z.enum(['short', 'largo']).default('short'),
+  /** La publica subir-nube tras el estreno. */
+  comentario: z.string().optional(),
   videoId: z.string().optional(),
   publicarEn: z.string().optional(),
   subidoEn: z.string().optional(),

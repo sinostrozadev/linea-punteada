@@ -200,6 +200,8 @@ export const EnvoltorioLargo = z.object({
   descripcion: z.string(),
   /** 3–6 hashtags; NUNCA "#shorts". */
   hashtags: z.array(z.string()).max(8).refine((h) => !h.some((x) => /^#?shorts$/i.test(x)), 'un largo no lleva #shorts'),
+  /** Pregunta para el comentario fijado: OBLIGATORIA en guiones nuevos y distinta del remate; se contesta desde la propia vida ("¿en tu casa se dice manjar?"). */
+  comentario: z.string().min(10).max(300).optional(),
   /** Ruta (relativa a la raíz) de la miniatura 1280×720 si ya existe (la carátula de GPT). */
   miniatura: z.string().optional(),
   props: GuionLargoValidado,

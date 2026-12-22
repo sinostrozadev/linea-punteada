@@ -222,6 +222,8 @@ export const envoltorioDe = <P extends z.ZodTypeAny>(plantilla: (typeof PLANTILL
     descripcion: z.string(),
     /** 4–8 hashtags en minúsculas; siempre "#shorts". */
     hashtags: z.array(z.string()),
+    /** Pregunta para el comentario fijado: OBLIGATORIA en guiones nuevos y distinta del remate; se contesta desde la propia vida ("¿en tu casa se dice manjar?"). */
+    comentario: z.string().min(10).max(300).optional(),
     props,
   });
 

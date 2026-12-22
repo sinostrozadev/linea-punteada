@@ -57,7 +57,7 @@ El ritual en la nube del jue 17-12 no tenía web; la sesión local escribió y v
 | sáb 26 | 18:00 | D | Chile y Bolivia no tienen embajadores desde 1978. ¿Por qué? 🇨🇱🇧🇴 | 4,00 (r2) | `1fmV1mc4Q-g` programado (publishAt verificado) |
 | dom 27 | 12:00 | D | Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱 | 4,00 (r1) | `NoU3aiv9HB8` programado (publishAt verificado) |
 | dom 27 | 18:00 | D | 1978: dos soldados, una boda y una guerra que no fue 🇦🇷🇨🇱 | 4,00 (r1) | `G7v5MmT0DSk` programado (publishAt verificado) |
-| dom 27 | 19:00 | largo | Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra |  | `RrEzIyM2fiE` programado (publishAt verificado) |
+| dom 27 | 19:00 | largo | A horas de la guerra: Chile y Argentina, diciembre de 1978 |  | `RrEzIyM2fiE` programado (publishAt verificado) |
 
 ## 🔒 Semana 14 → 20-12 (estado 15-12 09:40; manda sobre lo de abajo)
 Fórmula: Chile + vecino, paradoja práctica + remate-dilema, escena humana al abrir; D 12:00 (70–90 s) / C 18:00 (110–140 s). Revisor independiente ≥ 4,0.
@@ -2183,7 +2183,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "19:00",
    "formato": "largo",
    "plantilla": "largo",
-   "tema": "Beagle 1978: la Navidad en que Chile y Argentina casi van a la guerra",
+   "tema": "A horas de la guerra: Chile y Argentina, diciembre de 1978",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,

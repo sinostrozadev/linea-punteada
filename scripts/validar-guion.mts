@@ -9,7 +9,34 @@ import { EnvoltorioFrontera } from '../src/plantillas/frontera/guion';
 import { palabrasDelGuion } from '../src/plantillas/comun/guion';
 import { estimarTiempos } from '../src/plantillas/comun/plan';
 import { EnvoltorioLargo, type GuionLargo } from '../src/plantillas/largo/guion';
+import { textosHablados } from '../src/plantillas/largo/guion';
 import { modeloLargo, planLargo, problemasDeRitmo, tiemposEstimadosLargo, trazadoLargo } from '../src/plantillas/largo/modelo';
+
+/** docs/GUION.md §3b. `comentario` es error; cifras y frases vetadas son avisos (el conteo es por palabras). */
+const CIFRA = /^(\d[\d.,]*|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|trece|catorce|quince|dieci\p{L}+|veint\p{L}+|treinta|cuarenta|cincuenta|sesenta|setenta|ochenta|noventa|cien|ciento|\p{L}*cientos|\p{L}*cientas|quinientos|quinientas|mil|miles|mill[oó]n|millones)$/iu;
+/** Cuenta grupos de palabras numéricas seguidas ("mil novecientos setenta y ocho" = 1 cifra). */
+const contarCifras = (texto: string) => {
+  let n = 0, dentro = false;
+  for (const w of texto.split(/\s+/)) {
+    const limpia = w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '');
+    if (CIFRA.test(limpia)) { if (!dentro) n++; dentro = !/[.,;:]$/.test(w); } else if (!(dentro && /^y$/i.test(limpia))) dentro = false;
+  }
+  return n;
+};
+const VETADAS = [/cabe en una palabra/i, /se mueve otra pieza/i, /la cuentan? distinto/i, /lo resume as[ií]/i, /el hábito terminó/i];
+const humano = (g: { comentario?: string; plantilla: string; props: { remate?: string; cierre?: { texto: string } } }, texto: string) => {
+  const errores: string[] = [], avisos: string[] = [];
+  const remate = (g.props.remate ?? g.props.cierre?.texto ?? '').trim();
+  if (!g.comentario?.trim()) errores.push('falta "comentario" en el envoltorio (pregunta para fijar, GUION.md §3b.5)');
+  else if (g.comentario.trim() === remate) errores.push('"comentario" repite el remate: tiene que ser otra pregunta');
+  const n = contarCifras(texto);
+  if (g.plantilla !== 'largo' && n > 6) avisos.push(`${n} cifras habladas (máx. 6, §3b.1): pásalas a pantalla o bórralas`);
+  for (const f of texto.split(/(?<=[.?!…])\s+/)) if (contarCifras(f) > (g.plantilla === 'largo' ? 2 : 1)) avisos.push(`${contarCifras(f)} cifras en una frase: "${f.slice(0, 70)}"`);
+  for (const v of VETADAS) if (v.test(texto)) avisos.push(`frase vetada (§3b.3): ${texto.match(v)?.[0]}`);
+  for (const m of errores) console.log(`  ✗ ${m}`);
+  for (const m of avisos) console.log(`  ⚠ ${m}`);
+  return errores.length;
+};
 
 let malos = 0;
 for (const ruta of process.argv.slice(2)) {
@@ -30,6 +57,7 @@ for (const ruta of process.argv.slice(2)) {
     const plan = planLargo(gl, tiemposEstimadosLargo(gl));
     const ritmo = problemasDeRitmo(gl, plan, modeloLargo(gl, plan, trazadoLargo(gl)));
     console.log(`${ruta}\n  largo · ~${plan.duracionSeg.toFixed(0)} s estimados · título ${[...g.titulo].length} chars\n  ✓ schema + cámara + cuadro 0 OK`);
+    if (humano(g, textosHablados(gl).join(' '))) malos++;
     for (const p of ritmo) console.log(`  ⚠ ritmo/${p.regla} (estimado) · ${p.donde}: ${p.mensaje}`);
     continue;
   }
@@ -44,6 +72,7 @@ for (const ruta of process.argv.slice(2)) {
   const bytes = Buffer.byteLength(propia, 'utf8');
   const descOk = bytes <= 2800;
   if (!descOk) { malos++; console.log(`  ✗ descripcion: ${bytes} bytes sin contar créditos de fotos (tope 2800; con los créditos pasaría de 5000 y YouTube la rechaza) → acorta fuentes o resumen`); }
+  if (humano(g, [p.gancho.texto, ...p.escenas.map((e: { texto: string }) => e.texto), p.remate].join(' '))) malos++;
   if (r.success && descOk) console.log('  ✓ schema + fórmula + cámara OK');
   else if (!r.success) { malos++; for (const i of r.error.issues) console.log(`  ✗ ${i.path.join('.')}: ${i.message}`); }
 }

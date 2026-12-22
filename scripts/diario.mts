@@ -175,6 +175,7 @@ const registrarListo = async (g: Guion & { ruta: string }, props: string, salida
   try { duracionSeg = Math.round((await duracionVideo(salidaMp4)) * 10) / 10; } catch (e) { log(`  ⚠ ${(e as Error).message}`); }
   const entrada: EntradaBandeja = {
     id: g.id, plantilla: g.plantilla, titulo: g.titulo, descripcion: descripcionConCreditos(g.descripcion, props), hashtags: g.hashtags,
+    comentario: g.comentario ?? (g.props as { remate?: string }).remate,
     duracionSeg, estado: 'listo', tipo: 'short',
     ...(process.env.LINEA_ARTEFACTO ? { artefacto: process.env.LINEA_ARTEFACTO } : {}),
   };
