@@ -188,10 +188,10 @@
     "planos": [
      {
       "centro": [
-       6,
-       45
+       5,
+       44
       ],
-      "zoom": 5.2,
+      "zoom": 5.9,
       "entrada": "zoom",
       "deriva": 0.2
      },
@@ -220,7 +220,7 @@
        3,
        47
       ],
-      "zoom": 5.6,
+      "zoom": 6.1,
       "entrada": "zoom",
       "deriva": 0.2,
       "en": "herbario"
@@ -288,10 +288,10 @@
      },
      {
       "centro": [
-       6,
-       45
+       5,
+       44
       ],
-      "zoom": 5.2,
+      "zoom": 5.9,
       "entrada": "zoom",
       "deriva": 0.2,
       "en": "platos"

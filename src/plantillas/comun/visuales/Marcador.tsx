@@ -38,7 +38,7 @@ export const Marcador: React.FC<{ duelo: Duelo; d: DueloResuelto; t: number; top
   const lado = (l: 'a' | 'b') => (
     <div style={{ display: 'flex', alignItems: 'center', gap: 14, flexDirection: l === 'a' ? 'row' : 'row-reverse', width: 330 }}>
       <BanderaConOjos pais={duelo[l].pais as CodigoBandera} t={t} ancho={128} mirada={[l === 'a' ? 0.8 : -0.8, 0]} expresion={animo(d, t, l)} semilla={l === 'a' ? 0 : 1} />
-      <div style={{ fontFamily: TIPO.condensada, fontSize: 62, color: '#fff', letterSpacing: 1, textShadow: sombra }}>{duelo[l].nombre}</div>
+      <div style={{ fontFamily: TIPO.condensada, fontSize: Math.min(62, 440 / duelo[l].nombre.length), whiteSpace: 'nowrap', color: '#fff', letterSpacing: 1, textShadow: sombra }}>{duelo[l].nombre}</div>
     </div>
   );
   return (

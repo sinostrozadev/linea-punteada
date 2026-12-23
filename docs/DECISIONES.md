@@ -231,6 +231,6 @@ Duelo Perú vs Chile `oNNvFGigAmE`: programado dom 03-01 19:00.
   domingo: mantener el día deja comparar los cuatro. Se elimina el extra del mié 13-01.
 - **Corte:** el lun 25-01 se leen los tres primeros (≥ 7 días cada uno) y el cuarto el lun 01-02, con el mismo umbral. Si no pasan, el dom 31-01 entra la reserva 1.
 - **Desde el segundo duelo, más de 8 minutos** (rounds con réplica, sin relleno). Reemplaza el rango de 330 s de la entrada del 22-12.
-- **Créditos CC BY:** revisados los siete largos públicos anteriores a Tacna contra lo que usó cada render: ninguno perdió créditos (43 de 43). Nada que reponer.
+- **Créditos CC BY:** revisados los siete largos públicos anteriores a Tacna contra lo que usó cada render: ninguno perdió créditos (41 de 41). Nada que reponer.
 - **Short del jue 24 18:00 (`gJoC1c5xeVA`):** precisión sobre el plazo de quince días agregada a la descripción y a la pregunta de estreno. Fuente: oficio de San
   Martín a O'Higgins, 13-04-1820 (cronología del Gobierno de Mendoza). No se volvió a renderizar.
