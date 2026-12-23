@@ -42,7 +42,7 @@ pausa.** Reservas ya elegidas: (1) caso con sospechosos, (2) la historia complet
 
 | Fecha | Hora | Formato | Pieza | Estado |
 |---|---|---|---|---|
-| dom 03-01 | 19:00 | duelo | Perú vs Chile: 6 rounds | aprobado (r2, 4,0); render en la nube · mirar el sáb 02-01 si la Corte Suprema de India falló sobre el pisco |
+| dom 03-01 | 19:00 | duelo | Perú vs Chile: 6 rounds | `oNNvFGigAmE` programado (publishAt verificado) · mirar el sáb 02-01 si la Corte Suprema de India falló sobre el pisco |
 | dom 10-01 | 19:00 | duelo | Chile vs Argentina (Aconcagua, copas, gas, *Facundo*, manjar) | por escribir en el hito del jue 31-12 |
 | mié 13-01 | 19:00 | duelo | Bolivia vs Chile (Lauca, tren, Zofri; ojo: La Haya ya falló el Silala) | por escribir en el hito del jue 07-01 |
 | dom 17-01 | 19:00 | duelo | Perú vs Bolivia (propuesta: Titicaca compartido, bailes, charango) | por investigar; hito del jue 07-01 |
@@ -2215,9 +2215,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": "Duelo por rounds",
    "contingencia": "recurso de Perú ante la Corte Suprema de India (pisco): revisar el 02-01",
-   "estado": "en-produccion",
+   "estado": "programado",
    "guion": "contenido/semana/2027-01-03-1900-largo-duelo-peru-chile.json",
-   "videoId": null,
+   "videoId": "oNNvFGigAmE",
    "referente": "Iqcuriosus, Perú vs Chile; Mapas Rotos (mecánica)",
    "porQue": "prueba de 4 duelos, corte 25-01",
    "bloqueo": null

@@ -216,3 +216,9 @@
      después del minuto 1. Primera pieza: el muelle peruano que está dentro de Arica (Short con 8.409 vistas); después, Ushuaia (10.492) y Neruda (23.694).
   Cada reserva se prueba con el mismo umbral de los duelos (4 piezas, 1 sobre 1.000 vistas o 2 sobre 500 impresiones con CTR ≥ 4 %).
 - El dom 24-01, víspera del corte, sale ya la primera pieza del formato de reserva 1: así no hay domingo vacío mientras se lee.
+
+### 2026-12-22 · El recorte de descripción se llevaba los créditos CC BY (arreglado)
+`subir-nube.mts` recortaba a 4.900 bytes desde el final y borraba créditos obligatorios: 4 en Beagle 1978 (`RrEzIyM2fiE`) y 8 en Tacna (`_aVNqadN5X4`,
+ya público). Repuestos por API; para que cupieran salieron 5 fuentes secundarias en Beagle y 1 repetida en Tacna, más líneas de dominio público. Desde
+`d59d798` se quitan primero las de dominio público y avisa si cae un CC BY. Guion de largo: unas 17 fuentes de texto corto como máximo.
+Duelo Perú vs Chile `oNNvFGigAmE`: programado dom 03-01 19:00.
