@@ -2,7 +2,7 @@
  "plantilla": "largo",
  "id": "largo-duelo-chile-argentina",
  "titulo": "Chile vs Argentina: 8 rounds con documentos (el último lo decides tú)",
- "descripcion": "Chile contra Argentina en ocho rounds: el Aconcagua, dos finales, el gas, un libro, una fuga, la ciudad más austral, la guerra que no fue y el manjar (o dulce de leche). El último punto lo pones tú.\n\nLas banderas que hablan son personajes: resumen lo que sostiene cada país, no son citas, salvo donde se dice quién lo dijo.\n\nMapa propio. Voces sintetizadas (contenido sintético).",
+ "descripcion": "Chile contra Argentina en ocho rounds: el Aconcagua, dos finales, un libro, una fuga, el gas, la ciudad más austral, la guerra que no fue y el manjar (o dulce de leche). El último punto lo pones tú.\n\nLas banderas que hablan son personajes: resumen lo que sostiene cada país, no son citas, salvo donde se dice quién lo dijo.\n\nMapa propio. Voces sintetizadas (contenido sintético).",
  "hashtags": [
   "#chile",
   "#argentina",
@@ -221,6 +221,16 @@
        },
        {
         "centro": [
+         -70.6,
+         -32.8
+        ],
+        "zoom": 6.9,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "anotó"
+       },
+       {
+        "centro": [
          -70.01,
          -32.65
         ],
@@ -282,10 +292,10 @@
          -71.62,
          -33.05
         ],
-        "zoom": 7.4,
+        "zoom": 7.8,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "Photoshop"
+        "en": "acusaron"
        },
        {
         "centro": [
@@ -304,7 +314,7 @@
         "archivo": "File:Panorámica del Monte Aconcagua sobre Viña del Mar.png",
         "buscar": "Panorámica del Monte Aconcagua sobre Viña del Mar",
         "pie": "ACONCAGUA · DESDE VIÑA DEL MAR",
-        "aparecerEn": "truco",
+        "aparecerEn": "Pero",
         "duracionSeg": 3.6
        }
       ],
@@ -321,7 +331,7 @@
          -70.01,
          -32.65
         ],
-        "zoom": 7.4,
+        "zoom": 6.7,
         "entrada": "zoom",
         "deriva": 0.2
        },
@@ -330,7 +340,7 @@
          -69.5,
          -33.5
         ],
-        "zoom": 7.3,
+        "zoom": 5.4,
         "entrada": "zoom",
         "deriva": 0.2,
         "en": "Punto"
@@ -368,7 +378,7 @@
          -69,
          -36
         ],
-        "zoom": 4.8,
+        "zoom": 6.5,
         "entrada": "zoom",
         "deriva": 0.2,
         "en": "ganado"
@@ -389,7 +399,7 @@
         "archivo": "File:Copa America 100 Trophy.jpg",
         "buscar": "Copa America 100 Trophy",
         "pie": "COPA CENTENARIO · EL TROFEO",
-        "aparecerEn": "torneo",
+        "aparecerEn": "noventa",
         "duracionSeg": 3.4
        }
       ],
@@ -1278,7 +1288,7 @@
       ]
      },
      {
-      "texto": "Chile aprendió a no depender de una sola llave. Levantó dos puertos para recibir gas en barco. Y en 2016 pasó al revés: Chile le vendió gas a Argentina. Por los mismos tubos.",
+      "texto": "Chile aprendió a no depender de una sola llave. Levantó dos puertos para recibir gas en barco. Y en 2016 pasó al revés: Chile le vendió gas a Argentina. Por el mismo tubo.",
       "planos": [
        {
         "centro": [
@@ -1649,7 +1659,7 @@
         "zoom": 4.8,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "Italia"
+        "en": "compra"
        }
       ],
       "tramo": [
@@ -1963,7 +1973,7 @@
       ]
      },
      {
-      "texto": "Y hay algo más viejo. Un colegio de Mendoza anotó en su libro de gastos unos frascos de manjar chileno, hace más de trescientos años. Punto para Chile, dirías. Pero en esa época Mendoza también era de Chile.",
+      "texto": "Y hay algo más viejo. Un colegio de Mendoza anotó en su libro de gastos unos frascos de manjar traídos de fuera, hace más de trescientos años. Punto para Chile, dirías. Pero en esa época Mendoza también era de Chile.",
       "planos": [
        {
         "centro": [
@@ -1992,7 +2002,7 @@
         "zoom": 6,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "chileno"
+        "en": "traídos"
        },
        {
         "centro": [
@@ -2039,7 +2049,7 @@
       ]
      },
      {
-      "texto": "Yo.",
+      "texto": "Yo. No se lo cuentes a nadie.",
       "habla": "a",
       "planos": [
        {

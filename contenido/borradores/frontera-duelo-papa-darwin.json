@@ -1,7 +1,7 @@
 {
  "plantilla": "frontera",
  "id": "frontera-duelo-papa-darwin",
- "titulo": "¿La papa es peruana o chilena? La pista la guardó Darwin 🇵🇪🇨🇱",
+ "titulo": "¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱",
  "descripcion": "Perú y Chile se pelean la papa, y una pista estaba en las que Charles Darwin recogió en Chile en 1834. Es un round del duelo completo de seis, que sale hoy a las 19:00 en el canal.\nLas banderas que hablan son personajes: resumen lo que sostiene cada país. «Nieta» lo dijo en 2008 Juan Risi, jefe del INIA del Perú.\n\nVoces sintetizadas (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
  "hashtags": [
   "#shorts",
@@ -166,7 +166,7 @@
       "tipo": "foto",
       "archivo": "File:Herbarbeleg Kartoffel.jpg",
       "buscar": "Herbarbeleg Kartoffel",
-      "pie": "PAPA EN UN HERBARIO ANTIGUO",
+      "pie": "OTRA PAPA DE HERBARIO, S. XVI–XVII",
       "aparecerEn": "herbario",
       "duracionSeg": 3,
       "ajuste": "contenido"
@@ -184,7 +184,7 @@
    },
    {
     "tipo": "giro",
-    "texto": "En 2019 salió el resultado, comparado con papas europeas antiguas. Primero llegó a Europa la de los Andes. Después se mezcló con la chilena. Sin las papas de Darwin, dice el herbario que las guarda, no se habría podido confirmar.",
+    "texto": "En 2019 salió el resultado. También leyeron papas europeas antiguas. Primero llegó a Europa la de los Andes. Después se mezcló con la chilena. Sin las papas de Darwin, dice el herbario que las guarda, no se habría podido confirmar.",
     "planos": [
      {
       "centro": [
@@ -237,7 +237,7 @@
      {
       "lon": -72,
       "lat": -13.5,
-      "texto": "ANDES DEL PERÚ",
+      "texto": "ANDES",
       "tipo": "pin",
       "aparecerEn": "Andes"
      },

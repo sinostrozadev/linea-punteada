@@ -1,0 +1,84 @@
+{
+  "id": "frontera-duelo-papa-darwin",
+  "canal": "linea-punteada",
+  "ronda": 2,
+  "aprobado": true,
+  "titulo": "¿La papa es peruana o chilena? La pista la guardó Darwin 🇵🇪🇨🇱",
+  "ranura": "2027-01-03T12:00",
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": "no aplica (fórmula directa: la fuente no va en la voz; están en `fuentes`)",
+    "B5": "no aplica (fórmula directa)",
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "184 palabras · ~75,6 s estimados · título 61 chars · schema + fórmula + cámara OK",
+    "camara": "13 planos en 76,0 s, 5,84 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": {
+      "nota": 4,
+      "motivo": "Países a color y con nombre, 19 palabras, Darwin como sorpresa. No dice qué prueba la pista."
+    },
+    "claridad": {
+      "nota": 4,
+      "motivo": "Cada lugar tiene etiqueta y la historia se sigue de una vez. 'Salió el resultado, comparado con' suena torcido."
+    },
+    "ritmo": {
+      "nota": 5,
+      "motivo": "13 planos en 76 s (10 por minuto) más fotos y tarjeta, 0 errores y 0 avisos: cumple el ancla del 5."
+    },
+    "giro": {
+      "nota": 4,
+      "motivo": "La andina llegó primero y después se mezcló con la chilena: da algo de razón a los dos."
+    },
+    "variedad": {
+      "nota": 4,
+      "motivo": "Un objeto y un personaje conocido, con diálogo. Repite el round 2 del largo, lógico en un tráiler."
+    },
+    "cierre": {
+      "nota": 4,
+      "motivo": "Abuela o nieta: se contesta en una palabra y sale de una frase real. Sin ganador."
+    },
+    "referente": {
+      "nota": 3,
+      "motivo": "Más humor que el referente, menos detalle visual."
+    }
+  },
+  "motivos": [
+    "El bloqueante de la ronda 1 está corregido: ya no sugiere papas perdidas.",
+    "Las etiquetas y los planos nuevos resuelven los tramos largos del giro y de 'hoy'.",
+    "Imparcial: cada país tiene su argumento, Bolivia aparece y el narrador no da el punto.",
+    "Promedio 4,0 justo: el 5 de ritmo sale del ancla de la rúbrica.",
+    "contenido/reserva/frontera-papa-peru-chile.json cuenta casi lo mismo: no programarlo cerca."
+  ],
+  "cambios": [
+    "OPCIONAL escena 4 (la frase actual la propuse yo y suena torcida): 'En 2019 salió el resultado, comparado con papas europeas antiguas.' → 'En 2019 salió el resultado. También leyeron papas europeas antiguas.' (mantiene 'europeas', que usa la etiqueta).",
+    "OPCIONAL escena 4: etiqueta 'ANDES DEL PERÚ' → 'ANDES' (el estudio de 2019 habla de papas andinas; que salieran del Perú lo dice la FAO).",
+    "OPCIONAL escena 3: el pie 'PAPA EN UN HERBARIO ANTIGUO' → 'OTRA PAPA DE HERBARIO, SIGLO XVI–XVII' (la foto no es del herbario inglés que nombra la voz).",
+    "OPCIONAL gancho: 'y la mejor pista llevaba guardada desde 1834' → 'y una de las mejores pistas estaba guardada desde 1834'.",
+    "OPCIONAL título: 'La pista la guardó Darwin' → 'La pista la recogió Darwin'.",
+    "OPCIONAL remate: quitar la coma de 'la abuela peruana, o la nieta chilena'."
+  ],
+  "hechos_comprobados": [
+    "Max Planck 2019: sin las muestras de Darwin de 1834 no se habría determinado con certeza la ascendencia chilena; lo dice Beverley Glover, del herbario de Cambridge",
+    "Gutaker et al. 2019 (resumen en Europe PMC): europeas de 1650–1750 cercanas a las andinas; después se mezclaron con genotipos chilenos; 88 individuos, incluidos los de Darwin",
+    "Las cuatro fotos de Commons existen y tienen licencia libre (API)",
+    "FAO: domesticación alrededor del Titicaca hace unos 8.000 años; los españoles la llevaron a Europa desde Perú"
+  ],
+  "hechos_no_comprobados": [
+    "No reabiertos en esta revisión; comprobados el 2026-12-22 en la de largo-duelo-peru-chile: USDA 2008 y 'nieta' de Juan Risi (IPS)",
+    "Fotogramas y tiempos con la voz real: no se renderizó"
+  ],
+  "revisor": "opus",
+  "fecha": "2026-12-22",
+  "fuentes_revisor": [
+    "https://www.mpg.de/13618613/origins-of-the-european-potato",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41559-019-0921-3&format=json&resultType=core",
+    "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es"
+  ],
+  "promedio": 4.0
+}

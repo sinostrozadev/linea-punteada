@@ -1,0 +1,126 @@
+{
+  "id": "largo-duelo-chile-argentina",
+  "canal": "linea-punteada",
+  "ronda": 2,
+  "aprobado": true,
+  "titulo": "Chile vs Argentina: 8 rounds con documentos (el último lo decides tú)",
+  "ranura": "2027-01-10T19:00",
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "B8": "cumple la excepción del duelo (330–630 s): ~569 s estimados",
+    "B9": "no aplica (sin mid-rolls)",
+    "B10": "sin avisos con tiempos estimados; confirmar con la voz real (preparar-largo)",
+    "B11": true
+  },
+  "maquina": {
+    "validar_guion": "largo · ~569 s estimados · título 69 chars · schema + cámara + cuadro 0 OK · 0 avisos",
+    "camara": "117 planos en 537,9 s, 4,60 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": {
+      "nota": 4,
+      "motivo": "Contradicción clara en dos frases, países a color en el cuadro 0 y promesa antes del segundo 20. Sin pregunta."
+    },
+    "claridad": {
+      "nota": 4,
+      "motivo": "Se sigue sin saber nada, y cada round dice qué se disputa. 5.1 habla de un tubo y 5.5 de 'los mismos tubos'."
+    },
+    "ritmo": {
+      "nota": 5,
+      "motivo": "117 planos en 538 s (13 por minuto), 0 errores, 0 avisos y ningún tramo estático: cumple el ancla del 5 (≥ 8 y ≤ 3)."
+    },
+    "giro": {
+      "nota": 4,
+      "motivo": "Gas de vuelta, clásico argentino impreso en Santiago, Antonio Ruiz es Neruda, Mendoza era de Chile."
+    },
+    "variedad": {
+      "nota": 4,
+      "motivo": "Los puntos ya no alternan y Argentina remonta en la fuga y el gas. El último round y el cierre siguen con la entrada de Perú vs Chile."
+    },
+    "cierre": {
+      "nota": 4,
+      "motivo": "Empate, tarea doble y fácil de contestar, sin aforismo."
+    },
+    "referente": {
+      "nota": 3,
+      "motivo": "Más diálogo y humor que Ñerd; sin escena de arranque ni su detalle visual."
+    }
+  },
+  "motivos": [
+    "Los bloqueantes de la ronda 1 (caballo de Neruda, 'diputado' de 1814, ciudad más austral) están corregidos.",
+    "Marcador hablado comprobado con el orden nuevo: AR 1, CL 1 (uno a uno), CL 2 (dos a uno), AR 2 (dos a dos), AR 3 (tres a dos), CL 3 (tres a tres), ambos (cuatro a cuatro), público. Coincide con los campos `punto` y con el cierre.",
+    "El orden nuevo encadena bien: 'Otra fuga' va justo después de la de Sarmiento.",
+    "Imparcial: cuatro puntos por lado y réplica del perdedor en casi todos los rounds.",
+    "Promedio 4,0 justo: el 5 de ritmo sale del ancla de la rúbrica."
+  ],
+  "cambios": [
+    "OPCIONAL descripción: ordenar la lista como los rounds: 'el Aconcagua, dos finales, un libro, una fuga, el gas, la ciudad más austral…'.",
+    "OPCIONAL 5.5: 'Por los mismos tubos.' → 'Por el mismo tubo.' y 'Levantó dos puertos' → 'Levantó dos terminales' (la etiqueta QUINTERO entra en 'puertos': cambiarla también).",
+    "OPCIONAL 8.5: 'unos frascos de manjar chileno' → 'unos frascos de manjar traídos de fuera' (el libro dice 'manjar'; lo de chileno es la lectura de quien lo cita). Si se cambia, mover el plano con en: 'chileno'.",
+    "OPCIONAL 8.1: 'Último round. Van empatados, y queda lo que de verdad los separa: lo que va adentro del alfajor.' → 'Round ocho, y aquí se rompen familias: ¿qué va adentro del alfajor?' (la foto entra en 'Van': moverla a 'Round').",
+    "OPCIONAL: revisar en fotogramas que el marcador no tape caras y que el Cristo de 531×800 no se vea blando."
+  ],
+  "hechos_comprobados": [
+    "Darwin, cap. XII, 23-7-1834: desde los cerros vecinos, 'The volcano of Aconcagua is particularly magnificent' (Gutenberg)",
+    "Foto de junio de 2014, 'gigante dorado', acusación de Photoshop y '¡Tuve que retirar la foto!' (La Tercera)",
+    "Messi: 'Se terminó para mí la selección' (FIFA)",
+    "11-07-2007: Argentina suspende los envíos de gas; no se dice si fue total (MercoPress)",
+    "2016: gas de Chile a Argentina por GasAndes y Norandino (Ministerio de Energía, notas de mayo y junio); la nota habla de exportar, suministro e intercambio",
+    "AGN: cerca del 60 % del gas importado llega desde Argentina (DF, 3-3-2026)",
+    "Facundo: folletín de El Progreso del 2-5 al 21-6-1845 y libro ese año en Santiago (Memoria Chilena)",
+    "Neruda: río a nado, caballo casi cubierto y sangrado posterior en un túnel de roca (discurso del Nobel en español); clandestinidad y orden de detención (Memoria Chilena)",
+    "Puerto Williams: cambio del INE, capital provincial, desde marzo de 2019; antes, poblado (CNN Chile, BioBio)",
+    "Pactos de Mayo: arbitraje y cinco años sin aumentar armamento naval, incluidas naves en construcción (Wikipedia); ventas a Gran Bretaña y Japón (resultados de búsqueda sobre Swiftsure y Nisshin)",
+    "Cristo: casi 7 m, 13-3-1904, tren y mulas, frase del obispo Jara en la inauguración (Wikipedia)",
+    "Dulce de leche: carta de 1814 y origen asiático según Balmaceda (Río Negro); Anchorena, diputado electo en 1815 (Wikipedia ES y EN)",
+    "Libro del Colegio de Mendoza, 1693–1712, 'importación de varios frascos de manjar' (Economis)",
+    "Chile, principal comprador en el 1.er trimestre de 2025: 33,57 % del valor (Forbes Argentina)",
+    "Los archivos de Commons existen y tienen licencia libre (API)",
+    "Final de 2015: 0-0, 4-1 en penales, cuarto y definitivo de Alexis, primer título, Santiago, 4-7-2015 (ESPN)",
+    "Nevada del 9-7-2007, la anterior 89 años antes (La Nación)",
+    "Neruda: 13 meses escondido, a caballo por el paso Lilpela en 1949, pasaporte de Asturias por el parecido (Wikipedia EN)",
+    "Sarmiento: exilio de noviembre de 1840, frase en Zonda, Escuela Normal en 1842, muerte el 11-9 (Wikipedia ES)",
+    "Cruceros de Ansaldo, Génova, vendidos por Argentina a Japón; se discute quién los encargó, y la voz dice 'compra' (Wikipedia EN)",
+    "Cuyo dependió de Chile de 1568 a 1776 (Wikipedia ES)"
+  ],
+  "hechos_no_comprobados": [
+    "No reabiertos; me apoyo en las tablas del canal: Copas de 2021 y 2024, golpes a Sarmiento, Día del Maestro, población de Ushuaia y 1978",
+    "El original de la carta de 1814 y el libro de Mendoza: solo se conocen por quienes los citan",
+    "Hojas de fotogramas y tiempos con la voz real: no se renderizó"
+  ],
+  "revisor": "opus",
+  "fecha": "2026-12-22",
+  "fuentes_revisor": [
+    "https://www.gutenberg.org/files/944/944-h/944-h.htm",
+    "https://www.latercera.com/paula/el-fotografo-de-lo-imposible/",
+    "https://inside.fifa.com/es/news/messi-se-termino-para-mi-la-seleccion-2803964",
+    "https://en.mercopress.com/2007/07/11/argentina-cuts-gas-supply-to-chile-as-energy-crisis-worsens",
+    "https://energia.gob.cl/node/19518",
+    "https://energia.gob.cl/node/19543",
+    "https://www.df.cl/empresas/energia/gremio-del-gas-natural-asegura-que-sistema-chileno-opera-con-estabilidad-en",
+    "https://www.memoriachilena.gob.cl/602/w3-article-93845.html",
+    "https://www.memoriachilena.gob.cl/602/w3-article-96372.html",
+    "https://www.nobelprize.org/prizes/literature/1971/neruda/25206-pablo-neruda-nobel-lecture-1971/",
+    "https://www.cnnchile.com/pais/por-que-puerto-williams-pasara-a-ser-la-ciudad-mas-austral-de-chile/",
+    "https://www.biobiochile.cl/noticias/nacional/region-de-magallanes/2019/05/30/argentinos-admiten-derrota-reconocen-a-puerto-williams-como-la-ciudad-mas-austral-del-mundo.shtml",
+    "https://es.wikipedia.org/wiki/Pactos_de_Mayo",
+    "https://es.wikipedia.org/wiki/Cristo_Redentor_de_los_Andes",
+    "https://www.rionegro.com.ar/?p=763802",
+    "https://es.wikipedia.org/wiki/Tom%C3%A1s_de_Anchorena",
+    "https://economis.com.ar/?p=219065",
+    "https://www.forbesargentina.com/negocios/el-mapa-exportaciones-dulce-leche-chile-brasil-cabeza-ee-uu-como-mercado-gourmet-alto-valor-n79670/amp",
+    "https://espndeportes.espn.com/futbol/reporte/_/juegoId/424357",
+    "https://www.lanacion.com.ar/sociedad/se-cumplen-17-anos-como-fue-el-dia-que-nevo-en-buenos-aires-nid09072024/",
+    "https://en.wikipedia.org/wiki/Pablo_Neruda",
+    "https://es.wikipedia.org/wiki/Domingo_Faustino_Sarmiento",
+    "https://en.wikipedia.org/wiki/Kasuga-class_cruiser",
+    "https://es.wikipedia.org/wiki/Corregimiento_de_Cuyo"
+  ],
+  "promedio": 4.0
+}

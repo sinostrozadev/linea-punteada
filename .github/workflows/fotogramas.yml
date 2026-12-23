@@ -23,12 +23,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          nombre=$(gh api repos/${{ github.repository }}/actions/runs/${{ inputs.run }}/artifacts --jq '.artifacts[]|select(.name|startswith("largo-"))|.name' | head -1)
+          nombre=$(gh api repos/${{ github.repository }}/actions/runs/${{ inputs.run }}/artifacts --jq '.artifacts[]|select(.name|test("^(largo|shorts)-"))|.name' | head -1)
           gh run download ${{ inputs.run }} -R ${{ github.repository }} -n "$nombre" -D video
           ls -la video
       - name: Hojas
         run: |
-          mp4=$(ls video/*.mp4 | head -1)
+          mp4=$(find video -name '*.mp4' | head -1)
           mkdir -p hojas
           ffmpeg -loglevel error -i "$mp4" -vf "fps=1/${{ inputs.cada }},scale=384:-2,tile=5x6" -q:v 4 hojas/hoja-%02d.jpg
           ls -la hojas
