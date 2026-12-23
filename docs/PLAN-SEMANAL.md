@@ -42,8 +42,9 @@ pausa.** Reservas ya elegidas: (1) caso con sospechosos, (2) la historia complet
 
 | Fecha | Hora | Formato | Pieza | Estado |
 |---|---|---|---|---|
+| dom 03-01 | 12:00 | Short tráiler | ¿La papa es peruana o chilena? | `rPwOMcWDbSI` programado (publishAt verificado) · falta el "Related video" → `oNNvFGigAmE` el día de salida |
 | dom 03-01 | 19:00 | duelo | Perú vs Chile: 6 rounds | `oNNvFGigAmE` programado (publishAt verificado) · mirar el sáb 02-01 si la Corte Suprema de India falló sobre el pisco |
-| dom 10-01 | 19:00 | duelo | Chile vs Argentina: 8 rounds (~9:10) | guion en el revisor; carátula pedida |
+| dom 10-01 | 19:00 | duelo | Chile vs Argentina: 8 rounds (9:10) | `OudepOxiBoE` programado (publishAt, carátula y créditos verificados) |
 | dom 17-01 | 19:00 | duelo | Bolivia vs Chile | esquema en `docs/ESQUEMAS-DUELOS-ENERO.md`; guion en el hito del jue 31-12 |
 | dom 24-01 | 19:00 | duelo | Perú vs Bolivia | esquema en `docs/ESQUEMAS-DUELOS-ENERO.md`; guion en el hito del jue 07-01 |
 | dom 31-01 | 19:00 | reserva 1 o 5.º duelo | ¿Quién le quitó el mar a Bolivia? 4 sospechosos | decide la lectura del 25-01; guion en el hito del jue 21-01 |
@@ -2221,6 +2222,38 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "estado": "programado",
    "guion": "contenido/semana/2027-01-03-1900-largo-duelo-peru-chile.json",
    "videoId": "oNNvFGigAmE",
+   "referente": "Iqcuriosus, Perú vs Chile; Mapas Rotos (mecánica)",
+   "porQue": "prueba de 4 duelos, corte 25-01",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2027-01-03",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "¿La papa es peruana o chilena? La pista la recogió Darwin",
+   "tipo": "evergreen",
+   "serie": "Duelo por rounds",
+   "contingencia": null,
+   "estado": "programado",
+   "guion": "contenido/semana/2027-01-03-1200-frontera-duelo-papa-darwin.json",
+   "videoId": "rPwOMcWDbSI",
+   "referente": "Iqcuriosus, Perú vs Chile; Mapas Rotos (mecánica)",
+   "porQue": "tráiler del duelo de las 19:00",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2027-01-10",
+   "hora": "19:00",
+   "formato": "largo",
+   "plantilla": "largo",
+   "tema": "Chile vs Argentina: 8 rounds con documentos (el último lo decides tú)",
+   "tipo": "evergreen",
+   "serie": "Duelo por rounds",
+   "contingencia": null,
+   "estado": "programado",
+   "guion": "contenido/semana/2027-01-10-1900-largo-duelo-chile-argentina.json",
+   "videoId": "OudepOxiBoE",
    "referente": "Iqcuriosus, Perú vs Chile; Mapas Rotos (mecánica)",
    "porQue": "prueba de 4 duelos, corte 25-01",
    "bloqueo": null

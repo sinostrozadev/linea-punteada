@@ -231,6 +231,11 @@ Duelo Perú vs Chile `oNNvFGigAmE`: programado dom 03-01 19:00.
   domingo: mantener el día deja comparar los cuatro. Se elimina el extra del mié 13-01.
 - **Corte:** el lun 25-01 se leen los tres primeros (≥ 7 días cada uno) y el cuarto el lun 01-02, con el mismo umbral. Si no pasan, el dom 31-01 entra la reserva 1.
 - **Desde el segundo duelo, más de 8 minutos** (rounds con réplica, sin relleno). Reemplaza el rango de 330 s de la entrada del 22-12.
+- **Resultado:** tráiler `rPwOMcWDbSI` (dom 03-01 12:00) y Chile vs Argentina `OudepOxiBoE` (dom 10-01 19:00), ambos aprobados en ronda 2 con 4,0 (el mínimo). Tras la
+  aprobación, el ritmo con la voz real obligó a mover cuatro entradas y a alargar una réplica («Yo. No se lo cuentes a nadie.»): ningún dato cambió.
+- **Defectos de plantilla corregidos al mirar los cuadros:** el marcador tapaba el pie de foto en 9:16; los nombres largos (ARGENTINA) pisaban el puntaje; y al recortar
+  el mapa se descartaba Eurasia entera (cruza el antimeridiano), así que Europa salía del color del mar. En 9:16 un plano de Europa pide zoom ≥ 5,9: más abierto, el recorte no cubre.
+- **`contenido/reserva/frontera-papa-peru-chile.json`:** mismo tema que el tráiler; no programarlo cerca del 03-01.
 - **Créditos CC BY:** revisados los siete largos públicos anteriores a Tacna contra lo que usó cada render: ninguno perdió créditos (41 de 41). Nada que reponer.
 - **Short del jue 24 18:00 (`gJoC1c5xeVA`):** precisión sobre el plazo de quince días agregada a la descripción y a la pregunta de estreno. Fuente: oficio de San
   Martín a O'Higgins, 13-04-1820 (cronología del Gobierno de Mendoza). No se volvió a renderizar.
