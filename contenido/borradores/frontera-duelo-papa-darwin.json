@@ -35,9 +35,9 @@
     {
      "centro": [
       -71.5,
-      -27
+      -20
      ],
-     "zoom": 3.9,
+     "zoom": 4.3,
      "entrada": "corte",
      "deriva": 0.2
     }
@@ -188,19 +188,19 @@
     "planos": [
      {
       "centro": [
-       5,
-       48
+       6,
+       45
       ],
-      "zoom": 4.2,
+      "zoom": 5.2,
       "entrada": "zoom",
       "deriva": 0.2
      },
      {
       "centro": [
        -71.5,
-       -27
+       -20
       ],
-      "zoom": 4,
+      "zoom": 4.4,
       "entrada": "zoom",
       "deriva": 0.2,
       "en": "Andes"
@@ -217,10 +217,10 @@
      },
      {
       "centro": [
-       0,
-       51
+       3,
+       47
       ],
-      "zoom": 4.6,
+      "zoom": 5.6,
       "entrada": "zoom",
       "deriva": 0.2,
       "en": "herbario"
@@ -288,10 +288,10 @@
      },
      {
       "centro": [
-       5,
-       48
+       6,
+       45
       ],
-      "zoom": 4.4,
+      "zoom": 5.2,
       "entrada": "zoom",
       "deriva": 0.2,
       "en": "platos"
@@ -299,9 +299,9 @@
      {
       "centro": [
        -71.5,
-       -27
+       -20
       ],
-      "zoom": 3.9,
+      "zoom": 4.3,
       "entrada": "zoom",
       "deriva": 0.2,
       "en": "nieta"
@@ -337,9 +337,9 @@
    {
     "centro": [
      -71.5,
-     -27
+     -20
     ],
-    "zoom": 3.9,
+    "zoom": 4.3,
     "entrada": "corte",
     "deriva": 0.2
    }
@@ -372,10 +372,10 @@
    "mes": 3,
    "centro": [
     -71.5,
-    -27
+    -20
    ],
-   "zoomInicial": 3.9,
-   "zoomFinal": 4.1,
+   "zoomInicial": 4.3,
+   "zoomFinal": 4.5,
    "paises": [
     "Peru",
     "Chile"

@@ -26,14 +26,18 @@ const autorCorto = (a0: string, n = 34) => {
   return a.length > n ? `${a.slice(0, n - 2).trim()}…` : a;
 };
 
+/** Con el marcador del duelo, la pastilla baja: en 9:16 siempre (la tapaba entera); en 16:9 solo si llegaría a tocarlo. */
+const topPastilla = (pie: string, horizontal: boolean, marcador: boolean) =>
+  horizontal ? (marcador && [...pie].length * 17 + 64 > 500 ? 190 : 118) : marcador ? 408 : 252;
+
 /** Pastilla "● PIE" + crédito, ubicados según el formato de la composición. */
-const Rotulos: React.FC<{ pie: string; credito: string; frame: number; fps: number; horizontal: boolean; grabando?: boolean }> = ({ pie, credito, frame, fps, horizontal, grabando }) => {
+const Rotulos: React.FC<{ pie: string; credito: string; frame: number; fps: number; horizontal: boolean; grabando?: boolean; marcador?: boolean }> = ({ pie, credito, frame, fps, horizontal, grabando, marcador = false }) => {
   const e = spring({ frame: frame - 3, fps, config: { damping: 15, stiffness: 150 } });
   const { height } = useVideoConfig();
   return (
     <>
       <div style={{
-        position: 'absolute', top: horizontal ? 118 : 252, left: horizontal ? 60 : FORMATO.seguro.lados, display: 'flex', alignItems: 'center', gap: 14, padding: '9px 20px 7px 16px',
+        position: 'absolute', top: topPastilla(pie, horizontal, marcador), left: horizontal ? 60 : FORMATO.seguro.lados, display: 'flex', alignItems: 'center', gap: 14, padding: '9px 20px 7px 16px',
         borderRadius: 8, background: fondoAlfa(0.86), transform: `translateX(${(1 - e) * -60}px)`, opacity: Math.min(1, e * 1.5),
         fontFamily: TIPO.condensada, fontSize: horizontal ? 36 : 42, letterSpacing: 2, color: PALETA.tinta, textTransform: 'uppercase', whiteSpace: 'nowrap',
       }}>
@@ -48,7 +52,7 @@ const Rotulos: React.FC<{ pie: string; credito: string; frame: number; fps: numb
 };
 
 /** Extracto de video real a pantalla completa. `frame` = frames desde que entró; `frames` = cuánto dura en pantalla. */
-export const VideoClip: React.FC<{ video: VideoMedio; pie: string; frame: number; frames: number; variante?: number }> = ({ video, pie, frame, frames, variante = 0 }) => {
+export const VideoClip: React.FC<{ video: VideoMedio; pie: string; frame: number; frames: number; variante?: number; marcador?: boolean }> = ({ video, pie, frame, frames, variante = 0, marcador }) => {
   const { fps, width, height } = useVideoConfig();
   const horizontal = width > height;
   const p = interpolate(frame, [0, Math.max(1, frames)], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
@@ -60,7 +64,7 @@ export const VideoClip: React.FC<{ video: VideoMedio; pie: string; frame: number
       <OffthreadVideo src={staticFile(video.src)} muted playbackRate={video.velocidad ?? 1}
         style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${(1.03 + 0.07 * p) * golpe}) translateX(${sentido * 0.8 * p}%)`, filter: 'saturate(1.1) contrast(1.05)' }} />
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0) 24%, rgba(0,0,0,0) 66%, rgba(0,0,0,0.5) 100%)' }} />
-      <Rotulos pie={pie} credito={`Video: ${autorCorto(video.autor)} · ${video.licencia} · ${video.fuente}`} frame={frame} fps={fps} horizontal={horizontal} grabando />
+      <Rotulos pie={pie} credito={`Video: ${autorCorto(video.autor)} · ${video.licencia} · ${video.fuente}`} frame={frame} fps={fps} horizontal={horizontal} grabando marcador={marcador} />
     </AbsoluteFill>
   );
 };
@@ -143,7 +147,7 @@ const MarcaFoto: React.FC<{ x: number; y: number; texto: string; frame: number; 
  * `marcas` dibuja puntos con rótulo pegados a la foto (se mueven con el Ken Burns).
  * `arriba`: px que ocupa el marcador del duelo; la foto "contenido" va debajo (22-12-2026: les tapaba la cara a Grau y a Cochrane).
  */
-export const FotoMedioCompleta: React.FC<{ imagen: FotoMedio | ImagenResuelta; pie: string; frame: number; frames: number; variante?: number; d?: AjusteFoto; credito?: boolean; arriba?: number }> = ({ imagen, pie, frame, frames, variante = 0, d = {}, credito = true, arriba = 0 }) => {
+export const FotoMedioCompleta: React.FC<{ imagen: FotoMedio | ImagenResuelta; pie: string; frame: number; frames: number; variante?: number; d?: AjusteFoto; credito?: boolean; arriba?: number; marcador?: boolean }> = ({ imagen, pie, frame, frames, variante = 0, d = {}, credito = true, arriba = 0, marcador = arriba > 0 }) => {
   const { fps, width, height } = useVideoConfig();
   const horizontal = width > height;
   const p = interpolate(frame, [0, Math.max(1, frames)], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
@@ -178,7 +182,7 @@ export const FotoMedioCompleta: React.FC<{ imagen: FotoMedio | ImagenResuelta; p
         )}
       </div>
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.42) 0%, rgba(0,0,0,0) 26%, rgba(0,0,0,0) 70%, rgba(0,0,0,0.38) 100%)' }} />
-      <Rotulos pie={pie} credito={credito ? `Foto: ${autorCorto(imagen.autor)} · ${imagen.licencia} · Wikimedia Commons` : ''} frame={frame} fps={fps} horizontal={horizontal} />
+      <Rotulos pie={pie} credito={credito ? `Foto: ${autorCorto(imagen.autor)} · ${imagen.licencia} · Wikimedia Commons` : ''} frame={frame} fps={fps} horizontal={horizontal} marcador={marcador} />
     </AbsoluteFill>
   );
 };
@@ -187,7 +191,7 @@ export const FotoMedioCompleta: React.FC<{ imagen: FotoMedio | ImagenResuelta; p
  * Todas las entradas de `vis.fotos` que vienen de `medios[]` (tienen `d.medio`), cada una en su ventana de tiempo.
  * Las plantillas la ponen donde ponen sus fotos a pantalla completa (encima del mapa, debajo de los subtítulos).
  */
-export const MediosCompletos: React.FC<{ ventanas: Ventana[]; medios?: MediosResueltos; arriba?: number }> = ({ ventanas, medios, arriba }) => {
+export const MediosCompletos: React.FC<{ ventanas: Ventana[]; medios?: MediosResueltos; arriba?: number; marcador?: boolean }> = ({ ventanas, medios, arriba, marcador = !!arriba }) => {
   const { fps } = useVideoConfig();
   return (
     <>
@@ -196,7 +200,7 @@ export const MediosCompletos: React.FC<{ ventanas: Ventana[]; medios?: MediosRes
         const desde = Math.round(v.desde * fps), frames = Math.max(1, Math.round((v.hasta - v.desde) * fps));
         return (
           <Sequence key={v.id} from={desde} durationInFrames={frames} layout="none">
-            <FrameLocal>{(f) => (m.tipo === 'video' ? <VideoClip video={m} pie={v.d.pie} frame={f} frames={frames} variante={i} /> : <FotoMedioCompleta imagen={m} pie={v.d.pie} frame={f} frames={frames} variante={i} arriba={arriba} d={{ ajuste: v.d.ajuste, zoom: v.d.zoom, foco: v.d.foco, marcas: v.d.marcas, ...(v.d.encuadre ? { encuadre: v.d.encuadre } : {}) }} />)}</FrameLocal>
+            <FrameLocal>{(f) => (m.tipo === 'video' ? <VideoClip video={m} pie={v.d.pie} frame={f} frames={frames} variante={i} marcador={marcador} /> : <FotoMedioCompleta imagen={m} pie={v.d.pie} frame={f} frames={frames} variante={i} arriba={arriba} marcador={marcador} d={{ ajuste: v.d.ajuste, zoom: v.d.zoom, foco: v.d.foco, marcas: v.d.marcas, ...(v.d.encuadre ? { encuadre: v.d.encuadre } : {}) }} />)}</FrameLocal>
           </Sequence>
         );
       })}

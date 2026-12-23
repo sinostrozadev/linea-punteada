@@ -162,7 +162,7 @@ export const Frontera: React.FC<PropsFrontera> = (props) => {
         const img = f.d.medio ? undefined : props.fotos?.[String(f.k)];
         return img ? <FotoCompleta key={f.id} imagen={img} pie={f.d.pie} t={t} desde={f.desde} hasta={f.hasta} variante={f.k} /> : null;
       })}
-      <MediosCompletos ventanas={vis.fotos} medios={props.medios as MediosResueltos | undefined} />
+      <MediosCompletos marcador={!!duelo} ventanas={vis.fotos} medios={props.medios as MediosResueltos | undefined} />
       {vis.fuentes.map((f) => <TarjetaFuente key={f.id} texto={f.d.texto} t={t} desde={f.desde} hasta={f.hasta} acento={acento} />)}
 
       {!enTitulo && !enCierre && (
