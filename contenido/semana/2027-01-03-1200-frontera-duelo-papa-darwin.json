@@ -1,0 +1,386 @@
+{
+ "plantilla": "frontera",
+ "id": "frontera-duelo-papa-darwin",
+ "titulo": "¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱",
+ "descripcion": "Perú y Chile se pelean la papa, y una pista estaba en las que Charles Darwin recogió en Chile en 1834. Es un round del duelo completo de seis, que sale hoy a las 19:00 en el canal.\nLas banderas que hablan son personajes: resumen lo que sostiene cada país. «Nieta» lo dijo en 2008 Juan Risi, jefe del INIA del Perú.\n\nVoces sintetizadas (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+ "hashtags": [
+  "#shorts",
+  "#peru",
+  "#chile",
+  "#papa",
+  "#historia"
+ ],
+ "comentario": "¿Cuál es el mejor plato con papas de tu país? Di el plato y el país.",
+ "props": {
+  "id": "frontera-duelo-papa-darwin",
+  "formula": "directa",
+  "vozRitmo": "+14%",
+  "referente": "https://www.youtube.com/shorts/V9r7aHUI6Is",
+  "cabecera": "¿DE QUIÉN ES LA PAPA?",
+  "acento": "amarillo",
+  "duelo": {
+   "a": {
+    "pais": "PE",
+    "nombre": "PERÚ"
+   },
+   "b": {
+    "pais": "CL",
+    "nombre": "CHILE"
+   }
+  },
+  "gancho": {
+   "texto": "Perú y Chile se pelean la papa, y la mejor pista llevaba guardada desde 1834. La recogió Charles Darwin.",
+   "rotulo": "¿DE QUIÉN ES?",
+   "planos": [
+    {
+     "centro": [
+      -71.5,
+      -20
+     ],
+     "zoom": 4.3,
+     "entrada": "corte",
+     "deriva": 0.2
+    }
+   ],
+   "areas": [
+    {
+     "pais": "Peru",
+     "color": "rojo",
+     "trama": "plena",
+     "aparecerEn": 0,
+     "quedarse": "siempre"
+    },
+    {
+     "pais": "Chile",
+     "color": "azul",
+     "trama": "plena",
+     "aparecerEn": 0,
+     "quedarse": "siempre"
+    }
+   ],
+   "etiquetas": [
+    {
+     "lon": -75,
+     "lat": -9,
+     "texto": "PERÚ",
+     "tipo": "pin",
+     "aparecerEn": 0
+    },
+    {
+     "lon": -70.8,
+     "lat": -33,
+     "texto": "CHILE",
+     "tipo": "pin",
+     "aparecerEn": 0
+    }
+   ]
+  },
+  "escenas": [
+   {
+    "tipo": "acto",
+    "round": "LA PAPA",
+    "habla": "a",
+    "texto": "Todas las papas son mías. Las domesticaron junto al Titicaca, el lago que comparto con Bolivia, hace unos ocho mil años.",
+    "planos": [
+     {
+      "centro": [
+       -70.5,
+       -15
+      ],
+      "zoom": 5.4,
+      "entrada": "zoom",
+      "deriva": 0.2
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -69.4,
+      "lat": -15.8,
+      "texto": "LAGO TITICACA",
+      "tipo": "pin",
+      "aparecerEn": "Titicaca"
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Labeled native potato varieties in Santa Teresa, Cusco, Peru.jpg",
+      "buscar": "Labeled native potato varieties in Santa Teresa, Cusco, Peru",
+      "pie": "PAPAS NATIVAS · CUSCO, PERÚ",
+      "aparecerEn": "papas",
+      "duracionSeg": 3
+     }
+    ]
+   },
+   {
+    "tipo": "acto",
+    "habla": "b",
+    "texto": "Pero en Europa comen la mía. Lo dice su genética.",
+    "planos": [
+     {
+      "centro": [
+       -73.9,
+       -42.6
+      ],
+      "zoom": 6,
+      "entrada": "zoom",
+      "deriva": 0.2
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -73.9,
+      "lat": -42.6,
+      "texto": "CHILOÉ",
+      "tipo": "pin",
+      "aparecerEn": "mía"
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Papas de colores de Chiloe.jpg",
+      "buscar": "Papas de colores de Chiloe",
+      "pie": "PAPAS DE CHILOÉ, CHILE",
+      "aparecerEn": "mía",
+      "duracionSeg": 2.6
+     }
+    ]
+   },
+   {
+    "tipo": "acto",
+    "texto": "¿Quién tiene razón? Darwin pasó por Chile a los veinticinco años, en un viaje alrededor del mundo, y se llevó unas papas. Terminaron secas en un herbario inglés, y casi dos siglos después alguien quiso leer su ADN.",
+    "planos": [
+     {
+      "centro": [
+       -73.5,
+       -41
+      ],
+      "zoom": 5.4,
+      "entrada": "zoom",
+      "deriva": 0.2
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Herbarbeleg Kartoffel.jpg",
+      "buscar": "Herbarbeleg Kartoffel",
+      "pie": "OTRA PAPA DE HERBARIO, S. XVI–XVII",
+      "aparecerEn": "herbario",
+      "duracionSeg": 3,
+      "ajuste": "contenido"
+     },
+     {
+      "tipo": "foto",
+      "archivo": "File:Charles Darwin by G. Richmond.jpg",
+      "buscar": "Charles Darwin by G. Richmond",
+      "pie": "CHARLES DARWIN",
+      "aparecerEn": "Darwin",
+      "duracionSeg": 3,
+      "ajuste": "contenido"
+     }
+    ]
+   },
+   {
+    "tipo": "giro",
+    "texto": "En 2019 salió el resultado. También leyeron papas europeas antiguas. Primero llegó a Europa la de los Andes. Después se mezcló con la chilena. Sin las papas de Darwin, dice el herbario que las guarda, no se habría podido confirmar.",
+    "planos": [
+     {
+      "centro": [
+       5,
+       44
+      ],
+      "zoom": 5.9,
+      "entrada": "zoom",
+      "deriva": 0.2
+     },
+     {
+      "centro": [
+       -71.5,
+       -20
+      ],
+      "zoom": 4.4,
+      "entrada": "zoom",
+      "deriva": 0.2,
+      "en": "Andes"
+     },
+     {
+      "centro": [
+       -73.9,
+       -42.6
+      ],
+      "zoom": 5.6,
+      "entrada": "zoom",
+      "deriva": 0.2,
+      "en": "chilena"
+     },
+     {
+      "centro": [
+       3,
+       47
+      ],
+      "zoom": 6.1,
+      "entrada": "zoom",
+      "deriva": 0.2,
+      "en": "herbario"
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": 5,
+      "lat": 50,
+      "texto": "EUROPA",
+      "tipo": "pin",
+      "aparecerEn": "europeas"
+     },
+     {
+      "lon": -72,
+      "lat": -13.5,
+      "texto": "ANDES",
+      "tipo": "pin",
+      "aparecerEn": "Andes"
+     },
+     {
+      "lon": -73.9,
+      "lat": -42.6,
+      "texto": "CHILOÉ",
+      "tipo": "pin",
+      "aparecerEn": "chilena"
+     },
+     {
+      "lon": 0.12,
+      "lat": 52.2,
+      "texto": "HERBARIO DE CAMBRIDGE",
+      "tipo": "pin",
+      "aparecerEn": "herbario"
+     }
+    ]
+   },
+   {
+    "tipo": "acto",
+    "habla": "a",
+    "texto": "O sea que la tuya es nieta de la mía.",
+    "planos": [
+     {
+      "centro": [
+       -74,
+       -13
+      ],
+      "zoom": 5,
+      "entrada": "zoom",
+      "deriva": 0.2
+     }
+    ]
+   },
+   {
+    "tipo": "hoy",
+    "texto": "Eso lo dijo de verdad, en 2008, el jefe del instituto agrario del Perú. Y puede ser. Pero la que se quedó en los platos de Europa fue la nieta. Este punto no lo doy yo.",
+    "planos": [
+     {
+      "centro": [
+       -77,
+       -12
+      ],
+      "zoom": 5.4,
+      "entrada": "zoom",
+      "deriva": 0.2
+     },
+     {
+      "centro": [
+       5,
+       44
+      ],
+      "zoom": 5.9,
+      "entrada": "zoom",
+      "deriva": 0.2,
+      "en": "platos"
+     },
+     {
+      "centro": [
+       -71.5,
+       -20
+      ],
+      "zoom": 4.3,
+      "entrada": "zoom",
+      "deriva": 0.2,
+      "en": "nieta"
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -77.03,
+      "lat": -12.05,
+      "texto": "LIMA",
+      "tipo": "pin",
+      "aparecerEn": "instituto"
+     }
+    ],
+    "tarjetas": [
+     {
+      "texto": "«NIETA»",
+      "sub": "INIA DEL PERÚ, 2008",
+      "tipo": "cifra",
+      "icono": "🥔",
+      "aparecerEn": "2008",
+      "duracionSeg": 3
+     }
+    ],
+    "punto": {
+     "para": "publico",
+     "en": "punto"
+    }
+   }
+  ],
+  "remate": "¿Quién gana este: la abuela peruana, o la nieta chilena?",
+  "rematePlanos": [
+   {
+    "centro": [
+     -71.5,
+     -20
+    ],
+    "zoom": 4.3,
+    "entrada": "corte",
+    "deriva": 0.2
+   }
+  ],
+  "remateEtiquetas": [],
+  "fuentes": [
+   {
+    "texto": "FAO: el viaje de la papa",
+    "url": "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es"
+   },
+   {
+    "texto": "Spooner et al., PNAS, 2005",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1253605"
+   },
+   {
+    "texto": "USDA-ARS, 2008: la papa europea",
+    "url": "https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/"
+   },
+   {
+    "texto": "Max Planck, 2019: papas de Darwin",
+    "url": "https://www.mpg.de/13618613/origins-of-the-european-potato"
+   },
+   {
+    "texto": "IPS, 2008: Juan Risi, INIA",
+    "url": "https://www.ipsnews.net/?p=30735"
+   }
+  ],
+  "mapa": {
+   "fondo": "satelite",
+   "mes": 3,
+   "centro": [
+    -71.5,
+    -20
+   ],
+   "zoomInicial": 4.3,
+   "zoomFinal": 4.5,
+   "paises": [
+    "Peru",
+    "Chile"
+   ],
+   "lineas": []
+  }
+ }
+}
