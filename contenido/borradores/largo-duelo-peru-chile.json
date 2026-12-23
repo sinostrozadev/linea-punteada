@@ -275,6 +275,15 @@
         "en": "Punto"
        }
       ],
+      "etiquetas": [
+       {
+        "lon": -73.9,
+        "lat": -42.6,
+        "texto": "CHILOÉ",
+        "tipo": "pin",
+        "aparecerEn": "Chiloé"
+       }
+      ],
       "punto": {
        "para": "a",
        "en": "Punto",
@@ -1478,168 +1487,72 @@
   },
   "fuentes": [
    {
-    "texto": "FAO: El viaje de la papa a través de las eras y los continentes (Titicaca, unos 8.000 años; variedades emparentadas con las chilenas)",
+    "texto": "FAO: el viaje de la papa",
     "url": "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es"
    },
    {
-    "texto": "Spooner et al. 2005, PNAS: A single domestication for potato",
+    "texto": "Spooner et al., PNAS, 2005",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1253605"
    },
    {
-    "texto": "USDA-ARS, 2008: ARS scientists settle spud debate (Ames y Spooner, American Journal of Botany)",
+    "texto": "USDA-ARS, 2008: la papa europea",
     "url": "https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/"
    },
    {
-    "texto": "Science News, 2008: Traveling tubers",
-    "url": "https://www.sciencenews.org/article/traveling-tubers"
-   },
-   {
-    "texto": "IPS, 04-08-2008: Hornkohl (99 %) y Juan Risi, INIA Perú",
+    "texto": "IPS, 2008: Juan Risi, INIA",
     "url": "https://www.ipsnews.net/?p=30735"
    },
    {
-    "texto": "Max Planck, 2019: Origins of the European potato (Gutaker et al., Nature Ecology & Evolution; muestras de Darwin, 1834)",
+    "texto": "Max Planck, 2019: papas de Darwin",
     "url": "https://www.mpg.de/13618613/origins-of-the-european-potato"
    },
    {
-    "texto": "Natural History Museum, 2019: How did potatoes adapt to Europe? (incluye el herbario de Darwin)",
-    "url": "https://www.nhm.ac.uk/discover/news/2019/august/how-did-potatoes-adapt-to-europe.html"
-   },
-   {
-    "texto": "A. Gamarra, «No más chilenas», El Nacional (Lima), 8-03-1879 (transcripción)",
+    "texto": "Gamarra, «No más chilenas», 1879",
     "url": "http://folcloremusicalperuano.blogspot.com/2013/03/la-marinera-nacio-el-8-de-marzo-de-1879.html"
    },
    {
-    "texto": "Holzmann (1966), Tompkins (Garland, 1998), León (Bloomsbury): la «chilena» rebautizada marinera en 1879",
-    "url": "https://es.wikipedia.org/wiki/Marinera"
-   },
-   {
-    "texto": "J. Zapiola, Recuerdos de treinta años (1872), citado por Vicuña Mackenna (1882)",
+    "texto": "Zapiola, citado en Wikipedia (Cueca)",
     "url": "https://es.wikipedia.org/wiki/Cueca"
    },
    {
-    "texto": "BCN: Decreto con Fuerza de Ley 181 (15-05-1931), zona productora de pisco",
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1040923"
-   },
-   {
-    "texto": "BCN: Decreto 36 de 2009, Día Nacional del Pisco (15 de mayo)",
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1002182"
-   },
-   {
-    "texto": "Wikipedia: Pisco Elqui (Ley 5.798 de 1936; antes La Unión)",
-    "url": "https://en.wikipedia.org/wiki/Pisco_Elqui"
-   },
-   {
-    "texto": "EcuRed: Pisco Elqui (ley publicada en 1936)",
-    "url": "https://www.ecured.cu/Pisco_Elqui"
-   },
-   {
-    "texto": "Embajada del Perú en Suiza: Gonzalo Gutiérrez, \"Pisco Elqui, el nombre engañoso\"",
-    "url": "https://www.embaperu.ch/wp-content/uploads/2020/07/PISCO-ELQUI-EL-NOMBRE-ENGANOSO.pdf"
-   },
-   {
-    "texto": "BioBioChile, 11-02-2016: Pablo Lacoste y el inventario de La Torre (1733)",
+    "texto": "BioBioChile: el inventario de 1733",
     "url": "https://www.biobiochile.cl/noticias/2016/02/11/argentinian-historian-proves-that-the-pisco-belongs-to-chile.shtml"
    },
    {
-    "texto": "Repositorio U. de Chile: \"El amanecer del pisco en Chile\" (Lacoste et al.)",
-    "url": "https://repositorio.uchile.cl/handle/2250/155307"
-   },
-   {
-    "texto": "Andina: India reconoce la denominación de origen Pisco a Perú (2018-2019)",
-    "url": "https://andina.pe/agencia/noticia-peru-logra-reconocimiento-de-india-a-denominacion-origen-pisco-738851.aspx"
-   },
-   {
-    "texto": "Emol, 11-07-2025: la Alta Corte de Delhi permite el pisco chileno",
-    "url": "https://www.emol.com/noticias/Economia/2025/07/11/1171894/pisco-chileno-denominacion-india.html"
-   },
-   {
-    "texto": "El Peruano: Día Nacional del Pisco, cuarto domingo de julio",
-    "url": "https://elperuano.pe/noticia/172333-dia-nacional-del-pisco-conozca-como-comprar-y-reconocer-un-autentico-pisco"
-   },
-   {
-    "texto": "Memoria Chilena: Escuadra Libertadora (20-08-1820, más de 4.000 hombres, Cochrane y San Martín, desembarco en Paracas el 8-09)",
-    "url": "https://www.memoriachilena.gob.cl/602/w3-article-93423.html"
-   },
-   {
-    "texto": "Memoria Chilena: El Ejército Libertador (zarpó desde Valparaíso con bandera chilena)",
+    "texto": "Memoria Chilena: Ejército Libertador",
     "url": "https://www.memoriachilena.gob.cl/602/w3-article-3383.html"
    },
    {
-    "texto": "Memoria Chilena: Lord Thomas Alexander Cochrane, nacido en Annsfield, Escocia",
-    "url": "https://www.memoriachilena.gob.cl/602/w3-article-726.html"
-   },
-   {
-    "texto": "Kukurelo, Revista de la Escuela Superior de Guerra Naval del Perú (2019): 8 buques de guerra, 17 transportes, 4.118 soldados y ~1.600 marinos",
-    "url": "https://portal.amelica.org/ameli/journal/262/2621457002/html/"
-   },
-   {
-    "texto": "Gobierno de Mendoza: cronología de San Martín en 1820 (Acta de Rancagua, empréstito de 300 mil pesos, cartas de O'Higgins)",
-    "url": "https://provinciademendoza.ar/MENU=Mendoza&INFO=Jos%C3%A9%20de%20San%20Mart%C3%ADn&ITEM=1820"
-   },
-   {
-    "texto": "RPP (Perú): ejército financiado por el Gobierno de Chile; desembarco en Paracas el 8-09-1820",
-    "url": "https://rpp.pe/politica/historia/bicentenario-soldados-del-sur-breve-mirada-al-ejercito-que-llego-en-1820-para-contribuir-con-la-independencia-del-peru-noticia-1349039"
-   },
-   {
-    "texto": "El Peruano (2024): decreto de la primera bandera, Pisco, 21-10-1820",
-    "url": "https://elperuano.pe/noticia/248697-de-san-martin-a-odria-la-bandera-peruana-a-traves-de-los-tiempos"
-   },
-   {
-    "texto": "El Peruano (2024): proclamación del 28-07-1821 en la Plaza de Armas",
-    "url": "https://elperuano.pe/noticia/248542"
-   },
-   {
-    "texto": "El Peruano (2024): Ayacucho, Sucre y dos tercios de tropa peruana (Roberto Mendoza)",
+    "texto": "El Peruano: Ayacucho, Roberto Mendoza",
     "url": "https://www.elperuano.pe/noticia/259607-batalla-de-ayacucho-tropa-peruana-del-ejercito-libertador-fue-decisiva-para-lograr-la-victoria"
    },
    {
-    "texto": "El Peruano (2025): el 9 de diciembre, aniversario de Ayacucho, es el Día del Ejército del Perú",
-    "url": "https://elperuano.pe/noticia/284646-presidente-jeri-lidero-ceremonia-por-201-aniversario-de-la-batalla-de-ayacucho-y-dia-del-ejercito-del-peru"
-   },
-   {
-    "texto": "Alta Corte de Delhi, LPA 577/2025, 18-03-2026: rechaza la apelación de Perú",
+    "texto": "Alta Corte de Delhi, 18-03-2026",
     "url": "https://delhihighcourt.nic.in/app/showFileJudgment/CHS18032026LPA5772025_153537.txt"
    },
    {
-    "texto": "SpicyIP, abril de 2026: Delhi HC dismisses Peru’s GI hopes again",
-    "url": "https://spicyip.com/2026/04/its-the-time-to-pisco-delhi-hc-dismisses-perus-gi-hopes-again.html"
-   },
-   {
-    "texto": "LiveLaw, 24-08-2026: la Corte Suprema de India notifica el recurso de Perú (SLP(C) 26484/2026)",
+    "texto": "LiveLaw, 24-08-2026: Corte Suprema de India",
     "url": "https://www.livelawbiz.com/top-stories/supreme-court-issues-notice-in-embassy-of-perus-plea-against-delhi-hc-ruling-on-pisco-gi-547078"
    },
    {
-    "texto": "Gestión (Lima): Gonzalo Gutiérrez y los litigios de 1726 y 1729 sobre «aguardiente de Pisco», Archivo General de Indias",
+    "texto": "Gestión: los papeles de 1726",
     "url": "https://gestion.pe/economia/evidencias-revelan-que-el-pisco-se-vendia-en-sudamerica-antes-de-1733-ano-que-dicen-nacio-en-chile-noticia/"
    },
    {
-    "texto": "PotatoPro, 2008: la ministra chilena Marigen Hornkohl sostiene que la papa se cultivó primero en Chiloé; responde el Centro Internacional de la Papa",
+    "texto": "PotatoPro, 2008: Perú y Chile por la papa",
     "url": "https://www.potatopro.com/es/news/2008/peru-and-chile-each-lay-claim-being-home-potato"
    },
    {
-    "texto": "El Comercio, Hugo Neira: otra cuenta de los peruanos en Ayacucho",
+    "texto": "El Comercio: otra cuenta (Hugo Neira)",
     "url": "https://elcomercio.pe/opinion/columnistas/tarde-independencia-hugo-neira-noticia-602430"
    },
    {
-    "texto": "Gobierno de Mendoza, cronología sanmartiniana 1820: oficio de San Martín a O'Higgins (13-4) y carta de Zenteno (14-4)",
+    "texto": "Gobierno de Mendoza: cartas de 1820",
     "url": "https://provinciademendoza.ar/MENU=Mendoza&INFO=Jos%C3%A9%20de%20San%20Mart%C3%ADn&ITEM=1820"
    },
    {
-    "texto": "Partes oficiales de Angamos (Gárezon, Carvajal, Mac Mahon; El Peruano, 3-11-1879)",
-    "url": "https://elperuano.pe/noticia/105098-partes-oficiales-de-los-sucesos-del-combate-de-angamos"
-   },
-   {
-    "texto": "Memorando de Pedro Gárezon sobre los restos de Grau (1890)",
-    "url": "https://es.wikisource.org/wiki/Memorando_del_teniente_primero_AP_Pedro_G%C3%A1rezon_Thomas_sobre_el_combate_naval_de_Angamos"
-   },
-   {
-    "texto": "Cartas de Miguel Grau y Carmela Carvajal (1879), Ministerio de Educación de Chile",
+    "texto": "Cartas de Grau y Carmela Carvajal",
     "url": "https://www.curriculumnacional.cl/614/articles-31206_recurso_pdf.pdf"
-   },
-   {
-    "texto": "«Monitor Huáscar, nave de héroes», El Comercio (Lima), con cita de Jorge Basadre",
-    "url": "https://elcomercio.pe/eldominical/actualidad/monitor-huascar-nave-heroes-388101-noticia/"
    }
   ]
  }

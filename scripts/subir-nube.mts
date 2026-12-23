@@ -181,10 +181,15 @@ export const recortarDescripcion = (texto: string): string => {
   const vistas = new Set<string>();
   let l = texto.split('\n').filter((x) => { const k = x.trim(); if (!k) return true; if (vistas.has(k)) return false; vistas.add(k); return true; });
   let t = l.join('\n').replace(/\n{3,}/g, '\n\n').trim();
-  for (let i = l.length - 1; bytes(t) >= LIMITE_DESC && i >= 0; i--) {
-    if (!l[i].trim() || PROTEGIDA.test(l[i])) continue;
-    l.splice(i, 1); t = l.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+  // Dos pasadas: primero los créditos de dominio público / CC0 (no exigen atribución), después el resto. Así los CC BY quedan.
+  for (const soloLibres of [true, false]) {
+    for (let i = l.length - 1; bytes(t) >= LIMITE_DESC && i >= 0; i--) {
+      if (!l[i].trim() || PROTEGIDA.test(l[i])) continue;
+      if (soloLibres && !/^- .*· (Public domain|CC0)\b/i.test(l[i])) continue;
+      l.splice(i, 1); t = l.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+    }
   }
+  if (/· CC BY/.test(texto) && (texto.match(/^- .*· CC BY.*$/gm) ?? []).some((x) => !t.includes(x.trim()))) avisar('el recorte se llevó un crédito CC BY: acorta las fuentes del guion');
   if (bytes(t) >= LIMITE_DESC) fallar(`descripción de ${bytes(t)} bytes aun sin líneas prescindibles (tope ${LIMITE_DESC}); acorta las fuentes en el guion`);
   if (t !== texto.trim()) avisar(`descripción recortada a ${bytes(t)} bytes (${texto.split('\n').length - l.length} línea(s) fuera)`);
   return t;

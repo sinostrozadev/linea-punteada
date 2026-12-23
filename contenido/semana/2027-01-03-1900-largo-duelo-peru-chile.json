@@ -1,0 +1,1559 @@
+{
+ "plantilla": "largo",
+ "id": "largo-duelo-peru-chile",
+ "titulo": "Perú vs Chile: 6 rounds con documentos (y el último lo decides tú)",
+ "descripcion": "Perú contra Chile en seis rounds: la primera papa, la papa que come el mundo, la zamacueca, la expedición de 1820, el Huáscar y el pisco. Cada punto lleva su documento, y el último lo pones tú en los comentarios.\n\nLas banderas que hablan son personajes: sus frases resumen lo que sostiene cada país, no son citas, salvo donde se dice quién lo dijo. Bolivia comparte el lago Titicaca y también tiene su historia con la papa.\n\nMapa propio. Voces sintetizadas (contenido sintético).",
+ "hashtags": [
+  "#peru",
+  "#chile",
+  "#historia",
+  "#papa",
+  "#pisco",
+  "#huascar"
+ ],
+ "comentario": "¿Qué comida, baile o trago de tu casa también lo reclama el país de al lado?",
+ "props": {
+  "id": "largo-duelo-peru-chile",
+  "formula": "directa",
+  "vozRitmo": "+6%",
+  "acento": "amarillo",
+  "duelo": {
+   "a": {
+    "pais": "PE",
+    "nombre": "PERÚ"
+   },
+   "b": {
+    "pais": "CL",
+    "nombre": "CHILE"
+   }
+  },
+  "mapa": {
+   "proyeccion": "globo",
+   "fondo": "relieve",
+   "color": "amarillo",
+   "escala": 1.1,
+   "mostrarContador": false,
+   "mes": 3,
+   "puntos": [
+    {
+     "lon": -69.4,
+     "lat": -15.8,
+     "hito": true
+    },
+    {
+     "lon": -72,
+     "lat": -30
+    },
+    {
+     "lon": -73.9,
+     "lat": -42.6,
+     "hito": true
+    }
+   ]
+  },
+  "apertura": {
+   "texto": "La primera papa salió de los Andes. Pero la que comen hoy en Europa es chilena, por genética. Perú contra Chile, en seis rounds, y cada punto lleva su documento. Menos el último: ese lo pones tú.",
+   "tramo": [
+    0,
+    0
+   ],
+   "planos": [
+    {
+     "centro": [
+      -73,
+      -24
+     ],
+     "zoom": 3.9,
+     "entrada": "corte",
+     "deriva": 0.2
+    },
+    {
+     "centro": [
+      -73,
+      -30
+     ],
+     "zoom": 4.2,
+     "entrada": "zoom",
+     "deriva": 0.2,
+     "en": "chilena"
+    },
+    {
+     "centro": [
+      -73,
+      -24
+     ],
+     "zoom": 4.3,
+     "entrada": "zoom",
+     "deriva": 0.2,
+     "en": "seis"
+    }
+   ],
+   "areas": [
+    {
+     "pais": "Peru",
+     "color": "rojo",
+     "trama": "plena",
+     "aparecerEn": 0,
+     "quedarse": "siempre"
+    },
+    {
+     "pais": "Chile",
+     "color": "azul",
+     "trama": "plena",
+     "aparecerEn": 0,
+     "quedarse": "siempre"
+    }
+   ]
+  },
+  "tarjetaTitulo": {
+   "texto": "PERÚ VS CHILE: SEIS ROUNDS",
+   "clave": "SEIS ROUNDS"
+  },
+  "capitulos": [
+   {
+    "titulo": "LA PRIMERA PAPA",
+    "bloques": [
+     {
+      "texto": "Round uno: la primera papa. Perú pide la palabra.",
+      "planos": [
+       {
+        "centro": [
+         -69.4,
+         -15.8
+        ],
+        "zoom": 5,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Es mía. La domesticaron en mis Andes, al lado del Titicaca, hace unos ocho mil años. Tengo papas moradas, amarillas, torcidas. Elige.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -69.4,
+         -15.8
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "video",
+        "archivo": "File:Lake Titicaca time-lapse.webm",
+        "buscar": "Lake Titicaca time-lapse",
+        "pie": "LAGO TITICACA · HOY",
+        "aparecerEn": "Titicaca",
+        "duracionSeg": 3.4,
+        "desdeSeg": 2
+       },
+       {
+        "tipo": "foto",
+        "archivo": "File:Labeled native potato varieties in Santa Teresa, Cusco, Peru.jpg",
+        "buscar": "Labeled native potato varieties in Santa Teresa, Cusco, Peru",
+        "pie": "PAPAS NATIVAS · CUSCO",
+        "aparecerEn": "papas",
+        "duracionSeg": 4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Tiene con qué decirlo. La FAO también pone ese comienzo alrededor del lago. Y un estudio genético de 2005 comparó papas silvestres con papas cultivadas, y encontró un solo origen, en el Perú.",
+      "planos": [
+       {
+        "centro": [
+         -69.4,
+         -15.8
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -71.5,
+         -14.5
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "2005"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -69.4,
+        "lat": -15.8,
+        "texto": "LAGO TITICACA",
+        "tipo": "pin",
+        "aparecerEn": "lago"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "2005",
+        "sub": "UN SOLO ORIGEN · SPOONER, PNAS",
+        "tipo": "cifra",
+        "icono": "🧬",
+        "aparecerEn": "2005",
+        "duracionSeg": 4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "El Titicaca también es de Bolivia, claro. Bolivia no entró a este duelo, y seguro va a reclamar en los comentarios.",
+      "planos": [
+       {
+        "centro": [
+         -68.2,
+         -16.8
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "areas": [
+       {
+        "pais": "Bolivia",
+        "color": "verde",
+        "trama": "plena",
+        "aparecerEn": "Bolivia"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Chile también ha peleado la primera papa: en 2008, una ministra dijo que se cultivó primero en Chiloé. Pero la FAO y el estudio de 2005 apuntan a los Andes. Punto para Perú. Uno a cero.",
+      "planos": [
+       {
+        "centro": [
+         -73,
+         -40
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -69.4,
+         -15.8
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "FAO"
+       },
+       {
+        "centro": [
+         -72,
+         -20
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Punto"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -73.9,
+        "lat": -42.6,
+        "texto": "CHILOÉ",
+        "tipo": "pin",
+        "aparecerEn": "Chiloé"
+       }
+      ],
+      "punto": {
+       "para": "a",
+       "en": "Punto",
+       "texto": "LA PRIMERA PAPA"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "LA PAPA DEL MUNDO",
+    "bloques": [
+     {
+      "texto": "Round dos. Los españoles se llevan la papa a Europa, y allá la planta de los Andes tiene un problema. El verano europeo tiene días larguísimos, y la confunde.",
+      "planos": [
+       {
+        "centro": [
+         -40,
+         10
+        ],
+        "zoom": 2.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         5,
+         48
+        ],
+        "zoom": 4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "problema"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": 5,
+        "lat": 50,
+        "texto": "EUROPA",
+        "tipo": "pin",
+        "aparecerEn": "problema"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "DÍAS LARGOS",
+        "sub": "EL VERANO EUROPEO",
+        "tipo": "cifra",
+        "icono": "☀️",
+        "aparecerEn": "verano",
+        "duracionSeg": 4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "La mía conoce esos días. Es de Chiloé, en el sur, y allá los veranos también son largos.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -73.9,
+         -42.6
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Papas de colores de Chiloe.jpg",
+        "buscar": "Papas de colores de Chiloe",
+        "pie": "PAPAS DE CHILOÉ",
+        "aparecerEn": "Chiloé",
+        "duracionSeg": 4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En 2008, científicos del Departamento de Agricultura de Estados Unidos revisaron papas guardadas en herbarios viejos, para saber de quién desciende la europea. La de hoy, dijeron, es genéticamente chilena.",
+      "planos": [
+       {
+        "centro": [
+         -73.9,
+         -42.6
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -72,
+         -36
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "desciende"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Herbarbeleg Kartoffel.jpg",
+        "buscar": "Herbarbeleg Kartoffel",
+        "pie": "PAPA EN UN HERBARIO ANTIGUO",
+        "aparecerEn": "herbarios",
+        "duracionSeg": 4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "CHILENA",
+        "sub": "LA PAPA EUROPEA DE HOY · USDA, 2008",
+        "tipo": "cifra",
+        "icono": "🔬",
+        "aparecerEn": "desciende",
+        "duracionSeg": 4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En 2019, otro equipo lo revisó con papas que un joven inglés recogió en Chile en 1834. Se llamaba Charles Darwin. ¿El resultado? La europea tiene raíces en los dos lados. Primero llegó la de los Andes, y después se mezcló con la chilena.",
+      "planos": [
+       {
+        "centro": [
+         -73.5,
+         -40
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -73,
+         -26
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "resultado"
+       },
+       {
+        "centro": [
+         -73,
+         -32
+        ],
+        "zoom": 5,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "después"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "1834",
+        "sub": "PAPAS QUE ESPERARON EN UN HERBARIO",
+        "tipo": "cifra",
+        "icono": "🧭",
+        "aparecerEn": "1834",
+        "duracionSeg": 3
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Charles Darwin by G. Richmond.jpg",
+        "buscar": "Charles Darwin by G. Richmond",
+        "pie": "CHARLES DARWIN",
+        "aparecerEn": "joven",
+        "duracionSeg": 4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Muy bonito. Pero esa papa chilena es nieta de la mía.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -73,
+         -20
+        ],
+        "zoom": 4.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Eso lo dijo de verdad, en 2008, el jefe del instituto agrario del Perú. Y puede ser. Pero la nieta es la que se fue a vivir a casi todo el mundo. Punto para Chile. Uno a uno.",
+      "planos": [
+       {
+        "centro": [
+         -77.03,
+         -12.05
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -73.5,
+         -38
+        ],
+        "zoom": 5,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "nieta"
+       }
+      ],
+      "punto": {
+       "para": "b",
+       "en": "Punto",
+       "texto": "LA PAPA QUE COME EL MUNDO"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "EL BAILE",
+    "bloques": [
+     {
+      "texto": "Round tres. Una pareja, dos pañuelos y mucho coqueteo. En Chile se llama cueca. En Perú, marinera. Y se parecen demasiado para ser casualidad.",
+      "planos": [
+       {
+        "centro": [
+         -73,
+         -24
+        ],
+        "zoom": 4.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "video",
+        "archivo": "File:Marinera y caballo de paso Perú.webm",
+        "buscar": "Marinera y caballo de paso Perú",
+        "pie": "MARINERA Y CABALLO DE PASO · PERÚ",
+        "aparecerEn": "pañuelos",
+        "duracionSeg": 4,
+        "desdeSeg": 0
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Es que son familia. La abuela es la zamacueca, y esa se bailaba en mi costa.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -77.03,
+         -12.05
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Samacueca - Pancho Fierro.jpg",
+        "buscar": "Samacueca - Pancho Fierro",
+        "pie": "ZAMACUECA · PANCHO FIERRO",
+        "aparecerEn": "zamacueca",
+        "duracionSeg": 4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Es lo que dice la tradición peruana, y un músico chileno la ayuda sin querer. José Zapiola contó que se fue de Chile en 1824, y ese baile no se conocía. Volvió al año siguiente, y ya era la novedad.",
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -71.5,
+         -27
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Volvió"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Zamacueca-Chile.jpg",
+        "buscar": "Zamacueca-Chile",
+        "pie": "LA ZAMACUECA · CARO, 1873",
+        "aparecerEn": "Zapiola",
+        "duracionSeg": 4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Pero yo le puse lo mío. Y cuando volvió a Lima, le decían la chilena. Y era la favorita.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -77.03,
+         -12.05
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -77.03,
+        "lat": -12.05,
+        "texto": "LIMA",
+        "tipo": "pin",
+        "aparecerEn": "Lima"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Hasta marzo de 1879. Con la guerra encima, el cronista Abelardo Gamarra publicó un texto titulado «No más chilenas». Al baile le puso marinera, por la Marina peruana.",
+      "planos": [
+       {
+        "centro": [
+         -77.03,
+         -12.05
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -73,
+         -20
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "baile"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Abelardo Gamarra El tunante.jpg",
+        "buscar": "Abelardo Gamarra El tunante",
+        "pie": "ABELARDO GAMARRA",
+        "aparecerEn": "Gamarra",
+        "duracionSeg": 4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "8-3-1879",
+        "sub": "«NO MÁS CHILENAS» · EL NACIONAL, LIMA",
+        "tipo": "cifra",
+        "icono": "📰",
+        "aparecerEn": "texto",
+        "duracionSeg": 3
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Así que Chile le cambió el paso, y Perú le cambió el nombre. Pero la abuela, según la tradición, era de la costa peruana. Punto para Perú. Dos a uno.",
+      "planos": [
+       {
+        "centro": [
+         -73,
+         -24
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -75,
+         -12.5
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "abuela"
+       }
+      ],
+      "punto": {
+       "para": "a",
+       "en": "Punto",
+       "texto": "LA ZAMACUECA"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "EL VIAJE",
+    "bloques": [
+     {
+      "texto": "Round cuatro. Valparaíso, agosto de 1820. Perú todavía es de España. Y de este puerto salen más de veinte barcos, con bandera chilena, a cambiar eso.",
+      "planos": [
+       {
+        "centro": [
+         -71.63,
+         -33.05
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -71.63,
+        "lat": -33.05,
+        "texto": "VALPARAÍSO",
+        "tipo": "pin",
+        "aparecerEn": "Valparaíso"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Zarpe de la Primera Escuadra Nacional.jpg",
+        "buscar": "Zarpe de la Primera Escuadra Nacional",
+        "pie": "ESCUADRA DE CHILE, 1818 · SOMERSCALES",
+        "aparecerEn": "barcos",
+        "duracionSeg": 4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Y pagué yo. Con plata que no tenía.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -71,
+         -32
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Es cierto. San Martín, el general de la expedición, le avisó al gobierno de Chile: si la plata no está en quince días, nombren a otro. El gobierno ya se la estaba cobrando a sus propios vecinos, con un préstamo obligado. O'Higgins, que mandaba, escribió que no solo empeñaba el crédito del Estado: también el suyo.",
+      "planos": [
+       {
+        "centro": [
+         -71,
+         -33.2
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "vecinos"
+       },
+       {
+        "centro": [
+         -71,
+         -33.2
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "crédito"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "15 DÍAS",
+        "sub": "O NOMBREN A OTRO GENERAL",
+        "tipo": "cifra",
+        "icono": "💰",
+        "aparecerEn": "quince",
+        "duracionSeg": 3
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "San Martín no es chileno ni peruano: es argentino. Y el jefe de los barcos, Lord Cochrane, es escocés. Así se armaban las cosas.",
+      "planos": [
+       {
+        "centro": [
+         -74,
+         -24
+        ],
+        "zoom": 4.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Thomas Cochrane, 10th Earl of Dundonald.jpg",
+        "buscar": "Thomas Cochrane, 10th Earl of Dundonald",
+        "pie": "LORD COCHRANE · GRABADO",
+        "aparecerEn": "Cochrane",
+        "duracionSeg": 3.2,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Un momento. Mi primera bandera nació en Pisco, en mi tierra. Y en Ayacucho, donde se decidió todo, dos de cada tres soldados eran míos.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -76.2,
+         -13.71
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -74.22,
+         -13.16
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Ayacucho"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Flag of Peru (1821-1822).svg",
+        "buscar": "Flag of Peru (1821-1822)",
+        "pie": "BANDERA DEL PROTECTORADO · DISEÑO DE PISCO",
+        "aparecerEn": "bandera",
+        "duracionSeg": 3.6,
+        "ajuste": "contenido"
+       },
+       {
+        "tipo": "foto",
+        "archivo": "File:Batalla de Ayacucho by Martín Tovar y Tovar (1827 - 1902).jpg",
+        "buscar": "Batalla de Ayacucho by Martín Tovar y Tovar (1827 - 1902)",
+        "pie": "AYACUCHO · TOVAR Y TOVAR",
+        "aparecerEn": "Ayacucho",
+        "duracionSeg": 3.4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Esa cuenta es del historiador peruano Roberto Mendoza. Otros cuentan muchos menos peruanos y más colombianos. La independencia la pelearon entre varios. Pero ese viaje, el de los barcos, lo pagó Chile. Punto para Chile. Dos a dos.",
+      "planos": [
+       {
+        "centro": [
+         -74.22,
+         -13.16
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -74,
+         -14
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Otros"
+       },
+       {
+        "centro": [
+         -73,
+         -24
+        ],
+        "zoom": 4.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "viaje"
+       }
+      ],
+      "punto": {
+       "para": "b",
+       "en": "Punto",
+       "texto": "LA EXPEDICIÓN DE 1820"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "EL BARCO",
+    "bloques": [
+     {
+      "texto": "Round cinco, el más delicado. El Huáscar es un barco que era peruano, y hoy flota en Chile. Aquí nadie gana puntos por una batalla.",
+      "planos": [
+       {
+        "centro": [
+         -73.1,
+         -36.7
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -73.1,
+        "lat": -36.7,
+        "texto": "TALCAHUANO",
+        "tipo": "pin",
+        "aparecerEn": "barco"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Huascar 293.jpg",
+        "buscar": "Huascar 293",
+        "pie": "EL HUÁSCAR · TALCAHUANO, CHILE",
+        "aparecerEn": "Huáscar",
+        "duracionSeg": 4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En 1879, sobre su cubierta murió un marino chileno, Arturo Prat. Doce días después, el comandante peruano le escribió a la viuda. Le mandó lo que él llevaba encima. Entre esas cosas, el anillo de matrimonio y tres fotos.",
+      "planos": [
+       {
+        "centro": [
+         -70.15,
+         -20.2
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -72,
+         -26
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "mandó"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.15,
+        "lat": -20.2,
+        "texto": "IQUIQUE · PERÚ EN 1879",
+        "tipo": "pin",
+        "aparecerEn": "cubierta"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Miguel Grau - Brev.jpg",
+        "buscar": "Miguel Grau - Brev",
+        "pie": "LA CARTA DE GRAU · 1879",
+        "aparecerEn": "escribió",
+        "duracionSeg": 4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Ese comandante era Miguel Grau. Y la guerra todavía no terminaba.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -73,
+         -18
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Captain Miguel Grau Seminario.png",
+        "buscar": "Captain Miguel Grau Seminario",
+        "pie": "MIGUEL GRAU · FOTO DE COURRET",
+        "aparecerEn": "Grau",
+        "duracionSeg": 4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Cuatro meses después, Grau murió en ese mismo barco, peleando contra Chile. Y Chile se quedó con el Huáscar.",
+      "planos": [
+       {
+        "centro": [
+         -70.9,
+         -23.1
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.9,
+        "lat": -23.1,
+        "texto": "ANGAMOS · 1879",
+        "tipo": "pin",
+        "aparecerEn": "Grau"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Sí. Y en el lugar donde cayó hay una placa de mi Armada. Dice: caído en defensa de su patria.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -73.1,
+         -36.7
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Huascar en Talcahuano 01.jpg",
+        "buscar": "Huascar en Talcahuano 01",
+        "pie": "PLACA DE LA ARMADA CHILENA",
+        "aparecerEn": "placa",
+        "duracionSeg": 4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En Perú hay gente que lo pide de vuelta, y eso no se arregla con un marcador. Pero la carta la escribió un lado, y la placa la puso el otro. Uno para cada uno. Tres a tres.",
+      "planos": [
+       {
+        "centro": [
+         -73.1,
+         -36.7
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -73,
+         -25
+        ],
+        "zoom": 4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "carta"
+       }
+      ],
+      "punto": {
+       "para": "ambos",
+       "en": "Uno",
+       "texto": "LA CARTA Y LA PLACA"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "EL PISCO",
+    "bloques": [
+     {
+      "texto": "Último round. Van empatados, y queda lo más peligroso de todos: el pisco.",
+      "planos": [
+       {
+        "centro": [
+         -73,
+         -22
+        ],
+        "zoom": 4.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Pisco Sour.JPG",
+        "buscar": "Pisco Sour",
+        "pie": "PISCO SOUR",
+        "aparecerEn": "empatados",
+        "duracionSeg": 3.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Pisco es una ciudad mía. De su puerto salía el aguardiente en tiempos de la colonia, y de ahí viene el nombre. Fin de la discusión.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -76.2,
+         -13.71
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -76.2,
+        "lat": -13.71,
+        "texto": "PISCO",
+        "tipo": "pin",
+        "aparecerEn": "Pisco"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Puerto de Pisco... - LM - btv1b531222675.jpg",
+        "buscar": "Puerto de Pisco... - LM - btv1b531222675",
+        "pie": "CARTA DEL PUERTO DE PISCO",
+        "aparecerEn": "puerto",
+        "duracionSeg": 3.4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Yo tengo un papel de 1733. En una hacienda del valle de Elqui había tres botijas de pisco. Y también tengo un pueblo: Pisco Elqui.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -70.49,
+         -30.12
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "1733",
+        "sub": "INVENTARIO · TRES BOTIJAS DE PISCO",
+        "tipo": "cifra",
+        "icono": "📜",
+        "aparecerEn": "1733",
+        "duracionSeg": 3
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Viñedos en Pisco Elqui, Chile.jpg",
+        "buscar": "Viñedos en Pisco Elqui, Chile",
+        "pie": "VIÑEDOS · VALLE DE ELQUI",
+        "aparecerEn": "valle",
+        "duracionSeg": 3.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "El papel lo publicó el historiador Pablo Lacoste, y en Perú lo discuten. Un embajador peruano respondió con otro, guardado en Sevilla: en 1726 ya se vendían botijas de «aguardiente de Pisco». Y el pueblo chileno se llama así desde 1936. Antes era La Unión.",
+      "planos": [
+       {
+        "centro": [
+         -70.49,
+         -30.12
+        ],
+        "zoom": 7.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -76.2,
+         -13.71
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "embajador"
+       },
+       {
+        "centro": [
+         -70.49,
+         -30.12
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "pueblo"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Pisco elqui pano3.jpg",
+        "buscar": "Pisco elqui pano3",
+        "pie": "PISCO ELQUI · CHILE",
+        "aparecerEn": "pueblo",
+        "duracionSeg": 3.4
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "1726",
+        "sub": "«AGUARDIENTE DE PISCO» · SEVILLA",
+        "tipo": "cifra",
+        "icono": "📜",
+        "aparecerEn": "1726",
+        "duracionSeg": 3.4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Afuera también pelearon. En 2018, India le dio el nombre solo a Perú. En 2025, un tribunal de Delhi dijo que no: que la etiqueta tiene que decir de dónde viene cada uno. Perú apeló, perdió, y llevó el caso a la Corte Suprema de India. Y dice que en decenas de países ya tiene registrado el nombre.",
+      "planos": [
+       {
+        "centro": [
+         77.2,
+         28.6
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         77.2,
+         28.6
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "solo"
+       },
+       {
+        "centro": [
+         77.2,
+         28.6
+        ],
+        "zoom": 5.9,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Delhi"
+       },
+       {
+        "centro": [
+         77.2,
+         28.6
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "apeló"
+       },
+       {
+        "centro": [
+         -20,
+         5
+        ],
+        "zoom": 2.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "decenas"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": 77.2,
+        "lat": 28.6,
+        "texto": "DELHI",
+        "tipo": "pin",
+        "aparecerEn": "Delhi"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "2018 → 2026",
+        "sub": "DE TRIBUNAL EN TRIBUNAL",
+        "tipo": "cifra",
+        "icono": "⚖️",
+        "aparecerEn": "2018",
+        "duracionSeg": 4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Así que este punto no lo doy yo. Ni loco. El punto lo pones tú.",
+      "planos": [
+       {
+        "centro": [
+         -73,
+         -23
+        ],
+        "zoom": 4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "punto": {
+       "para": "publico",
+       "en": "punto#2"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  ],
+  "cierre": {
+   "texto": "Perú tres, Chile tres. Escribe a quién le das el del pisco, y por qué.",
+   "planos": [
+    {
+     "centro": [
+      -73,
+      -24
+     ],
+     "zoom": 3.9,
+     "entrada": "zoom",
+     "deriva": 0.2
+    },
+    {
+     "centro": [
+      -73,
+      -22
+     ],
+     "zoom": 4.7,
+     "entrada": "zoom",
+     "deriva": 0.2,
+     "en": "pisco"
+    }
+   ],
+   "serie": "PERÚ VS CHILE",
+   "pie": "La próxima: Chile contra Argentina",
+   "segundosFinales": 14
+  },
+  "fuentes": [
+   {
+    "texto": "FAO: el viaje de la papa",
+    "url": "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es"
+   },
+   {
+    "texto": "Spooner et al., PNAS, 2005",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1253605"
+   },
+   {
+    "texto": "USDA-ARS, 2008: la papa europea",
+    "url": "https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/"
+   },
+   {
+    "texto": "IPS, 2008: Juan Risi, INIA",
+    "url": "https://www.ipsnews.net/?p=30735"
+   },
+   {
+    "texto": "Max Planck, 2019: papas de Darwin",
+    "url": "https://www.mpg.de/13618613/origins-of-the-european-potato"
+   },
+   {
+    "texto": "Gamarra, «No más chilenas», 1879",
+    "url": "http://folcloremusicalperuano.blogspot.com/2013/03/la-marinera-nacio-el-8-de-marzo-de-1879.html"
+   },
+   {
+    "texto": "Zapiola, citado en Wikipedia (Cueca)",
+    "url": "https://es.wikipedia.org/wiki/Cueca"
+   },
+   {
+    "texto": "BioBioChile: el inventario de 1733",
+    "url": "https://www.biobiochile.cl/noticias/2016/02/11/argentinian-historian-proves-that-the-pisco-belongs-to-chile.shtml"
+   },
+   {
+    "texto": "Memoria Chilena: Ejército Libertador",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3383.html"
+   },
+   {
+    "texto": "El Peruano: Ayacucho, Roberto Mendoza",
+    "url": "https://www.elperuano.pe/noticia/259607-batalla-de-ayacucho-tropa-peruana-del-ejercito-libertador-fue-decisiva-para-lograr-la-victoria"
+   },
+   {
+    "texto": "Alta Corte de Delhi, 18-03-2026",
+    "url": "https://delhihighcourt.nic.in/app/showFileJudgment/CHS18032026LPA5772025_153537.txt"
+   },
+   {
+    "texto": "LiveLaw, 24-08-2026: Corte Suprema de India",
+    "url": "https://www.livelawbiz.com/top-stories/supreme-court-issues-notice-in-embassy-of-perus-plea-against-delhi-hc-ruling-on-pisco-gi-547078"
+   },
+   {
+    "texto": "Gestión: los papeles de 1726",
+    "url": "https://gestion.pe/economia/evidencias-revelan-que-el-pisco-se-vendia-en-sudamerica-antes-de-1733-ano-que-dicen-nacio-en-chile-noticia/"
+   },
+   {
+    "texto": "PotatoPro, 2008: Perú y Chile por la papa",
+    "url": "https://www.potatopro.com/es/news/2008/peru-and-chile-each-lay-claim-being-home-potato"
+   },
+   {
+    "texto": "El Comercio: otra cuenta (Hugo Neira)",
+    "url": "https://elcomercio.pe/opinion/columnistas/tarde-independencia-hugo-neira-noticia-602430"
+   },
+   {
+    "texto": "Gobierno de Mendoza: cartas de 1820",
+    "url": "https://provinciademendoza.ar/MENU=Mendoza&INFO=Jos%C3%A9%20de%20San%20Mart%C3%ADn&ITEM=1820"
+   },
+   {
+    "texto": "Cartas de Grau y Carmela Carvajal",
+    "url": "https://www.curriculumnacional.cl/614/articles-31206_recurso_pdf.pdf"
+   }
+  ]
+ }
+}

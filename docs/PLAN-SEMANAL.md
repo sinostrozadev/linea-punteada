@@ -36,6 +36,18 @@ Comparar también contra los fines de semana anteriores (el grupo dinámico sale
 4. Segunda cama musical + golpe de sonido en el remate (barato, sin evidencia medida aún).
 5. Largos: ver la propuesta de canal solo de largos (`salida/revisiones/2026-12-01.md`, Pendiente); no ejecutar sin el OK de la sesión principal.
 
+## 🎬 Largos del 03 al 24-01: nunca una semana sin largo (regla de Santiago, 22-12)
+Duelos por rounds, corte lun 25-01: 1 sobre 1.000 vistas, o 2 sobre 500 impresiones con CTR ≥ 4 %. **Si no pasa, se cambia de formato; el largo no se
+pausa.** Reservas ya elegidas: (1) caso con sospechosos, (2) la historia completa del Short que rompió. Detalle: `docs/DECISIONES.md` 2026-12-22.
+
+| Fecha | Hora | Formato | Pieza | Estado |
+|---|---|---|---|---|
+| dom 03-01 | 19:00 | duelo | Perú vs Chile: 6 rounds | aprobado (r2, 4,0); render en la nube · mirar el sáb 02-01 si la Corte Suprema de India falló sobre el pisco |
+| dom 10-01 | 19:00 | duelo | Chile vs Argentina (Aconcagua, copas, gas, *Facundo*, manjar) | por escribir en el hito del jue 31-12 |
+| mié 13-01 | 19:00 | duelo | Bolivia vs Chile (Lauca, tren, Zofri; ojo: La Haya ya falló el Silala) | por escribir en el hito del jue 07-01 |
+| dom 17-01 | 19:00 | duelo | Perú vs Bolivia (propuesta: Titicaca compartido, bailes, charango) | por investigar; hito del jue 07-01 |
+| dom 24-01 | 19:00 | reserva 1 | ¿Quién le quitó el mar a Bolivia? 4 sospechosos | por escribir en el hito del jue 14-01 |
+
 ## 🔒 Semana 21 → 27-12 · guiones escritos el jue 18-12 por la sesión local (con web) · revisor independiente ≥ 4,0
 El ritual en la nube del jue 17-12 no tenía web; la sesión local escribió y verificó los guiones. Todo en **directa**
 (DECISIONES 17-12). Lo aprobado está en `contenido/semana/` → la nube lo renderiza y lo programa. Regenerar esta tabla:
@@ -296,16 +308,16 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
  "version": 1,
  "canal": "linea-punteada",
  "zona": "America/Santiago",
- "actualizado": "2026-12-15T12:40:00.000Z",
+ "actualizado": "2026-12-23T03:00:00.000Z",
  "semanas": [
-  {
-   "inicio": "2026-12-14",
-   "fin": "2026-12-20",
-   "rol": "en-curso"
-  },
   {
    "inicio": "2026-12-21",
    "fin": "2026-12-27",
+   "rol": "en-curso"
+  },
+  {
+   "inicio": "2026-12-28",
+   "fin": "2027-01-03",
    "rol": "siguiente"
   }
  ],
@@ -2192,6 +2204,22 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "videoId": "RrEzIyM2fiE",
    "referente": "Ushuaia V9r7aHUI6Is (paradoja práctica Chile+vecino)",
    "porQue": "semana 21→27, todo directa (A/B 17-12)",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2027-01-03",
+   "hora": "19:00",
+   "formato": "largo",
+   "plantilla": "largo",
+   "tema": "Perú vs Chile: 6 rounds con documentos (y el último lo decides tú)",
+   "tipo": "evergreen",
+   "serie": "Duelo por rounds",
+   "contingencia": "recurso de Perú ante la Corte Suprema de India (pisco): revisar el 02-01",
+   "estado": "en-produccion",
+   "guion": "contenido/semana/2027-01-03-1900-largo-duelo-peru-chile.json",
+   "videoId": null,
+   "referente": "Iqcuriosus, Perú vs Chile; Mapas Rotos (mecánica)",
+   "porQue": "prueba de 4 duelos, corte 25-01",
    "bloqueo": null
   }
  ]

@@ -15,7 +15,7 @@
     "B7": true,
     "B8": true,
     "B9": "no aplica (sin mid-rolls)",
-    "B10": "sin rechazos con tiempos estimados; falta confirmarlo con la voz real (preparar-largo)",
+    "B10": "1 aviso ritmo/estático con tiempos estimados (cap. 1, bloque 5); falta corregirlo y confirmarlo con la voz real (preparar-largo)",
     "B11": true
   },
   "maquina": {
@@ -113,5 +113,14 @@
     "https://rpp.pe/politica/historia/bicentenario-soldados-del-sur-breve-mirada-al-ejercito-que-llego-en-1820-para-contribuir-con-la-independencia-del-peru-noticia-1349039",
     "https://www.embaperu.ch/wp-content/uploads/2020/07/PISCO-ELQUI-EL-NOMBRE-ENGANOSO.pdf",
     "https://gestion.pe/economia/evidencias-revelan-que-el-pisco-se-vendia-en-sudamerica-antes-de-1733-ano-que-dicen-nacio-en-chile-noticia/"
-  ]
+  ],
+  "confirmacion": {
+    "fecha": "2026-12-22",
+    "alcance": "solo las líneas cambiadas después de la ronda 2; las notas no se recalculan",
+    "cap1_bloque1": "OK: ya no repite la pregunta que contesta la apertura.",
+    "cap1_bloque5_texto": "OK: sujeto claro y hechos ya comprobados (PotatoPro 2008, FAO, Spooner 2005).",
+    "cap1_bloque5_planos": "PENDIENTE: el primer plano nuevo dura ~8,1 s sin cambio visual (máximo 8) y el validador lo avisa como ritmo/estático; con la voz real preparar-largo podría rechazarlo. Arreglo: etiqueta CHILOÉ (lon -73.9, lat -42.6) con aparecerEn \"Chiloé\". 0 errores de cámara y el mismo aviso R3 de antes.",
+    "cap5_etiquetas": "OK: «IQUIQUE · PERÚ EN 1879» y «ANGAMOS · 1879» están en el archivo y son correctas. Iquique era peruana en 1879 y pasó a Chile por el Tratado de Ancón (1883); Angamos fue el 8-10-1879.",
+    "estado": "sigue aprobado; antes de renderizar falta corregir el tramo de 8,1 s del cap. 1, bloque 5"
+  }
 }
