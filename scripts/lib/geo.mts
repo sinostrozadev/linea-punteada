@@ -56,6 +56,25 @@ const redondear = (pts: P[]) => pts.map(([x, y]) => [r5(x), r5(y)] as P);
 /** ¿El anillo cruza el antimeridiano (salto de longitud > 180°)? Fiji, Chukotka… */
 const cruzaAntimeridiano = (pts: P[]) => pts.some((p, i) => i > 0 && Math.abs(p[0] - pts[i - 1][0]) > 180);
 
+/**
+ * Anillo que cruza el antimeridiano → longitudes continuas (Eurasia llega a 190° por Chukotka), para poder recortarlo.
+ * Sin esto se descartaba el continente entero y Europa, Asia y África salían del color del mar (23-12-2026). Si no
+ * cierra sobre sí mismo (rodea un polo), se devuelve igual y se descarta como antes.
+ */
+const desdoblar = (pts: P[]): P[] => {
+  if (!cruzaAntimeridiano(pts)) return pts;
+  let giro = 0;
+  const out = pts.map((p, i) => {
+    if (i > 0) { const d = p[0] - pts[i - 1][0]; if (d > 180) giro -= 360; else if (d < -180) giro += 360; }
+    return [p[0] + giro, p[1]] as P;
+  });
+  if (giro !== 0) return pts;
+  // El anillo puede empezar en la punta de Chukotka: se recentra para que el grueso quede en −180…180.
+  const media = out.reduce((s, p) => s + p[0], 0) / out.length;
+  const corrido = -360 * Math.round(media / 360);
+  return corrido ? out.map((p) => [p[0] + corrido, p[1]] as P) : out;
+};
+
 const intersecta = (pts: P[], [o, s, e, n]: Caja) => {
   // Un anillo que cruza el antimeridiano tiene caja de -180 a 180 y "toca" cualquier recorte: el recorte lo
   // convertía en una franja de borde a borde (líneas blancas horizontales sobre el mapa). Se descarta si la caja
@@ -70,7 +89,9 @@ const poligonosDe = (g: Geometry | null, caja: Caja, tol: number): Poligonos => 
   if (!g) return [];
   const polys = g.type === 'Polygon' ? [(g as Polygon).coordinates] : g.type === 'MultiPolygon' ? (g as MultiPolygon).coordinates : [];
   const out: Poligonos = [];
-  for (const poly of polys) {
+  const dentro = caja[0] > -179 && caja[2] < 179;
+  for (const crudo of polys) {
+    const poly = dentro ? crudo.map((r) => desdoblar(r as P[])) : crudo;
     if (!intersecta(poly[0] as P[], caja)) continue;
     const anillos = poly.filter((r) => !(cruzaAntimeridiano(r as P[]) && caja[0] > -179 && caja[2] < 179))
       .map((r) => redondear(simplificar(recortarAnillo(r as P[], caja), tol))).filter((r) => r.length >= 3).map((r) => [...r, r[0]]);
