@@ -1,0 +1,2250 @@
+{
+ "plantilla": "largo",
+ "id": "largo-duelo-chile-argentina",
+ "titulo": "Chile vs Argentina: 8 rounds con documentos (el último lo decides tú)",
+ "descripcion": "Chile contra Argentina en ocho rounds: el Aconcagua, dos finales, un libro, una fuga, el gas, la ciudad más austral, la guerra que no fue y el manjar (o dulce de leche). El último punto lo pones tú.\n\nLas banderas que hablan son personajes: resumen lo que sostiene cada país, no son citas, salvo donde se dice quién lo dijo.\n\nMapa propio. Voces sintetizadas (contenido sintético).",
+ "hashtags": [
+  "#chile",
+  "#argentina",
+  "#historia",
+  "#dulcedeleche",
+  "#aconcagua"
+ ],
+ "comentario": "¿En tu casa se dice manjar, dulce de leche, arequipe o cajeta? Pon también de qué país eres.",
+ "props": {
+  "id": "largo-duelo-chile-argentina",
+  "formula": "directa",
+  "vozRitmo": "+6%",
+  "acento": "amarillo",
+  "duelo": {
+   "a": {
+    "pais": "CL",
+    "nombre": "CHILE"
+   },
+   "b": {
+    "pais": "AR",
+    "nombre": "ARGENTINA"
+   }
+  },
+  "mapa": {
+   "proyeccion": "globo",
+   "fondo": "relieve",
+   "color": "amarillo",
+   "escala": 1.1,
+   "mostrarContador": false,
+   "mes": 3,
+   "puntos": [
+    {
+     "lon": -70.01,
+     "lat": -32.65,
+     "hito": true
+    },
+    {
+     "lon": -70,
+     "lat": -42
+    },
+    {
+     "lon": -67.61,
+     "lat": -54.93,
+     "hito": true
+    }
+   ]
+  },
+  "apertura": {
+   "texto": "En 2007, Argentina le cortó el gas a Chile en pleno invierno. Nueve años después, Chile le vendió gas a Argentina, por el mismo tubo. Chile contra Argentina: ocho rounds, y en cada uno alguien trae un papel. El último punto lo decides tú.",
+   "tramo": [
+    0,
+    0
+   ],
+   "planos": [
+    {
+     "centro": [
+      -69,
+      -36
+     ],
+     "zoom": 3.9,
+     "entrada": "corte",
+     "deriva": 0.2
+    },
+    {
+     "centro": [
+      -66,
+      -34.5
+     ],
+     "zoom": 4.5,
+     "entrada": "zoom",
+     "deriva": 0.2,
+     "en": "gas"
+    },
+    {
+     "centro": [
+      -69.5,
+      -34
+     ],
+     "zoom": 4.8,
+     "entrada": "zoom",
+     "deriva": 0.2,
+     "en": "Nueve"
+    },
+    {
+     "centro": [
+      -70,
+      -36
+     ],
+     "zoom": 4.4,
+     "entrada": "zoom",
+     "deriva": 0.2,
+     "en": "tubo"
+    },
+    {
+     "centro": [
+      -69,
+      -40
+     ],
+     "zoom": 4,
+     "entrada": "zoom",
+     "deriva": 0.2,
+     "en": "ocho"
+    }
+   ],
+   "areas": [
+    {
+     "pais": "Chile",
+     "color": "rojo",
+     "trama": "plena",
+     "aparecerEn": 0,
+     "quedarse": "siempre"
+    },
+    {
+     "pais": "Argentina",
+     "color": "azul",
+     "trama": "plena",
+     "aparecerEn": 0,
+     "quedarse": "siempre"
+    }
+   ]
+  },
+  "tarjetaTitulo": {
+   "texto": "CHILE VS ARGENTINA: OCHO ROUNDS",
+   "clave": "OCHO ROUNDS"
+  },
+  "capitulos": [
+   {
+    "titulo": "LA MONTAÑA",
+    "bloques": [
+     {
+      "texto": "Round uno: la montaña más alta de América. Se llama Aconcagua, y tiene dueño.",
+      "planos": [
+       {
+        "centro": [
+         -70.01,
+         -32.65
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.01,
+        "lat": -32.65,
+        "texto": "ACONCAGUA",
+        "tipo": "pin",
+        "aparecerEn": "Aconcagua"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Yo. Casi siete mil metros, y todos están en Mendoza.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -70.01,
+         -32.65
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Pero la mejor vista la tengo yo.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -71.2,
+         -32.9
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Suena a picado, pero tiene un testigo famoso. En 1834, Charles Darwin miró la cordillera desde los cerros cercanos a Valparaíso, y anotó que el Aconcagua se veía particularmente magnífico. Estaba a unos ciento cincuenta kilómetros.",
+      "planos": [
+       {
+        "centro": [
+         -71.62,
+         -33.05
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -71.2,
+         -32.95
+        ],
+        "zoom": 6.5,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "cordillera"
+       },
+       {
+        "centro": [
+         -70.6,
+         -32.8
+        ],
+        "zoom": 6.9,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "anotó"
+       },
+       {
+        "centro": [
+         -70.01,
+         -32.65
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "magnífico"
+       },
+       {
+        "centro": [
+         -70.8,
+         -32.9
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "ciento"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -71.62,
+        "lat": -33.05,
+        "texto": "VALPARAÍSO",
+        "tipo": "pin",
+        "aparecerEn": "Valparaíso"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Charles Darwin by G. Richmond.jpg",
+        "buscar": "Charles Darwin by G. Richmond",
+        "pie": "CHARLES DARWIN",
+        "aparecerEn": "Darwin",
+        "duracionSeg": 3.6,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En 2014, un fotógrafo chileno lo retrató dorado, encima de los barcos del puerto. Lo acusaron de usar Photoshop, y terminó bajando la foto. Pero no es truco: en los días muy claros, se ve.",
+      "planos": [
+       {
+        "centro": [
+         -71.62,
+         -33.05
+        ],
+        "zoom": 6.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -71.62,
+         -33.05
+        ],
+        "zoom": 7.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "acusaron"
+       },
+       {
+        "centro": [
+         -70.8,
+         -32.85
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "truco"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Panorámica del Monte Aconcagua sobre Viña del Mar.png",
+        "buscar": "Panorámica del Monte Aconcagua sobre Viña del Mar",
+        "pie": "ACONCAGUA · DESDE VIÑA DEL MAR",
+        "aparecerEn": "Pero",
+        "duracionSeg": 3.6
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Así que la vista es compartida. La cumbre, no: la frontera pasa a unos quince kilómetros. Punto para Argentina.",
+      "planos": [
+       {
+        "centro": [
+         -70.01,
+         -32.65
+        ],
+        "zoom": 6.7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -69.5,
+         -33.5
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Punto"
+       }
+      ],
+      "punto": {
+       "para": "b",
+       "en": "Punto",
+       "texto": "EL ACONCAGUA"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "LAS FINALES",
+    "bloques": [
+     {
+      "texto": "Round dos, y este a Argentina le duele. Santiago, julio de 2015, final de la Copa América. En noventa y nueve años de torneo, Chile no la había ganado nunca.",
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 6.5,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "ganado"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.65,
+        "lat": -33.45,
+        "texto": "SANTIAGO",
+        "tipo": "pin",
+        "aparecerEn": "Santiago"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Copa America 100 Trophy.jpg",
+        "buscar": "Copa America 100 Trophy",
+        "pie": "COPA CENTENARIO · EL TROFEO",
+        "aparecerEn": "noventa",
+        "duracionSeg": 3.4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Ciento veinte minutos sin goles, y se van a penales. Le toca a Alexis Sánchez. Si la mete, se acaba. Y en vez de reventarla, la pica despacito. Chile campeón.",
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 7.9,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Alexis"
+       },
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "campeón"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Fue en tu casa. Quiero la revancha.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "La tuvo al año siguiente, en Nueva Jersey. Otros ciento veinte minutos sin goles, y otra vez penales. Messi tira el suyo por encima del travesaño, y Chile gana de nuevo. Esa noche Messi dice: se terminó para mí la selección.",
+      "planos": [
+       {
+        "centro": [
+         -74.07,
+         40.81
+        ],
+        "zoom": 5.5,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -74.07,
+         40.81
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Messi"
+       },
+       {
+        "centro": [
+         -74.07,
+         40.81
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "selección"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -74.07,
+        "lat": 40.81,
+        "texto": "NUEVA JERSEY",
+        "tipo": "pin",
+        "aparecerEn": "Jersey"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Metlife stadium (Aerial view).jpg",
+        "buscar": "Metlife stadium (Aerial view)",
+        "pie": "ESTADIO METLIFE · NUEVA JERSEY",
+        "aparecerEn": "minutos",
+        "duracionSeg": 3.6
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En agosto ya estaba de vuelta. Y con él gané dos Copas América y un Mundial.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Cierto. Y Chile no ha levantado otra desde entonces. Pero el round era por esas dos finales. Punto para Chile. Uno a uno.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 5.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Punto"
+       }
+      ],
+      "punto": {
+       "para": "a",
+       "en": "Punto",
+       "texto": "DOS FINALES SEGUIDAS"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "EL LIBRO",
+    "bloques": [
+     {
+      "texto": "Round tres: un libro. Se llama Facundo, y es uno de los grandes clásicos de la literatura argentina. Adivina dónde se publicó.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 5.7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "uno"
+       },
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.7,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Adivina"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En mi casa. Por entregas, en un diario de Santiago, en 1845.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Historia de Chile. No. 31. Una tertulia en 1840. (Santiago) LCCN2003670344.jpg",
+        "buscar": "Historia de Chile. No. 31. Una tertulia en 1840. (Santiago) ",
+        "pie": "SANTIAGO · LITOGRAFÍA DE C. GAY",
+        "aparecerEn": "casa",
+        "duracionSeg": 3.4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Lo escribió Domingo Faustino Sarmiento, un argentino que había llegado escapando. Cinco años antes lo golpearon en San Juan, y al día siguiente salió desterrado. En el camino a Chile paró en unos baños, y con un carbón escribió, en francés, que las ideas no se matan.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 6.3,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -68.53,
+         -31.54
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Juan"
+       },
+       {
+        "centro": [
+         -69.6,
+         -32.0
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "camino"
+       },
+       {
+        "centro": [
+         -69,
+         -31.6
+        ],
+        "zoom": 6.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "carbón"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -68.53,
+        "lat": -31.54,
+        "texto": "SAN JUAN",
+        "tipo": "pin",
+        "aparecerEn": "Juan"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Sarmiento (1873).jpg",
+        "buscar": "Sarmiento (1873)",
+        "pie": "DOMINGO F. SARMIENTO · 1873",
+        "aparecerEn": "Sarmiento",
+        "duracionSeg": 3.6,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En Santiago le dieron trabajo: dirigir la primera escuela para formar profesores. Y desde ahí escribió Facundo, contra Rosas, el hombre que gobernaba Buenos Aires.",
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Rosas"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Escuela Normal Superior Jose Abelardo Nuñez.jpg",
+        "buscar": "Escuela Normal Superior Jose Abelardo Nuñez",
+        "pie": "ESCUELA NORMAL · SANTIAGO, HACIA 1900",
+        "aparecerEn": "escuela",
+        "duracionSeg": 3.6
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Muy lindo todo, pero volvió. Y terminó de presidente mío.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Y el día en que murió es hoy el Día del Maestro en Argentina. El autor es argentino, y el tema también. Pero el diario, el trabajo y la imprenta estaban en Santiago. Punto para Chile, que pasa adelante. Dos a uno.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5.1,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "autor"
+       },
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "diario"
+       },
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Punto"
+       }
+      ],
+      "punto": {
+       "para": "a",
+       "en": "Punto",
+       "texto": "FACUNDO, IMPRESO EN SANTIAGO"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "LA FUGA",
+    "bloques": [
+     {
+      "texto": "Round cuatro. Otra fuga, pero en la otra dirección. Verano de 1949. Un senador chileno lleva más de un año escondido, de casa en casa, con barba. Hay orden de detenerlo. En sus papeles dice Antonio Ruiz.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 5,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "1949"
+       },
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "senador"
+       },
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "casa"
+       },
+       {
+        "centro": [
+         -71.5,
+         -37
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "orden"
+       },
+       {
+        "centro": [
+         -72.2,
+         -39.6
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Antonio"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "ANTONIO RUIZ",
+        "sub": "SEGÚN SUS PAPELES",
+        "tipo": "cifra",
+        "icono": "🪪",
+        "aparecerEn": "papeles",
+        "duracionSeg": 3
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Sale a caballo desde el sur de Chile, por una huella que usaban los ladrones de ganado. En un río, los caballos pierden pie y tienen que nadar. El agua casi tapa al suyo. Más adelante, los caballos resbalan en un túnel de roca, y el suyo termina sangrando. Lo contó él mismo.",
+      "planos": [
+       {
+        "centro": [
+         -72.4,
+         -40.13
+        ],
+        "zoom": 6.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -72.1,
+         -40.2
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "huella"
+       },
+       {
+        "centro": [
+         -72,
+         -40.2
+        ],
+        "zoom": 7.7,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "ladrones"
+       },
+       {
+        "centro": [
+         -71.9,
+         -40.2
+        ],
+        "zoom": 8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "río"
+       },
+       {
+        "centro": [
+         -71.9,
+         -40.2
+        ],
+        "zoom": 7.5,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "agua"
+       },
+       {
+        "centro": [
+         -71.8,
+         -40.18
+        ],
+        "zoom": 7.1,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "roca"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -72.4,
+        "lat": -40.13,
+        "texto": "FUTRONO",
+        "tipo": "pin",
+        "aparecerEn": "sur"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Baja de la cordillera en San Martín de los Andes. Ya está en Argentina.",
+      "planos": [
+       {
+        "centro": [
+         -71.35,
+         -40.16
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -71.35,
+        "lat": -40.16,
+        "texto": "SAN MARTÍN DE LOS ANDES",
+        "tipo": "pin",
+        "aparecerEn": "Martín"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:SAN MARTIN DE LOS ANDES LACAR.JPG",
+        "buscar": "SAN MARTIN DE LOS ANDES LACAR",
+        "pie": "SAN MARTÍN DE LOS ANDES · HOY",
+        "aparecerEn": "cordillera",
+        "duracionSeg": 3.6
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Pase, Antonio.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -71.35,
+         -40.16
+        ],
+        "zoom": 6.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "De Buenos Aires siguió a Europa, con el pasaporte de un escritor guatemalteco que se le parecía. Antonio Ruiz era Pablo Neruda. Veintidós años después ganó el Nobel, y en su discurso contó este cruce.",
+      "planos": [
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -30,
+         10
+        ],
+        "zoom": 2.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Europa"
+       },
+       {
+        "centro": [
+         -71.8,
+         -40.1
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "discurso"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Pablo Neruda by Annemarie Heinrich, 1954.jpg",
+        "buscar": "Pablo Neruda by Annemarie Heinrich, 1954",
+        "pie": "PABLO NERUDA · 1954",
+        "aparecerEn": "Neruda",
+        "duracionSeg": 3.6,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Ese Nobel es mío.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 5.9,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "El Nobel, sí. La puerta de salida, no. Punto para Argentina. Dos a dos.",
+      "planos": [
+       {
+        "centro": [
+         -71.35,
+         -40.16
+        ],
+        "zoom": 5.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -68.5,
+         -38
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Punto"
+       }
+      ],
+      "punto": {
+       "para": "b",
+       "en": "Punto",
+       "texto": "LA SALIDA DE NERUDA"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "EL GAS",
+    "bloques": [
+     {
+      "texto": "Round cinco: quién tiene la llave del gas. En los noventa, los dos países firman un acuerdo, y tienden un tubo por encima de la cordillera, desde Mendoza hasta Santiago. Chile se confía. Casi todo el gas que usa viene de Argentina.",
+      "planos": [
+       {
+        "centro": [
+         -69.7,
+         -33.2
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 6.3,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Casi"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -68.85,
+        "lat": -32.9,
+        "texto": "MENDOZA",
+        "tipo": "pin",
+        "aparecerEn": "Mendoza"
+       },
+       {
+        "lon": -70.65,
+        "lat": -33.45,
+        "texto": "SANTIAGO",
+        "tipo": "pin",
+        "aparecerEn": "Santiago"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "GASANDES",
+        "sub": "EL TUBO MENDOZA–SANTIAGO",
+        "tipo": "cifra",
+        "icono": "🔧",
+        "aparecerEn": "tubo",
+        "duracionSeg": 3
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En 2004, a Argentina le empieza a faltar energía, y manda menos. Y en julio de 2007 nieva en Buenos Aires, por primera vez en casi noventa años. Esa misma semana, corta los envíos.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "2007"
+       },
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 5.5,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "corta"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Nieve en Buenos Aires 9 de julio de 2007.JPG",
+        "buscar": "Nieve en Buenos Aires 9 de julio de 2007",
+        "pie": "BUENOS AIRES · 9 DE JULIO DE 2007",
+        "aparecerEn": "nieva",
+        "duracionSeg": 4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Hacía frío. Primero abrigo a los míos.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Teníamos un papel firmado.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Chile aprendió a no depender de una sola llave. Levantó dos puertos para recibir gas en barco. Y en 2016 pasó al revés: Chile le vendió gas a Argentina. Por el mismo tubo.",
+      "planos": [
+       {
+        "centro": [
+         -71.5,
+         -32.77
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -69.7,
+         -33.2
+        ],
+        "zoom": 5.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "revés"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -71.5,
+        "lat": -32.77,
+        "texto": "QUINTERO",
+        "tipo": "pin",
+        "aparecerEn": "puertos"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Visita al Corazón- GNL Quintero.jpg",
+        "buscar": "Visita al Corazón- GNL Quintero",
+        "pie": "BAHÍA DE QUINTERO · GAS EN BARCO",
+        "aparecerEn": "barco",
+        "duracionSeg": 3.6
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "¿Y hoy? El gas argentino volvió. Según el gremio chileno del gas, es cerca del sesenta por ciento de lo que Chile importa. La llave más grande sigue al otro lado. Punto para Argentina. Tres a dos.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -35
+        ],
+        "zoom": 5,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "llave"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "60 %",
+        "sub": "DEL GAS QUE CHILE IMPORTA · AGN, 2026",
+        "tipo": "cifra",
+        "icono": "🔥",
+        "aparecerEn": "sesenta",
+        "duracionSeg": 3.4
+       }
+      ],
+      "punto": {
+       "para": "b",
+       "en": "Punto",
+       "texto": "LA LLAVE DEL GAS"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "EL FIN DEL MUNDO",
+    "bloques": [
+     {
+      "texto": "Round seis. ¿Cuál es la ciudad más austral del mundo?",
+      "planos": [
+       {
+        "centro": [
+         -68.5,
+         -53.5
+        ],
+        "zoom": 5,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Ushuaia, la del fin del mundo. Tengo hasta el letrero, para la foto.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -68.3,
+         -54.8
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -68.3,
+        "lat": -54.8,
+        "texto": "USHUAIA",
+        "tipo": "pin",
+        "aparecerEn": "Ushuaia"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:UshuaiaFinDelMundo.jpg",
+        "buscar": "UshuaiaFinDelMundo",
+        "pie": "EL LETRERO DE USHUAIA",
+        "aparecerEn": "Ushuaia",
+        "duracionSeg": 3.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Mira un poquito más abajo.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -68,
+         -54.9
+        ],
+        "zoom": 7.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Al otro lado del canal Beagle está Puerto Williams. Es chilena, y queda más al sur. Pero tenía un problema: para la estadística de Chile no era ciudad. Era un pueblo.",
+      "planos": [
+       {
+        "centro": [
+         -67.61,
+         -54.93
+        ],
+        "zoom": 8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -67.9,
+         -54.87
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "sur"
+       },
+       {
+        "centro": [
+         -67.61,
+         -54.93
+        ],
+        "zoom": 8.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "ciudad"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -67.61,
+        "lat": -54.93,
+        "texto": "PUERTO WILLIAMS",
+        "tipo": "pin",
+        "aparecerEn": "Williams"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:.00 0499 City of Puerto Williams in Tierra del Fuego (Chile).jpg",
+        "buscar": ".00 0499 City of Puerto Williams in Tierra del Fuego (Chile)",
+        "pie": "PUERTO WILLIAMS · CHILE",
+        "aparecerEn": "problema",
+        "duracionSeg": 3.4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Hasta marzo de 2019. Ese mes, Chile cambió la definición, y para ser ciudad bastó con ser capital de provincia. Puerto Williams lo es. Nadie movió una casa, y para Chile la ciudad más austral del mundo pasó a ser la suya. En Argentina lo discuten hasta hoy.",
+      "planos": [
+       {
+        "centro": [
+         -67.61,
+         -54.93
+        ],
+        "zoom": 8.1,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -69,
+         -53
+        ],
+        "zoom": 5.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "definición"
+       },
+       {
+        "centro": [
+         -67.61,
+         -54.93
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "casa"
+       },
+       {
+        "centro": [
+         -68.3,
+         -54.8
+        ],
+        "zoom": 7.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "discuten"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Así cualquiera. Yo tengo unos ochenta mil habitantes, y ahí al frente no.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -68.3,
+         -54.8
+        ],
+        "zoom": 6.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:2019-11-18 Ushuaia Panorama.jpg",
+        "buscar": "2019-11-18 Ushuaia Panorama",
+        "pie": "USHUAIA · 2019",
+        "aparecerEn": "cualquiera",
+        "duracionSeg": 3.4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Y por gente gana Ushuaia, lejos. Pero el round es por quién queda más al sur, y eso lo dice el mapa. Punto para Chile. Tres a tres.",
+      "planos": [
+       {
+        "centro": [
+         -68,
+         -54.8
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -67.61,
+         -54.93
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Punto"
+       }
+      ],
+      "punto": {
+       "para": "a",
+       "en": "Punto",
+       "texto": "LA MÁS AUSTRAL"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "LA GUERRA QUE NO FUE",
+    "bloques": [
+     {
+      "texto": "Round siete. Hacia 1900, los dos discuten la frontera y se arman. Chile encarga dos acorazados en Inglaterra. Argentina compra dos cruceros en Italia.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -1,
+         53
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Inglaterra"
+       },
+       {
+        "centro": [
+         9,
+         44.4
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "compra"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En 1902 firman otra cosa: que decida un árbitro, y cinco años sin comprar buques. Los que estaban en construcción ya no hacen falta. Chile vende los suyos a los ingleses, y Argentina, a Japón.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         60,
+         30
+        ],
+        "zoom": 2.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "ingleses"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "5 AÑOS",
+        "sub": "SIN COMPRAR BUQUES · PACTOS DE MAYO",
+        "tipo": "cifra",
+        "icono": "⚓",
+        "aparecerEn": "cinco",
+        "duracionSeg": 3.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Dos años después, suben una estatua a la cordillera: un Cristo de siete metros. Va en piezas, en tren hasta donde llega la vía, y el resto en mula. Lo ponen en la frontera misma, a unos tres mil ochocientos metros.",
+      "planos": [
+       {
+        "centro": [
+         -70.07,
+         -32.83
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.07,
+         -32.83
+        ],
+        "zoom": 7.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "frontera"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -70.07,
+        "lat": -32.83,
+        "texto": "CRISTO REDENTOR",
+        "tipo": "pin",
+        "aparecerEn": "frontera"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Inaguración Cristo Redentor de Los Andes.JPG",
+        "buscar": "Inaguración Cristo Redentor de Los Andes",
+        "pie": "LA INAUGURACIÓN · 1904",
+        "aparecerEn": "piezas",
+        "duracionSeg": 3.6,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Mi obispo dijo que primero se caen las montañas.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -70.07,
+         -32.83
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Más o menos. En la inauguración, un obispo chileno dijo que antes se desplomarían las montañas que romperse esa paz.",
+      "planos": [
+       {
+        "centro": [
+         -70.07,
+         -32.83
+        ],
+        "zoom": 7.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Cristo Redentor de los Andes.jpg",
+        "buscar": "Cristo Redentor de los Andes",
+        "pie": "CRISTO REDENTOR · LA FRONTERA",
+        "aparecerEn": "inauguración",
+        "duracionSeg": 3.4,
+        "ajuste": "contenido"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Casi le salió mal: en 1978 estuvieron a horas de una guerra. Pero no la hubo. Las montañas siguen ahí, y el Cristo también. Uno para cada uno. Cuatro a cuatro.",
+      "planos": [
+       {
+        "centro": [
+         -68,
+         -52
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.07,
+         -32.83
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "montañas"
+       }
+      ],
+      "punto": {
+       "para": "ambos",
+       "en": "Uno",
+       "texto": "LA PAZ LA FIRMARON LOS DOS"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "EL FRASCO",
+    "bloques": [
+     {
+      "texto": "Último round. Van empatados, y queda lo que de verdad los separa: lo que va adentro del alfajor.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 5.5,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:DulceDeLeche.jpg",
+        "buscar": "DulceDeLeche",
+        "pie": "DULCE DE LECHE. O MANJAR",
+        "aparecerEn": "Van",
+        "duracionSeg": 3.4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Dulce de leche. Nació en mi campo, en 1829. La cocinera de Rosas se olvidó la leche con azúcar en el fuego.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -58.76,
+         -35.05
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -58.76,
+        "lat": -35.05,
+        "texto": "CAÑUELAS",
+        "tipo": "pin",
+        "aparecerEn": "campo"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "video",
+        "archivo": "File:Milkwatcher Milchklopfer.webm",
+        "buscar": "Milkwatcher Milchklopfer",
+        "pie": "LECHE AL FUEGO",
+        "aparecerEn": "mi",
+        "duracionSeg": 3.4,
+        "desdeSeg": 0
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Se llama manjar. Y no nació de un olvido.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Lo de la olla olvidada es una leyenda, y un historiador argentino encontró una carta que la complica. En 1814, quince años antes, un político de Buenos Aires ya le pedía dulce de leche a un amigo de Córdoba.",
+      "planos": [
+       {
+        "centro": [
+         -64.18,
+         -31.42
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -62,
+         -33.5
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "político"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -64.18,
+        "lat": -31.42,
+        "texto": "CÓRDOBA",
+        "tipo": "pin",
+        "aparecerEn": "Córdoba"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "1814",
+        "sub": "UNA CARTA PIDE DULCE DE LECHE",
+        "tipo": "cifra",
+        "icono": "✉️",
+        "aparecerEn": "1814",
+        "duracionSeg": 3.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Y hay algo más viejo. Un colegio de Mendoza anotó en su libro de gastos unos frascos de manjar traídos de fuera, hace más de trescientos años. Punto para Chile, dirías. Pero en esa época Mendoza también era de Chile.",
+      "planos": [
+       {
+        "centro": [
+         -68.85,
+         -32.9
+        ],
+        "zoom": 7,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -68.85,
+         -32.9
+        ],
+        "zoom": 7.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "gastos"
+       },
+       {
+        "centro": [
+         -69.8,
+         -33
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "traídos"
+       },
+       {
+        "centro": [
+         -68.85,
+         -32.9
+        ],
+        "zoom": 6.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "época"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -68.85,
+        "lat": -32.9,
+        "texto": "MENDOZA",
+        "tipo": "pin",
+        "aparecerEn": "Mendoza"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "¿Y quién es el que más me compra dulce de leche?",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Yo. No se lo cuentes a nadie.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Es cierto. A comienzos de 2025, el principal comprador del dulce de leche argentino era Chile. Y el historiador de la carta cree que la receta no es de ninguno: que vino de Asia, por Filipinas.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "comprador"
+       },
+       {
+        "centro": [
+         -66,
+         -34
+        ],
+        "zoom": 5.3,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "historiador"
+       },
+       {
+        "centro": [
+         121,
+         14.6
+        ],
+        "zoom": 3.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Asia"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": 121,
+        "lat": 14.6,
+        "texto": "FILIPINAS",
+        "tipo": "pin",
+        "aparecerEn": "Filipinas"
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Así que aquí me bajo yo. Este punto lo pones tú.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "punto": {
+       "para": "publico",
+       "en": "punto"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   }
+  ],
+  "cierre": {
+   "texto": "Chile cuatro, Argentina cuatro. Escribe a quién le das el frasco, y cómo se llama en tu casa.",
+   "planos": [
+    {
+     "centro": [
+      -69,
+      -36
+     ],
+     "zoom": 3.9,
+     "entrada": "zoom",
+     "deriva": 0.2
+    },
+    {
+     "centro": [
+      -69,
+      -36
+     ],
+     "zoom": 4.6,
+     "entrada": "zoom",
+     "deriva": 0.2,
+     "en": "frasco"
+    }
+   ],
+   "serie": "CHILE VS ARGENTINA",
+   "pie": "La próxima: Bolivia contra Chile",
+   "segundosFinales": 14
+  },
+  "fuentes": [
+   {
+    "texto": "UIAA: Aconcagua, entero en Argentina",
+    "url": "https://www.theuiaa.org/aconcagua"
+   },
+   {
+    "texto": "Darwin, Viaje del Beagle, cap. XII",
+    "url": "https://www.gutenberg.org/files/944/944-h/944-h.htm"
+   },
+   {
+    "texto": "La Tercera, 2014: la foto del Aconcagua",
+    "url": "https://www.latercera.com/paula/el-fotografo-de-lo-imposible/"
+   },
+   {
+    "texto": "ESPN: final de 2015",
+    "url": "https://espndeportes.espn.com/futbol/reporte/_/juegoId/424357"
+   },
+   {
+    "texto": "FIFA, 27-06-2016: Messi",
+    "url": "https://inside.fifa.com/es/news/messi-se-termino-para-mi-la-seleccion-2803964"
+   },
+   {
+    "texto": "MercoPress, 11-07-2007: el corte de gas",
+    "url": "https://en.mercopress.com/2007/07/11/argentina-cuts-gas-supply-to-chile-as-energy-crisis-worsens"
+   },
+   {
+    "texto": "Ministerio de Energía de Chile, 2016: gas a Argentina",
+    "url": "https://energia.gob.cl/node/19518"
+   },
+   {
+    "texto": "Diario Financiero, 03-03-2026: el 60 % (AGN)",
+    "url": "https://www.df.cl/empresas/energia/gremio-del-gas-natural-asegura-que-sistema-chileno-opera-con-estabilidad-en"
+   },
+   {
+    "texto": "Memoria Chilena: Facundo (1845)",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-93845.html"
+   },
+   {
+    "texto": "Memoria Chilena: Neruda clandestino",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-96372.html"
+   },
+   {
+    "texto": "Neruda, discurso del Nobel",
+    "url": "https://www.nobelprize.org/prizes/literature/1971/neruda/25206-pablo-neruda-nobel-lecture-1971/"
+   },
+   {
+    "texto": "CNN Chile, 2019: Puerto Williams, ciudad",
+    "url": "https://www.cnnchile.com/pais/por-que-puerto-williams-pasara-a-ser-la-ciudad-mas-austral-de-chile/"
+   },
+   {
+    "texto": "Wikipedia: Pactos de Mayo (1902)",
+    "url": "https://es.wikipedia.org/wiki/Pactos_de_Mayo"
+   },
+   {
+    "texto": "Wikipedia: Cristo Redentor",
+    "url": "https://es.wikipedia.org/wiki/Cristo_Redentor_de_los_Andes"
+   },
+   {
+    "texto": "Río Negro: Balmaceda y las cartas de 1814",
+    "url": "https://www.rionegro.com.ar/?p=763802"
+   },
+   {
+    "texto": "Economis: el libro de gastos de Mendoza",
+    "url": "https://economis.com.ar/?p=219065"
+   },
+   {
+    "texto": "Forbes Argentina, 2025: Chile, principal comprador",
+    "url": "https://www.forbesargentina.com/negocios/el-mapa-exportaciones-dulce-leche-chile-brasil-cabeza-ee-uu-como-mercado-gourmet-alto-valor-n79670/amp"
+   }
+  ]
+ }
+}
