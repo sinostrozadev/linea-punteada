@@ -91,13 +91,13 @@ export const ajusteEfectivo = (imagen: { ancho: number; alto: number }, d: Ajust
 const FY_ENCUADRE = { arriba: 0.22, centro: 0.5, abajo: 0.78 } as const;
 
 /** Rectángulo (px) donde se dibuja la foto, antes del Ken Burns. */
-const rectFoto = (W: number, H: number, iw: number, ih: number, modo: 'cubrir' | 'contenido', d: AjusteFoto, anchoPastilla: number) => {
+const rectFoto = (W: number, H: number, iw: number, ih: number, modo: 'cubrir' | 'contenido', d: AjusteFoto, anchoPastilla: number, arriba = 0) => {
   if (modo === 'contenido') {
-    const c = Math.min(W / iw, H / ih);
+    const c = Math.min(W / iw, (H - arriba) / ih);
     const w = iw * c, h = ih * c;
     // En 16:9 la foto se corre a la derecha lo justo para no quedar bajo la pastilla de arriba a la izquierda.
     const cx = W > H ? Math.min(W - w / 2 - 40, Math.max(W / 2, 60 + anchoPastilla + 30 + w / 2)) : W / 2;
-    return { left: cx - w / 2, top: (H - h) / 2, width: w, height: h };
+    return { left: cx - w / 2, top: arriba + (H - arriba - h) / 2, width: w, height: h };
   }
   const z = Math.max(1, d.zoom ?? 1);
   const c = Math.max(W / iw, H / ih) * z;
@@ -141,8 +141,9 @@ const MarcaFoto: React.FC<{ x: number; y: number; texto: string; frame: number; 
  *  - "cubrir": recortada a pantalla completa (con `encuadre`, o `zoom` + `foco` para un detalle de la misma foto).
  *  - "contenido": la foto entera, centrada, sobre una copia de sí misma ampliada, desenfocada y oscurecida.
  * `marcas` dibuja puntos con rótulo pegados a la foto (se mueven con el Ken Burns).
+ * `arriba`: px que ocupa el marcador del duelo; la foto "contenido" va debajo (22-12-2026: les tapaba la cara a Grau y a Cochrane).
  */
-export const FotoMedioCompleta: React.FC<{ imagen: FotoMedio | ImagenResuelta; pie: string; frame: number; frames: number; variante?: number; d?: AjusteFoto; credito?: boolean }> = ({ imagen, pie, frame, frames, variante = 0, d = {}, credito = true }) => {
+export const FotoMedioCompleta: React.FC<{ imagen: FotoMedio | ImagenResuelta; pie: string; frame: number; frames: number; variante?: number; d?: AjusteFoto; credito?: boolean; arriba?: number }> = ({ imagen, pie, frame, frames, variante = 0, d = {}, credito = true, arriba = 0 }) => {
   const { fps, width, height } = useVideoConfig();
   const horizontal = width > height;
   const p = interpolate(frame, [0, Math.max(1, frames)], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
@@ -151,7 +152,7 @@ export const FotoMedioCompleta: React.FC<{ imagen: FotoMedio | ImagenResuelta; p
   const aj: AjusteFoto = { encuadre: imagen.encuadre, ...d };
   const modo = ajusteEfectivo(imagen, aj, horizontal);
   const anchoPastilla = [...pie].length * (horizontal ? 17 : 20) + 64;
-  const r = rectFoto(width, height, imagen.ancho, imagen.alto, modo, aj, anchoPastilla);
+  const r = rectFoto(width, height, imagen.ancho, imagen.alto, modo, aj, anchoPastilla, arriba);
   const contenido = modo === 'contenido';
   // Ken Burns: en "contenido" más suave (la foto entera no debe salirse del cuadro); con zoom de detalle, acercándose.
   const kb = contenido ? (1 + 0.035 * p) * golpe
@@ -165,7 +166,7 @@ export const FotoMedioCompleta: React.FC<{ imagen: FotoMedio | ImagenResuelta; p
       {contenido && (
         <Img src={staticFile(imagen.src)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.18 + 0.04 * p})`, filter: 'blur(38px) brightness(0.42) saturate(0.85)' }} />
       )}
-      <div style={{ position: 'absolute', inset: 0, transform: `scale(${kb}) translateX(${tx}%)`, transformOrigin: contenido ? `${((r.left + r.width / 2) / width) * 100}% 50%` : '50% 50%' }}>
+      <div style={{ position: 'absolute', inset: 0, transform: `scale(${kb}) translateX(${tx}%)`, transformOrigin: contenido ? `${((r.left + r.width / 2) / width) * 100}% ${arriba ? 100 : 50}%` : '50% 50%' }}>
         <Img src={staticFile(imagen.src)} style={{ position: 'absolute', left: r.left, top: r.top, width: r.width, height: r.height, filter: 'saturate(1.08) contrast(1.06)',
           boxShadow: contenido ? '0 0 60px rgba(0,0,0,0.75)' : undefined }} />
         {marcas.length > 0 && (
@@ -186,7 +187,7 @@ export const FotoMedioCompleta: React.FC<{ imagen: FotoMedio | ImagenResuelta; p
  * Todas las entradas de `vis.fotos` que vienen de `medios[]` (tienen `d.medio`), cada una en su ventana de tiempo.
  * Las plantillas la ponen donde ponen sus fotos a pantalla completa (encima del mapa, debajo de los subtítulos).
  */
-export const MediosCompletos: React.FC<{ ventanas: Ventana[]; medios?: MediosResueltos }> = ({ ventanas, medios }) => {
+export const MediosCompletos: React.FC<{ ventanas: Ventana[]; medios?: MediosResueltos; arriba?: number }> = ({ ventanas, medios, arriba }) => {
   const { fps } = useVideoConfig();
   return (
     <>
@@ -195,7 +196,7 @@ export const MediosCompletos: React.FC<{ ventanas: Ventana[]; medios?: MediosRes
         const desde = Math.round(v.desde * fps), frames = Math.max(1, Math.round((v.hasta - v.desde) * fps));
         return (
           <Sequence key={v.id} from={desde} durationInFrames={frames} layout="none">
-            <FrameLocal>{(f) => (m.tipo === 'video' ? <VideoClip video={m} pie={v.d.pie} frame={f} frames={frames} variante={i} /> : <FotoMedioCompleta imagen={m} pie={v.d.pie} frame={f} frames={frames} variante={i} d={{ ajuste: v.d.ajuste, zoom: v.d.zoom, foco: v.d.foco, marcas: v.d.marcas, ...(v.d.encuadre ? { encuadre: v.d.encuadre } : {}) }} />)}</FrameLocal>
+            <FrameLocal>{(f) => (m.tipo === 'video' ? <VideoClip video={m} pie={v.d.pie} frame={f} frames={frames} variante={i} /> : <FotoMedioCompleta imagen={m} pie={v.d.pie} frame={f} frames={frames} variante={i} arriba={arriba} d={{ ajuste: v.d.ajuste, zoom: v.d.zoom, foco: v.d.foco, marcas: v.d.marcas, ...(v.d.encuadre ? { encuadre: v.d.encuadre } : {}) }} />)}</FrameLocal>
           </Sequence>
         );
       })}

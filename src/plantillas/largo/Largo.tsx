@@ -171,7 +171,7 @@ export const Largo: React.FC<PropsLargo> = (props) => {
           </React.Fragment>
         );
       })}
-      <MediosCompletos ventanas={vis.fotos} medios={props.medios as MediosResueltos | undefined} />
+      <MediosCompletos ventanas={vis.fotos} medios={props.medios as MediosResueltos | undefined} arriba={duelo ? 190 : 0} />
       {/* Con una foto en pantalla, la fuente baja un renglón: arriba a la izquierda va la pastilla de la foto. */}
       <Mover dx={0} dy={DY_FUENTE + (foto ? 84 : 0)}>
         {vis.fuentes.map((f) => <TarjetaFuente key={f.id} texto={f.d.texto} t={t} desde={f.desde} hasta={f.hasta} acento={acento} />)}

@@ -1,0 +1,117 @@
+{
+  "id": "largo-duelo-peru-chile",
+  "canal": "linea-punteada",
+  "ronda": 2,
+  "aprobado": true,
+  "titulo": "Perú vs Chile: 6 rounds con documentos (y el último lo decides tú)",
+  "ranura": "2027-01-03T19:00",
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": true,
+    "B4": true,
+    "B5": true,
+    "B6": true,
+    "B7": true,
+    "B8": true,
+    "B9": "no aplica (sin mid-rolls)",
+    "B10": "sin rechazos con tiempos estimados; falta confirmarlo con la voz real (preparar-largo)",
+    "B11": true
+  },
+  "maquina": {
+    "validar_guion": "largo · ~443 s estimados · título 66 chars · schema + cámara + cuadro 0 OK",
+    "camara": "63 planos en 416,0 s, 6,60 s/plano, 1 corte, 0 errores, 1 aviso R3 (escenas[8].planos[1])"
+  },
+  "puntajes": {
+    "gancho": {
+      "nota": 4,
+      "motivo": "Ahora abre con una contradicción clara en dos frases y los países a color en el cuadro 0. No hay pregunta, y la apertura contesta la que hace el round 1 diez segundos después."
+    },
+    "claridad": {
+      "nota": 4,
+      "motivo": "Se sigue sin saber nada. En 1.5 el 'la' de 'Chile sí la ha discutido' queda sin sujeto, porque la frase anterior habla del lago y de Bolivia."
+    },
+    "ritmo": {
+      "nota": 5,
+      "motivo": "63 planos en 416 s (9,1 por minuto, sin contar fotos ni tarjetas), 0 errores y 1 aviso R3: cumple el ancla del 5 (≥ 8 y ≤ 3)."
+    },
+    "giro": {
+      "nota": 4,
+      "motivo": "Papa europea chilena, testigo chileno a favor de Perú, carta y placa, y ahora el papel de 1726 contra el de 1733."
+    },
+    "variedad": {
+      "nota": 4,
+      "motivo": "Molde nuevo; temas ya tratados por el canal."
+    },
+    "cierre": {
+      "nota": 4,
+      "motivo": "Sin aforismo, 72 caracteres, empate y tarea clara. Sin huella visual de hoy."
+    },
+    "referente": {
+      "nota": 3,
+      "motivo": "Más diálogo y humor que Ñerd, sin una escena de arranque ni su detalle visual."
+    }
+  },
+  "promedio": 4,
+  "motivos": [
+    "Los cinco errores de la ronda 1 están corregidos en la voz y en las tablas.",
+    "Comprobado: oficio de San Martín del 13-4-1820 (sin la plata en 15 días, nombrar 'otro general'; también alega mala salud) y préstamo 'mandado a exigir' (Zenteno, 14-4).",
+    "Comprobado: Gestión, con el embajador Gonzalo Gutiérrez: en 1726 se compraron más de 150 'botijas de Aguardiente de Pisco'; expediente en el Archivo General de Indias, Sevilla.",
+    "India: 'llevó el caso a la Corte Suprema' es cierto (notificado el 24-8-2026). Sigue sin haber noticias posteriores al 12-10-2026.",
+    "Trato: en el pisco cada país llega con un papel y con una objeción al del otro. Sin ganador.",
+    "Promedio 4,0 justo. El 5 de ritmo sale del ancla de la rúbrica; en la ronda 1 lo impedían los 4 avisos R3, hoy hay 1."
+  ],
+  "cambios": [
+    "OBLIGATORIO antes de renderizar, 1.5: 'Y Chile sí la ha discutido: en 2008, una ministra dijo que se cultivó primero en Chiloé. Pero la FAO y ese estudio apuntan a los Andes.' → 'Chile también ha peleado la primera papa: en 2008, una ministra dijo que se cultivó primero en Chiloé. Pero la FAO y el estudio de 2005 apuntan a los Andes.'",
+    "OBLIGATORIO antes de publicar: volver a buscar el estado del recurso SLP(C) 26484/2026 y ajustar 6.5 si hubo fallo.",
+    "OPCIONAL 1.1: 'Round uno. ¿De dónde salió la papa? Perú pide la palabra.' → 'Round uno: la primera papa. Perú pide la palabra.' (la apertura ya contestó esa pregunta).",
+    "OPCIONAL: aplanar el aviso R3 de escenas[8].planos[1]."
+  ],
+  "hechos_comprobados": [
+    "FAO: domesticación alrededor del Titicaca hace unos 8.000 años; las variedades de hoy, emparentadas con las chilenas",
+    "USDA-ARS 2008: la papa europea de hoy es chilena en su composición genética; herbarios desde 1700",
+    "Zapiola: sale en mayo de 1824 y no se conocía el baile; vuelve en 1825 y es novedad; Lima proveía las zamacuecas (Memoria Chilena)",
+    "Expedición: Valparaíso, 20-8-1820, bandera chilena (Memoria Chilena); financiada por el Gobierno de Chile (RPP); O'Higgins empeña también su crédito (cronología de Mendoza)",
+    "Inventario de 1733, hacienda La Torre, 'tres botijas de pisco', y la objeción peruana (texto de G. Gutiérrez, PDF abierto y leído)",
+    "India: IPAB 29-11-2018, fallo 7-7-2025 y apelación rechazada 18-3-2026 (texto del fallo); Corte Suprema notifica el recurso de Perú el 24-8-2026, SLP(C) 26484/2026 (LiveLaw)",
+    "Spooner 2005: un solo origen, en Perú, con silvestres y cultivadas (resumen en Europe PMC)",
+    "2019: papas de Darwin de 1834, raíces en los Andes y en Chile, mezcla posterior con las chilenas (Max Planck y NHM)",
+    "'Nieta': Juan Risi, jefe del INIA, 2008 (IPS)",
+    "«No más chilenas», El Nacional, 8-3-1879, y el nombre por la Marina (transcripción); la chilena, la forma más popular en Perú en 1860–70 (Tompkins, citado en Wikipedia)",
+    "8 buques de guerra y 17 transportes; San Martín argentino y Cochrane escocés; bandera decretada en Pisco el 21-10-1820; los dos tercios son de Roberto Mendoza (El Peruano)",
+    "Carta de Grau, 2-6-1879, con anillo y tres fotos (Wikisource); placa leída en la foto: 'CAÍDO EN DEFENSA DE SU PATRIA'",
+    "Pedido peruano de retorno del Huáscar, 2016 (RPP); La Unión pasa a Pisco Elqui por ley de enero de 1936; 'el nombre engañoso' es el título del texto",
+    "Los 21 archivos de Commons de ambos guiones existen y tienen licencia libre",
+    "San Martín, oficio del 13-4-1820: 15 días u 'otro general'",
+    "1726: botijas de 'Aguardiente de Pisco' (Gestión)",
+    "2008: la ministra Hornkohl, papa cultivada primero en Chiloé (PotatoPro)"
+  ],
+  "hechos_no_comprobados": [
+    "Estado del caso en la Corte Suprema de India después del 12-10-2026: sin noticias",
+    "PNAS (texto completo) y Britannica: bloqueados; de Spooner se leyó el resumen",
+    "Fecha y lugar de la muerte de Grau y toma del Huáscar: no se reabrieron los partes oficiales",
+    "Que el puerto de Pisco dio nombre al aguardiente: es postura peruana y así se dice",
+    "Que el PDF de la embajada en Suiza sea publicación oficial: solo se comprobó que está en su sitio",
+    "Los 82 registros de Perú: alegato de parte citado en el fallo"
+  ],
+  "revisor": "opus",
+  "fecha": "2026-12-22",
+  "fuentes_revisor": [
+    "https://www.potatopro.com/es/news/2008/peru-and-chile-each-lay-claim-being-home-potato",
+    "https://www.livelawbiz.com/top-stories/supreme-court-issues-notice-in-embassy-of-perus-plea-against-delhi-hc-ruling-on-pisco-gi-547078",
+    "https://delhihighcourt.nic.in/app/showFileJudgment/CHS18032026LPA5772025_153537.txt",
+    "https://provinciademendoza.ar/MENU=Mendoza&INFO=Jos%C3%A9%20de%20San%20Mart%C3%ADn&ITEM=1820",
+    "https://elcomercio.pe/opinion/columnistas/tarde-independencia-hugo-neira-noticia-602430",
+    "https://elcomercio.pe/ecdata/ayacucho-la-batalla-por-la-libertad-que-consagro-la-independencia-de-un-continente-batalla-de-ayacucho-independencia-del-peru-ejercito-peruano-noticia/",
+    "https://www.memoriachilena.gob.cl/602/w3-article-93131.html",
+    "https://www.memoriachilena.gob.cl/602/w3-article-96311.html",
+    "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es",
+    "https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:16203994&format=json&resultType=core",
+    "https://www.mpg.de/13618613/origins-of-the-european-potato",
+    "https://www.ipsnews.net/?p=30735",
+    "https://rpp.pe/politica/historia/bicentenario-soldados-del-sur-breve-mirada-al-ejercito-que-llego-en-1820-para-contribuir-con-la-independencia-del-peru-noticia-1349039",
+    "https://www.embaperu.ch/wp-content/uploads/2020/07/PISCO-ELQUI-EL-NOMBRE-ENGANOSO.pdf",
+    "https://gestion.pe/economia/evidencias-revelan-que-el-pisco-se-vendia-en-sudamerica-antes-de-1733-ano-que-dicen-nacio-en-chile-noticia/"
+  ]
+}

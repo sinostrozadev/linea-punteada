@@ -96,7 +96,7 @@
     "tipo": "acto",
     "round": "LA PAPA DEL MUNDO",
     "habla": "b",
-    "texto": "Pero la que comen en Europa es, en su genética, chilena. Lo dijo el Departamento de Agricultura de Estados Unidos.",
+    "texto": "Pero en Europa hoy comen la mía. Lo dice su genética, según el Departamento de Agricultura de Estados Unidos.",
     "planos": [
      {
       "centro": [
@@ -220,7 +220,7 @@
     "tipo": "acto",
     "round": "EL PISCO",
     "habla": "a",
-    "texto": "Dos a dos. Entonces hablemos del pisco. Pisco es una ciudad mía. Listo, gané.",
+    "texto": "Dos a dos. Hablemos del pisco. Pisco es una ciudad mía. Listo, gané.",
     "planos": [
      {
       "centro": [
@@ -270,7 +270,7 @@
    },
    {
     "tipo": "hoy",
-    "texto": "En Perú respondieron con otro, de 1726. Y hoy pelean hasta en India: Perú tuvo allá el nombre para él solo, un tribunal se lo quitó, y el caso llegó a la Corte Suprema. Pero eso es India. Aquí, el punto lo pones tú.",
+    "texto": "En Perú respondieron con un papel de 1726, que dice aguardiente de Pisco. Y hoy pelean hasta en India: Perú tuvo allá el nombre para él solo, un tribunal se lo quitó, y el caso llegó a la Corte Suprema. Aquí, el punto lo pones tú.",
     "planos": [
      {
       "centro": [
@@ -329,10 +329,6 @@
     "url": "https://www.sciencenews.org/article/traveling-tubers"
    },
    {
-    "texto": "IPS, 04-08-2008: Hornkohl (99 %) y Juan Risi, INIA Perú",
-    "url": "https://www.ipsnews.net/?p=30735"
-   },
-   {
     "texto": "Max Planck, 2019: Origins of the European potato (Gutaker et al., Nature Ecology & Evolution; muestras de Darwin, 1834)",
     "url": "https://www.mpg.de/13618613/origins-of-the-european-potato"
    },
@@ -353,26 +349,6 @@
     "url": "https://es.wikipedia.org/wiki/Cueca"
    },
    {
-    "texto": "BCN: Decreto con Fuerza de Ley 181 (15-05-1931), zona productora de pisco",
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1040923"
-   },
-   {
-    "texto": "BCN: Decreto 36 de 2009, Día Nacional del Pisco (15 de mayo)",
-    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1002182"
-   },
-   {
-    "texto": "Wikipedia: Pisco Elqui (Ley 5.798 de 1936; antes La Unión)",
-    "url": "https://en.wikipedia.org/wiki/Pisco_Elqui"
-   },
-   {
-    "texto": "EcuRed: Pisco Elqui (ley publicada en 1936)",
-    "url": "https://www.ecured.cu/Pisco_Elqui"
-   },
-   {
-    "texto": "Embajada del Perú en Suiza: Gonzalo Gutiérrez, \"Pisco Elqui, el nombre engañoso\"",
-    "url": "https://www.embaperu.ch/wp-content/uploads/2020/07/PISCO-ELQUI-EL-NOMBRE-ENGANOSO.pdf"
-   },
-   {
     "texto": "BioBioChile, 11-02-2016: Pablo Lacoste y el inventario de La Torre (1733)",
     "url": "https://www.biobiochile.cl/noticias/2016/02/11/argentinian-historian-proves-that-the-pisco-belongs-to-chile.shtml"
    },
@@ -389,18 +365,6 @@
     "url": "https://www.emol.com/noticias/Economia/2025/07/11/1171894/pisco-chileno-denominacion-india.html"
    },
    {
-    "texto": "El Peruano: Día Nacional del Pisco, cuarto domingo de julio",
-    "url": "https://elperuano.pe/noticia/172333-dia-nacional-del-pisco-conozca-como-comprar-y-reconocer-un-autentico-pisco"
-   },
-   {
-    "texto": "Memoria Chilena: Escuadra Libertadora (20-08-1820, más de 4.000 hombres, Cochrane y San Martín, desembarco en Paracas el 8-09)",
-    "url": "https://www.memoriachilena.gob.cl/602/w3-article-93423.html"
-   },
-   {
-    "texto": "Memoria Chilena: Lord Thomas Alexander Cochrane, nacido en Annsfield, Escocia",
-    "url": "https://www.memoriachilena.gob.cl/602/w3-article-726.html"
-   },
-   {
     "texto": "Kukurelo, Revista de la Escuela Superior de Guerra Naval del Perú (2019): 8 buques de guerra, 17 transportes, 4.118 soldados y ~1.600 marinos",
     "url": "https://portal.amelica.org/ameli/journal/262/2621457002/html/"
    },
@@ -411,10 +375,6 @@
    {
     "texto": "RPP (Perú): ejército financiado por el Gobierno de Chile; desembarco en Paracas el 8-09-1820",
     "url": "https://rpp.pe/politica/historia/bicentenario-soldados-del-sur-breve-mirada-al-ejercito-que-llego-en-1820-para-contribuir-con-la-independencia-del-peru-noticia-1349039"
-   },
-   {
-    "texto": "El Peruano (2024): proclamación del 28-07-1821 en la Plaza de Armas",
-    "url": "https://elperuano.pe/noticia/248542"
    },
    {
     "texto": "Alta Corte de Delhi, LPA 577/2025, 18-03-2026: rechaza la apelación de Perú",
@@ -431,10 +391,6 @@
    {
     "texto": "Gestión (Lima): Gonzalo Gutiérrez y los litigios de 1726 y 1729 sobre «aguardiente de Pisco», Archivo General de Indias",
     "url": "https://gestion.pe/economia/evidencias-revelan-que-el-pisco-se-vendia-en-sudamerica-antes-de-1733-ano-que-dicen-nacio-en-chile-noticia/"
-   },
-   {
-    "texto": "PotatoPro, 2008: la ministra chilena Marigen Hornkohl sostiene que la papa se cultivó primero en Chiloé; responde el Centro Internacional de la Papa",
-    "url": "https://www.potatopro.com/es/news/2008/peru-and-chile-each-lay-claim-being-home-potato"
    }
   ],
   "mapa": {

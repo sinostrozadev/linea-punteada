@@ -114,7 +114,7 @@
     "titulo": "LA PRIMERA PAPA",
     "bloques": [
      {
-      "texto": "Round uno. ¿De dónde salió la papa? Perú pide la palabra.",
+      "texto": "Round uno: la primera papa. Perú pide la palabra.",
       "planos": [
        {
         "centro": [
@@ -243,16 +243,26 @@
       ]
      },
      {
-      "texto": "Y Chile sí la ha discutido: en 2008, una ministra dijo que se cultivó primero en Chiloé. Pero la FAO y ese estudio apuntan a los Andes. Punto para Perú. Uno a cero.",
+      "texto": "Chile también ha peleado la primera papa: en 2008, una ministra dijo que se cultivó primero en Chiloé. Pero la FAO y el estudio de 2005 apuntan a los Andes. Punto para Perú. Uno a cero.",
       "planos": [
        {
         "centro": [
-         -73.9,
-         -42.6
+         -73,
+         -40
         ],
-        "zoom": 6,
+        "zoom": 5.6,
         "entrada": "zoom",
         "deriva": 0.2
+       },
+       {
+        "centro": [
+         -69.4,
+         -15.8
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "FAO"
        },
        {
         "centro": [
@@ -262,7 +272,7 @@
         "zoom": 4.4,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "FAO"
+        "en": "Punto"
        }
       ],
       "punto": {
@@ -1028,7 +1038,7 @@
        {
         "lon": -70.15,
         "lat": -20.2,
-        "texto": "IQUIQUE",
+        "texto": "IQUIQUE · PERÚ EN 1879",
         "tipo": "pin",
         "aparecerEn": "cubierta"
        }
@@ -1096,7 +1106,7 @@
        {
         "lon": -70.9,
         "lat": -23.1,
-        "texto": "ANGAMOS",
+        "texto": "ANGAMOS · 1879",
         "tipo": "pin",
         "aparecerEn": "Grau"
        }

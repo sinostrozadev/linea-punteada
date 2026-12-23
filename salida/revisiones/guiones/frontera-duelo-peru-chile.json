@@ -1,0 +1,95 @@
+{
+  "id": "frontera-duelo-peru-chile",
+  "canal": "linea-punteada",
+  "ronda": 2,
+  "aprobado": false,
+  "titulo": "Perú vs Chile: 5 rounds. ¿Quién se lleva el último? 🇵🇪🇨🇱",
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B4": true,
+    "B5": "no aplica (fórmula directa)",
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "229 palabras (tope 230) · ~93,1 s estimados · título 56 chars · schema + fórmula + cámara OK",
+    "camara": "10 planos en 93,5 s, 9,35 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": {
+      "nota": 5,
+      "motivo": "Los dos países a color en el cuadro 0, contradicción y pregunta ('¿Y el pisco?') en 23 palabras: cumple el ancla del 5."
+    },
+    "claridad": {
+      "nota": 4,
+      "motivo": "Se sigue bien, y 'Llegaba de Lima' explica el round del baile. 'Respondieron con otro' no dice qué papel es ni qué dice."
+    },
+    "ritmo": {
+      "nota": 4,
+      "motivo": "0 errores, 0 avisos y ya hay imagen en el viaje y en India. Los planos son largos: 9,35 s de media."
+    },
+    "giro": {
+      "nota": 3,
+      "motivo": "El gancho adelanta la papa europea y el round 2 la repite casi igual. El giro que queda, 1726 contra 1733, no se entiende porque no se dice qué prueba el papel."
+    },
+    "variedad": {
+      "nota": 4,
+      "motivo": "Formato nuevo y buen diálogo entre banderas."
+    },
+    "cierre": {
+      "nota": 4,
+      "motivo": "Pregunta corta y sin ganador. Sin huella visual de hoy."
+    },
+    "referente": {
+      "nota": 3,
+      "motivo": "Claro y con humor, sin el detalle visual del referente."
+    }
+  },
+  "promedio": 3.86,
+  "motivos": [
+    "B3 · 'En Perú respondieron con otro, de 1726' viene después de 'un inventario de 1733': se entiende otro inventario. Lo de 1726 es un expediente de un pleito comercial en la Real Audiencia de Lima (Gestión).",
+    "Lo demás de la ronda 1 está corregido: Bolivia, la Corte Suprema de India, la respuesta peruana y el gancho.",
+    "El round 2 repite casi literal la segunda mitad del gancho. La frase del gancho la propuse yo en la ronda 1: conviene cambiar el round, no el gancho.",
+    "El punto del baile cae en 'novedad', antes de la razón, que es 'Llegaba de Lima'.",
+    "Está a dos frases de pasar: con el papel de 1726 bien dicho se resuelve B3 y el giro puede subir."
+  ],
+  "cambios": [
+    "OBLIGATORIO escena 7: 'En Perú respondieron con otro, de 1726.' → 'En Perú respondieron con un papel de 1726, que dice aguardiente de Pisco.'",
+    "OBLIGATORIO escena 2: 'Pero la que comen en Europa es, en su genética, chilena. Lo dijo el Departamento de Agricultura de Estados Unidos.' → 'Pero en Europa hoy comen la mía. Lo dice su genética, según el Departamento de Agricultura de Estados Unidos.'",
+    "Para no pasar de 230 palabras: escena 7, 'Pero eso es India. Aquí, el punto lo pones tú.' → 'Aquí, el punto lo pones tú.'; escena 5, 'Entonces hablemos del pisco.' → 'Hablemos del pisco.'",
+    "OPCIONAL escena 3: punto.en 'novedad' → 'Lima'.",
+    "OPCIONAL fuentes: siguen varias que el Short no usa (DFL 181, Día del Pisco ×2, Pisco Elqui ×2, Hornkohl, Cochrane, proclamación de Lima).",
+    "Antes de publicar: volver a buscar el estado del recurso en la Corte Suprema de India."
+  ],
+  "hechos_comprobados": [
+    "FAO: domesticación alrededor del Titicaca hace unos 8.000 años; las variedades de hoy, emparentadas con las chilenas",
+    "USDA-ARS 2008: la papa europea de hoy es chilena en su composición genética; herbarios desde 1700",
+    "Zapiola: sale en mayo de 1824 y no se conocía el baile; vuelve en 1825 y es novedad; Lima proveía las zamacuecas (Memoria Chilena)",
+    "Expedición: Valparaíso, 20-8-1820, bandera chilena (Memoria Chilena); financiada por el Gobierno de Chile (RPP); O'Higgins empeña también su crédito (cronología de Mendoza)",
+    "Inventario de 1733, hacienda La Torre, 'tres botijas de pisco', y la objeción peruana (texto de G. Gutiérrez, PDF abierto y leído)",
+    "India: IPAB 29-11-2018, fallo 7-7-2025 y apelación rechazada 18-3-2026 (texto del fallo); Corte Suprema notifica el recurso de Perú el 24-8-2026, SLP(C) 26484/2026 (LiveLaw)",
+    "1726: botijas de 'Aguardiente de Pisco' en un pleito de la Real Audiencia de Lima (Gestión)"
+  ],
+  "hechos_no_comprobados": [
+    "Estado del caso en la Corte Suprema de India después del 12-10-2026: sin noticias",
+    "Origen peruano de la zamacueca: es tradición y tesis (Memoria Chilena), y así se dice"
+  ],
+  "observacion": "En el video de prueba de la versión anterior (e8843ab) el cierre mostraba '¿Y LA ARENA?' y 'LA LÍNEA EN EL AGUA', textos de src/plantillas/frontera/ejemplo.json. La versión actual trae remateEtiquetas: []; mirar el cierre del próximo render.",
+  "revisor": "opus",
+  "fecha": "2026-12-22",
+  "fuentes_revisor": [
+    "https://www.livelawbiz.com/top-stories/supreme-court-issues-notice-in-embassy-of-perus-plea-against-delhi-hc-ruling-on-pisco-gi-547078",
+    "https://delhihighcourt.nic.in/app/showFileJudgment/CHS18032026LPA5772025_153537.txt",
+    "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es",
+    "https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/",
+    "https://www.memoriachilena.gob.cl/602/w3-article-96311.html",
+    "https://www.memoriachilena.gob.cl/602/w3-article-93131.html",
+    "https://provinciademendoza.ar/MENU=Mendoza&INFO=Jos%C3%A9%20de%20San%20Mart%C3%ADn&ITEM=1820",
+    "https://rpp.pe/politica/historia/bicentenario-soldados-del-sur-breve-mirada-al-ejercito-que-llego-en-1820-para-contribuir-con-la-independencia-del-peru-noticia-1349039",
+    "https://www.embaperu.ch/wp-content/uploads/2020/07/PISCO-ELQUI-EL-NOMBRE-ENGANOSO.pdf",
+    "https://www.ipsnews.net/?p=30735",
+    "https://gestion.pe/economia/evidencias-revelan-que-el-pisco-se-vendia-en-sudamerica-antes-de-1733-ano-que-dicen-nacio-en-chile-noticia/"
+  ]
+}
