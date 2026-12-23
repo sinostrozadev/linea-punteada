@@ -222,3 +222,15 @@
 ya público). Repuestos por API; para que cupieran salieron 5 fuentes secundarias en Beagle y 1 repetida en Tacna, más líneas de dominio público. Desde
 `d59d798` se quitan primero las de dominio público y avisa si cae un CC BY. Guion de largo: unas 17 fuentes de texto corto como máximo.
 Duelo Perú vs Chile `oNNvFGigAmE`: programado dom 03-01 19:00.
+
+### 2026-12-23 · Órdenes de la sesión principal sobre los duelos
+- **Short `frontera-duelo-peru-chile`: descartado.** Dos rechazos con bloqueante no tienen ronda 3. Lo reemplaza una pieza nueva, `frontera-duelo-papa-darwin` (un
+  solo round, la papa: el pisco ya salió como Short el 08-12). Si el revisor la aprueba sale el dom 03-01 12:00; si no, el duelo sale sin tráiler.
+- **Los cuatro duelos pasan a domingo 19:00: 03, 10, 17 y 24-01.** El 10-01 es domingo. Vistas a los 5 días: los seis domingos anteriores a Tacna, mediana 9,5 (5 a 16);
+  el único jueves (Huáscar), 24. Con un solo jueves, y con un tráiler de 11 mil vistas, no se puede decir que el jueves rinda más. El primero ya sale en
+  domingo: mantener el día deja comparar los cuatro. Se elimina el extra del mié 13-01.
+- **Corte:** el lun 25-01 se leen los tres primeros (≥ 7 días cada uno) y el cuarto el lun 01-02, con el mismo umbral. Si no pasan, el dom 31-01 entra la reserva 1.
+- **Desde el segundo duelo, más de 8 minutos** (rounds con réplica, sin relleno). Reemplaza el rango de 330 s de la entrada del 22-12.
+- **Créditos CC BY:** revisados los siete largos públicos anteriores a Tacna contra lo que usó cada render: ninguno perdió créditos (43 de 43). Nada que reponer.
+- **Short del jue 24 18:00 (`gJoC1c5xeVA`):** precisión sobre el plazo de quince días agregada a la descripción y a la pregunta de estreno. Fuente: oficio de San
+  Martín a O'Higgins, 13-04-1820 (cronología del Gobierno de Mendoza). No se volvió a renderizar.

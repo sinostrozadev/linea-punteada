@@ -11,7 +11,7 @@ Dos países, un marcador y un documento por punto. Vale en el Short (`frontera`)
 - Reglas que exige el validador: el marcador termina en EMPATE y el último punto es `publico`. El canal no declara ganador.
 - Reglas del guion: cada punto tiene fuente en `contenido/verificaciones/`; ninguna batalla ni muerto vale un punto; si un tercer país
   comparte el hecho (Bolivia y el Titicaca), se dice.
-- Duración del largo: 330–630 s. Umbrales y cómo revertir: `docs/DECISIONES.md` 2026-12-22.
+- Duración del largo: más de 8:00 y hasta 630 s desde el segundo duelo (el validador acepta desde 330 s). Umbrales y cómo revertir: `docs/DECISIONES.md` 2026-12-22 y 23.
 - **Fotos con marcador:** en 16:9 las fotos "contenido" van debajo del marcador (`arriba` en `Medios.tsx`). Mirar las hojas de `fotogramas.yml` antes de
   mandar la pieza a `contenido/semana/`: el 22-12 el marcador tapaba las caras de Grau y Cochrane y ningún validador lo vio.
 - **Mapa actual, hecho antiguo:** si el lugar cambió de país, la etiqueta lo dice ("IQUIQUE · PERÚ EN 1879").
