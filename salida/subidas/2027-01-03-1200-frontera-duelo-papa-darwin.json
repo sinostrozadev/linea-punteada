@@ -1,0 +1,24 @@
+{
+  "clave": "2027-01-03-1200-frontera-duelo-papa-darwin",
+  "videoId": "rPwOMcWDbSI",
+  "titulo": "¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱",
+  "publishAt": "2027-01-03T15:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-23T03:48:45.840Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/51239962187",
+  "subidoAqui": true,
+  "comentario": "¿Cuál es el mejor plato con papas de tu país? Di el plato y el país.",
+  "hoja": "salida/revisiones/hojas/2026-12-23-frontera-duelo-papa-darwin.jpg",
+  "verificado": {
+    "videoId": "rPwOMcWDbSI",
+    "titulo": "¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-03T15:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M7S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-23T03:48:45.839Z"
+  }
+}
