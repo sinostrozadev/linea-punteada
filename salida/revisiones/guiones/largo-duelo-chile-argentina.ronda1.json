@@ -1,0 +1,129 @@
+{
+  "id": "largo-duelo-chile-argentina",
+  "canal": "linea-punteada",
+  "ronda": 1,
+  "aprobado": false,
+  "titulo": "Chile vs Argentina: 8 rounds con documentos (el último lo decides tú)",
+  "ranura": "2027-01-10T19:00",
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B4": true,
+    "B5": true,
+    "B6": false,
+    "B7": true,
+    "B8": "cumple la excepción del duelo (330–630 s): ~552 s estimados, 1.248 palabras",
+    "B9": "no aplica (sin mid-rolls)",
+    "B10": "1 aviso ritmo/estático con tiempos estimados: cap. 5, 4:26, 9,9 s sin cambio visual (máx. 8)",
+    "B11": true
+  },
+  "maquina": {
+    "validar_guion": "largo · ~552 s estimados · título 69 chars · schema + cámara + cuadro 0 OK · 1 aviso ritmo/estático",
+    "camara": "111 planos en 520,5 s, 4,69 s/plano, 1 corte, 0 errores, 10 avisos R3"
+  },
+  "puntajes": {
+    "gancho": {
+      "nota": 4,
+      "motivo": "El corte de 2007 y la venta de 2016 son una contradicción clara en dos frases, con los dos países a color en el cuadro 0. No hay pregunta."
+    },
+    "claridad": {
+      "nota": 4,
+      "motivo": "Se sigue sin saber nada. Fallan 'llegado arrancando' (chilenismo) y el round del gas, que no dice qué se disputa hasta el punto."
+    },
+    "ritmo": {
+      "nota": 3,
+      "motivo": "12,8 planos por minuto y 0 errores, pero 10 avisos R3 de diente de sierra (el ancla del 5 admite 3) y un tramo estático de 9,9 s."
+    },
+    "giro": {
+      "nota": 4,
+      "motivo": "Gas de vuelta, clásico argentino impreso en Santiago, Antonio Ruiz es Neruda, Mendoza era de Chile. Buenos y con dato."
+    },
+    "variedad": {
+      "nota": 3,
+      "motivo": "La segunda mitad de la apertura y la entrada del último round son casi las de Perú vs Chile, una semana antes. Los puntos alternan AR-CL-AR-CL-AR-CL: desde el round 4 se adivina quién gana."
+    },
+    "cierre": {
+      "nota": 4,
+      "motivo": "Empate, tarea doble y fácil de contestar, 92 caracteres, sin aforismo."
+    },
+    "referente": {
+      "nota": 3,
+      "motivo": "Más diálogo y humor que Ñerd; sin escena de arranque ni su detalle visual."
+    }
+  },
+  "motivos": [
+    "B3 · 5.2: en el discurso del Nobel, el caballo no sale sangrando del río. Cruzan el río y después, en un túnel de roca, los caballos resbalan y ahí sangra 'de narices y patas'. El guion une dos escenas y se las atribuye a él.",
+    "B3 · 8.4: Tomás de Anchorena fue elegido diputado en 1815. En 1814 no era 'un diputado': Río Negro lo identifica por el cargo que tuvo después. Además, la carta se conoce solo por el historiador Balmaceda y la voz no lo dice.",
+    "B6 · 6.5 y 6.7: el narrador da por hecho que la ciudad más austral 'cambió de país'. Es la definición estadística chilena, y Argentina lo discute (polémica de julio de 2025). Además, la pregunta del round era por la CIUDAD, no por quién está más al sur. El punto se sostiene si se da por latitud.",
+    "4.6: 'Todo en esta historia es argentino, menos la imprenta' contradice al propio guion: el diario, la escuela y el trabajo eran chilenos.",
+    "7.2: los buques no 'venían en camino': estaban en construcción.",
+    "3: el punto a quien cortó el gas parece un premio al corte porque el round nunca dice que se juega la llave.",
+    "Trato general equilibrado: cada país tiene réplica en casi todos los rounds, 4 a 4, sin muertos ni batallas que sumen.",
+    "Con las correcciones y la cámara aplanada a ≤ 3 avisos puede pasar en la ronda 2."
+  ],
+  "cambios": [
+    "OBLIGATORIO 5.2: 'El agua casi tapa al suyo. Según contó él mismo, el animal salió sangrando.' → 'El agua casi tapa al suyo. Más adelante, los caballos resbalan en un túnel de roca, y el suyo termina sangrando. Lo contó él mismo.' (mantiene 'contó', que usa un plano).",
+    "OBLIGATORIO 8.4: 'Lo de la olla olvidada es una leyenda, y hay una carta que la complica. En 1814, quince años antes, un diputado ya le encargaba dulce de leche a un amigo de Córdoba.' → 'Lo de la olla olvidada es una leyenda, y un historiador argentino encontró una carta que la complica. En 1814, quince años antes, un político de Buenos Aires ya le pedía dulce de leche a un amigo de Córdoba.' Cambiar el plano con en: 'diputado' por 'político'.",
+    "OBLIGATORIO 8.8, por el cambio anterior: 'Y un historiador argentino cree que la receta no es de ninguno: que vino de Asia, por Filipinas.' → 'Y el historiador de la carta cree que la receta no es de ninguno: que vino de Asia, por Filipinas.'",
+    "OBLIGATORIO 6.5: 'Nadie movió una casa, y la ciudad más austral del mundo cambió de país.' → 'Nadie movió una casa, y para Chile la ciudad más austral del mundo pasó a ser la suya. En Argentina lo discuten hasta hoy.'",
+    "OBLIGATORIO 6.7: 'Pero la pregunta era quién está más al sur. Punto para Chile.' → 'Pero este round es por quién queda más al sur, y eso lo dice el mapa. Punto para Chile.' No escribir 'este punto' antes: el buscador de palabras no distingue mayúsculas y sumaría antes de tiempo.",
+    "OBLIGATORIO 4.6: 'Todo en esta historia es argentino, menos la imprenta.' → 'El autor es argentino, y el tema también. Pero el diario, el trabajo y la imprenta estaban en Santiago.'",
+    "OBLIGATORIO 4.3: 'un argentino que había llegado arrancando' → 'un argentino que había llegado escapando'.",
+    "OBLIGATORIO 7.2: 'Los que venían en camino ya no hacen falta.' → 'Los que estaban en construcción ya no hacen falta.'",
+    "OBLIGATORIO 3.1: 'Round tres: el gas.' → 'Round tres: quién tiene la llave del gas.'",
+    "OBLIGATORIO cámara: bajar los avisos R3 de 10 a 3 o menos (escenas 5, 6, 7, 14, 20 ×2, 35, 45 y 51 del informe de camara.mts), quitando planos o manteniendo el zoom; y cortar el tramo de 9,9 s del cap. 5 (4:26) con una etiqueta o un plano. Confirmar con preparar-largo.",
+    "OBLIGATORIO apertura, para no repetir la de Perú vs Chile: 'Chile contra Argentina, en ocho rounds, y cada punto lleva su documento. Menos el último: ese lo pones tú.' → 'Chile contra Argentina: ocho rounds, y en cada uno alguien trae un papel. El último punto lo decides tú.' (mantiene 'ocho', que usa un plano).",
+    "OPCIONAL 8.1: 'Último round. Van empatados, y queda lo que de verdad los separa: lo que va adentro del alfajor.' → 'Round ocho, y aquí se rompen familias: ¿qué va adentro del alfajor?' (en Perú vs Chile el último round empieza igual). La foto entra en 'Van': moverla a 'Round'.",
+    "OPCIONAL: romper la alternancia de puntos cambiando el orden, por ejemplo Aconcagua (AR), fuga (AR), finales (CL), libro (CL), gas (AR), fin del mundo (CL). Obliga a rehacer los marcadores hablados y 'Otra fuga'.",
+    "OPCIONAL 3.5: 'Por los mismos tubos.' → 'Por el mismo tubo.' (la apertura y 3.1 hablan de uno; GasAndes basta). 'Levantó dos puertos' → 'Levantó dos terminales'.",
+    "OPCIONAL fuentes: la página citada de los Pactos de Mayo no dice a quién se vendieron los buques. Cambiar una secundaria por Swiftsure-class o Kasuga-class, sin pasar de 17.",
+    "OPCIONAL: el retrato 'Cristo Redentor de los Andes.jpg' mide 531×800; mirar si se ve blando a 1080p. Revisar en fotogramas que el marcador no tape caras (Darwin, Sarmiento, Neruda)."
+  ],
+  "hechos_comprobados": [
+    "Darwin, cap. XII, 23-7-1834: desde los cerros vecinos, 'The volcano of Aconcagua is particularly magnificent' (Gutenberg)",
+    "Foto de junio de 2014, 'gigante dorado', acusación de Photoshop y '¡Tuve que retirar la foto!' (La Tercera)",
+    "Messi: 'Se terminó para mí la selección' (FIFA)",
+    "11-07-2007: Argentina suspende los envíos de gas; no se dice si fue total (MercoPress)",
+    "2016: gas de Chile a Argentina por GasAndes y Norandino (Ministerio de Energía, notas de mayo y junio); la nota habla de exportar, suministro e intercambio",
+    "AGN: cerca del 60 % del gas importado llega desde Argentina (DF, 3-3-2026)",
+    "Facundo: folletín de El Progreso del 2-5 al 21-6-1845 y libro ese año en Santiago (Memoria Chilena)",
+    "Neruda: río a nado, caballo casi cubierto y sangrado posterior en un túnel de roca (discurso del Nobel en español); clandestinidad y orden de detención (Memoria Chilena)",
+    "Puerto Williams: cambio del INE, capital provincial, desde marzo de 2019; antes, poblado (CNN Chile, BioBio)",
+    "Pactos de Mayo: arbitraje y cinco años sin aumentar armamento naval, incluidas naves en construcción (Wikipedia); ventas a Gran Bretaña y Japón (resultados de búsqueda sobre Swiftsure y Nisshin)",
+    "Cristo: casi 7 m, 13-3-1904, tren y mulas, frase del obispo Jara en la inauguración (Wikipedia)",
+    "Dulce de leche: carta de 1814 y origen asiático según Balmaceda (Río Negro); Anchorena, diputado electo en 1815 (Wikipedia ES y EN)",
+    "Libro del Colegio de Mendoza, 1693–1712, 'importación de varios frascos de manjar' (Economis)",
+    "Chile, principal comprador en el 1.er trimestre de 2025: 33,57 % del valor (Forbes Argentina)",
+    "Los archivos de Commons existen y tienen licencia libre (API)"
+  ],
+  "hechos_no_comprobados": [
+    "No reabiertos; me apoyo en las tablas del canal: resultado y penales de 2015, Copas de 2021 y 2024, nevada de 2007, golpes y carbón de Sarmiento, Día del Maestro, pasaporte de Asturias, población de Ushuaia, Cuyo hasta 1776 y 1978",
+    "Que los frascos de Mendoza cruzaran la cordillera: Economis dice 'importación' y sitúa el origen en Chile; el trayecto sale de la tabla",
+    "El original de la carta de 1814: solo se conoce por entrevistas a Balmaceda",
+    "Hojas de fotogramas: no se renderizó"
+  ],
+  "revisor": "opus",
+  "fecha": "2026-12-22",
+  "fuentes_revisor": [
+    "https://www.gutenberg.org/files/944/944-h/944-h.htm",
+    "https://www.latercera.com/paula/el-fotografo-de-lo-imposible/",
+    "https://inside.fifa.com/es/news/messi-se-termino-para-mi-la-seleccion-2803964",
+    "https://en.mercopress.com/2007/07/11/argentina-cuts-gas-supply-to-chile-as-energy-crisis-worsens",
+    "https://energia.gob.cl/node/19518",
+    "https://energia.gob.cl/node/19543",
+    "https://www.df.cl/empresas/energia/gremio-del-gas-natural-asegura-que-sistema-chileno-opera-con-estabilidad-en",
+    "https://www.memoriachilena.gob.cl/602/w3-article-93845.html",
+    "https://www.memoriachilena.gob.cl/602/w3-article-96372.html",
+    "https://www.nobelprize.org/prizes/literature/1971/neruda/25206-pablo-neruda-nobel-lecture-1971/",
+    "https://www.cnnchile.com/pais/por-que-puerto-williams-pasara-a-ser-la-ciudad-mas-austral-de-chile/",
+    "https://www.biobiochile.cl/noticias/nacional/region-de-magallanes/2019/05/30/argentinos-admiten-derrota-reconocen-a-puerto-williams-como-la-ciudad-mas-austral-del-mundo.shtml",
+    "https://es.wikipedia.org/wiki/Pactos_de_Mayo",
+    "https://es.wikipedia.org/wiki/Cristo_Redentor_de_los_Andes",
+    "https://www.rionegro.com.ar/?p=763802",
+    "https://es.wikipedia.org/wiki/Tom%C3%A1s_de_Anchorena",
+    "https://economis.com.ar/?p=219065",
+    "https://www.forbesargentina.com/negocios/el-mapa-exportaciones-dulce-leche-chile-brasil-cabeza-ee-uu-como-mercado-gourmet-alto-valor-n79670/amp"
+  ],
+  "promedio": 3.57
+}

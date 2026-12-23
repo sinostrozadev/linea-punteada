@@ -51,7 +51,7 @@
    ]
   },
   "apertura": {
-   "texto": "En 2007, Argentina le cortó el gas a Chile en pleno invierno. Nueve años después, Chile le vendió gas a Argentina, por el mismo tubo. Chile contra Argentina, en ocho rounds, y cada punto lleva su documento. Menos el último: ese lo pones tú.",
+   "texto": "En 2007, Argentina le cortó el gas a Chile en pleno invierno. Nueve años después, Chile le vendió gas a Argentina, por el mismo tubo. Chile contra Argentina: ocho rounds, y en cada uno alguien trae un papel. El último punto lo decides tú.",
    "tramo": [
     0,
     0
@@ -330,7 +330,7 @@
          -69.5,
          -33.5
         ],
-        "zoom": 5.4,
+        "zoom": 7.3,
         "entrada": "zoom",
         "deriva": 0.2,
         "en": "Punto"
@@ -463,7 +463,7 @@
          -74.07,
          40.81
         ],
-        "zoom": 5,
+        "zoom": 5.5,
         "entrada": "zoom",
         "deriva": 0.2
        },
@@ -567,252 +567,17 @@
     ]
    },
    {
-    "titulo": "EL GAS",
-    "bloques": [
-     {
-      "texto": "Round tres: el gas. En los noventa, los dos países firman un acuerdo, y tienden un tubo por encima de la cordillera, desde Mendoza hasta Santiago. Chile se confía. Casi todo el gas que usa viene de Argentina.",
-      "planos": [
-       {
-        "centro": [
-         -69.7,
-         -33.2
-        ],
-        "zoom": 6.4,
-        "entrada": "zoom",
-        "deriva": 0.2
-       },
-       {
-        "centro": [
-         -69,
-         -36
-        ],
-        "zoom": 4.8,
-        "entrada": "zoom",
-        "deriva": 0.2,
-        "en": "Casi"
-       }
-      ],
-      "etiquetas": [
-       {
-        "lon": -68.85,
-        "lat": -32.9,
-        "texto": "MENDOZA",
-        "tipo": "pin",
-        "aparecerEn": "Mendoza"
-       },
-       {
-        "lon": -70.65,
-        "lat": -33.45,
-        "texto": "SANTIAGO",
-        "tipo": "pin",
-        "aparecerEn": "Santiago"
-       }
-      ],
-      "tarjetas": [
-       {
-        "texto": "GASANDES",
-        "sub": "EL TUBO MENDOZA–SANTIAGO",
-        "tipo": "cifra",
-        "icono": "🔧",
-        "aparecerEn": "tubo",
-        "duracionSeg": 3
-       }
-      ],
-      "tramo": [
-       0,
-       0
-      ]
-     },
-     {
-      "texto": "En 2004, a Argentina le empieza a faltar energía, y manda menos. Y en julio de 2007 nieva en Buenos Aires, por primera vez en casi noventa años. Esa misma semana, corta los envíos.",
-      "planos": [
-       {
-        "centro": [
-         -69,
-         -36
-        ],
-        "zoom": 4.8,
-        "entrada": "zoom",
-        "deriva": 0.2
-       },
-       {
-        "centro": [
-         -58.4,
-         -34.6
-        ],
-        "zoom": 5.6,
-        "entrada": "zoom",
-        "deriva": 0.2,
-        "en": "2007"
-       },
-       {
-        "centro": [
-         -69,
-         -36
-        ],
-        "zoom": 4.6,
-        "entrada": "zoom",
-        "deriva": 0.2,
-        "en": "corta"
-       }
-      ],
-      "medios": [
-       {
-        "tipo": "foto",
-        "archivo": "File:Nieve en Buenos Aires 9 de julio de 2007.JPG",
-        "buscar": "Nieve en Buenos Aires 9 de julio de 2007",
-        "pie": "BUENOS AIRES · 9 DE JULIO DE 2007",
-        "aparecerEn": "nieva",
-        "duracionSeg": 4
-       }
-      ],
-      "tramo": [
-       0,
-       0
-      ]
-     },
-     {
-      "texto": "Hacía frío. Primero abrigo a los míos.",
-      "habla": "b",
-      "planos": [
-       {
-        "centro": [
-         -58.4,
-         -34.6
-        ],
-        "zoom": 6,
-        "entrada": "zoom",
-        "deriva": 0.2
-       }
-      ],
-      "tramo": [
-       0,
-       0
-      ]
-     },
-     {
-      "texto": "Teníamos un papel firmado.",
-      "habla": "a",
-      "planos": [
-       {
-        "centro": [
-         -70.65,
-         -33.45
-        ],
-        "zoom": 6,
-        "entrada": "zoom",
-        "deriva": 0.2
-       }
-      ],
-      "tramo": [
-       0,
-       0
-      ]
-     },
-     {
-      "texto": "Chile aprendió a no depender de una sola llave. Levantó dos puertos para recibir gas en barco. Y en 2016 pasó al revés: Chile le vendió gas a Argentina. Por los mismos tubos.",
-      "planos": [
-       {
-        "centro": [
-         -71.5,
-         -32.77
-        ],
-        "zoom": 6.6,
-        "entrada": "zoom",
-        "deriva": 0.2
-       },
-       {
-        "centro": [
-         -69.7,
-         -33.2
-        ],
-        "zoom": 5.8,
-        "entrada": "zoom",
-        "deriva": 0.2,
-        "en": "revés"
-       }
-      ],
-      "etiquetas": [
-       {
-        "lon": -71.5,
-        "lat": -32.77,
-        "texto": "QUINTERO",
-        "tipo": "pin",
-        "aparecerEn": "puertos"
-       }
-      ],
-      "medios": [
-       {
-        "tipo": "foto",
-        "archivo": "File:Visita al Corazón- GNL Quintero.jpg",
-        "buscar": "Visita al Corazón- GNL Quintero",
-        "pie": "BAHÍA DE QUINTERO · GAS EN BARCO",
-        "aparecerEn": "barco",
-        "duracionSeg": 3.6
-       }
-      ],
-      "tramo": [
-       0,
-       0
-      ]
-     },
-     {
-      "texto": "¿Y hoy? El gas argentino volvió. Según el gremio chileno del gas, es cerca del sesenta por ciento de lo que Chile importa. La llave más grande sigue al otro lado. Punto para Argentina. Dos a uno.",
-      "planos": [
-       {
-        "centro": [
-         -69,
-         -35
-        ],
-        "zoom": 5,
-        "entrada": "zoom",
-        "deriva": 0.2
-       },
-       {
-        "centro": [
-         -58.4,
-         -34.6
-        ],
-        "zoom": 4.8,
-        "entrada": "zoom",
-        "deriva": 0.2,
-        "en": "llave"
-       }
-      ],
-      "tarjetas": [
-       {
-        "texto": "60 %",
-        "sub": "DEL GAS QUE CHILE IMPORTA · AGN, 2026",
-        "tipo": "cifra",
-        "icono": "🔥",
-        "aparecerEn": "sesenta",
-        "duracionSeg": 3.4
-       }
-      ],
-      "punto": {
-       "para": "b",
-       "en": "Punto",
-       "texto": "LA LLAVE DEL GAS"
-      },
-      "tramo": [
-       0,
-       0
-      ]
-     }
-    ]
-   },
-   {
     "titulo": "EL LIBRO",
     "bloques": [
      {
-      "texto": "Round cuatro: un libro. Se llama Facundo, y es uno de los grandes clásicos de la literatura argentina. Adivina dónde se publicó.",
+      "texto": "Round tres: un libro. Se llama Facundo, y es uno de los grandes clásicos de la literatura argentina. Adivina dónde se publicó.",
       "planos": [
        {
         "centro": [
          -69,
          -36
         ],
-        "zoom": 4.6,
+        "zoom": 5.7,
         "entrada": "zoom",
         "deriva": 0.2
        },
@@ -824,7 +589,17 @@
         "zoom": 5,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "grandes"
+        "en": "uno"
+       },
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.7,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Adivina"
        }
       ],
       "tramo": [
@@ -863,14 +638,14 @@
       ]
      },
      {
-      "texto": "Lo escribió Domingo Faustino Sarmiento, un argentino que había llegado arrancando. Cinco años antes lo golpearon en San Juan, y al día siguiente salió desterrado. En el camino a Chile paró en unos baños, y con un carbón escribió, en francés, que las ideas no se matan.",
+      "texto": "Lo escribió Domingo Faustino Sarmiento, un argentino que había llegado escapando. Cinco años antes lo golpearon en San Juan, y al día siguiente salió desterrado. En el camino a Chile paró en unos baños, y con un carbón escribió, en francés, que las ideas no se matan.",
       "planos": [
        {
         "centro": [
          -69,
          -36
         ],
-        "zoom": 4.8,
+        "zoom": 6.3,
         "entrada": "zoom",
         "deriva": 0.2
        },
@@ -988,7 +763,7 @@
       ]
      },
      {
-      "texto": "Y el día en que murió es hoy el Día del Maestro en Argentina. Todo en esta historia es argentino, menos la imprenta. Punto para Chile. Dos a dos.",
+      "texto": "Y el día en que murió es hoy el Día del Maestro en Argentina. El autor es argentino, y el tema también. Pero el diario, el trabajo y la imprenta estaban en Santiago. Punto para Chile, que pasa adelante. Dos a uno.",
       "planos": [
        {
         "centro": [
@@ -1001,13 +776,33 @@
        },
        {
         "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5.1,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "autor"
+       },
+       {
+        "centro": [
          -70.65,
          -33.45
         ],
         "zoom": 6,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "imprenta"
+        "en": "diario"
+       },
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Punto"
        }
       ],
       "punto": {
@@ -1026,14 +821,14 @@
     "titulo": "LA FUGA",
     "bloques": [
      {
-      "texto": "Round cinco. Otra fuga, pero en la otra dirección. Verano de 1949. Un senador chileno lleva más de un año escondido, de casa en casa, con barba. Hay orden de detenerlo. En sus papeles dice Antonio Ruiz.",
+      "texto": "Round cuatro. Otra fuga, pero en la otra dirección. Verano de 1949. Un senador chileno lleva más de un año escondido, de casa en casa, con barba. Hay orden de detenerlo. En sus papeles dice Antonio Ruiz.",
       "planos": [
        {
         "centro": [
-         -70.65,
-         -33.45
+         -69,
+         -36
         ],
-        "zoom": 6,
+        "zoom": 5,
         "entrada": "zoom",
         "deriva": 0.2
        },
@@ -1042,7 +837,17 @@
          -70.65,
          -33.45
         ],
-        "zoom": 6.8,
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "1949"
+       },
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 6.6,
         "entrada": "zoom",
         "deriva": 0.2,
         "en": "senador"
@@ -1066,6 +871,16 @@
         "entrada": "zoom",
         "deriva": 0.2,
         "en": "orden"
+       },
+       {
+        "centro": [
+         -72.2,
+         -39.6
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Antonio"
        }
       ],
       "tarjetas": [
@@ -1084,7 +899,7 @@
       ]
      },
      {
-      "texto": "Sale a caballo desde el sur de Chile, por una huella que usaban los ladrones de ganado. En un río, los caballos pierden pie y tienen que nadar. El agua casi tapa al suyo. Según contó él mismo, el animal salió sangrando.",
+      "texto": "Sale a caballo desde el sur de Chile, por una huella que usaban los ladrones de ganado. En un río, los caballos pierden pie y tienen que nadar. El agua casi tapa al suyo. Más adelante, los caballos resbalan en un túnel de roca, y el suyo termina sangrando. Lo contó él mismo.",
       "planos": [
        {
         "centro": [
@@ -1140,10 +955,10 @@
          -71.8,
          -40.18
         ],
-        "zoom": 7.2,
+        "zoom": 7.1,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "contó"
+        "en": "roca"
        }
       ],
       "etiquetas": [
@@ -1274,7 +1089,7 @@
          -70.65,
          -33.45
         ],
-        "zoom": 5.4,
+        "zoom": 5.9,
         "entrada": "zoom",
         "deriva": 0.2
        }
@@ -1285,7 +1100,7 @@
       ]
      },
      {
-      "texto": "El Nobel, sí. La puerta de salida, no. Punto para Argentina. Tres a dos.",
+      "texto": "El Nobel, sí. La puerta de salida, no. Punto para Argentina. Dos a dos.",
       "planos": [
        {
         "centro": [
@@ -1311,6 +1126,241 @@
        "para": "b",
        "en": "Punto",
        "texto": "LA SALIDA DE NERUDA"
+      },
+      "tramo": [
+       0,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "EL GAS",
+    "bloques": [
+     {
+      "texto": "Round cinco: quién tiene la llave del gas. En los noventa, los dos países firman un acuerdo, y tienden un tubo por encima de la cordillera, desde Mendoza hasta Santiago. Chile se confía. Casi todo el gas que usa viene de Argentina.",
+      "planos": [
+       {
+        "centro": [
+         -69.7,
+         -33.2
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 6.3,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Casi"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -68.85,
+        "lat": -32.9,
+        "texto": "MENDOZA",
+        "tipo": "pin",
+        "aparecerEn": "Mendoza"
+       },
+       {
+        "lon": -70.65,
+        "lat": -33.45,
+        "texto": "SANTIAGO",
+        "tipo": "pin",
+        "aparecerEn": "Santiago"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "GASANDES",
+        "sub": "EL TUBO MENDOZA–SANTIAGO",
+        "tipo": "cifra",
+        "icono": "🔧",
+        "aparecerEn": "tubo",
+        "duracionSeg": 3
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "En 2004, a Argentina le empieza a faltar energía, y manda menos. Y en julio de 2007 nieva en Buenos Aires, por primera vez en casi noventa años. Esa misma semana, corta los envíos.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 5.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "2007"
+       },
+       {
+        "centro": [
+         -69,
+         -36
+        ],
+        "zoom": 5.5,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "corta"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Nieve en Buenos Aires 9 de julio de 2007.JPG",
+        "buscar": "Nieve en Buenos Aires 9 de julio de 2007",
+        "pie": "BUENOS AIRES · 9 DE JULIO DE 2007",
+        "aparecerEn": "nieva",
+        "duracionSeg": 4
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Hacía frío. Primero abrigo a los míos.",
+      "habla": "b",
+      "planos": [
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Teníamos un papel firmado.",
+      "habla": "a",
+      "planos": [
+       {
+        "centro": [
+         -70.65,
+         -33.45
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "Chile aprendió a no depender de una sola llave. Levantó dos puertos para recibir gas en barco. Y en 2016 pasó al revés: Chile le vendió gas a Argentina. Por los mismos tubos.",
+      "planos": [
+       {
+        "centro": [
+         -71.5,
+         -32.77
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -69.7,
+         -33.2
+        ],
+        "zoom": 5.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "revés"
+       }
+      ],
+      "etiquetas": [
+       {
+        "lon": -71.5,
+        "lat": -32.77,
+        "texto": "QUINTERO",
+        "tipo": "pin",
+        "aparecerEn": "puertos"
+       }
+      ],
+      "medios": [
+       {
+        "tipo": "foto",
+        "archivo": "File:Visita al Corazón- GNL Quintero.jpg",
+        "buscar": "Visita al Corazón- GNL Quintero",
+        "pie": "BAHÍA DE QUINTERO · GAS EN BARCO",
+        "aparecerEn": "barco",
+        "duracionSeg": 3.6
+       }
+      ],
+      "tramo": [
+       0,
+       0
+      ]
+     },
+     {
+      "texto": "¿Y hoy? El gas argentino volvió. Según el gremio chileno del gas, es cerca del sesenta por ciento de lo que Chile importa. La llave más grande sigue al otro lado. Punto para Argentina. Tres a dos.",
+      "planos": [
+       {
+        "centro": [
+         -69,
+         -35
+        ],
+        "zoom": 5,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
+       {
+        "centro": [
+         -58.4,
+         -34.6
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "llave"
+       }
+      ],
+      "tarjetas": [
+       {
+        "texto": "60 %",
+        "sub": "DEL GAS QUE CHILE IMPORTA · AGN, 2026",
+        "tipo": "cifra",
+        "icono": "🔥",
+        "aparecerEn": "sesenta",
+        "duracionSeg": 3.4
+       }
+      ],
+      "punto": {
+       "para": "b",
+       "en": "Punto",
+       "texto": "LA LLAVE DEL GAS"
       },
       "tramo": [
        0,
@@ -1455,14 +1505,14 @@
       ]
      },
      {
-      "texto": "Hasta marzo de 2019. Ese mes, Chile cambió la definición, y para ser ciudad bastó con ser capital de provincia. Puerto Williams lo es. Nadie movió una casa, y la ciudad más austral del mundo cambió de país.",
+      "texto": "Hasta marzo de 2019. Ese mes, Chile cambió la definición, y para ser ciudad bastó con ser capital de provincia. Puerto Williams lo es. Nadie movió una casa, y para Chile la ciudad más austral del mundo pasó a ser la suya. En Argentina lo discuten hasta hoy.",
       "planos": [
        {
         "centro": [
          -67.61,
          -54.93
         ],
-        "zoom": 7.4,
+        "zoom": 8.1,
         "entrada": "zoom",
         "deriva": 0.2
        },
@@ -1485,6 +1535,16 @@
         "entrada": "zoom",
         "deriva": 0.2,
         "en": "casa"
+       },
+       {
+        "centro": [
+         -68.3,
+         -54.8
+        ],
+        "zoom": 7.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "discuten"
        }
       ],
       "tramo": [
@@ -1522,7 +1582,7 @@
       ]
      },
      {
-      "texto": "Y por gente gana Ushuaia, lejos. Pero la pregunta era quién está más al sur. Punto para Chile. Tres a tres.",
+      "texto": "Y por gente gana Ushuaia, lejos. Pero el round es por quién queda más al sur, y eso lo dice el mapa. Punto para Chile. Tres a tres.",
       "planos": [
        {
         "centro": [
@@ -1598,7 +1658,7 @@
       ]
      },
      {
-      "texto": "En 1902 firman otra cosa: que decida un árbitro, y cinco años sin comprar buques. Los que venían en camino ya no hacen falta. Chile vende los suyos a los ingleses, y Argentina, a Japón.",
+      "texto": "En 1902 firman otra cosa: que decida un árbitro, y cinco años sin comprar buques. Los que estaban en construcción ya no hacen falta. Chile vende los suyos a los ingleses, y Argentina, a Japón.",
       "planos": [
        {
         "centro": [
@@ -1777,7 +1837,7 @@
          -69,
          -36
         ],
-        "zoom": 4.4,
+        "zoom": 5.5,
         "entrada": "zoom",
         "deriva": 0.2
        }
@@ -1856,7 +1916,7 @@
       ]
      },
      {
-      "texto": "Lo de la olla olvidada es una leyenda, y hay una carta que la complica. En 1814, quince años antes, un diputado ya le encargaba dulce de leche a un amigo de Córdoba.",
+      "texto": "Lo de la olla olvidada es una leyenda, y un historiador argentino encontró una carta que la complica. En 1814, quince años antes, un político de Buenos Aires ya le pedía dulce de leche a un amigo de Córdoba.",
       "planos": [
        {
         "centro": [
@@ -1875,7 +1935,7 @@
         "zoom": 5.2,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "diputado"
+        "en": "político"
        }
       ],
       "etiquetas": [
@@ -1903,7 +1963,7 @@
       ]
      },
      {
-      "texto": "Y hay algo más viejo. Un colegio de Mendoza anotó en su libro de gastos unos frascos de manjar que llegaron por la cordillera, hace más de trescientos años. Punto para Chile, dirías. Pero en esa época Mendoza también era de Chile.",
+      "texto": "Y hay algo más viejo. Un colegio de Mendoza anotó en su libro de gastos unos frascos de manjar chileno, hace más de trescientos años. Punto para Chile, dirías. Pero en esa época Mendoza también era de Chile.",
       "planos": [
        {
         "centro": [
@@ -1932,7 +1992,7 @@
         "zoom": 6,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "cordillera"
+        "en": "chileno"
        },
        {
         "centro": [
@@ -1998,7 +2058,7 @@
       ]
      },
      {
-      "texto": "Es cierto. A comienzos de 2025, el principal comprador del dulce de leche argentino era Chile. Y un historiador argentino cree que la receta no es de ninguno: que vino de Asia, por Filipinas.",
+      "texto": "Es cierto. A comienzos de 2025, el principal comprador del dulce de leche argentino era Chile. Y el historiador de la carta cree que la receta no es de ninguno: que vino de Asia, por Filipinas.",
       "planos": [
        {
         "centro": [
@@ -2024,7 +2084,7 @@
          -66,
          -34
         ],
-        "zoom": 4.6,
+        "zoom": 5.3,
         "entrada": "zoom",
         "deriva": 0.2,
         "en": "historiador"

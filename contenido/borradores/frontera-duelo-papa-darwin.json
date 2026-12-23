@@ -57,6 +57,22 @@
      "aparecerEn": 0,
      "quedarse": "siempre"
     }
+   ],
+   "etiquetas": [
+    {
+     "lon": -75,
+     "lat": -9,
+     "texto": "PERÚ",
+     "tipo": "pin",
+     "aparecerEn": 0
+    },
+    {
+     "lon": -70.8,
+     "lat": -33,
+     "texto": "CHILE",
+     "tipo": "pin",
+     "aparecerEn": 0
+    }
    ]
   },
   "escenas": [
@@ -74,6 +90,15 @@
       "zoom": 5.4,
       "entrada": "zoom",
       "deriva": 0.2
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -69.4,
+      "lat": -15.8,
+      "texto": "LAGO TITICACA",
+      "tipo": "pin",
+      "aparecerEn": "Titicaca"
      }
     ],
     "medios": [
@@ -102,6 +127,15 @@
       "deriva": 0.2
      }
     ],
+    "etiquetas": [
+     {
+      "lon": -73.9,
+      "lat": -42.6,
+      "texto": "CHILOÉ",
+      "tipo": "pin",
+      "aparecerEn": "mía"
+     }
+    ],
     "medios": [
      {
       "tipo": "foto",
@@ -115,7 +149,7 @@
    },
    {
     "tipo": "acto",
-    "texto": "¿Quién tiene razón? Darwin pasó por Chile a los veinticinco años, en un viaje alrededor del mundo, y se llevó unas papas. Terminaron secas en un herbario, y ahí las encontraron casi dos siglos después.",
+    "texto": "¿Quién tiene razón? Darwin pasó por Chile a los veinticinco años, en un viaje alrededor del mundo, y se llevó unas papas. Terminaron secas en un herbario inglés, y casi dos siglos después alguien quiso leer su ADN.",
     "planos": [
      {
       "centro": [
@@ -150,7 +184,7 @@
    },
    {
     "tipo": "giro",
-    "texto": "En 2019 leyeron su ADN, y lo compararon con el de papas europeas antiguas. Primero llegó a Europa la de los Andes. Después se mezcló con la chilena. Sin las papas de Darwin, dice el herbario que las guarda, no se habría podido confirmar.",
+    "texto": "En 2019 salió el resultado, comparado con papas europeas antiguas. Primero llegó a Europa la de los Andes. Después se mezcló con la chilena. Sin las papas de Darwin, dice el herbario que las guarda, no se habría podido confirmar.",
     "planos": [
      {
       "centro": [
@@ -170,6 +204,26 @@
       "entrada": "zoom",
       "deriva": 0.2,
       "en": "Andes"
+     },
+     {
+      "centro": [
+       -73.9,
+       -42.6
+      ],
+      "zoom": 5.6,
+      "entrada": "zoom",
+      "deriva": 0.2,
+      "en": "chilena"
+     },
+     {
+      "centro": [
+       0,
+       51
+      ],
+      "zoom": 4.6,
+      "entrada": "zoom",
+      "deriva": 0.2,
+      "en": "herbario"
      }
     ],
     "etiquetas": [
@@ -179,6 +233,27 @@
       "texto": "EUROPA",
       "tipo": "pin",
       "aparecerEn": "europeas"
+     },
+     {
+      "lon": -72,
+      "lat": -13.5,
+      "texto": "ANDES DEL PERÚ",
+      "tipo": "pin",
+      "aparecerEn": "Andes"
+     },
+     {
+      "lon": -73.9,
+      "lat": -42.6,
+      "texto": "CHILOÉ",
+      "tipo": "pin",
+      "aparecerEn": "chilena"
+     },
+     {
+      "lon": 0.12,
+      "lat": 52.2,
+      "texto": "HERBARIO DE CAMBRIDGE",
+      "tipo": "pin",
+      "aparecerEn": "herbario"
      }
     ]
    },
@@ -204,12 +279,51 @@
     "planos": [
      {
       "centro": [
+       -77,
+       -12
+      ],
+      "zoom": 5.4,
+      "entrada": "zoom",
+      "deriva": 0.2
+     },
+     {
+      "centro": [
+       5,
+       48
+      ],
+      "zoom": 4.4,
+      "entrada": "zoom",
+      "deriva": 0.2,
+      "en": "platos"
+     },
+     {
+      "centro": [
        -71.5,
        -27
       ],
-      "zoom": 4,
+      "zoom": 3.9,
       "entrada": "zoom",
-      "deriva": 0.2
+      "deriva": 0.2,
+      "en": "nieta"
+     }
+    ],
+    "etiquetas": [
+     {
+      "lon": -77.03,
+      "lat": -12.05,
+      "texto": "LIMA",
+      "tipo": "pin",
+      "aparecerEn": "instituto"
+     }
+    ],
+    "tarjetas": [
+     {
+      "texto": "«NIETA»",
+      "sub": "INIA DEL PERÚ, 2008",
+      "tipo": "cifra",
+      "icono": "🥔",
+      "aparecerEn": "2008",
+      "duracionSeg": 3
      }
     ],
     "punto": {

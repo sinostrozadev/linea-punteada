@@ -1,0 +1,85 @@
+{
+  "id": "frontera-duelo-papa-darwin",
+  "canal": "linea-punteada",
+  "ronda": 1,
+  "aprobado": false,
+  "titulo": "¿La papa es peruana o chilena? La pista la guardó Darwin 🇵🇪🇨🇱",
+  "ranura": "2027-01-03T12:00",
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B4": "no aplica (fórmula directa: la fuente no va en la voz; están en `fuentes`)",
+    "B5": "no aplica (fórmula directa)",
+    "B6": true,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "185 palabras · ~75,3 s estimados · título 61 chars · schema + fórmula + cámara OK",
+    "camara": "9 planos en 75,7 s, 8,41 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": {
+      "nota": 4,
+      "motivo": "Países a color, 19 palabras, Darwin como sorpresa. Falta decir qué prueba la pista."
+    },
+    "claridad": {
+      "nota": 3,
+      "motivo": "Se entiende al oído, pero Titicaca, Chiloé, Perú y Chile no llevan etiqueta en el mapa, y Chiloé no se nombra en la voz."
+    },
+    "ritmo": {
+      "nota": 3,
+      "motivo": "0 errores y 0 avisos, pero 9 planos en 75 s y dos tramos sin cambio visual que estimo en más de 10 s: el final del giro y la escena 'hoy'."
+    },
+    "giro": {
+      "nota": 4,
+      "motivo": "La andina llegó primero y después se mezcló con la chilena: da algo de razón a los dos."
+    },
+    "variedad": {
+      "nota": 4,
+      "motivo": "Un solo objeto y un personaje conocido, con diálogo. Repite el round 2 del largo, lógico en un tráiler."
+    },
+    "cierre": {
+      "nota": 4,
+      "motivo": "Abuela o nieta: se contesta en una palabra y sale de una frase real. Sin ganador."
+    },
+    "referente": {
+      "nota": 3,
+      "motivo": "Más humor que el referente, menos detalle visual."
+    }
+  },
+  "motivos": [
+    "B3 · escena 3: 'ahí las encontraron casi dos siglos después' sugiere papas perdidas. Las muestras estaban en el Herbario de la Universidad de Cambridge, que las conserva; lo nuevo fue estudiar su ADN.",
+    "Lo demás se sostiene: europeas de 1650–1750 cercanas a las andinas, mezcla posterior con las chilenas, 88 muestras con las de Darwin (resumen del artículo), y la frase del herbario (Max Planck).",
+    "Imparcial: cada país tiene su argumento y el narrador no da el punto. Bolivia aparece.",
+    "contenido/reserva/frontera-papa-peru-chile.json cuenta lo mismo (Darwin, nieta, 2005 y 2008): si sale este, no usarlo cerca.",
+    "Está a pocas correcciones de pasar."
+  ],
+  "cambios": [
+    "OBLIGATORIO escena 3: 'Terminaron secas en un herbario, y ahí las encontraron casi dos siglos después.' → 'Terminaron secas en un herbario inglés, y casi dos siglos después alguien quiso leer su ADN.'",
+    "OBLIGATORIO escena 4, para no repetir ADN: 'En 2019 leyeron su ADN, y lo compararon con el de papas europeas antiguas.' → 'En 2019 salió el resultado, comparado con papas europeas antiguas.'",
+    "OBLIGATORIO visual: etiquetas PERÚ y CHILE en el gancho, LAGO TITICACA en la escena 1 (en 'Titicaca') y CHILOÉ en la 2.",
+    "OBLIGATORIO visual: cortar los tramos largos. Giro: etiqueta o tarjeta en 'mezcló' y otra en 'Darwin' (por ejemplo '1834 · PAPAS DE DARWIN'). Escena 'hoy': tarjeta '2008 · «NIETA»' en '2008' y plano o etiqueta en 'Europa'.",
+    "OPCIONAL gancho: 'y la mejor pista llevaba guardada desde 1834' → 'y una de las mejores pistas estaba guardada desde 1834' ('la mejor' es opinión nuestra).",
+    "OPCIONAL escena 2: 'Pero en Europa comen la mía.' → 'Pero en Europa comen la mía, la de Chiloé.'",
+    "OPCIONAL título: 'La pista la guardó Darwin' → 'La pista la recogió Darwin' (la guardó el herbario).",
+    "OPCIONAL remate: quitar la coma de 'la abuela peruana, o la nieta chilena' para que la voz no corte."
+  ],
+  "hechos_comprobados": [
+    "Max Planck 2019: sin las muestras de Darwin de 1834 no se habría determinado con certeza la ascendencia chilena; lo dice Beverley Glover, del herbario de Cambridge",
+    "Gutaker et al. 2019 (resumen en Europe PMC): europeas de 1650–1750 cercanas a las andinas; después se mezclaron con genotipos chilenos; 88 individuos, incluidos los de Darwin",
+    "Las cuatro fotos de Commons existen y tienen licencia libre (API)"
+  ],
+  "hechos_no_comprobados": [
+    "No reabiertos en esta ronda; comprobados el 2026-12-22 en la revisión de largo-duelo-peru-chile: FAO (Titicaca, 8.000 años), USDA 2008 y 'nieta' de Juan Risi (IPS)",
+    "Edad de Darwin: 25 años por cálculo con su nacimiento (12-2-1809)",
+    "Duración real de los tramos sin cambio visual: estimada por palabras, sin render"
+  ],
+  "revisor": "opus",
+  "fecha": "2026-12-22",
+  "fuentes_revisor": [
+    "https://www.mpg.de/13618613/origins-of-the-european-potato",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/s41559-019-0921-3&format=json&resultType=core"
+  ],
+  "promedio": 3.57
+}
