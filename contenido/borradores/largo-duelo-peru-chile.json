@@ -38,7 +38,7 @@
     {
      "lon": -69.4,
      "lat": -15.8,
-     "etiqueta": "TITICACA"
+     "hito": true
     },
     {
      "lon": -72,
@@ -47,7 +47,7 @@
     {
      "lon": -73.9,
      "lat": -42.6,
-     "etiqueta": "CHILOÉ"
+     "hito": true
     }
    ]
   },
@@ -318,7 +318,7 @@
       ]
      },
      {
-      "texto": "La mía ya venía lista. Es de Chiloé, en el sur, y allá los días de verano también son largos.",
+      "texto": "La mía conoce esos días. Es de Chiloé, en el sur, y allá los veranos también son largos.",
       "habla": "b",
       "planos": [
        {
@@ -396,7 +396,7 @@
       ]
      },
      {
-      "texto": "Más tarde, otro equipo lo quiso comprobar, y le faltaban papas chilenas antiguas. Las había juntado un joven inglés que pasó por Chile en 1834. Se llamaba Charles Darwin.",
+      "texto": "En 2019, otro equipo lo revisó con papas que un joven inglés recogió en Chile en 1834. Se llamaba Charles Darwin. ¿El resultado? La europea tiene raíces en los dos lados. Primero llegó la de los Andes, y después se mezcló con la chilena.",
       "planos": [
        {
         "centro": [
@@ -409,13 +409,23 @@
        },
        {
         "centro": [
-         -73.5,
-         -41.5
+         -73,
+         -26
         ],
-        "zoom": 6,
+        "zoom": 4.4,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "faltaban"
+        "en": "resultado"
+       },
+       {
+        "centro": [
+         -73,
+         -32
+        ],
+        "zoom": 5,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "después"
        }
       ],
       "tarjetas": [
@@ -590,7 +600,8 @@
         "buscar": "Zamacueca-Chile",
         "pie": "LA ZAMACUECA · CARO, 1873",
         "aparecerEn": "Zapiola",
-        "duracionSeg": 4
+        "duracionSeg": 4,
+        "ajuste": "contenido"
        }
       ],
       "tramo": [
@@ -732,7 +743,8 @@
         "buscar": "Zarpe de la Primera Escuadra Nacional",
         "pie": "ESCUADRA DE CHILE, 1818 · SOMERSCALES",
         "aparecerEn": "barcos",
-        "duracionSeg": 4
+        "duracionSeg": 4,
+        "ajuste": "contenido"
        }
       ],
       "tramo": [
@@ -1228,7 +1240,7 @@
       ]
      },
      {
-      "texto": "El papel lo publicó el historiador Pablo Lacoste, y en Perú lo discuten. Y el pueblo se llama así desde 1936. Antes era La Unión. Un texto que publicó la embajada peruana en Suiza lo llama «el nombre engañoso».",
+      "texto": "El papel lo publicó el historiador Pablo Lacoste, y en Perú lo discuten: dicen que ahí Pisco es el lugar de donde venían las botijas. Y el pueblo se llama así desde 1936. Antes era La Unión. Un texto que publicó la embajada peruana en Suiza lo llama «el nombre engañoso».",
       "planos": [
        {
         "centro": [
@@ -1238,6 +1250,16 @@
         "zoom": 7.6,
         "entrada": "zoom",
         "deriva": 0.2
+       },
+       {
+        "centro": [
+         -70.49,
+         -30.12
+        ],
+        "zoom": 6.6,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "lugar"
        },
        {
         "centro": [
@@ -1276,7 +1298,7 @@
       ]
      },
      {
-      "texto": "Los jueces tampoco ayudan mucho. En 2018, India le dio el nombre solo a Perú. En 2025, un tribunal de Delhi dijo que los dos pueden usarlo, siempre que la etiqueta diga de dónde viene.",
+      "texto": "Afuera también pelearon. En 2018, India le dio el nombre solo a Perú. En 2025, un tribunal de Delhi dijo que no: que la etiqueta tiene que decir de dónde viene cada uno. Perú apeló, y en marzo de 2026 perdió. Pero eso vale en India.",
       "planos": [
        {
         "centro": [
@@ -1306,6 +1328,16 @@
         "entrada": "zoom",
         "deriva": 0.2,
         "en": "Delhi"
+       },
+       {
+        "centro": [
+         77.2,
+         28.6
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "apeló"
        }
       ],
       "etiquetas": [
@@ -1319,8 +1351,8 @@
       ],
       "tarjetas": [
        {
-        "texto": "2018 · 2025",
-        "sub": "DOS DECISIONES EN INDIA",
+        "texto": "2018 → 2026",
+        "sub": "TRES DECISIONES EN INDIA",
         "tipo": "cifra",
         "icono": "⚖️",
         "aparecerEn": "2018",
@@ -1504,6 +1536,14 @@
    {
     "texto": "El Peruano (2025): el 9 de diciembre, aniversario de Ayacucho, es el Día del Ejército del Perú",
     "url": "https://elperuano.pe/noticia/284646-presidente-jeri-lidero-ceremonia-por-201-aniversario-de-la-batalla-de-ayacucho-y-dia-del-ejercito-del-peru"
+   },
+   {
+    "texto": "Alta Corte de Delhi, LPA 577/2025, 18-03-2026: rechaza la apelación de Perú",
+    "url": "https://delhihighcourt.nic.in/app/showFileJudgment/CHS18032026LPA5772025_153537.txt"
+   },
+   {
+    "texto": "SpicyIP, abril de 2026: Delhi HC dismisses Peru’s GI hopes again",
+    "url": "https://spicyip.com/2026/04/its-the-time-to-pisco-delhi-hc-dismisses-perus-gi-hopes-again.html"
    },
    {
     "texto": "Partes oficiales de Angamos (Gárezon, Carvajal, Mac Mahon; El Peruano, 3-11-1879)",

@@ -185,3 +185,20 @@
   así que no se aprobó nada y la semana 21 → 27-12 quedó vacía (preferimos ranura vacía a guion sin verificar). Para que el ritual
   funcione en la nube, el entorno de la rutina necesita acceso a la web (lo cambia Santiago en la configuración del entorno).
 
+
+### 2026-12-22 · Los largos pasan a DUELO POR ROUNDS (prueba de 4, decidida por la sesión principal)
+- Motivo: 8 largos documentales, mediana de 16 vistas y 14–168 impresiones. Beagle 1978 (dom 27-12) es el último de ese formato.
+- Cuatro piezas entre el 03 y el 17-01. Primera: "Perú vs Chile", 03-01 19:00 (es domingo). Contrato y reglas: `docs/DUELO.md`.
+- **Corte lun 25-01**, a ≥ 7 días de cada una: 1 largo sobre 1.000 vistas, o 2 sobre 500 impresiones con CTR ≥ 4 %. Si no pasa, se pausan los largos.
+- El canal no declara ganador: el marcador termina en empate y el último punto lo ponen los comentarios. Ni batallas ni muertos dan puntos.
+- Duración del duelo: 330–630 s (los que pegan en el nicho duran 6–9 min). Para este formato reemplaza el ≥ 8:00 y las 1.100–1.400 palabras de B8:
+  sin YPP todavía no hay mid-rolls que cuidar. Al monetizar se vuelve a ≥ 8:00.
+- Cómo revertir: quitar `props.duelo` del guion; las plantillas funcionan igual sin él.
+
+### 2026-12-22 · Beagle, humanización, inserción y comentarios
+- Beagle `RrEzIyM2fiE`: título "A horas de la guerra: Chile y Argentina, diciembre de 1978" y carátula GPT nueva (dos buques, etiquetas CHILE y
+  ARGENTINA, "A HORAS"). La anterior decía "A HORAS DE GUERRA". Verificado por API el 22-12 a las 23:00.
+- `docs/GUION.md` §3b, reglas para sonar a persona. Medición: % visto promedio de los 14 Shorts que las usen contra los 14 anteriores; umbral +5 puntos.
+- Inserción y estadísticas repuestas en los 23 videos públicos que las tenían apagadas (todos con < 5 vistas/día). Quedan 0 públicos.
+  Regla: no se edita un video mientras YouTube lo reparte.
+- El filtro de comentarios sigue en Strict; revisar los retenidos es rutina de cada sesión y la vigía avisa.

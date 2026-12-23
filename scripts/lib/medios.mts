@@ -34,7 +34,7 @@ export const prepararMedios = async (id: string, lineas: { medios?: Medio[] }[],
         lineasCredito.push(creditoVideo(ev.video));
       } else {
         // prepararImagenes indexa `escenas` desde 1: una "escena" por foto, en su propia carpeta.
-        const r = await prepararImagenes(`${id}-medios/${clave}`, { escenas: [{ imagen: { buscar: m.buscar, archivo: m.archivo, encuadre: m.encuadre } }] as never });
+        const r = await prepararImagenes(`${id}-medios/${clave}`, { escenas: [{ imagen: { buscar: m.buscar, archivo: m.archivo, encuadre: m.encuadre, contenida: m.ajuste === 'contenido' } }] as never });
         const img = r.imagenes['1'];
         if (!img) continue;
         medios[clave] = { ...img, tipo: 'foto' };

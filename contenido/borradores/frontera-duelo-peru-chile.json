@@ -29,7 +29,7 @@
    }
   },
   "gancho": {
-   "texto": "Perú contra Chile, en cinco rounds. Aquí no gana el que grita más: gana el que tiene el documento.",
+   "texto": "Perú contra Chile, en cinco rounds. Aquí no gana el que grita más: gana el que trae pruebas.",
    "rotulo": "PERÚ VS CHILE",
    "planos": [
     {
@@ -96,7 +96,7 @@
     "tipo": "acto",
     "round": "LA PAPA DEL MUNDO",
     "habla": "b",
-    "texto": "Pero la que comen en Europa es, en su genética, chilena. Para confirmarlo usaron papas que Darwin recogió en mi tierra.",
+    "texto": "Pero la que comen en Europa es, en su genética, chilena. Lo dijo el Departamento de Agricultura de Estados Unidos.",
     "planos": [
      {
       "centro": [
@@ -120,8 +120,8 @@
     ],
     "punto": {
      "para": "b",
-     "en": "Darwin",
-     "texto": "LA PAPA EUROPEA"
+     "en": "Estados",
+     "texto": "LA PAPA EUROPEA DE HOY"
     }
    },
    {
@@ -259,7 +259,7 @@
    },
    {
     "tipo": "hoy",
-    "texto": "Hoy, ni los jueces ayudan. India le dio el nombre solo a Perú, y después un tribunal de Delhi dejó que lo usaran los dos, si la etiqueta dice de dónde viene. Yo no me meto: este punto es tuyo.",
+    "texto": "Hoy pelean hasta en India. Allá Perú tuvo el nombre para él solo, y un tribunal se lo quitó: la etiqueta tiene que decir de dónde viene. Perú apeló, y perdió. Pero eso es India. Aquí, el punto lo pones tú.",
     "planos": [
      {
       "centro": [
@@ -289,6 +289,7 @@
     "deriva": 0.2
    }
   ],
+  "remateEtiquetas": [],
   "fuentes": [
    {
     "texto": "FAO: El viaje de la papa a través de las eras y los continentes (Titicaca, unos 8.000 años; variedades emparentadas con las chilenas)",
@@ -409,6 +410,14 @@
    {
     "texto": "El Peruano (2025): el 9 de diciembre, aniversario de Ayacucho, es el Día del Ejército del Perú",
     "url": "https://elperuano.pe/noticia/284646-presidente-jeri-lidero-ceremonia-por-201-aniversario-de-la-batalla-de-ayacucho-y-dia-del-ejercito-del-peru"
+   },
+   {
+    "texto": "Alta Corte de Delhi, LPA 577/2025, 18-03-2026: rechaza la apelación de Perú",
+    "url": "https://delhihighcourt.nic.in/app/showFileJudgment/CHS18032026LPA5772025_153537.txt"
+   },
+   {
+    "texto": "SpicyIP, abril de 2026: Delhi HC dismisses Peru’s GI hopes again",
+    "url": "https://spicyip.com/2026/04/its-the-time-to-pisco-delhi-hc-dismisses-perus-gi-hopes-again.html"
    }
   ],
   "mapa": {

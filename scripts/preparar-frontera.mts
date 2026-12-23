@@ -138,7 +138,8 @@ const creditos = [
   'Voz sintetizada (contenido sintético). Música y efectos: composición propia.',
 ].join('\n');
 
-const finales = { ...guion, duracionFrames: plan.duracionFrames, tiempos, imagenes, fotos: fotos.imagenes, polaroids: polaroids.imagenes, medios: medios.medios, fondos, geo, creditos };
+// Sin esto, Remotion completa el campo ausente con el del guion de ejemplo del Studio.
+const finales = { remateEtiquetas: [], ...guion, duracionFrames: plan.duracionFrames, tiempos, imagenes, fotos: fotos.imagenes, polaroids: polaroids.imagenes, medios: medios.medios, fondos, geo, creditos };
 const salida = path.join(raiz, 'salida/trabajo', `${guion.id}.props.json`);
 fs.mkdirSync(path.dirname(salida), { recursive: true });
 fs.writeFileSync(salida, JSON.stringify(finales, null, 2) + '\n');

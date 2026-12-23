@@ -22,6 +22,8 @@ const API = 'https://commons.wikimedia.org/w/api.php';
 /** Wikimedia pide un User-Agent descriptivo con contacto: https://meta.wikimedia.org/wiki/User-Agent_policy */
 const USER_AGENT = 'LineaPunteada/1.0 (canal de YouTube Línea Punteada; contacto: https://github.com/sinostrozadev/linea-punteada)';
 const LADO_MINIMO = 1200;
+/** Archivo elegido a mano que se muestra entero sobre su copia desenfocada (`ajuste: "contenido"`): grabados y retratos antiguos. */
+const LADO_MINIMO_CONTENIDO = 740;
 const ANCHO_DESCARGA = 1280; // suficiente para la tarjeta (960 px); más grande gasta RAM en el render
 const RESULTADOS = 20;
 
@@ -77,7 +79,7 @@ export const consultar = async (img: ImagenEscena): Promise<Pagina[]> => {
 type Candidata = Omit<ImagenResuelta, 'src' | 'encuadre'> & { descarga: string; ext: string; clase: Clase };
 
 /** Primera página que cumple formato, tamaño, licencia y categorías. */
-export const elegir = (paginas: Pagina[]): { candidata?: Candidata; rechazos: string[] } => {
+export const elegir = (paginas: Pagina[], contenida = false): { candidata?: Candidata; rechazos: string[] } => {
   const rechazos: string[] = [];
   for (const pg of paginas) {
     const ii = pg.imageinfo?.[0];
@@ -85,8 +87,8 @@ export const elegir = (paginas: Pagina[]): { candidata?: Candidata; rechazos: st
     const m = ii.extmetadata ?? {};
     const corta = m.LicenseShortName?.value;
     const motivo =
-      !/^image\/(jpeg|png)$/.test(ii.mime) ? `formato ${ii.mime}`
-      : Math.max(ii.width, ii.height) < LADO_MINIMO ? `chica (${ii.width}×${ii.height})`
+      !/^image\/(jpeg|png)$/.test(ii.mime) && !(contenida && ii.mime === 'image/svg+xml' && ii.thumburl) ? `formato ${ii.mime}`
+      : Math.max(ii.width, ii.height) < (contenida ? LADO_MINIMO_CONTENIDO : LADO_MINIMO) && ii.mime !== 'image/svg+xml' ? `chica (${ii.width}×${ii.height})`
       : !clasificarLicencia(corta) ? `licencia "${corta ?? '?'}"`
       : sinHtml(m.Restrictions?.value ?? '') ? `restricciones "${sinHtml(m.Restrictions!.value).slice(0, 40)}"`
       : pg.categories?.some((c) => CATEGORIAS_PROHIBIDAS.test(c.title)) ? 'categoría prohibida'
@@ -104,7 +106,7 @@ export const elegir = (paginas: Pagina[]): { candidata?: Candidata; rechazos: st
         ancho: Math.round(ii.width * k),
         alto: Math.round(ii.height * k),
         descarga,
-        ext: ii.mime === 'image/png' ? 'png' : 'jpg',
+        ext: ii.mime !== 'image/jpeg' ? 'png' : 'jpg',
         clase: clasificarLicencia(corta)!,
       },
       rechazos,
@@ -184,7 +186,7 @@ export const prepararImagenes = async (id: string, g: Pick<GuionBase, 'escenas'>
       continue;
     }
     try {
-      const { candidata, rechazos } = elegir(await consultar(img));
+      const { candidata, rechazos } = elegir(await consultar(img), !!img.archivo && (img as { contenida?: boolean }).contenida);
       if (!candidata) {
         console.warn(`  ⚠ imagen ${indice} "${img.buscar}": ninguna válida (${rechazos.length} descartadas: ${rechazos.slice(0, 3).join('; ')}). Queda sin imagen.`);
         continue;

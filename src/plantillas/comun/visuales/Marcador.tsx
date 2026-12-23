@@ -82,7 +82,8 @@ export const GolpePunto: React.FC<{ duelo: Duelo; d: DueloResuelto; t: number; a
 /** La bandera del país que habla, grande a su lado (a = izquierda, b = derecha). `y` = borde de abajo. */
 export const BanderaHabla: React.FC<{ duelo: Duelo; d: DueloResuelto; t: number; ancho: number; y: number; tam: number; margen: number }> = ({ duelo, d, t, ancho, y, tam, margen }) => {
   const h = d.habla.find((x) => t >= x.desde - 0.1 && t < x.hasta + 0.15);
-  if (!h) return null;
+  // El golpe del punto y el "decides tú" traen sus propias banderas: la que habla se retira.
+  if (!h || d.puntos.some((p) => t >= p.t && (p.para === 'publico' || t < p.t + GOLPE))) return null;
   const e = res(t, h.desde - 0.1), izq = h.lado === 'a';
   return (
     <div style={{ position: 'absolute', top: y - tam * 0.72, left: izq ? margen : ancho - margen - tam, transform: `translateX(${(1 - e) * (izq ? -500 : 500)}px) rotate(${Math.sin(t * 5) * 2.5}deg)` }}>
@@ -100,7 +101,7 @@ export const DecidesTu: React.FC<{ duelo: Duelo; d: DueloResuelto; t: number; an
     <div style={{ position: 'absolute', left: 0, width: ancho, top: y - 230 * escala, display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${(0.6 + 0.4 * e) * escala})` }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 26 }}>
         <BanderaConOjos pais={duelo.a.pais as CodigoBandera} t={t} ancho={330} expresion="sorpresa" semilla={4} />
-        <span style={{ fontFamily: TIPO.condensada, fontSize: 130, color: '#fff', ...borde }}>O</span>
+        <span style={{ fontFamily: TIPO.condensada, fontSize: 130, color: '#fff', ...borde }}>¿?</span>
         <BanderaConOjos pais={duelo.b.pais as CodigoBandera} t={t} ancho={330} expresion="sorpresa" semilla={5} />
       </div>
       <div style={{ marginTop: 16, padding: '16px 40px 6px', borderRadius: 18, background: PALETA.amarillo, color: '#111', fontFamily: TIPO.condensada, fontSize: 92, letterSpacing: 2, transform: `scale(${late})` }}>EL PUNTO LO PONES TÚ</div>
