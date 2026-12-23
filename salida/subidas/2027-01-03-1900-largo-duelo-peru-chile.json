@@ -1,0 +1,24 @@
+{
+  "clave": "2027-01-03-1900-largo-duelo-peru-chile",
+  "videoId": "oNNvFGigAmE",
+  "titulo": "Perú vs Chile: 6 rounds con documentos (y el último lo decides tú)",
+  "publishAt": "2027-01-03T22:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-23T02:39:25.100Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/51228066320",
+  "subidoAqui": true,
+  "comentario": "¿Qué comida, baile o trago de tu casa también lo reclama el país de al lado?",
+  "hoja": "salida/revisiones/hojas/largo-duelo-peru-chile.jpg",
+  "verificado": {
+    "videoId": "oNNvFGigAmE",
+    "titulo": "Perú vs Chile: 6 rounds con documentos (y el último lo decides tú)",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-03T22:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT7M14S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-23T02:39:25.099Z"
+  }
+}
