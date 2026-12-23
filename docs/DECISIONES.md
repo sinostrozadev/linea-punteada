@@ -189,7 +189,8 @@
 ### 2026-12-22 · Los largos pasan a DUELO POR ROUNDS (prueba de 4, decidida por la sesión principal)
 - Motivo: 8 largos documentales, mediana de 16 vistas y 14–168 impresiones. Beagle 1978 (dom 27-12) es el último de ese formato.
 - Cuatro piezas entre el 03 y el 17-01. Primera: "Perú vs Chile", 03-01 19:00 (es domingo). Contrato y reglas: `docs/DUELO.md`.
-- **Corte lun 25-01**, a ≥ 7 días de cada una: 1 largo sobre 1.000 vistas, o 2 sobre 500 impresiones con CTR ≥ 4 %. Si no pasa, se pausan los largos.
+- **Corte lun 25-01**, a ≥ 7 días de cada una: 1 largo sobre 1.000 vistas, o 2 sobre 500 impresiones con CTR ≥ 4 %. **Si no pasa, NO se pausa el largo: se cambia de formato**
+  (regla de Santiago, entrada siguiente).
 - El canal no declara ganador: el marcador termina en empate y el último punto lo ponen los comentarios. Ni batallas ni muertos dan puntos.
 - Duración del duelo: 330–630 s (los que pegan en el nicho duran 6–9 min). Para este formato reemplaza el ≥ 8:00 y las 1.100–1.400 palabras de B8:
   sin YPP todavía no hay mid-rolls que cuidar. Al monetizar se vuelve a ≥ 8:00.
@@ -202,3 +203,16 @@
 - Inserción y estadísticas repuestas en los 23 videos públicos que las tenían apagadas (todos con < 5 vistas/día). Quedan 0 públicos.
   Regla: no se edita un video mientras YouTube lo reparte.
 - El filtro de comentarios sigue en Strict; revisar los retenidos es rutina de cada sesión y la vigía avisa.
+
+### 2026-12-22 · REGLA DE SANTIAGO: el canal nunca se queda sin largos
+- Textual: "nunca dejes los canales sin largos, si ves que algo no funciona cambia la estrategia, pero el objetivo es viralizar con largos en todos
+  los canales". Anula cualquier cláusula anterior que pausara los largos. Primera regla de `docs/ESTRATEGIA.md`.
+- Siempre hay al menos un largo programado por semana. Un formato que falla se reemplaza; la ranura no se vacía.
+- **Formatos de reserva, en este orden, si los duelos no pasan el corte del 25-01:**
+  1. **Caso con sospechosos** (6–9 min): una pregunta, cuatro sospechosos, una pista por capítulo; se descarta uno cada vez y el último lo juzga el público.
+     Primera pieza: "¿Quién le quitó el mar a Bolivia? 4 sospechosos". Por qué: Mapas Rotos tiene 8 de 12 largos sobre 5.000 vistas con esa mecánica
+     (con 2.090 suscriptores). Mecánica sí; textos y dibujos, propios.
+  2. **La historia completa del Short que rompió** (6–9 min): un solo objeto o persona de principio a fin, abre con el peligro y deja los tratados para
+     después del minuto 1. Primera pieza: el muelle peruano que está dentro de Arica (Short con 8.409 vistas); después, Ushuaia (10.492) y Neruda (23.694).
+  Cada reserva se prueba con el mismo umbral de los duelos (4 piezas, 1 sobre 1.000 vistas o 2 sobre 500 impresiones con CTR ≥ 4 %).
+- El dom 24-01, víspera del corte, sale ya la primera pieza del formato de reserva 1: así no hay domingo vacío mientras se lee.

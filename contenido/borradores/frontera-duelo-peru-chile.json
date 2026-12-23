@@ -29,7 +29,7 @@
    }
   },
   "gancho": {
-   "texto": "Perú contra Chile, en cinco rounds. Aquí no gana el que grita más: gana el que trae pruebas.",
+   "texto": "La primera papa salió de los Andes, pero la que comen en Europa es chilena. ¿Y el pisco? Perú contra Chile, en cinco rounds.",
    "rotulo": "PERÚ VS CHILE",
    "planos": [
     {
@@ -64,7 +64,7 @@
     "tipo": "acto",
     "round": "LA PRIMERA PAPA",
     "habla": "a",
-    "texto": "La papa es mía. La domesticaron junto al Titicaca, hace unos ocho mil años. Hasta la FAO lo dice.",
+    "texto": "La papa es mía. La domesticaron junto al Titicaca, el lago que comparto con Bolivia, hace unos ocho mil años. Hasta la FAO lo dice.",
     "planos": [
      {
       "centro": [
@@ -127,7 +127,7 @@
    {
     "tipo": "acto",
     "round": "EL BAILE",
-    "texto": "La cueca y la marinera vienen de la zamacueca, y la tradición la pone en la costa peruana. Un músico chileno la ayuda sin querer: contó que se fue de Chile y nadie conocía ese baile. Volvió al año siguiente, y era la novedad.",
+    "texto": "La cueca y la marinera vienen de la zamacueca, y la tradición la pone en la costa peruana. Un músico chileno la ayuda sin querer: contó que se fue de Chile y nadie conocía ese baile. Volvió al año siguiente, y era la novedad. Llegaba de Lima.",
     "planos": [
      {
       "centro": [
@@ -178,7 +178,7 @@
    {
     "tipo": "acto",
     "round": "EL VIAJE",
-    "texto": "En 1820, Perú todavía era de España. La expedición que fue a liberarlo salió de Valparaíso, y la pagó Chile. O'Higgins escribió que empeñaba hasta su propio crédito.",
+    "texto": "En 1820, Perú todavía era de España. La expedición que fue a liberarlo salió de Valparaíso, y la pagó Chile. O'Higgins escribió que empeñaba hasta su crédito.",
     "planos": [
      {
       "centro": [
@@ -197,6 +197,17 @@
       "texto": "VALPARAÍSO",
       "tipo": "pin",
       "aparecerEn": "Valparaíso"
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Zarpe de la Primera Escuadra Nacional.jpg",
+      "buscar": "Zarpe de la Primera Escuadra Nacional",
+      "pie": "ESCUADRA DE CHILE, 1818 · SOMERSCALES",
+      "aparecerEn": "expedición",
+      "duracionSeg": 3,
+      "ajuste": "contenido"
      }
     ],
     "punto": {
@@ -234,7 +245,7 @@
    {
     "tipo": "giro",
     "habla": "b",
-    "texto": "Espera. Yo tengo un inventario de 1733, del valle de Elqui, con tres botijas de pisco.",
+    "texto": "Espera. Yo tengo un inventario de 1733, del valle de Elqui, y ahí dice pisco.",
     "planos": [
      {
       "centro": [
@@ -259,7 +270,7 @@
    },
    {
     "tipo": "hoy",
-    "texto": "Hoy pelean hasta en India. Allá Perú tuvo el nombre para él solo, y un tribunal se lo quitó: la etiqueta tiene que decir de dónde viene. Perú apeló, y perdió. Pero eso es India. Aquí, el punto lo pones tú.",
+    "texto": "En Perú respondieron con otro, de 1726. Y hoy pelean hasta en India: Perú tuvo allá el nombre para él solo, un tribunal se lo quitó, y el caso llegó a la Corte Suprema. Pero eso es India. Aquí, el punto lo pones tú.",
     "planos": [
      {
       "centro": [
@@ -269,6 +280,16 @@
       "zoom": 3.9,
       "entrada": "zoom",
       "deriva": 0.2
+     }
+    ],
+    "medios": [
+     {
+      "tipo": "foto",
+      "archivo": "File:Pisco Sour.JPG",
+      "buscar": "Pisco Sour",
+      "pie": "PISCO SOUR",
+      "aparecerEn": "pelean",
+      "duracionSeg": 3
      }
     ],
     "punto": {
@@ -376,10 +397,6 @@
     "url": "https://www.memoriachilena.gob.cl/602/w3-article-93423.html"
    },
    {
-    "texto": "Memoria Chilena: El Ejército Libertador (zarpó desde Valparaíso con bandera chilena)",
-    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3383.html"
-   },
-   {
     "texto": "Memoria Chilena: Lord Thomas Alexander Cochrane, nacido en Annsfield, Escocia",
     "url": "https://www.memoriachilena.gob.cl/602/w3-article-726.html"
    },
@@ -396,20 +413,8 @@
     "url": "https://rpp.pe/politica/historia/bicentenario-soldados-del-sur-breve-mirada-al-ejercito-que-llego-en-1820-para-contribuir-con-la-independencia-del-peru-noticia-1349039"
    },
    {
-    "texto": "El Peruano (2024): decreto de la primera bandera, Pisco, 21-10-1820",
-    "url": "https://elperuano.pe/noticia/248697-de-san-martin-a-odria-la-bandera-peruana-a-traves-de-los-tiempos"
-   },
-   {
     "texto": "El Peruano (2024): proclamación del 28-07-1821 en la Plaza de Armas",
     "url": "https://elperuano.pe/noticia/248542"
-   },
-   {
-    "texto": "El Peruano (2024): Ayacucho, Sucre y dos tercios de tropa peruana (Roberto Mendoza)",
-    "url": "https://www.elperuano.pe/noticia/259607-batalla-de-ayacucho-tropa-peruana-del-ejercito-libertador-fue-decisiva-para-lograr-la-victoria"
-   },
-   {
-    "texto": "El Peruano (2025): el 9 de diciembre, aniversario de Ayacucho, es el Día del Ejército del Perú",
-    "url": "https://elperuano.pe/noticia/284646-presidente-jeri-lidero-ceremonia-por-201-aniversario-de-la-batalla-de-ayacucho-y-dia-del-ejercito-del-peru"
    },
    {
     "texto": "Alta Corte de Delhi, LPA 577/2025, 18-03-2026: rechaza la apelación de Perú",
@@ -418,6 +423,18 @@
    {
     "texto": "SpicyIP, abril de 2026: Delhi HC dismisses Peru’s GI hopes again",
     "url": "https://spicyip.com/2026/04/its-the-time-to-pisco-delhi-hc-dismisses-perus-gi-hopes-again.html"
+   },
+   {
+    "texto": "LiveLaw, 24-08-2026: la Corte Suprema de India notifica el recurso de Perú (SLP(C) 26484/2026)",
+    "url": "https://www.livelawbiz.com/top-stories/supreme-court-issues-notice-in-embassy-of-perus-plea-against-delhi-hc-ruling-on-pisco-gi-547078"
+   },
+   {
+    "texto": "Gestión (Lima): Gonzalo Gutiérrez y los litigios de 1726 y 1729 sobre «aguardiente de Pisco», Archivo General de Indias",
+    "url": "https://gestion.pe/economia/evidencias-revelan-que-el-pisco-se-vendia-en-sudamerica-antes-de-1733-ano-que-dicen-nacio-en-chile-noticia/"
+   },
+   {
+    "texto": "PotatoPro, 2008: la ministra chilena Marigen Hornkohl sostiene que la papa se cultivó primero en Chiloé; responde el Centro Internacional de la Papa",
+    "url": "https://www.potatopro.com/es/news/2008/peru-and-chile-each-lay-claim-being-home-potato"
    }
   ],
   "mapa": {

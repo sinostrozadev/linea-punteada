@@ -1,0 +1,93 @@
+{
+  "id": "frontera-duelo-peru-chile",
+  "canal": "linea-punteada",
+  "ronda": 1,
+  "aprobado": false,
+  "titulo": "Perú vs Chile: 5 rounds. ¿Quién se lleva el último? 🇵🇪🇨🇱",
+  "bloqueantes": {
+    "B1": true,
+    "B2": true,
+    "B3": false,
+    "B4": true,
+    "B5": "no aplica (fórmula directa)",
+    "B6": false,
+    "B7": true
+  },
+  "maquina": {
+    "validar_guion": "213 palabras · ~86,4 s estimados · título 56 chars · schema + fórmula + cámara OK; 1 aviso: 2 cifras en la frase del inventario de 1733",
+    "camara": "10 planos en 86,8 s, 8,68 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "puntajes": {
+    "gancho": {
+      "nota": 3,
+      "motivo": "Dice quiénes pelean, no qué está en disputa. 'Gana el que trae pruebas' es un aforismo y promete un ganador que el formato prohíbe."
+    },
+    "claridad": {
+      "nota": 4,
+      "motivo": "Rounds y marcador ordenan bien. En el baile no se entiende por qué el testimonio chileno favorece a Perú: falta decir que las zamacuecas llegaban de Lima."
+    },
+    "ritmo": {
+      "nota": 4,
+      "motivo": "0 errores y 0 avisos; 10 planos y 5 medios. Desde el round 4 hay un solo medio (viñedos): el viaje y el tramo de India son solo mapa."
+    },
+    "giro": {
+      "nota": 3,
+      "motivo": "La papa europea chilena sorprende. El giro final (India) está desactualizado."
+    },
+    "variedad": {
+      "nota": 4,
+      "motivo": "Formato nuevo, diálogo de banderas y buen humor ('Listo, gané' / 'Espera')."
+    },
+    "cierre": {
+      "nota": 4,
+      "motivo": "Pregunta corta, sin ganador y fácil de contestar. Sin huella visual de hoy."
+    },
+    "referente": {
+      "nota": 3,
+      "motivo": "Fácil de seguir, pero sin una paradoja inicial ni el detalle visual del referente."
+    }
+  },
+  "promedio": 3.57,
+  "motivos": [
+    "B3 · 'Perú apeló, y perdió' suena a caso cerrado: la Corte Suprema de India notificó el recurso de Perú el 24-8-2026 (audiencia fijada para el 12-10-2026). No encontré qué pasó después.",
+    "B6 · No se dice que Bolivia comparte el Titicaca, ni en la voz ni en la descripción. docs/DUELO.md lo exige.",
+    "B6 · En el round que decide el público, Chile llega con un documento y un tribunal a favor, y Perú solo con el nombre de la ciudad. No se dice que en Perú discuten ese inventario; el Short del pisco ya publicado sí lo decía.",
+    "Trato en lo demás: empate, sin muertos ni batallas y sin ganador. Las banderas suenan a personajes; la descripción lo aclara.",
+    "Dónde se iría la gente: el gancho, si no dice qué se pelea, y el tramo de India, que es solo mapa."
+  ],
+  "cambios": [
+    "OBLIGATORIO escena 7: 'Hoy pelean hasta en India. Allá Perú tuvo el nombre para él solo, y un tribunal se lo quitó: la etiqueta tiene que decir de dónde viene. Perú apeló, y perdió. Pero eso es India.' → 'En Perú discuten ese papel. Y hoy pelean hasta en India: Perú tuvo allá el nombre para él solo, un tribunal se lo quitó, y el caso llegó a la Corte Suprema. Pero eso es India.' Agregar LiveLaw a fuentes y revisar el caso antes de publicar.",
+    "OBLIGATORIO escena 1: 'La domesticaron junto al Titicaca, hace unos ocho mil años.' → 'La domesticaron junto al Titicaca, el lago que comparto con Bolivia, hace unos ocho mil años.'",
+    "OBLIGATORIO gancho: 'Aquí no gana el que grita más: gana el que trae pruebas.' → 'La primera papa salió de los Andes, pero la que comen en Europa es chilena. ¿Y el pisco?'",
+    "OPCIONAL escena 3: 'Volvió al año siguiente, y era la novedad.' → 'Volvió al año siguiente, y era la novedad. Y llegaba de Lima.' (Zapiola, en Memoria Chilena).",
+    "OPCIONAL escenas 4 y 7: un medio en cada una (la escuadra de Somerscales y la botella o el vaso de pisco) para no dejar solo mapa.",
+    "OPCIONAL fuentes: quitar las que el Short no usa (Ayacucho, Día del Ejército, DFL 181, Día del Pisco, proclamación de Lima)."
+  ],
+  "hechos_comprobados": [
+    "FAO: domesticación alrededor del Titicaca hace unos 8.000 años; las variedades de hoy, emparentadas con las chilenas",
+    "USDA-ARS 2008: la papa europea de hoy es chilena en su composición genética; herbarios desde 1700",
+    "Zapiola: sale en mayo de 1824 y no se conocía el baile; vuelve en 1825 y es novedad; Lima proveía las zamacuecas (Memoria Chilena)",
+    "Expedición: Valparaíso, 20-8-1820, bandera chilena (Memoria Chilena); financiada por el Gobierno de Chile (RPP); O'Higgins empeña también su crédito (cronología de Mendoza)",
+    "Inventario de 1733, hacienda La Torre, 'tres botijas de pisco', y la objeción peruana (texto de G. Gutiérrez, PDF abierto y leído)",
+    "India: IPAB 29-11-2018, fallo 7-7-2025 y apelación rechazada 18-3-2026 (texto del fallo); Corte Suprema notifica el recurso de Perú el 24-8-2026, SLP(C) 26484/2026 (LiveLaw)"
+  ],
+  "hechos_no_comprobados": [
+    "Estado del caso en la Corte Suprema de India después del 12-10-2026: sin noticias",
+    "Origen peruano de la zamacueca: es tradición y tesis (Memoria Chilena), y así se dice"
+  ],
+  "observacion": "En el video de prueba de la versión anterior (e8843ab) el cierre mostraba '¿Y LA ARENA?' y 'LA LÍNEA EN EL AGUA', textos de src/plantillas/frontera/ejemplo.json. La versión actual trae remateEtiquetas: []; mirar el cierre del próximo render.",
+  "revisor": "opus",
+  "fecha": "2026-12-22",
+  "fuentes_revisor": [
+    "https://www.livelawbiz.com/top-stories/supreme-court-issues-notice-in-embassy-of-perus-plea-against-delhi-hc-ruling-on-pisco-gi-547078",
+    "https://delhihighcourt.nic.in/app/showFileJudgment/CHS18032026LPA5772025_153537.txt",
+    "https://www.fao.org/newsroom/story/the-potatos-travel-through-ages-and-continents/es",
+    "https://www.ars.usda.gov/news-events/news/research-news/2008/ars-scientists-settle-spud-debate/",
+    "https://www.memoriachilena.gob.cl/602/w3-article-96311.html",
+    "https://www.memoriachilena.gob.cl/602/w3-article-93131.html",
+    "https://provinciademendoza.ar/MENU=Mendoza&INFO=Jos%C3%A9%20de%20San%20Mart%C3%ADn&ITEM=1820",
+    "https://rpp.pe/politica/historia/bicentenario-soldados-del-sur-breve-mirada-al-ejercito-que-llego-en-1820-para-contribuir-con-la-independencia-del-peru-noticia-1349039",
+    "https://www.embaperu.ch/wp-content/uploads/2020/07/PISCO-ELQUI-EL-NOMBRE-ENGANOSO.pdf",
+    "https://www.ipsnews.net/?p=30735"
+  ]
+}

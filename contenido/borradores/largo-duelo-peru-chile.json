@@ -52,7 +52,7 @@
    ]
   },
   "apertura": {
-   "texto": "Perú contra Chile. Seis rounds, un marcador y ninguna bala. Se pelean la papa, el baile, un viaje, un barco y un trago. Cada punto lleva su documento. Menos el último: ese lo pones tú.",
+   "texto": "La primera papa salió de los Andes. Pero la que comen hoy en Europa es chilena, por genética. Perú contra Chile, en seis rounds, y cada punto lleva su documento. Menos el último: ese lo pones tú.",
    "tramo": [
     0,
     0
@@ -70,22 +70,22 @@
     {
      "centro": [
       -73,
-      -22
+      -30
      ],
-     "zoom": 4.6,
+     "zoom": 4.2,
      "entrada": "zoom",
      "deriva": 0.2,
-     "en": "papa"
+     "en": "chilena"
     },
     {
      "centro": [
       -73,
-      -26
+      -24
      ],
-     "zoom": 4.1,
+     "zoom": 4.3,
      "entrada": "zoom",
      "deriva": 0.2,
-     "en": "Cada"
+     "en": "seis"
     }
    ],
    "areas": [
@@ -243,8 +243,17 @@
       ]
      },
      {
-      "texto": "Pero hoy pelean dos, y Chile no discute la primera papa. Punto para Perú. Uno a cero.",
+      "texto": "Y Chile sí la ha discutido: en 2008, una ministra dijo que se cultivó primero en Chiloé. Pero la FAO y ese estudio apuntan a los Andes. Punto para Perú. Uno a cero.",
       "planos": [
+       {
+        "centro": [
+         -73.9,
+         -42.6
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
        {
         "centro": [
          -72,
@@ -252,7 +261,8 @@
         ],
         "zoom": 4.4,
         "entrada": "zoom",
-        "deriva": 0.2
+        "deriva": 0.2,
+        "en": "FAO"
        }
       ],
       "punto": {
@@ -271,7 +281,7 @@
     "titulo": "LA PAPA DEL MUNDO",
     "bloques": [
      {
-      "texto": "Round dos. Los españoles se llevan la papa a Europa, y allá la planta de los Andes tiene un problema. Está hecha para días que duran casi lo mismo todo el año. El verano europeo, con esos días larguísimos, la confunde.",
+      "texto": "Round dos. Los españoles se llevan la papa a Europa, y allá la planta de los Andes tiene un problema. El verano europeo tiene días larguísimos, y la confunde.",
       "planos": [
        {
         "centro": [
@@ -638,7 +648,7 @@
       ]
      },
      {
-      "texto": "Hasta marzo de 1879. Con la guerra encima, el cronista Abelardo Gamarra publicó una columna titulada «No más chilenas». Al baile le puso marinera, por la Marina peruana.",
+      "texto": "Hasta marzo de 1879. Con la guerra encima, el cronista Abelardo Gamarra publicó un texto titulado «No más chilenas». Al baile le puso marinera, por la Marina peruana.",
       "planos": [
        {
         "centro": [
@@ -677,7 +687,7 @@
         "sub": "«NO MÁS CHILENAS» · EL NACIONAL, LIMA",
         "tipo": "cifra",
         "icono": "📰",
-        "aparecerEn": "columna",
+        "aparecerEn": "texto",
         "duracionSeg": 3
        }
       ],
@@ -687,16 +697,26 @@
       ]
      },
      {
-      "texto": "Así que Chile le cambió el paso, y Perú le cambió el nombre. Pero la abuela era de la costa peruana. Punto para Perú. Dos a uno.",
+      "texto": "Así que Chile le cambió el paso, y Perú le cambió el nombre. Pero la abuela, según la tradición, era de la costa peruana. Punto para Perú. Dos a uno.",
       "planos": [
        {
         "centro": [
-         -74,
-         -14
+         -73,
+         -24
         ],
-        "zoom": 4.8,
+        "zoom": 4.4,
         "entrada": "zoom",
         "deriva": 0.2
+       },
+       {
+        "centro": [
+         -75,
+         -12.5
+        ],
+        "zoom": 5.2,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "abuela"
        }
       ],
       "punto": {
@@ -772,8 +792,17 @@
       ]
      },
      {
-      "texto": "Es cierto. El gobierno de Chile les exigió un préstamo a sus propios vecinos, y a los de Santiago les dio quince días para juntarlo. O'Higgins, que gobernaba, escribió que no solo empeñaba el crédito del Estado: también el suyo.",
+      "texto": "Es cierto. San Martín, el general de la expedición, le avisó al gobierno de Chile: si la plata no está en quince días, nombren a otro. El gobierno ya se la estaba cobrando a sus propios vecinos, con un préstamo obligado. O'Higgins, que mandaba, escribió que no solo empeñaba el crédito del Estado: también el suyo.",
       "planos": [
+       {
+        "centro": [
+         -71,
+         -33.2
+        ],
+        "zoom": 6,
+        "entrada": "zoom",
+        "deriva": 0.2
+       },
        {
         "centro": [
          -70.65,
@@ -781,7 +810,8 @@
         ],
         "zoom": 7,
         "entrada": "zoom",
-        "deriva": 0.2
+        "deriva": 0.2,
+        "en": "vecinos"
        },
        {
         "centro": [
@@ -791,13 +821,13 @@
         "zoom": 6,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "O'Higgins"
+        "en": "crédito"
        }
       ],
       "tarjetas": [
        {
         "texto": "15 DÍAS",
-        "sub": "PARA JUNTAR LA PLATA",
+        "sub": "O NOMBREN A OTRO GENERAL",
         "tipo": "cifra",
         "icono": "💰",
         "aparecerEn": "quince",
@@ -810,7 +840,7 @@
       ]
      },
      {
-      "texto": "El general de la expedición no es chileno ni peruano. Es argentino: San Martín. Y el jefe de los barcos, Lord Cochrane, es escocés. Así se armaban las cosas.",
+      "texto": "San Martín no es chileno ni peruano: es argentino. Y el jefe de los barcos, Lord Cochrane, es escocés. Así se armaban las cosas.",
       "planos": [
        {
         "centro": [
@@ -887,16 +917,26 @@
       ]
      },
      {
-      "texto": "Esa cuenta es del historiador peruano Roberto Mendoza, y vale. La independencia la pelearon los dos. Pero ese viaje, el de los barcos, lo pagó Chile. Punto para Chile. Dos a dos.",
+      "texto": "Esa cuenta es del historiador peruano Roberto Mendoza. Otros cuentan muchos menos peruanos y más colombianos. La independencia la pelearon entre varios. Pero ese viaje, el de los barcos, lo pagó Chile. Punto para Chile. Dos a dos.",
       "planos": [
        {
         "centro": [
-         -74,
-         -16
+         -74.22,
+         -13.16
         ],
-        "zoom": 4.8,
+        "zoom": 6.2,
         "entrada": "zoom",
         "deriva": 0.2
+       },
+       {
+        "centro": [
+         -74,
+         -14
+        ],
+        "zoom": 5.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "Otros"
        },
        {
         "centro": [
@@ -1240,16 +1280,26 @@
       ]
      },
      {
-      "texto": "El papel lo publicó el historiador Pablo Lacoste, y en Perú lo discuten: dicen que ahí Pisco es el lugar de donde venían las botijas. Y el pueblo se llama así desde 1936. Antes era La Unión. Un texto que publicó la embajada peruana en Suiza lo llama «el nombre engañoso».",
+      "texto": "El papel lo publicó el historiador Pablo Lacoste, y en Perú lo discuten. Un embajador peruano respondió con otro, guardado en Sevilla: en 1726 ya se vendían botijas de «aguardiente de Pisco». Y el pueblo chileno se llama así desde 1936. Antes era La Unión.",
       "planos": [
        {
         "centro": [
          -70.49,
          -30.12
         ],
-        "zoom": 7.6,
+        "zoom": 7.2,
         "entrada": "zoom",
         "deriva": 0.2
+       },
+       {
+        "centro": [
+         -76.2,
+         -13.71
+        ],
+        "zoom": 6.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "embajador"
        },
        {
         "centro": [
@@ -1259,17 +1309,7 @@
         "zoom": 6.6,
         "entrada": "zoom",
         "deriva": 0.2,
-        "en": "lugar"
-       },
-       {
-        "centro": [
-         -71,
-         -29
-        ],
-        "zoom": 5.6,
-        "entrada": "zoom",
-        "deriva": 0.2,
-        "en": "embajada"
+        "en": "pueblo"
        }
       ],
       "medios": [
@@ -1284,12 +1324,12 @@
       ],
       "tarjetas": [
        {
-        "texto": "1936",
-        "sub": "LA UNIÓN PASA A LLAMARSE PISCO ELQUI",
+        "texto": "1726",
+        "sub": "«AGUARDIENTE DE PISCO» · SEVILLA",
         "tipo": "cifra",
-        "icono": "✍️",
-        "aparecerEn": "1936",
-        "duracionSeg": 4
+        "icono": "📜",
+        "aparecerEn": "1726",
+        "duracionSeg": 3.4
        }
       ],
       "tramo": [
@@ -1298,7 +1338,7 @@
       ]
      },
      {
-      "texto": "Afuera también pelearon. En 2018, India le dio el nombre solo a Perú. En 2025, un tribunal de Delhi dijo que no: que la etiqueta tiene que decir de dónde viene cada uno. Perú apeló, y en marzo de 2026 perdió. Pero eso vale en India.",
+      "texto": "Afuera también pelearon. En 2018, India le dio el nombre solo a Perú. En 2025, un tribunal de Delhi dijo que no: que la etiqueta tiene que decir de dónde viene cada uno. Perú apeló, perdió, y llevó el caso a la Corte Suprema de India. Y dice que en decenas de países ya tiene registrado el nombre.",
       "planos": [
        {
         "centro": [
@@ -1334,10 +1374,20 @@
          77.2,
          28.6
         ],
-        "zoom": 4.8,
+        "zoom": 5.2,
         "entrada": "zoom",
         "deriva": 0.2,
         "en": "apeló"
+       },
+       {
+        "centro": [
+         -20,
+         5
+        ],
+        "zoom": 2.4,
+        "entrada": "zoom",
+        "deriva": 0.2,
+        "en": "decenas"
        }
       ],
       "etiquetas": [
@@ -1352,7 +1402,7 @@
       "tarjetas": [
        {
         "texto": "2018 → 2026",
-        "sub": "TRES DECISIONES EN INDIA",
+        "sub": "DE TRIBUNAL EN TRIBUNAL",
         "tipo": "cifra",
         "icono": "⚖️",
         "aparecerEn": "2018",
@@ -1390,7 +1440,7 @@
    }
   ],
   "cierre": {
-   "texto": "Perú tres, Chile tres. Escribe a quién le das el del pisco, y por qué. Con una razón, no con una bandera.",
+   "texto": "Perú tres, Chile tres. Escribe a quién le das el del pisco, y por qué.",
    "planos": [
     {
      "centro": [
@@ -1544,6 +1594,26 @@
    {
     "texto": "SpicyIP, abril de 2026: Delhi HC dismisses Peru’s GI hopes again",
     "url": "https://spicyip.com/2026/04/its-the-time-to-pisco-delhi-hc-dismisses-perus-gi-hopes-again.html"
+   },
+   {
+    "texto": "LiveLaw, 24-08-2026: la Corte Suprema de India notifica el recurso de Perú (SLP(C) 26484/2026)",
+    "url": "https://www.livelawbiz.com/top-stories/supreme-court-issues-notice-in-embassy-of-perus-plea-against-delhi-hc-ruling-on-pisco-gi-547078"
+   },
+   {
+    "texto": "Gestión (Lima): Gonzalo Gutiérrez y los litigios de 1726 y 1729 sobre «aguardiente de Pisco», Archivo General de Indias",
+    "url": "https://gestion.pe/economia/evidencias-revelan-que-el-pisco-se-vendia-en-sudamerica-antes-de-1733-ano-que-dicen-nacio-en-chile-noticia/"
+   },
+   {
+    "texto": "PotatoPro, 2008: la ministra chilena Marigen Hornkohl sostiene que la papa se cultivó primero en Chiloé; responde el Centro Internacional de la Papa",
+    "url": "https://www.potatopro.com/es/news/2008/peru-and-chile-each-lay-claim-being-home-potato"
+   },
+   {
+    "texto": "El Comercio, Hugo Neira: otra cuenta de los peruanos en Ayacucho",
+    "url": "https://elcomercio.pe/opinion/columnistas/tarde-independencia-hugo-neira-noticia-602430"
+   },
+   {
+    "texto": "Gobierno de Mendoza, cronología sanmartiniana 1820: oficio de San Martín a O'Higgins (13-4) y carta de Zenteno (14-4)",
+    "url": "https://provinciademendoza.ar/MENU=Mendoza&INFO=Jos%C3%A9%20de%20San%20Mart%C3%ADn&ITEM=1820"
    },
    {
     "texto": "Partes oficiales de Angamos (Gárezon, Carvajal, Mac Mahon; El Peruano, 3-11-1879)",

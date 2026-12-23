@@ -20,4 +20,4 @@ bodega de Ica), `File:Viñedos en Pisco Elqui, Chile.jpg` (CC BY-SA 4.0), `File:
 (se descartaron las fotos de destilería con marca), sin carteles políticos, ningún pie dice "HOY".
 Referente: https://www.youtube.com/shorts/V9r7aHUI6Is (nuestro Short de Ushuaia, molde de rivalidad Chile–vecino: 9.927 vistas en 4 días). No encontré un outlier verificable del pisco sin el piloto.
 
-**Actualización 2026-12-22:** la apelación de Perú (LPA 577/2025) fue rechazada el 18-03-2026: no puede registrar "PISCO" a secas en India. El Short publicado (`XFC4A-FJeLs`) se detiene en 2025. Todo guion nuevo sobre el pisco debe incluirlo.
+**Actualización 2026-12-22:** la apelación de Perú (LPA 577/2025) fue rechazada el 18-03-2026: no puede registrar "PISCO" a secas en India. El Short publicado (`XFC4A-FJeLs`) se detiene en 2025. Todo guion nuevo sobre el pisco debe incluirlo. Además, Perú recurrió y la Corte Suprema de India notificó el recurso el 24-08-2026 (LiveLaw): el caso sigue abierto.

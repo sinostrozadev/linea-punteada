@@ -4,6 +4,11 @@
 > herramientas o cualquier otra meta, es MONETIZAR y HACER GANAR DINERO a Santiago** (orden textual, 2026-11-05).
 > Todo lo demás es instrumento. Skill `estrategia-viva`.
 
+> 🎬 **REGLA 1 (Santiago, 2026-12-22): "nunca dejes los canales sin largos, si ves que algo no funciona cambia la estrategia, pero el objetivo es
+> viralizar con largos en todos los canales".** Siempre hay al menos un largo programado cada semana. Si un formato no pasa su umbral, se cambia el
+> formato, nunca se pausa el largo. Formato vigente: duelo por rounds (`docs/DUELO.md`); reservas: caso con sospechosos y la historia completa del
+> Short que rompió (`docs/DECISIONES.md` 2026-12-22).
+
 Mandato de Santiago (2026-11-05): "haz que el canal funcione, que se pueda monetizar y me haga ganar dinero; crea
 estrategias, toma decisiones, haz todo. Prepara bien el guion y mejora cada vez más la calidad del producto final."
 Claude decide y ejecuta; Santiago solo da los clics de identidad/consentimiento y pone el dinero si alguna vez hace falta.
