@@ -52,6 +52,31 @@ pausa.** Reservas ya elegidas: (1) caso con sospechosos, (2) la historia complet
 - [ ] **Sáb 02-01-2027, antes del estreno:** ¿falló la Corte Suprema de India sobre el pisco (SLP(C) 26484/2026; audiencia del 12-10-2026)? Si falló, corregir la
       descripción del duelo `oNNvFGigAmE` y del round 6; si el fallo contradice la voz, desprogramar, corregir el guion y volver a producir.
 
+## 🔒 Semana 28-12 → 03-01 · ritual en la nube jue 24-12 · 0 guiones aprobados, 13 vacías
+El entorno de la rutina sigue sin acceso a la web (solo GitHub; WebFetch y curl a Memoria Chilena, BCN y Wikipedia rechazados por el
+proxy, igual que el 17-12). Sin fuentes primarias no hay verificación ni revisor, así que no se escribió ni aprobó nada: ranura vacía antes
+que guion sin verificar. **Plan B:** una sesión local con web escribe los 13 Shorts antes del lun 28-12 12:00 (candidatos de reserva con
+3,86 y verificación previa: `tren-arica-la-paz`, `tren-trasandino`, `sag-manzana`, `guerra-por-10-centavos`). El largo y el tráiler del dom
+03-01 ya estaban programados.
+
+| Día | Hora | Formato | Pieza | Revisor | Estado |
+|---|---|---|---|---|---|
+| lun 28 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| lun 28 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| mar 29 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| mar 29 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| mié 30 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| mié 30 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| jue 31 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| jue 31 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| vie 01 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| vie 01 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| sáb 02 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| sáb 02 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| dom 03 | 12:00 | tráiler | ¿La papa es peruana o chilena? La pista la recogió Darwin | 4,0 (r2) | `rPwOMcWDbSI` programado (sesión local 23-12) |
+| dom 03 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
+| dom 03 | 19:00 | largo (duelo) | Perú vs Chile: 6 rounds con documentos | 4,0 | `oNNvFGigAmE` programado (sesión local 22-12) |
+
 ## 🔒 Semana 21 → 27-12 · guiones escritos el jue 18-12 por la sesión local (con web) · revisor independiente ≥ 4,0
 El ritual en la nube del jue 17-12 no tenía web; la sesión local escribió y verificó los guiones. Todo en **directa**
 (DECISIONES 17-12). Lo aprobado está en `contenido/semana/` → la nube lo renderiza y lo programa. Regenerar esta tabla:
@@ -312,7 +337,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
  "version": 1,
  "canal": "linea-punteada",
  "zona": "America/Santiago",
- "actualizado": "2026-12-23T03:00:00.000Z",
+ "actualizado": "2026-12-24T20:45:00.000Z",
  "semanas": [
   {
    "inicio": "2026-12-21",
@@ -1924,22 +1949,6 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
   },
   {
    "fecha": "2026-12-20",
-   "hora": "12:00",
-   "formato": "short",
-   "plantilla": "frontera",
-   "tema": "La Bandera de los Andes",
-   "tipo": "evergreen",
-   "serie": null,
-   "contingencia": null,
-   "estado": "programado",
-   "guion": null,
-   "videoId": "LZKuM6BMoQQ",
-   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
-   "porQue": "fórmula Chile+vecino; A/B D vs C",
-   "bloqueo": null
-  },
-  {
-   "fecha": "2026-12-20",
    "hora": "11:00",
    "formato": "short",
    "plantilla": "frontera",
@@ -1950,6 +1959,22 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "estado": "programado",
    "guion": null,
    "videoId": "ZI1qRUH4TQw",
+   "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
+   "porQue": "fórmula Chile+vecino; A/B D vs C",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2026-12-20",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "La Bandera de los Andes",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "programado",
+   "guion": null,
+   "videoId": "LZKuM6BMoQQ",
    "referente": "Ushuaia V9r7aHUI6Is / Huáscar SWR-tOLjGls",
    "porQue": "fórmula Chile+vecino; A/B D vs C",
    "bloqueo": null
@@ -2211,20 +2236,196 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "bloqueo": null
   },
   {
-   "fecha": "2027-01-03",
-   "hora": "19:00",
-   "formato": "largo",
-   "plantilla": "largo",
-   "tema": "Perú vs Chile: 6 rounds con documentos (y el último lo decides tú)",
+   "fecha": "2026-12-28",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
    "tipo": "evergreen",
-   "serie": "Duelo por rounds",
-   "contingencia": "recurso de Perú ante la Corte Suprema de India (pisco): revisar el 02-01",
-   "estado": "programado",
-   "guion": "contenido/semana/2027-01-03-1900-largo-duelo-peru-chile.json",
-   "videoId": "oNNvFGigAmE",
-   "referente": "Iqcuriosus, Perú vs Chile; Mapas Rotos (mecánica)",
-   "porQue": "prueba de 4 duelos, corte 25-01",
-   "bloqueo": null
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2026-12-28",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2026-12-31",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2027-01-01",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2027-01-02",
+   "hora": "12:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2027-01-02",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
   },
   {
    "fecha": "2027-01-03",
@@ -2240,6 +2441,38 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "videoId": "rPwOMcWDbSI",
    "referente": "Iqcuriosus, Perú vs Chile; Mapas Rotos (mecánica)",
    "porQue": "tráiler del duelo de las 19:00",
+   "bloqueo": null
+  },
+  {
+   "fecha": "2027-01-03",
+   "hora": "18:00",
+   "formato": "short",
+   "plantilla": "frontera",
+   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tipo": "evergreen",
+   "serie": null,
+   "contingencia": null,
+   "estado": "vacía",
+   "guion": null,
+   "videoId": null,
+   "referente": null,
+   "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
+   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+  },
+  {
+   "fecha": "2027-01-03",
+   "hora": "19:00",
+   "formato": "largo",
+   "plantilla": "largo",
+   "tema": "Perú vs Chile: 6 rounds con documentos (y el último lo decides tú)",
+   "tipo": "evergreen",
+   "serie": "Duelo por rounds",
+   "contingencia": "recurso de Perú ante la Corte Suprema de India (pisco): revisar el 02-01",
+   "estado": "programado",
+   "guion": "contenido/semana/2027-01-03-1900-largo-duelo-peru-chile.json",
+   "videoId": "oNNvFGigAmE",
+   "referente": "Iqcuriosus, Perú vs Chile; Mapas Rotos (mecánica)",
+   "porQue": "prueba de 4 duelos, corte 25-01",
    "bloqueo": null
   },
   {

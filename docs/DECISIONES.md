@@ -239,3 +239,10 @@ Duelo Perú vs Chile `oNNvFGigAmE`: programado dom 03-01 19:00.
 - **Créditos CC BY:** revisados los siete largos públicos anteriores a Tacna contra lo que usó cada render: ninguno perdió créditos (41 de 41). Nada que reponer.
 - **Short del jue 24 18:00 (`gJoC1c5xeVA`):** precisión sobre el plazo de quince días agregada a la descripción y a la pregunta de estreno. Fuente: oficio de San
   Martín a O'Higgins, 13-04-1820 (cronología del Gobierno de Mendoza). No se volvió a renderizar.
+
+### 2026-12-24 · El ritual del jueves en la nube sigue sin web: semana 28-12 → 03-01 vacía de Shorts
+- Segunda vez (tras el 17-12): el proxy de la rutina rechaza Memoria Chilena, BCN y Wikipedia (curl 403, WebFetch sin resolver). La búsqueda
+  web devuelve solo resúmenes, que no son fuente primaria abierta. Sin verificación ni revisor no se aprueba nada: 13 Shorts del 28-12 al
+  03-01 quedan en estado "vacía" en el plan (la vigía los reporta). El tráiler y el duelo del dom 03-01 siguen programados.
+- Arreglo de fondo: Santiago debe dar acceso web al entorno de la rutina "LP · ritual del jueves" (o mover el ritual a la sesión local).
+  Mientras no cambie, el jueves en la nube solo deja el diagnóstico.
