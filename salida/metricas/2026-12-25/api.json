@@ -1,0 +1,2568 @@
+{
+  "fecha": "2026-12-25",
+  "generadoEn": "2026-12-25T16:53:32.280Z",
+  "fuente": "Data API v3 + YouTube Analytics API v2 (metricas.yml)",
+  "nota": "Analytics llega con 1–2 días de retraso; \"hoy\" no está. Impresiones y CTR NO salen por esta API (solo Studio).",
+  "canal": {
+    "id": "UCp05AZK18-TL8pp74ntbdUw",
+    "titulo": "Línea Punteada",
+    "suscriptores": 266,
+    "vistas": 218592,
+    "videos": 108
+  },
+  "ypp": {
+    "suscriptores": 266,
+    "metaSuscriptores": 1000,
+    "horasLargos365": 5,
+    "metaHoras": 4000,
+    "vistasShorts90": 210738,
+    "metaVistasShorts90": 10000000,
+    "nota": "Desde 2027-02-01 las metas suben (ver skill monetizacion-youtube). Las horas oficiales del YPP solo cuentan videos públicos: esto es aproximado."
+  },
+  "porTipo90": [
+    {
+      "creatorContentType": "creatorContentTypeUnspecified",
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 14
+    },
+    {
+      "creatorContentType": "shorts",
+      "views": 210738,
+      "estimatedMinutesWatched": 147192,
+      "subscribersGained": 260
+    },
+    {
+      "creatorContentType": "videoOnDemand",
+      "views": 146,
+      "estimatedMinutesWatched": 291,
+      "subscribersGained": 0
+    }
+  ],
+  "porTipo365": [
+    {
+      "creatorContentType": "creatorContentTypeUnspecified",
+      "views": 0,
+      "estimatedMinutesWatched": 0,
+      "subscribersGained": 14
+    },
+    {
+      "creatorContentType": "shorts",
+      "views": 210738,
+      "estimatedMinutesWatched": 147192,
+      "subscribersGained": 260
+    },
+    {
+      "creatorContentType": "videoOnDemand",
+      "views": 146,
+      "estimatedMinutesWatched": 291,
+      "subscribersGained": 0
+    }
+  ],
+  "porDia28": [
+    {
+      "day": "2026-11-27",
+      "views": 2322,
+      "estimatedMinutesWatched": 1280,
+      "subscribersGained": 3,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-28",
+      "views": 1852,
+      "estimatedMinutesWatched": 1239,
+      "subscribersGained": 3,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-29",
+      "views": 2500,
+      "estimatedMinutesWatched": 1603,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-11-30",
+      "views": 1823,
+      "estimatedMinutesWatched": 1026,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-01",
+      "views": 2784,
+      "estimatedMinutesWatched": 1764,
+      "subscribersGained": 2,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-02",
+      "views": 3222,
+      "estimatedMinutesWatched": 1715,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-03",
+      "views": 10631,
+      "estimatedMinutesWatched": 7018,
+      "subscribersGained": 10,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-04",
+      "views": 2404,
+      "estimatedMinutesWatched": 1242,
+      "subscribersGained": 2,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-05",
+      "views": 2969,
+      "estimatedMinutesWatched": 1367,
+      "subscribersGained": 3,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-06",
+      "views": 1679,
+      "estimatedMinutesWatched": 784,
+      "subscribersGained": 0,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-07",
+      "views": 4783,
+      "estimatedMinutesWatched": 3062,
+      "subscribersGained": 6,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-08",
+      "views": 5288,
+      "estimatedMinutesWatched": 4299,
+      "subscribersGained": 7,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-09",
+      "views": 9121,
+      "estimatedMinutesWatched": 8066,
+      "subscribersGained": 8,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-10",
+      "views": 8302,
+      "estimatedMinutesWatched": 6286,
+      "subscribersGained": 17,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-11",
+      "views": 3412,
+      "estimatedMinutesWatched": 2193,
+      "subscribersGained": 4,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-12",
+      "views": 2771,
+      "estimatedMinutesWatched": 2183,
+      "subscribersGained": 5,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-13",
+      "views": 3106,
+      "estimatedMinutesWatched": 1531,
+      "subscribersGained": 5,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-14",
+      "views": 2951,
+      "estimatedMinutesWatched": 1699,
+      "subscribersGained": 1,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-15",
+      "views": 6149,
+      "estimatedMinutesWatched": 3516,
+      "subscribersGained": 5,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-16",
+      "views": 10692,
+      "estimatedMinutesWatched": 5918,
+      "subscribersGained": 9,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-17",
+      "views": 4577,
+      "estimatedMinutesWatched": 3114,
+      "subscribersGained": 5,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-18",
+      "views": 4307,
+      "estimatedMinutesWatched": 2685,
+      "subscribersGained": 2,
+      "subscribersLost": 0
+    },
+    {
+      "day": "2026-12-19",
+      "views": 23450,
+      "estimatedMinutesWatched": 14455,
+      "subscribersGained": 25,
+      "subscribersLost": 5
+    },
+    {
+      "day": "2026-12-20",
+      "views": 13823,
+      "estimatedMinutesWatched": 8971,
+      "subscribersGained": 18,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-21",
+      "views": 6988,
+      "estimatedMinutesWatched": 3978,
+      "subscribersGained": 6,
+      "subscribersLost": 1
+    },
+    {
+      "day": "2026-12-22",
+      "views": 3891,
+      "estimatedMinutesWatched": 2185,
+      "subscribersGained": 9,
+      "subscribersLost": 0
+    }
+  ],
+  "trafico28": [
+    {
+      "insightTrafficSourceType": "SHORTS",
+      "views": 138812,
+      "estimatedMinutesWatched": 89478
+    },
+    {
+      "insightTrafficSourceType": "YT_SEARCH",
+      "views": 4433,
+      "estimatedMinutesWatched": 1923
+    },
+    {
+      "insightTrafficSourceType": "SUBSCRIBER",
+      "views": 916,
+      "estimatedMinutesWatched": 538
+    },
+    {
+      "insightTrafficSourceType": "YT_OTHER_PAGE",
+      "views": 873,
+      "estimatedMinutesWatched": 653
+    },
+    {
+      "insightTrafficSourceType": "YT_CHANNEL",
+      "views": 418,
+      "estimatedMinutesWatched": 333
+    },
+    {
+      "insightTrafficSourceType": "EXT_URL",
+      "views": 80,
+      "estimatedMinutesWatched": 59
+    },
+    {
+      "insightTrafficSourceType": "NOTIFICATION",
+      "views": 74,
+      "estimatedMinutesWatched": 60
+    },
+    {
+      "insightTrafficSourceType": "NO_LINK_OTHER",
+      "views": 70,
+      "estimatedMinutesWatched": 19
+    },
+    {
+      "insightTrafficSourceType": "RELATED_VIDEO",
+      "views": 45,
+      "estimatedMinutesWatched": 91
+    },
+    {
+      "insightTrafficSourceType": "SOUND_PAGE",
+      "views": 21,
+      "estimatedMinutesWatched": 10
+    },
+    {
+      "insightTrafficSourceType": "PLAYLIST",
+      "views": 14,
+      "estimatedMinutesWatched": 15
+    },
+    {
+      "insightTrafficSourceType": "SHORTS_CONTENT_LINKS",
+      "views": 2,
+      "estimatedMinutesWatched": 0
+    }
+  ],
+  "porVideo28": [
+    {
+      "video": "cDGv9O4T6XM",
+      "views": 24636,
+      "estimatedMinutesWatched": 14595,
+      "averageViewDuration": 63,
+      "averageViewPercentage": 85.79,
+      "subscribersGained": 30,
+      "likes": 475,
+      "comments": 75,
+      "shares": 56
+    },
+    {
+      "video": "i5XhbhB_nCY",
+      "views": 12449,
+      "estimatedMinutesWatched": 5597,
+      "averageViewDuration": 44,
+      "averageViewPercentage": 65.27,
+      "subscribersGained": 6,
+      "likes": 140,
+      "comments": 37,
+      "shares": 3
+    },
+    {
+      "video": "SWR-tOLjGls",
+      "views": 11144,
+      "estimatedMinutesWatched": 10906,
+      "averageViewDuration": 106,
+      "averageViewPercentage": 84.78,
+      "subscribersGained": 14,
+      "likes": 162,
+      "comments": 30,
+      "shares": 10
+    },
+    {
+      "video": "V9r7aHUI6Is",
+      "views": 10502,
+      "estimatedMinutesWatched": 6549,
+      "averageViewDuration": 71,
+      "averageViewPercentage": 87.63,
+      "subscribersGained": 7,
+      "likes": 205,
+      "comments": 32,
+      "shares": 13
+    },
+    {
+      "video": "PiEilSxhUA8",
+      "views": 9253,
+      "estimatedMinutesWatched": 8662,
+      "averageViewDuration": 97,
+      "averageViewPercentage": 76.91,
+      "subscribersGained": 14,
+      "likes": 98,
+      "comments": 7,
+      "shares": 11
+    },
+    {
+      "video": "LZKuM6BMoQQ",
+      "views": 7378,
+      "estimatedMinutesWatched": 3747,
+      "averageViewDuration": 48,
+      "averageViewPercentage": 76.13,
+      "subscribersGained": 3,
+      "likes": 159,
+      "comments": 15,
+      "shares": 5
+    },
+    {
+      "video": "xFLCviU79qA",
+      "views": 5721,
+      "estimatedMinutesWatched": 5004,
+      "averageViewDuration": 96,
+      "averageViewPercentage": 82.88,
+      "subscribersGained": 5,
+      "likes": 76,
+      "comments": 6,
+      "shares": 13
+    },
+    {
+      "video": "TJkoZ0Rw8y0",
+      "views": 4415,
+      "estimatedMinutesWatched": 2655,
+      "averageViewDuration": 57,
+      "averageViewPercentage": 75.3,
+      "subscribersGained": 6,
+      "likes": 73,
+      "comments": 9,
+      "shares": 4
+    },
+    {
+      "video": "3oS4mSQkoKM",
+      "views": 2955,
+      "estimatedMinutesWatched": 2801,
+      "averageViewDuration": 93,
+      "averageViewPercentage": 75.04,
+      "subscribersGained": 4,
+      "likes": 40,
+      "comments": 2,
+      "shares": 7
+    },
+    {
+      "video": "xaWyiQNUJCs",
+      "views": 2116,
+      "estimatedMinutesWatched": 1580,
+      "averageViewDuration": 72,
+      "averageViewPercentage": 63.57000000000001,
+      "subscribersGained": 0,
+      "likes": 23,
+      "comments": 3,
+      "shares": 0
+    },
+    {
+      "video": "uVQ0nHO26JI",
+      "views": 1878,
+      "estimatedMinutesWatched": 1422,
+      "averageViewDuration": 79,
+      "averageViewPercentage": 69.54,
+      "subscribersGained": 3,
+      "likes": 25,
+      "comments": 3,
+      "shares": 3
+    },
+    {
+      "video": "CY28-6RNBlE",
+      "views": 1786,
+      "estimatedMinutesWatched": 848,
+      "averageViewDuration": 47,
+      "averageViewPercentage": 68.17,
+      "subscribersGained": 2,
+      "likes": 38,
+      "comments": 5,
+      "shares": 2
+    },
+    {
+      "video": "cvcQZrIsbaI",
+      "views": 1715,
+      "estimatedMinutesWatched": 832,
+      "averageViewDuration": 50,
+      "averageViewPercentage": 71.53,
+      "subscribersGained": 2,
+      "likes": 29,
+      "comments": 3,
+      "shares": 1
+    },
+    {
+      "video": "Lfupc3DEhCc",
+      "views": 1693,
+      "estimatedMinutesWatched": 1070,
+      "averageViewDuration": 66,
+      "averageViewPercentage": 77.88,
+      "subscribersGained": 4,
+      "likes": 36,
+      "comments": 1,
+      "shares": 2
+    },
+    {
+      "video": "5aj77ilChmY",
+      "views": 1598,
+      "estimatedMinutesWatched": 682,
+      "averageViewDuration": 46,
+      "averageViewPercentage": 60.73,
+      "subscribersGained": 2,
+      "likes": 18,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "video": "lHn0tXKi7do",
+      "views": 1597,
+      "estimatedMinutesWatched": 1255,
+      "averageViewDuration": 80,
+      "averageViewPercentage": 59.42000000000001,
+      "subscribersGained": 4,
+      "likes": 17,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "vGxdSL8OpVw",
+      "views": 1595,
+      "estimatedMinutesWatched": 1255,
+      "averageViewDuration": 76,
+      "averageViewPercentage": 67.63,
+      "subscribersGained": 3,
+      "likes": 43,
+      "comments": 1,
+      "shares": 3
+    },
+    {
+      "video": "vZ8gHNSf5Vc",
+      "views": 1566,
+      "estimatedMinutesWatched": 796,
+      "averageViewDuration": 50,
+      "averageViewPercentage": 62.45,
+      "subscribersGained": 2,
+      "likes": 32,
+      "comments": 4,
+      "shares": 2
+    },
+    {
+      "video": "L0ju6PKWHSE",
+      "views": 1509,
+      "estimatedMinutesWatched": 632,
+      "averageViewDuration": 39,
+      "averageViewPercentage": 54.21,
+      "subscribersGained": 1,
+      "likes": 28,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "8_ObWmfpg5Y",
+      "views": 1494,
+      "estimatedMinutesWatched": 1023,
+      "averageViewDuration": 73,
+      "averageViewPercentage": 62.55,
+      "subscribersGained": 2,
+      "likes": 28,
+      "comments": 2,
+      "shares": 5
+    },
+    {
+      "video": "vlmOYgApkUQ",
+      "views": 1471,
+      "estimatedMinutesWatched": 608,
+      "averageViewDuration": 40,
+      "averageViewPercentage": 55.58,
+      "subscribersGained": 2,
+      "likes": 29,
+      "comments": 1,
+      "shares": 3
+    },
+    {
+      "video": "NDmX-aLQ2Ng",
+      "views": 1462,
+      "estimatedMinutesWatched": 867,
+      "averageViewDuration": 58,
+      "averageViewPercentage": 68.38,
+      "subscribersGained": 0,
+      "likes": 33,
+      "comments": 3,
+      "shares": 2
+    },
+    {
+      "video": "r4oylwCW6IM",
+      "views": 1451,
+      "estimatedMinutesWatched": 1096,
+      "averageViewDuration": 78,
+      "averageViewPercentage": 87.88,
+      "subscribersGained": 0,
+      "likes": 21,
+      "comments": 1,
+      "shares": 8
+    },
+    {
+      "video": "8GhdOE9f3bw",
+      "views": 1436,
+      "estimatedMinutesWatched": 763,
+      "averageViewDuration": 50,
+      "averageViewPercentage": 69.56,
+      "subscribersGained": 0,
+      "likes": 42,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "Wzkx2X0XuAU",
+      "views": 1414,
+      "estimatedMinutesWatched": 671,
+      "averageViewDuration": 53,
+      "averageViewPercentage": 62.4,
+      "subscribersGained": 2,
+      "likes": 21,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "q5byGc6rtjk",
+      "views": 1408,
+      "estimatedMinutesWatched": 727,
+      "averageViewDuration": 51,
+      "averageViewPercentage": 68.17,
+      "subscribersGained": 1,
+      "likes": 28,
+      "comments": 1,
+      "shares": 5
+    },
+    {
+      "video": "JouFpulcgtc",
+      "views": 1385,
+      "estimatedMinutesWatched": 705,
+      "averageViewDuration": 48,
+      "averageViewPercentage": 67.94,
+      "subscribersGained": 3,
+      "likes": 28,
+      "comments": 1,
+      "shares": 5
+    },
+    {
+      "video": "SJdfVwuofMQ",
+      "views": 1382,
+      "estimatedMinutesWatched": 1013,
+      "averageViewDuration": 76,
+      "averageViewPercentage": 89.19,
+      "subscribersGained": 1,
+      "likes": 14,
+      "comments": 2,
+      "shares": 1
+    },
+    {
+      "video": "PLlpNiP0TiE",
+      "views": 1375,
+      "estimatedMinutesWatched": 606,
+      "averageViewDuration": 42,
+      "averageViewPercentage": 63.41,
+      "subscribersGained": 3,
+      "likes": 25,
+      "comments": 7,
+      "shares": 0
+    },
+    {
+      "video": "hOaASeOx1Pk",
+      "views": 1363,
+      "estimatedMinutesWatched": 838,
+      "averageViewDuration": 70,
+      "averageViewPercentage": 82.92,
+      "subscribersGained": 0,
+      "likes": 20,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "IXH2dtVCeZM",
+      "views": 1357,
+      "estimatedMinutesWatched": 991,
+      "averageViewDuration": 72,
+      "averageViewPercentage": 60.5,
+      "subscribersGained": 0,
+      "likes": 25,
+      "comments": 4,
+      "shares": 1
+    },
+    {
+      "video": "8Zy4BvGSUaU",
+      "views": 1344,
+      "estimatedMinutesWatched": 695,
+      "averageViewDuration": 47,
+      "averageViewPercentage": 54.83,
+      "subscribersGained": 1,
+      "likes": 17,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "ZI1qRUH4TQw",
+      "views": 1309,
+      "estimatedMinutesWatched": 598,
+      "averageViewDuration": 42,
+      "averageViewPercentage": 58.95,
+      "subscribersGained": 4,
+      "likes": 35,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "XFC4A-FJeLs",
+      "views": 1301,
+      "estimatedMinutesWatched": 603,
+      "averageViewDuration": 46,
+      "averageViewPercentage": 68.04,
+      "subscribersGained": 2,
+      "likes": 14,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "OA10Y6KsnxM",
+      "views": 1298,
+      "estimatedMinutesWatched": 932,
+      "averageViewDuration": 73,
+      "averageViewPercentage": 54.28999999999999,
+      "subscribersGained": 2,
+      "likes": 26,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "upHkpRxwCmY",
+      "views": 1256,
+      "estimatedMinutesWatched": 473,
+      "averageViewDuration": 33,
+      "averageViewPercentage": 46.12,
+      "subscribersGained": 0,
+      "likes": 18,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "2fnKRmQHQ6M",
+      "views": 1254,
+      "estimatedMinutesWatched": 887,
+      "averageViewDuration": 71,
+      "averageViewPercentage": 57.48,
+      "subscribersGained": 3,
+      "likes": 30,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "eFn2FvREkMg",
+      "views": 1222,
+      "estimatedMinutesWatched": 614,
+      "averageViewDuration": 47,
+      "averageViewPercentage": 70.02,
+      "subscribersGained": 1,
+      "likes": 16,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "E7PSdktMw3k",
+      "views": 1184,
+      "estimatedMinutesWatched": 517,
+      "averageViewDuration": 50,
+      "averageViewPercentage": 67.59,
+      "subscribersGained": 0,
+      "likes": 23,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "yehzyCHwXxI",
+      "views": 1177,
+      "estimatedMinutesWatched": 599,
+      "averageViewDuration": 51,
+      "averageViewPercentage": 61.6,
+      "subscribersGained": 1,
+      "likes": 13,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "hhYHnBXFPjE",
+      "views": 1174,
+      "estimatedMinutesWatched": 517,
+      "averageViewDuration": 38,
+      "averageViewPercentage": 44.19,
+      "subscribersGained": 0,
+      "likes": 23,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "iOL6dJBGA7U",
+      "views": 1167,
+      "estimatedMinutesWatched": 775,
+      "averageViewDuration": 66,
+      "averageViewPercentage": 50.78,
+      "subscribersGained": 1,
+      "likes": 22,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "dxS-KE4SVdk",
+      "views": 1166,
+      "estimatedMinutesWatched": 560,
+      "averageViewDuration": 51,
+      "averageViewPercentage": 66.72,
+      "subscribersGained": 2,
+      "likes": 13,
+      "comments": 1,
+      "shares": 2
+    },
+    {
+      "video": "5BgMFoY3ms8",
+      "views": 1090,
+      "estimatedMinutesWatched": 581,
+      "averageViewDuration": 58,
+      "averageViewPercentage": 70.6,
+      "subscribersGained": 0,
+      "likes": 14,
+      "comments": 1,
+      "shares": 3
+    },
+    {
+      "video": "M_887cU1K7M",
+      "views": 1085,
+      "estimatedMinutesWatched": 626,
+      "averageViewDuration": 63,
+      "averageViewPercentage": 82.36,
+      "subscribersGained": 1,
+      "likes": 16,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "2IuwuozGc2o",
+      "views": 1060,
+      "estimatedMinutesWatched": 365,
+      "averageViewDuration": 40,
+      "averageViewPercentage": 35.15,
+      "subscribersGained": 2,
+      "likes": 14,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "nM5kAOPMiaY",
+      "views": 1058,
+      "estimatedMinutesWatched": 754,
+      "averageViewDuration": 70,
+      "averageViewPercentage": 82.43,
+      "subscribersGained": 0,
+      "likes": 20,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "w-Q-GXt6CtM",
+      "views": 1027,
+      "estimatedMinutesWatched": 502,
+      "averageViewDuration": 48,
+      "averageViewPercentage": 67.86,
+      "subscribersGained": 0,
+      "likes": 24,
+      "comments": 1,
+      "shares": 1
+    },
+    {
+      "video": "HGfWtjQY_gk",
+      "views": 672,
+      "estimatedMinutesWatched": 294,
+      "averageViewDuration": 43,
+      "averageViewPercentage": 59.91,
+      "subscribersGained": 1,
+      "likes": 15,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "0ACVBtp-Xrg",
+      "views": 549,
+      "estimatedMinutesWatched": 275,
+      "averageViewDuration": 50,
+      "averageViewPercentage": 67.67,
+      "subscribersGained": 1,
+      "likes": 7,
+      "comments": 2,
+      "shares": 1
+    },
+    {
+      "video": "c5I-8_Jh4Hc",
+      "views": 430,
+      "estimatedMinutesWatched": 227,
+      "averageViewDuration": 64,
+      "averageViewPercentage": 78.28,
+      "subscribersGained": 1,
+      "likes": 10,
+      "comments": 3,
+      "shares": 0
+    },
+    {
+      "video": "9izEEli7_g4",
+      "views": 305,
+      "estimatedMinutesWatched": 137,
+      "averageViewDuration": 45,
+      "averageViewPercentage": 52.910000000000004,
+      "subscribersGained": 0,
+      "likes": 6,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "UJnyNDe-V-0",
+      "views": 135,
+      "estimatedMinutesWatched": 81,
+      "averageViewDuration": 70,
+      "averageViewPercentage": 81.59,
+      "subscribersGained": 0,
+      "likes": 7,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "3h3TrcAovjo",
+      "views": 98,
+      "estimatedMinutesWatched": 75,
+      "averageViewDuration": 82,
+      "averageViewPercentage": 57.43000000000001,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 2
+    },
+    {
+      "video": "75pQ9Z-EiKc",
+      "views": 68,
+      "estimatedMinutesWatched": 42,
+      "averageViewDuration": 72,
+      "averageViewPercentage": 83.47,
+      "subscribersGained": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "xl1dVN0KX7Q",
+      "views": 64,
+      "estimatedMinutesWatched": 39,
+      "averageViewDuration": 93,
+      "averageViewPercentage": 69.69,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "SbiDM2Q7f7I",
+      "views": 61,
+      "estimatedMinutesWatched": 92,
+      "averageViewDuration": 166,
+      "averageViewPercentage": 123.12,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "PMZlRn8sJzU",
+      "views": 53,
+      "estimatedMinutesWatched": 23,
+      "averageViewDuration": 53,
+      "averageViewPercentage": 42.5,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "t2H8xt9IU5Q",
+      "views": 50,
+      "estimatedMinutesWatched": 26,
+      "averageViewDuration": 59,
+      "averageViewPercentage": 70.38,
+      "subscribersGained": 0,
+      "likes": 2,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "ZKqxq-MNFOQ",
+      "views": 41,
+      "estimatedMinutesWatched": 14,
+      "averageViewDuration": 43,
+      "averageViewPercentage": 32.3,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "MEF86DU9LJU",
+      "views": 38,
+      "estimatedMinutesWatched": 6,
+      "averageViewDuration": 22,
+      "averageViewPercentage": 16.68,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "o3yQPPqXoQA",
+      "views": 34,
+      "estimatedMinutesWatched": 25,
+      "averageViewDuration": 102,
+      "averageViewPercentage": 71.43,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "saWVBOhFN5U",
+      "views": 34,
+      "estimatedMinutesWatched": 104,
+      "averageViewDuration": 442,
+      "averageViewPercentage": 520.38,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "BiZoEyHu2jM",
+      "views": 33,
+      "estimatedMinutesWatched": 13,
+      "averageViewDuration": 58,
+      "averageViewPercentage": 67.86,
+      "subscribersGained": 0,
+      "likes": -1,
+      "comments": 0,
+      "shares": 1
+    },
+    {
+      "video": "9o6fBi5_fFQ",
+      "views": 31,
+      "estimatedMinutesWatched": 6,
+      "averageViewDuration": 37,
+      "averageViewPercentage": 28.9,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "8rm7lrivW0Q",
+      "views": 28,
+      "estimatedMinutesWatched": 14,
+      "averageViewDuration": 54,
+      "averageViewPercentage": 36.01,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "D3-DI5qFfzs",
+      "views": 25,
+      "estimatedMinutesWatched": 8,
+      "averageViewDuration": 33,
+      "averageViewPercentage": 25.97,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "IG41qTodIoA",
+      "views": 25,
+      "estimatedMinutesWatched": 12,
+      "averageViewDuration": 87,
+      "averageViewPercentage": 15.45,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 2,
+      "shares": 0
+    },
+    {
+      "video": "CjCF53JgcIY",
+      "views": 24,
+      "estimatedMinutesWatched": 13,
+      "averageViewDuration": 71,
+      "averageViewPercentage": 77.96,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "cWbAjgCysMU",
+      "views": 22,
+      "estimatedMinutesWatched": 6,
+      "averageViewDuration": 32,
+      "averageViewPercentage": 38.74,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "RhZrSQDGOFg",
+      "views": 20,
+      "estimatedMinutesWatched": 11,
+      "averageViewDuration": 55,
+      "averageViewPercentage": 39.93,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "mQPlcGKViJU",
+      "views": 20,
+      "estimatedMinutesWatched": 15,
+      "averageViewDuration": 99,
+      "averageViewPercentage": 65.92,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "O_KDr4jde5I",
+      "views": 18,
+      "estimatedMinutesWatched": 6,
+      "averageViewDuration": 57,
+      "averageViewPercentage": 49.77,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "DT-JWRpuALo",
+      "views": 17,
+      "estimatedMinutesWatched": 5,
+      "averageViewDuration": 68,
+      "averageViewPercentage": 85.43,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "3699jF6jxyg",
+      "views": 16,
+      "estimatedMinutesWatched": 10,
+      "averageViewDuration": 145,
+      "averageViewPercentage": 27.37,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "L2FQ-4_oGeU",
+      "views": 16,
+      "estimatedMinutesWatched": 8,
+      "averageViewDuration": 58,
+      "averageViewPercentage": 70.73,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "S5BF4K20624",
+      "views": 14,
+      "estimatedMinutesWatched": 38,
+      "averageViewDuration": 260,
+      "averageViewPercentage": 53.75,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "fKFCTNMk7iQ",
+      "views": 14,
+      "estimatedMinutesWatched": 4,
+      "averageViewDuration": 32,
+      "averageViewPercentage": 21.53,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "p-0rgosOKdg",
+      "views": 14,
+      "estimatedMinutesWatched": 6,
+      "averageViewDuration": 71,
+      "averageViewPercentage": 55.76,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "FM9aJ326bHU",
+      "views": 13,
+      "estimatedMinutesWatched": 5,
+      "averageViewDuration": 80,
+      "averageViewPercentage": 54.94,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "2GG8WgFkypA",
+      "views": 12,
+      "estimatedMinutesWatched": 8,
+      "averageViewDuration": 98,
+      "averageViewPercentage": 71.72,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "3mOOPlFK1Og",
+      "views": 12,
+      "estimatedMinutesWatched": 7,
+      "averageViewDuration": 75,
+      "averageViewPercentage": 55.779999999999994,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "qiIzAO6oFqU",
+      "views": 11,
+      "estimatedMinutesWatched": 12,
+      "averageViewDuration": 245,
+      "averageViewPercentage": 258.35,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "5H5g2cDGeow",
+      "views": 10,
+      "estimatedMinutesWatched": 6,
+      "averageViewDuration": 43,
+      "averageViewPercentage": 28.360000000000003,
+      "subscribersGained": 0,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "VgecejtBkTo",
+      "views": 9,
+      "estimatedMinutesWatched": 4,
+      "averageViewDuration": 68,
+      "averageViewPercentage": 48.78,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "sXHB8kRkrdo",
+      "views": 9,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "y4wxbNrVtVo",
+      "views": 9,
+      "estimatedMinutesWatched": 15,
+      "averageViewDuration": 129,
+      "averageViewPercentage": 24.12,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "JKpJDX1lN6Q",
+      "views": 8,
+      "estimatedMinutesWatched": 25,
+      "averageViewDuration": 304,
+      "averageViewPercentage": 49.56,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "N0E7clGqn4E",
+      "views": 7,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 8,
+      "averageViewPercentage": 5.73,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "OA5sbBsUMHU",
+      "views": 7,
+      "estimatedMinutesWatched": 20,
+      "averageViewDuration": 417,
+      "averageViewPercentage": 76.57,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "jnc7fW2GaT8",
+      "views": 5,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 26,
+      "averageViewPercentage": 32.18,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "q0yKd9tZOfs",
+      "views": 5,
+      "estimatedMinutesWatched": 2,
+      "averageViewDuration": 76,
+      "averageViewPercentage": 60.51,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "yCkE5KOg-Ho",
+      "views": 5,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "BeCwdH7LNTE",
+      "views": 4,
+      "estimatedMinutesWatched": 2,
+      "averageViewDuration": 130,
+      "averageViewPercentage": 102.25999999999999,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "H_GCB9B5Uc0",
+      "views": 4,
+      "estimatedMinutesWatched": 2,
+      "averageViewDuration": 119,
+      "averageViewPercentage": 87.94,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "ZSbulH4HA4E",
+      "views": 4,
+      "estimatedMinutesWatched": 2,
+      "averageViewDuration": 127,
+      "averageViewPercentage": 102.24,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "_aVNqadN5X4",
+      "views": 4,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 13,
+      "averageViewPercentage": 2.47,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 1,
+      "shares": 0
+    },
+    {
+      "video": "dNIhjwrpjQM",
+      "views": 4,
+      "estimatedMinutesWatched": 2,
+      "averageViewDuration": 87,
+      "averageViewPercentage": 65,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "9qrFV1FO09g",
+      "views": 3,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 20,
+      "averageViewPercentage": 16.46,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "RMjYx4IUpjE",
+      "views": 2,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "-c96F_ywLkM",
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "6LgYD_Ae5qI",
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "Aa8tOCay-rk",
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 11,
+      "averageViewPercentage": 9.51,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "FXzhfV9LT10",
+      "views": 1,
+      "estimatedMinutesWatched": 0,
+      "averageViewDuration": 12,
+      "averageViewPercentage": 2.33,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    },
+    {
+      "video": "vuF0hcjN88M",
+      "views": 1,
+      "estimatedMinutesWatched": 5,
+      "averageViewDuration": 329,
+      "averageViewPercentage": 60.68,
+      "subscribersGained": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0
+    }
+  ],
+  "videos": [
+    {
+      "id": "w-waVjphZUg",
+      "titulo": "El coro del himno de Chile lo escribió un nacido en Argentina 🇨🇱🇦🇷",
+      "publicado": "2026-12-25T15:00:40Z",
+      "duracion": "PT1M14S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 293,
+      "likes": 4,
+      "comentarios": 0
+    },
+    {
+      "id": "gJoC1c5xeVA",
+      "titulo": "La independencia del Perú zarpó de Valparaíso, Chile 🇨🇱🇵🇪",
+      "publicado": "2026-12-24T21:00:24Z",
+      "duracion": "PT1M15S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1301,
+      "likes": 18,
+      "comentarios": 4
+    },
+    {
+      "id": "bV8ucrM0Sak",
+      "titulo": "Vetaron a Mercedes Sosa en Viña y cantó una canción chilena 🇨🇱🇦🇷",
+      "publicado": "2026-12-24T15:00:40Z",
+      "duracion": "PT1M14S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 2036,
+      "likes": 38,
+      "comentarios": 2
+    },
+    {
+      "id": "E1m5sCWDh3U",
+      "titulo": "Bariloche empezó como el almacén de un chileno de Osorno 🇦🇷🇨🇱",
+      "publicado": "2026-12-23T21:00:09Z",
+      "duracion": "PT1M14S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 285,
+      "likes": 6,
+      "comentarios": 1
+    },
+    {
+      "id": "r0CClRwoeXM",
+      "titulo": "Perú dijo ganar 50 mil km² de mar y Chile, perder 20 mil 🇵🇪🇨🇱",
+      "publicado": "2026-12-23T15:00:21Z",
+      "duracion": "PT1M19S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 2492,
+      "likes": 31,
+      "comentarios": 3
+    },
+    {
+      "id": "rPwOMcWDbSI",
+      "titulo": "¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱",
+      "publicado": "2026-12-23T03:47:11Z",
+      "duracion": "PT1M7S",
+      "privacidad": "private",
+      "publishAt": "2027-01-03T15:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "OudepOxiBoE",
+      "titulo": "Chile vs Argentina: 8 rounds con documentos (el último lo decides tú)",
+      "publicado": "2026-12-23T03:40:32Z",
+      "duracion": "PT9M10S",
+      "privacidad": "private",
+      "publishAt": "2027-01-10T22:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "oNNvFGigAmE",
+      "titulo": "Perú vs Chile: 6 rounds con documentos (y el último lo decides tú)",
+      "publicado": "2026-12-23T02:38:14Z",
+      "duracion": "PT7M14S",
+      "privacidad": "private",
+      "publishAt": "2027-01-03T22:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "JouFpulcgtc",
+      "titulo": "Bolivia honra a Abaroa el día que Calama celebra ser chilena 🇧🇴🇨🇱",
+      "publicado": "2026-12-22T21:00:30Z",
+      "duracion": "PT1M12S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1538,
+      "likes": 32,
+      "comentarios": 2
+    },
+    {
+      "id": "HGfWtjQY_gk",
+      "titulo": "Constitución argentina: la inspiró un libro impreso en Chile 🇨🇱🇦🇷",
+      "publicado": "2026-12-22T15:00:36Z",
+      "duracion": "PT1M13S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1031,
+      "likes": 24,
+      "comentarios": 2
+    },
+    {
+      "id": "q5byGc6rtjk",
+      "titulo": "Compuso el himno del Perú y vivió 40 años en Chile. ¿Por qué? 🇵🇪🇨🇱",
+      "publicado": "2026-12-21T21:00:18Z",
+      "duracion": "PT1M15S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1492,
+      "likes": 29,
+      "comentarios": 2
+    },
+    {
+      "id": "8GhdOE9f3bw",
+      "titulo": "Chile, 2.º comprador de yerba mate argentina. El 1.º: Siria 🇨🇱🇦🇷",
+      "publicado": "2026-12-21T15:00:19Z",
+      "duracion": "PT1M13S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1466,
+      "likes": 42,
+      "comentarios": 1
+    },
+    {
+      "id": "_aVNqadN5X4",
+      "titulo": "Tacna volvió al Perú y Arica no. ¿Qué pasó?",
+      "publicado": "2026-12-20T22:00:31Z",
+      "duracion": "PT9M3S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 5,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "LZKuM6BMoQQ",
+      "titulo": "La bandera que liberó Chile la custodian soldados argentinos 🇨🇱🇦🇷",
+      "publicado": "2026-12-20T15:00:01Z",
+      "duracion": "PT1M4S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 7415,
+      "likes": 159,
+      "comentarios": 33
+    },
+    {
+      "id": "ZI1qRUH4TQw",
+      "titulo": "Tacna iba a votar si era chilena o peruana. Nunca votó 🇨🇱🇵🇪",
+      "publicado": "2026-12-20T14:00:06Z",
+      "duracion": "PT1M12S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1315,
+      "likes": 35,
+      "comentarios": 3
+    },
+    {
+      "id": "3oS4mSQkoKM",
+      "titulo": "El padre de la patria chilena vivió 19 años y murió en Lima 🇨🇱🇵🇪",
+      "publicado": "2026-12-19T21:00:33Z",
+      "duracion": "PT2M5S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 3065,
+      "likes": 42,
+      "comentarios": 3
+    },
+    {
+      "id": "cDGv9O4T6XM",
+      "titulo": "Neruda huyó de Chile a caballo y con el pasaporte de otro 🇨🇱🇦🇷",
+      "publicado": "2026-12-19T15:00:05Z",
+      "duracion": "PT1M14S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 25539,
+      "likes": 487,
+      "comentarios": 52
+    },
+    {
+      "id": "xaWyiQNUJCs",
+      "titulo": "El Futaleufú nace en una represa argentina y Chile lo protege 🇨🇱🇦🇷",
+      "publicado": "2026-12-18T21:00:42Z",
+      "duracion": "PT1M54S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 2128,
+      "likes": 23,
+      "comentarios": 3
+    },
+    {
+      "id": "5aj77ilChmY",
+      "titulo": "Argentina devolvió la bandera chilena, no Laguna del Desierto 🇨🇱🇦🇷",
+      "publicado": "2026-12-18T15:00:05Z",
+      "duracion": "PT1M16S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1596,
+      "likes": 18,
+      "comentarios": 7
+    },
+    {
+      "id": "RrEzIyM2fiE",
+      "titulo": "A horas de la guerra: Chile y Argentina, diciembre de 1978",
+      "publicado": "2026-12-18T08:11:18Z",
+      "duracion": "PT8M57S",
+      "privacidad": "private",
+      "publishAt": "2026-12-27T22:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "G7v5MmT0DSk",
+      "titulo": "1978: dos soldados, una boda y una guerra que no fue 🇦🇷🇨🇱",
+      "publicado": "2026-12-18T03:59:59Z",
+      "duracion": "PT1M18S",
+      "privacidad": "private",
+      "publishAt": "2026-12-27T21:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "F8-herEBgac",
+      "titulo": "52 mil chilenos se atendieron en un hospital de Tacna, Perú 🇨🇱🇵🇪",
+      "publicado": "2026-12-18T03:48:24Z",
+      "duracion": "PT1M15S",
+      "privacidad": "private",
+      "publishAt": "2026-12-25T21:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "HK4ADvmj76o",
+      "titulo": "José Miguel Carrera: prócer en Chile, fusilado en Mendoza 🇨🇱🇦🇷",
+      "publicado": "2026-12-18T03:46:55Z",
+      "duracion": "PT1M17S",
+      "privacidad": "private",
+      "publishAt": "2026-12-26T15:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "NoU3aiv9HB8",
+      "titulo": "Antofagasta era un puerto boliviano lleno de chilenos 🇧🇴🇨🇱",
+      "publicado": "2026-12-18T03:46:18Z",
+      "duracion": "PT1M27S",
+      "privacidad": "private",
+      "publishAt": "2026-12-27T15:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "1fmV1mc4Q-g",
+      "titulo": "Chile y Bolivia no tienen embajadores desde 1978. ¿Por qué? 🇨🇱🇧🇴",
+      "publicado": "2026-12-18T03:44:25Z",
+      "duracion": "PT1M16S",
+      "privacidad": "private",
+      "publishAt": "2026-12-26T21:00:00Z",
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "IG41qTodIoA",
+      "titulo": "El Huáscar era del Perú. ¿Por qué lo tiene Chile?",
+      "publicado": "2026-12-17T22:00:31Z",
+      "duracion": "PT9M25S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 25,
+      "likes": 0,
+      "comentarios": 2
+    },
+    {
+      "id": "2IuwuozGc2o",
+      "titulo": "Santiago y Mendoza: a 180 km, y en invierno con otra hora 🇨🇱🇦🇷",
+      "publicado": "2026-12-17T21:00:00Z",
+      "duracion": "PT1M55S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1063,
+      "likes": 14,
+      "comentarios": 3
+    },
+    {
+      "id": "SJdfVwuofMQ",
+      "titulo": "La Covadonga era española, peleó por Chile y yace en Perú 🇨🇱🇵🇪",
+      "publicado": "2026-12-17T15:00:27Z",
+      "duracion": "PT1M26S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1386,
+      "likes": 14,
+      "comentarios": 2
+    },
+    {
+      "id": "PiEilSxhUA8",
+      "titulo": "Perú opera un muelle con aduana propia en Arica, Chile 🇵🇪🇨🇱",
+      "publicado": "2026-12-16T21:00:24Z",
+      "duracion": "PT2M7S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 9586,
+      "likes": 98,
+      "comentarios": 10
+    },
+    {
+      "id": "L0ju6PKWHSE",
+      "titulo": "Chile ganó 2 finales a la Argentina de Messi sin hacerle gol 🇨🇱🇦🇷",
+      "publicado": "2026-12-16T15:00:09Z",
+      "duracion": "PT1M12S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1509,
+      "likes": 28,
+      "comentarios": 1
+    },
+    {
+      "id": "vGxdSL8OpVw",
+      "titulo": "La iglesia de Eiffel en Arica la pagó Perú. ¿Es de Eiffel? 🇵🇪🇨🇱",
+      "publicado": "2026-12-15T21:00:19Z",
+      "duracion": "PT1M53S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1603,
+      "likes": 43,
+      "comentarios": 1
+    },
+    {
+      "id": "i5XhbhB_nCY",
+      "titulo": "Gracias a la vida es chilena. La hizo famosa una argentina 🇨🇱🇦🇷",
+      "publicado": "2026-12-15T15:00:30Z",
+      "duracion": "PT1M8S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 12539,
+      "likes": 141,
+      "comentarios": 42
+    },
+    {
+      "id": "vuF0hcjN88M",
+      "titulo": "Tacna volvió al Perú y Arica no. ¿Qué pasó? (versión anterior)",
+      "publicado": "2026-12-15T11:48:32Z",
+      "duracion": "PT9M3S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 1,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "FXzhfV9LT10",
+      "titulo": "Tacna volvió al Perú y Arica no (versión anterior)",
+      "publicado": "2026-12-15T03:06:25Z",
+      "duracion": "PT9M1S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 1,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "IXH2dtVCeZM",
+      "titulo": "Chile se llevó libros de Lima. 126 años después, volvieron 🇵🇪🇨🇱",
+      "publicado": "2026-12-14T21:00:14Z",
+      "duracion": "PT2M",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1357,
+      "likes": 25,
+      "comentarios": 6
+    },
+    {
+      "id": "CY28-6RNBlE",
+      "titulo": "Hundió la Esmeralda en Iquique y devolvió la espada de Prat 🇵🇪🇨🇱",
+      "publicado": "2026-12-14T15:00:25Z",
+      "duracion": "PT1M10S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1787,
+      "likes": 38,
+      "comentarios": 6
+    },
+    {
+      "id": "JKpJDX1lN6Q",
+      "titulo": "Chile tomó Lima en 3 días. A este general no lo atrapó nunca",
+      "publicado": "2026-12-13T22:00:27Z",
+      "duracion": "PT10M15S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 8,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "eFn2FvREkMg",
+      "titulo": "Chile tomó Lima en 3 días. A él no lo atrapó en 3 años 🇨🇱🇵🇪",
+      "publicado": "2026-12-13T21:00:24Z",
+      "duracion": "PT1M8S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1223,
+      "likes": 16,
+      "comentarios": 3
+    },
+    {
+      "id": "PLlpNiP0TiE",
+      "titulo": "¿Manjar o dulce de leche? Chile y Argentina se lo pelean 🇨🇱🇦🇷",
+      "publicado": "2026-12-13T15:00:15Z",
+      "duracion": "PT1M7S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1384,
+      "likes": 25,
+      "comentarios": 7
+    },
+    {
+      "id": "lHn0tXKi7do",
+      "titulo": "Antes los chilenos compraban en Mendoza. Ahora, al revés 🇨🇱🇦🇷",
+      "publicado": "2026-12-12T21:00:04Z",
+      "duracion": "PT2M15S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1597,
+      "likes": 17,
+      "comentarios": 1
+    },
+    {
+      "id": "0ACVBtp-Xrg",
+      "titulo": "El ejército que liberó Chile se armó en Mendoza 🇦🇷🇨🇱",
+      "publicado": "2026-12-12T15:00:12Z",
+      "duracion": "PT1M15S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 554,
+      "likes": 7,
+      "comentarios": 2
+    },
+    {
+      "id": "2fnKRmQHQ6M",
+      "titulo": "Chile firmó en 1881 y la Patagonia quedó del lado argentino 🇨🇱🇦🇷",
+      "publicado": "2026-12-11T21:00:17Z",
+      "duracion": "PT2M5S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1254,
+      "likes": 30,
+      "comentarios": 1
+    },
+    {
+      "id": "cvcQZrIsbaI",
+      "titulo": "El Ojos del Salado: ¿el volcán más alto del mundo? 🇨🇱🇦🇷",
+      "publicado": "2026-12-11T15:00:03Z",
+      "duracion": "PT1M11S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1725,
+      "likes": 29,
+      "comentarios": 4
+    },
+    {
+      "id": "8_ObWmfpg5Y",
+      "titulo": "Valdivia 1960: el terremoto que mató gente en Argentina 🇨🇱🇦🇷",
+      "publicado": "2026-12-10T21:00:18Z",
+      "duracion": "PT1M57S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1496,
+      "likes": 28,
+      "comentarios": 2
+    },
+    {
+      "id": "vlmOYgApkUQ",
+      "titulo": "Chiloé era de España cuando Bolivia ya era independiente 🇨🇱🇪🇸",
+      "publicado": "2026-12-10T15:00:39Z",
+      "duracion": "PT1M13S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1471,
+      "likes": 29,
+      "comentarios": 1
+    },
+    {
+      "id": "xFLCviU79qA",
+      "titulo": "Bolivia no tiene mar, pero tiene puerto: está en Arica, Chile 🇧🇴🇨🇱",
+      "publicado": "2026-12-09T21:00:11Z",
+      "duracion": "PT1M56S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 5722,
+      "likes": 76,
+      "comentarios": 5
+    },
+    {
+      "id": "vZ8gHNSf5Vc",
+      "titulo": "1978: Chile y Argentina a horas de la guerra por el Beagle 🇨🇱🇦🇷",
+      "publicado": "2026-12-09T15:00:24Z",
+      "duracion": "PT1M21S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1566,
+      "likes": 32,
+      "comentarios": 4
+    },
+    {
+      "id": "SWR-tOLjGls",
+      "titulo": "El Huáscar es peruano, pero flota en Chile desde 1879 🇵🇪🇨🇱",
+      "publicado": "2026-12-08T21:00:30Z",
+      "duracion": "PT2M6S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 11150,
+      "likes": 163,
+      "comentarios": 34
+    },
+    {
+      "id": "XFC4A-FJeLs",
+      "titulo": "Pisco es ciudad en Perú y pueblo en Chile: ¿de quién es? 🇵🇪🇨🇱",
+      "publicado": "2026-12-08T15:00:31Z",
+      "duracion": "PT1M9S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1301,
+      "likes": 14,
+      "comentarios": 1
+    },
+    {
+      "id": "uVQ0nHO26JI",
+      "titulo": "En auto a Punta Arenas sin barco hay que salir de Chile 🇨🇱🇦🇷",
+      "publicado": "2026-12-07T21:00:15Z",
+      "duracion": "PT1M54S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1881,
+      "likes": 25,
+      "comentarios": 3
+    },
+    {
+      "id": "TJkoZ0Rw8y0",
+      "titulo": "Puerto Williams o Ushuaia: ¿cuál es la ciudad más austral? 🇨🇱🇦🇷",
+      "publicado": "2026-12-07T15:00:25Z",
+      "duracion": "PT1M17S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 4417,
+      "likes": 73,
+      "comentarios": 10
+    },
+    {
+      "id": "y4wxbNrVtVo",
+      "titulo": "1975: Perú tenía más tanques. ¿Por qué no hubo guerra con Chile?",
+      "publicado": "2026-12-06T22:00:07Z",
+      "duracion": "PT8M58S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 11,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "UJnyNDe-V-0",
+      "titulo": "Chile contó 400 tanques peruanos contra 40. ¿Y la guerra? 🇵🇪🇨🇱",
+      "publicado": "2026-12-06T21:00:30Z",
+      "duracion": "PT1M27S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 137,
+      "likes": 7,
+      "comentarios": 1
+    },
+    {
+      "id": "E7PSdktMw3k",
+      "titulo": "El salitre pagó casi la mitad de Chile. ¿Por qué hoy son ruinas? 🇨🇱",
+      "publicado": "2026-12-06T15:00:19Z",
+      "duracion": "PT1M15S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1186,
+      "likes": 23,
+      "comentarios": 1
+    },
+    {
+      "id": "M_887cU1K7M",
+      "titulo": "Ayacucho: España cayó en horas, pero la paz tardó 55 años 🇵🇪🇪🇸",
+      "publicado": "2026-12-05T21:00:24Z",
+      "duracion": "PT1M17S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1085,
+      "likes": 16,
+      "comentarios": 1
+    },
+    {
+      "id": "upHkpRxwCmY",
+      "titulo": "Tierra del Fuego: un rumano tuvo su propia moneda de oro 🇨🇱🇦🇷",
+      "publicado": "2026-12-05T15:00:12Z",
+      "duracion": "PT1M13S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1258,
+      "likes": 18,
+      "comentarios": 1
+    },
+    {
+      "id": "w-Q-GXt6CtM",
+      "titulo": "El primer bebé de la Antártida nació en 1978. ¿Para qué? 🇦🇷🇨🇱🇦🇶",
+      "publicado": "2026-12-04T21:00:23Z",
+      "duracion": "PT1M11S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1027,
+      "likes": 24,
+      "comentarios": 1
+    },
+    {
+      "id": "dxS-KE4SVdk",
+      "titulo": "Perú y Bolivia fueron un solo país. ¿Quién lo deshizo? 🇵🇪🇧🇴🇨🇱",
+      "publicado": "2026-12-04T15:00:13Z",
+      "duracion": "PT1M17S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1167,
+      "likes": 13,
+      "comentarios": 1
+    },
+    {
+      "id": "5BgMFoY3ms8",
+      "titulo": "Bolivia: capital en Sucre, gobierno en La Paz. ¿Por qué? 🇧🇴",
+      "publicado": "2026-12-03T21:00:15Z",
+      "duracion": "PT1M23S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1090,
+      "likes": 14,
+      "comentarios": 1
+    },
+    {
+      "id": "Lfupc3DEhCc",
+      "titulo": "Puerto del Hambre: la fundó España, la bautizó un inglés 🇨🇱🇬🇧",
+      "publicado": "2026-12-03T15:00:03Z",
+      "duracion": "PT1M25S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1696,
+      "likes": 36,
+      "comentarios": 1
+    },
+    {
+      "id": "V9r7aHUI6Is",
+      "titulo": "Para llegar en auto a Ushuaia hay que salir de Argentina 🇦🇷🇨🇱",
+      "publicado": "2026-12-02T23:00:33Z",
+      "duracion": "PT1M22S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 10543,
+      "likes": 205,
+      "comentarios": 39
+    },
+    {
+      "id": "nM5kAOPMiaY",
+      "titulo": "Ecuador se dice amazónico. ¿Por qué no llega al Amazonas? 🇪🇨🇵🇪",
+      "publicado": "2026-12-02T21:00:25Z",
+      "duracion": "PT1M26S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1060,
+      "likes": 20,
+      "comentarios": 1
+    },
+    {
+      "id": "hhYHnBXFPjE",
+      "titulo": "El lago más grande de Chile se llama distinto en Argentina 🇨🇱🇦🇷",
+      "publicado": "2026-12-02T15:00:29Z",
+      "duracion": "PT1M26S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1175,
+      "likes": 23,
+      "comentarios": 1
+    },
+    {
+      "id": "8Zy4BvGSUaU",
+      "titulo": "Uruguay todavía reclama dos pedazos que administra Brasil 🇺🇾🇧🇷",
+      "publicado": "2026-12-01T21:00:05Z",
+      "duracion": "PT1M26S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1346,
+      "likes": 17,
+      "comentarios": 1
+    },
+    {
+      "id": "r4oylwCW6IM",
+      "titulo": "Un francés se proclamó rey de la Araucanía. Chile lo declaró loco 🇨🇱",
+      "publicado": "2026-12-01T15:00:32Z",
+      "duracion": "PT1M29S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1452,
+      "likes": 22,
+      "comentarios": 1
+    },
+    {
+      "id": "9izEEli7_g4",
+      "titulo": "Isla de Aves: 4 hectáreas y 200 millas de mar. ¿Isla o roca? 🇻🇪🇩🇲",
+      "publicado": "2026-11-30T21:00:19Z",
+      "duracion": "PT1M26S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 305,
+      "likes": 6,
+      "comentarios": 1
+    },
+    {
+      "id": "NDmX-aLQ2Ng",
+      "titulo": "El Cristo de los Andes celebra una guerra que nunca ocurrió 🇨🇱🇦🇷",
+      "publicado": "2026-11-30T15:00:39Z",
+      "duracion": "PT1M25S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1462,
+      "likes": 33,
+      "comentarios": 3
+    },
+    {
+      "id": "3699jF6jxyg",
+      "titulo": "Iquique 1879: el combate que Perú ganó y Chile celebra",
+      "publicado": "2026-11-29T22:00:28Z",
+      "duracion": "PT8M52S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 16,
+      "likes": 0,
+      "comentarios": 1
+    },
+    {
+      "id": "hOaASeOx1Pk",
+      "titulo": "Iquique 1879: Perú ganó el combate, ¿y Chile lo celebra? 🇨🇱🇵🇪",
+      "publicado": "2026-11-29T21:00:36Z",
+      "duracion": "PT1M25S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1364,
+      "likes": 20,
+      "comentarios": 1
+    },
+    {
+      "id": "iOL6dJBGA7U",
+      "titulo": "¿Por qué Finlandia y Suecia torcieron su frontera por un faro?",
+      "publicado": "2026-11-29T15:00:30Z",
+      "duracion": "PT2M10S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1167,
+      "likes": 22,
+      "comentarios": 1
+    },
+    {
+      "id": "c5I-8_Jh4Hc",
+      "titulo": "Robinson Crusoe no existió, pero su isla está a 670 km de Chile 🇨🇱",
+      "publicado": "2026-11-28T21:00:14Z",
+      "duracion": "PT1M22S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 430,
+      "likes": 10,
+      "comentarios": 2
+    },
+    {
+      "id": "OA10Y6KsnxM",
+      "titulo": "¿Por qué Namibia tiene un brazo de 450 km que apunta a una cascada?",
+      "publicado": "2026-11-28T15:00:24Z",
+      "duracion": "PT2M16S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1298,
+      "likes": 26,
+      "comentarios": 1
+    },
+    {
+      "id": "yehzyCHwXxI",
+      "titulo": "San Andrés es de Colombia, pero La Haya repartió su mar 🇨🇴🇳🇮",
+      "publicado": "2026-11-27T21:00:13Z",
+      "duracion": "PT1M23S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1177,
+      "likes": 13,
+      "comentarios": 1
+    },
+    {
+      "id": "Wzkx2X0XuAU",
+      "titulo": "Todo esto era el Virreinato del Perú. ¿Cómo se partió? 🇵🇪",
+      "publicado": "2026-11-27T15:00:10Z",
+      "duracion": "PT1M25S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1417,
+      "likes": 21,
+      "comentarios": 1
+    },
+    {
+      "id": "ELKwan-w5CA",
+      "titulo": "El salitre pagó casi la mitad de Chile. ¿Por qué hoy son ruinas? 🇨🇱 (versión anterior)",
+      "publicado": "2026-11-27T05:47:37Z",
+      "duracion": "PT1M24S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "NuQ0EgEtXPk",
+      "titulo": "Ayacucho: España cayó en horas, pero la paz tardó 55 años 🇵🇪🇪🇸 (versión anterior)",
+      "publicado": "2026-11-27T05:44:46Z",
+      "duracion": "PT1M27S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "k0EaY-e9muM",
+      "titulo": "Tierra del Fuego: un rumano tuvo su propia moneda de oro 🇨🇱🇦🇷 (versión anterior)",
+      "publicado": "2026-11-27T05:42:34Z",
+      "duracion": "PT1M22S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "XXujy4zU1CQ",
+      "titulo": "El primer bebé de la Antártida nació en 1978. ¿Para qué? 🇦🇷🇨🇱🇦🇶 (versión anterior)",
+      "publicado": "2026-11-27T05:40:25Z",
+      "duracion": "PT1M20S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "_Ne5HnKj0ZE",
+      "titulo": "Perú y Bolivia fueron un solo país. ¿Quién lo deshizo? 🇵🇪🇧🇴🇨🇱 (versión anterior)",
+      "publicado": "2026-11-27T05:37:20Z",
+      "duracion": "PT1M26S",
+      "privacidad": "private",
+      "publishAt": null,
+      "vistas": 0,
+      "likes": 0,
+      "comentarios": 0
+    },
+    {
+      "id": "t2H8xt9IU5Q",
+      "titulo": "¿Por qué dos Osborn mediaron por el Estrecho de Magallanes? 🇨🇱🇦🇷",
+      "publicado": "2026-11-26T21:00:37Z",
+      "duracion": "PT1M24S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1140,
+      "likes": 24,
+      "comentarios": 1
+    },
+    {
+      "id": "BiZoEyHu2jM",
+      "titulo": "Venezuela reclama dos tercios de Guyana: el Esequibo 🇻🇪🇬🇾",
+      "publicado": "2026-11-26T15:00:21Z",
+      "duracion": "PT1M26S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1277,
+      "likes": 18,
+      "comentarios": 7
+    },
+    {
+      "id": "cWbAjgCysMU",
+      "titulo": "Chile mide 4.270 km de largo y solo 90 km en su parte más angosta 🇨🇱",
+      "publicado": "2026-11-25T21:00:36Z",
+      "duracion": "PT1M24S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1208,
+      "likes": 16,
+      "comentarios": 1
+    },
+    {
+      "id": "saWVBOhFN5U",
+      "titulo": "Paraguay tiene un departamento con nombre de presidente de EE. UU.",
+      "publicado": "2026-11-25T15:00:23Z",
+      "duracion": "PT1M25S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1070,
+      "likes": 19,
+      "comentarios": 1
+    },
+    {
+      "id": "L2FQ-4_oGeU",
+      "titulo": "Tres países reclaman la misma Antártida hasta el Polo Sur 🇨🇱🇦🇷🇬🇧",
+      "publicado": "2026-11-24T21:00:11Z",
+      "duracion": "PT1M23S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1279,
+      "likes": 23,
+      "comentarios": 3
+    },
+    {
+      "id": "CjCF53JgcIY",
+      "titulo": "¿Por qué Tierra del Fuego está cortada con regla? 🇨🇱🇦🇷",
+      "publicado": "2026-11-24T15:00:06Z",
+      "duracion": "PT1M32S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1217,
+      "likes": 33,
+      "comentarios": 2
+    },
+    {
+      "id": "75pQ9Z-EiKc",
+      "titulo": "Mendoza fue chilena 215 años. ¿Por qué hoy es argentina? 🇨🇱🇦🇷",
+      "publicado": "2026-11-23T21:00:17Z",
+      "duracion": "PT1M27S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 2072,
+      "likes": 54,
+      "comentarios": 6
+    },
+    {
+      "id": "qiIzAO6oFqU",
+      "titulo": "Malvinas: a 500 km de Argentina y 12.700 de Londres 🇦🇷🇬🇧",
+      "publicado": "2026-11-23T15:00:33Z",
+      "duracion": "PT1M35S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1507,
+      "likes": 42,
+      "comentarios": 7
+    },
+    {
+      "id": "OA5sbBsUMHU",
+      "titulo": "A Bolivia le ofrecieron el mar 5 veces. ¿Qué falló?",
+      "publicado": "2026-11-22T22:00:00Z",
+      "duracion": "PT9M5S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 16,
+      "likes": 1,
+      "comentarios": 1
+    },
+    {
+      "id": "DT-JWRpuALo",
+      "titulo": "Rapa Nui está a 3.500 km de Chile. ¿Por qué es chilena? 🇨🇱",
+      "publicado": "2026-11-22T21:00:05Z",
+      "duracion": "PT1M20S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 663,
+      "likes": 26,
+      "comentarios": 1
+    },
+    {
+      "id": "2GG8WgFkypA",
+      "titulo": "Un español llegó primero a Brasil. ¿Por qué Brasil habla portugués?",
+      "publicado": "2026-11-22T15:00:18Z",
+      "duracion": "PT2M18S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1465,
+      "likes": 28,
+      "comentarios": 2
+    },
+    {
+      "id": "D3-DI5qFfzs",
+      "titulo": "¿Por qué tres países son dueños del mismo mar a la vez?",
+      "publicado": "2026-11-21T21:00:28Z",
+      "duracion": "PT2M8S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1538,
+      "likes": 31,
+      "comentarios": 0
+    },
+    {
+      "id": "PMZlRn8sJzU",
+      "titulo": "¿Por qué Paraguay y Brasil hundieron la frontera que se disputaban?",
+      "publicado": "2026-11-21T15:00:28Z",
+      "duracion": "PT2M6S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1292,
+      "likes": 22,
+      "comentarios": 0
+    },
+    {
+      "id": "q0yKd9tZOfs",
+      "titulo": "¿Por qué para llegar a este pueblo de EE. UU. hay que cruzar Canadá?",
+      "publicado": "2026-11-20T21:00:10Z",
+      "duracion": "PT2M7S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 734,
+      "likes": 17,
+      "comentarios": 0
+    },
+    {
+      "id": "3mOOPlFK1Og",
+      "titulo": "¿Por qué ningún país quiere estos 2.000 km² de desierto?",
+      "publicado": "2026-11-20T15:00:06Z",
+      "duracion": "PT2M15S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1140,
+      "likes": 15,
+      "comentarios": 0
+    },
+    {
+      "id": "jnc7fW2GaT8",
+      "titulo": "Vice City existe: la Florida real detrás del mapa de GTA 6 🌴🇺🇸",
+      "publicado": "2026-11-19T21:00:10Z",
+      "duracion": "PT1M21S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1270,
+      "likes": 41,
+      "comentarios": 3
+    },
+    {
+      "id": "dNIhjwrpjQM",
+      "titulo": "¿Por qué este templo es de Camboya si su escalera sube de Tailandia?",
+      "publicado": "2026-11-19T15:00:04Z",
+      "duracion": "PT2M14S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1098,
+      "likes": 20,
+      "comentarios": 0
+    },
+    {
+      "id": "H_GCB9B5Uc0",
+      "titulo": "¿Por qué este pueblo fue de dos países y de ninguno durante 104 años?",
+      "publicado": "2026-11-18T21:00:19Z",
+      "duracion": "PT2M16S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1047,
+      "likes": 17,
+      "comentarios": 0
+    },
+    {
+      "id": "ZKqxq-MNFOQ",
+      "titulo": "¿Por qué el aeropuerto de Basilea, en Suiza, está en Francia?",
+      "publicado": "2026-11-18T15:00:20Z",
+      "duracion": "PT2M14S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1276,
+      "likes": 33,
+      "comentarios": 0
+    },
+    {
+      "id": "MEF86DU9LJU",
+      "titulo": "¿Por qué este campo era India dentro de Bangladesh dentro de India?",
+      "publicado": "2026-11-17T21:00:20Z",
+      "duracion": "PT2M16S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1089,
+      "likes": 18,
+      "comentarios": 0
+    },
+    {
+      "id": "BeCwdH7LNTE",
+      "titulo": "¿Por qué Canadá y Dinamarca se pelearon 49 años con botellas?",
+      "publicado": "2026-11-17T15:00:03Z",
+      "duracion": "PT2M8S",
+      "privacidad": "public",
+      "publishAt": null,
+      "vistas": 1251,
+      "likes": 29,
+      "comentarios": 0
+    }
+  ],
+  "errores": []
+}
