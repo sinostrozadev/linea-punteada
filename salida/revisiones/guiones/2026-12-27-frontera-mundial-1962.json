@@ -1,0 +1,45 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-mundial-1962",
+  "ronda": 2,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 2,
+    "claridad": 2,
+    "ritmo_camara": 4,
+    "giro": 2,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 3
+  },
+  "promedio": 2.85,
+  "bloqueantes": [
+    "La frase no se dice nunca. El gancho promete «la frase que todos recuerdan», el giro pregunta «¿Y la frase?» y el cierre dice que «en el marcador pusieron la frase», pero «Porque no tenemos nada, queremos hacerlo todo» no está en la voz, ni en rótulos, ni en tarjetas: solo en la descripción. La reescritura la quitó de la escena 3 (cambio pedido en ronda 1) sin ponerla en el gancho (la otra mitad de ese mismo cambio). Quien no la conozca no entiende el gancho, el giro ni el final."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "Resuelto el bloqueante de ronda 1: título «le quitó el Mundial» y cabecera «LA SEDE GANADA» ya no dicen que Chile ganó el torneo.",
+    "Hechos contrastados y fieles: 32-10-14 (Memoria Chilena, La Tercera), discurso de una hora y diez, cita de Colombo, quince minutos, artículo 2, Venezuela, testimonio del hijo, Alessandri y marcador de Arica (Museo de la FIFA), nacimiento, inglés y muerte el 28-04-1962 (AlAireLibre), apoyo soviético (La Tercera).",
+    "Foto nueva: la placa existe (6000×3326, Carlos Figueroa, CC BY-SA 4.0) y muestra «Estadio Nacional, sede del Campeonato Mundial de Fútbol, Copa Jules Rimet, Chile 1962»; el pie es correcto. Las otras dos también.",
+    "Matiz: el rótulo «NUNCA LA DIJO» afirma sin atribución lo que la voz atribuye al hijo; La Tercera recoge a un historiador que dice que la pronunció después.",
+    "Con la frase repuesta, el resto del guion se sostiene; hay que volver a puntuarlo."
+  ],
+  "cambios": [
+    "Gancho: «Chile le ganó a Argentina la sede del Mundial de 1962, y la frase que todos recuerdan de ese día quizás nunca se dijo. La habría dicho Carlos Dittborn.» → «Chile le ganó a Argentina la sede del Mundial de 1962, y quedó una frase: «Porque no tenemos nada, queremos hacerlo todo». Quizás ese día nadie la dijo.»",
+    "Gancho, clave: [\"1962\",\"la frase\",\"nunca se dijo\"] → [\"1962\",\"no tenemos nada\",\"nadie la dijo\"]",
+    "Escena 2: «Le toca a Dittborn, chileno nacido» → «Le toca a Carlos Dittborn, chileno nacido»",
+    "Los tres cambios juntos validados en una copia: 209 palabras, esquema y cámara OK.",
+    "Recomendado: rótulo del giro «NUNCA LA DIJO» → «¿NUNCA LA DIJO?»"
+  ],
+  "maquina": {
+    "validar_guion": "209 palabras, ~91,9 s estimados sin contar vozRitmo, título 64, OK (el validador no detecta la frase ausente)",
+    "camara": "19 planos, 1 corte, 0 errores, 0 avisos"
+  },
+  "fuentes_revisor": [
+    "Museo de la FIFA",
+    "Memoria Chilena",
+    "La Tercera",
+    "AlAireLibre"
+  ]
+}

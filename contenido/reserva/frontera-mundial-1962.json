@@ -1,0 +1,633 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-mundial-1962",
+  "titulo": "Argentina lo tenía todo y Chile le quitó el Mundial de 1962 🇨🇱🇦🇷",
+  "descripcion": "El 10 de junio de 1956, en Lisboa, el congreso de la FIFA eligió a Chile sobre Argentina como sede del Mundial de 1962: 32 votos contra 10, y 14 en blanco. Lo consiguieron dirigentes como Carlos Dittborn y Juan Pinto Durán. «Porque no tenemos nada, queremos hacerlo todo» es la frase más citada de esa historia, pero Memoria Chilena dice que su autenticidad se discute y el hijo de Dittborn ha contado que era el título de una entrevista. Dittborn murió 32 días antes del torneo; Chile salió tercero.\n\nFuentes:\n- Memoria Chilena (Biblioteca Nacional de Chile): El Mundial de Fútbol de 1962\n- Museo de la FIFA: The man who dared to…\n- La Tercera: cómo Chile le quitó el Mundial a Argentina\n- AlAireLibre.cl (Cooperativa): perfil de Carlos Dittborn\n\nImágenes de Wikimedia Commons: «Placa sede del Campeonato Mundial» (Estadio Nacional, 2018), Carlos Figueroa (CC BY-SA 4.0); «Valdivia after earthquake, 1960», Pierre St. Amand (dominio público); «Programa mundial de Fútbol 1962», Museo Histórico Nacional (CC BY-SA 4.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#chile",
+    "#argentina",
+    "#mundial1962",
+    "#futbol"
+  ],
+  "comentario": "¿Qué hiciste alguna vez sin tener nada, y te resultó?",
+  "props": {
+    "id": "2026-12-27-frontera-mundial-1962",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/cDGv9O4T6XM",
+    "cabecera": "CHILE 1962 — LA SEDE GANADA",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Chile le ganó a Argentina la sede del Mundial de 1962, y quedó una frase: «Porque no tenemos nada, queremos hacerlo todo». Quizás ese día nadie la dijo.",
+      "rotulo": "MUNDIAL 1962",
+      "planos": [
+        {
+          "centro": [
+            -68.6,
+            -34.5
+          ],
+          "zoom": 4.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.2,
+            -33.6
+          ],
+          "zoom": 5.6,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "frase"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.5,
+          "lat": -31.0,
+          "mirar": [
+            -64.5,
+            -34.5
+          ],
+          "expresion": "normal",
+          "escala": 1.1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -64.5,
+          "lat": -35.0,
+          "mirar": [
+            -71.2,
+            -31.5
+          ],
+          "expresion": "sorpresa",
+          "escala": 1.1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "iconos": [
+        {
+          "lon": -68.0,
+          "lat": -32.6,
+          "icono": "⚽",
+          "escala": 1.5,
+          "aparecerEn": 0
+        }
+      ],
+      "clave": [
+        "1962",
+        "no tenemos nada",
+        "nadie la dijo"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Lisboa, 1956. Argentina habla más de una hora: estadios gigantes, hoteles, metro. Su delegado cierra: «Podemos hacer el Mundial mañana mismo. Lo tenemos todo».",
+        "rotulo": {
+          "texto": "LO TENEMOS TODO",
+          "dice": "todo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -35,
+              8
+            ],
+            "zoom": 2.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -9.14,
+              38.72
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "habla"
+          },
+          {
+            "centro": [
+              -9.14,
+              38.72
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Podemos"
+          }
+        ],
+        "clave": [
+          "Lisboa",
+          "una hora",
+          "Lo tenemos todo"
+        ],
+        "areas": [
+          {
+            "pais": "Portugal",
+            "color": "verde",
+            "trama": "plena",
+            "aparecerEn": 0,
+            "quedarse": 2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -9.14,
+            "lat": 38.72,
+            "texto": "LISBOA",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -8.0,
+            "lat": 39.6,
+            "icono": "🏟️",
+            "escala": 1.2,
+            "aparecerEn": "estadios"
+          },
+          {
+            "lon": -7.6,
+            "lat": 38.7,
+            "icono": "🏨",
+            "escala": 1.1,
+            "aparecerEn": "hoteles"
+          },
+          {
+            "lon": -8.2,
+            "lat": 37.9,
+            "icono": "🚇",
+            "escala": 1.1,
+            "aparecerEn": "metro"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Le toca a Carlos Dittborn, chileno nacido en Río de Janeiro. Habla quince minutos, en inglés y sin mostrar un documento. Les recuerda un artículo de sus propios estatutos: llevar el fútbol a los países menos desarrollados.",
+        "rotulo": {
+          "texto": "15 MINUTOS",
+          "dice": "minutos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -9.14,
+              38.72
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -9.14,
+              38.72
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Habla"
+          },
+          {
+            "centro": [
+              -9.14,
+              38.72
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "estatutos"
+          }
+        ],
+        "clave": [
+          "Dittborn",
+          "quince minutos",
+          "menos desarrollados"
+        ],
+        "etiquetas": [
+          {
+            "lon": -9.14,
+            "lat": 38.72,
+            "texto": "LISBOA",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -8.6,
+            "lat": 39.3,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 1,
+            "aparecerEn": "chileno",
+            "desaparecerEn": "Habla"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "ARTÍCULO 2",
+            "sub": "ESTATUTOS DE LA FIFA",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "estatutos",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Llevaban años juntando votos, hasta en la Unión Soviética. Cuando llaman a Venezuela, su delegado está distraído, y un chileno grita por él: «¡Chile!». Risas. Chile saca 32 votos. Argentina, 10.",
+        "rotulo": {
+          "texto": "32 A 10",
+          "dice": "32"
+        },
+        "planos": [
+          {
+            "centro": [
+              18,
+              46
+            ],
+            "zoom": 3.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -9.14,
+              38.72
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Venezuela"
+          },
+          {
+            "centro": [
+              -9.14,
+              38.72
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Risas"
+          }
+        ],
+        "clave": [
+          "Unión Soviética",
+          "Venezuela",
+          "32 votos"
+        ],
+        "etiquetas": [
+          {
+            "lon": 37.6,
+            "lat": 55.75,
+            "texto": "MOSCÚ",
+            "tipo": "pin",
+            "aparecerEn": "Soviética"
+          },
+          {
+            "lon": -9.14,
+            "lat": 38.72,
+            "texto": "LISBOA",
+            "tipo": "pin",
+            "aparecerEn": "distraído"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -8.2,
+            "lat": 39.9,
+            "icono": "🗳️",
+            "escala": 1.3,
+            "aparecerEn": "distraído"
+          },
+          {
+            "lon": -7.6,
+            "lat": 38.4,
+            "icono": "😂",
+            "escala": 1.3,
+            "aparecerEn": "Risas"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "32 A 10",
+            "tipo": "barras",
+            "barras": [
+              {
+                "etiqueta": "CHILE",
+                "valor": 32
+              },
+              {
+                "etiqueta": "ARGENTINA",
+                "valor": 10
+              }
+            ],
+            "aparecerEn": "saca",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "¿Y la frase? El hijo de Dittborn contó que su papá nunca la dijo: era el título de una entrevista.",
+        "rotulo": {
+          "texto": "NUNCA LA DIJO",
+          "dice": "dijo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.6,
+              -33.8
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "hijo"
+          }
+        ],
+        "clave": [
+          "la frase",
+          "nunca la dijo",
+          "una entrevista"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Programa mundial de Fútbol Torneo de fútbol del mundo Mundial 1962.jpg",
+            "buscar": "Programa Mundial 1962 Museo Histórico Nacional",
+            "pie": "PROGRAMA DEL MUNDIAL · 1962",
+            "aparecerEn": "frase",
+            "duracionSeg": 3.2,
+            "ajuste": "contenido"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.2,
+            "lat": -33.2,
+            "icono": "📰",
+            "escala": 1.4,
+            "aparecerEn": "título"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1960, el terremoto más fuerte que se ha medido golpea el sur de Chile. Dittborn va donde el presidente Alessandri y ofrece devolver la plata del Mundial. Alessandri no la acepta: la gente necesita esa fiesta.",
+        "rotulo": {
+          "texto": "TERREMOTO",
+          "dice": "terremoto"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.6,
+              -38.6
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "presidente"
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "acepta"
+          }
+        ],
+        "clave": [
+          "1960",
+          "devolver la plata",
+          "esa fiesta"
+        ],
+        "etiquetas": [
+          {
+            "lon": -73.24,
+            "lat": -39.81,
+            "texto": "VALDIVIA",
+            "tipo": "pin",
+            "aparecerEn": "terremoto"
+          },
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "presidente"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Valdivia after earthquake, 1960.jpg",
+            "buscar": "Valdivia after earthquake 1960",
+            "pie": "VALDIVIA · 1960",
+            "aparecerEn": "fuerte",
+            "duracionSeg": 3.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.35,
+            "lat": -33.2,
+            "icono": "💰",
+            "escala": 1.3,
+            "aparecerEn": "plata"
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Dittborn murió un mes antes del primer partido. El estadio de Arica lleva su nombre, y en el marcador pusieron la frase.",
+        "rotulo": {
+          "texto": "SU NOMBRE",
+          "dice": "nombre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.6,
+              -30.5
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.31,
+              -18.48
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Arica"
+          }
+        ],
+        "clave": [
+          "un mes antes",
+          "Arica",
+          "la frase"
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.31,
+            "lat": -18.48,
+            "texto": "ARICA",
+            "tipo": "pin",
+            "aparecerEn": "Arica"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Universidad de Chile - Colo-Colo, 2018-04-15 - Placa sede del Campeonato Mundial.jpg",
+            "buscar": "Placa sede del Campeonato Mundial 1962 Estadio Nacional",
+            "pie": "PLACA DEL MUNDIAL · ESTADIO NACIONAL, SANTIAGO",
+            "aparecerEn": "murió",
+            "duracionSeg": 3.2,
+            "ajuste": "contenido"
+          }
+        ]
+      }
+    ],
+    "remate": "En Lisboa, ¿tú habrías votado por Chile o por Argentina?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.6,
+          -33.5
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.2,
+        "lat": -31.0,
+        "texto": "¿CHILE?"
+      },
+      {
+        "lon": -64.5,
+        "lat": -34.5,
+        "texto": "¿ARGENTINA?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena: El Mundial de Fútbol de 1962 (votación 32-10-14; autenticidad de la frase en controversia)",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-3618.html"
+      },
+      {
+        "texto": "Museo de la FIFA: la presentación de Dittborn, el voto de Venezuela, el testimonio de su hijo, el terremoto y Alessandri",
+        "url": "https://www.fifamuseum.com/en/explore/fifamuseumplus/blog/The-man-who-dared-to"
+      },
+      {
+        "texto": "La Tercera: Diplomacia y apoyo soviético, cómo Chile le quitó el Mundial a Argentina",
+        "url": "https://www.latercera.com/el-deportivo/noticia/diplomacia-y-apoyo-sovietico-la-historia-de-como-chile-le-quito-el-mundial-a-argentina/DA4WYHYLSVBFDEVJFDH7MD2FSY/"
+      },
+      {
+        "texto": "AlAireLibre.cl: Carlos Dittborn, nacido en Río de Janeiro; presentación en inglés; muerte el 28-04-1962",
+        "url": "https://www.alairelibre.cl/futbol/carlos-dittborn-la-figura-que-impulso-el-mundial-de-chile-1962/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 6,
+      "centro": [
+        -68.6,
+        -34.5
+      ],
+      "zoomInicial": 4.4,
+      "zoomFinal": 5.6,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "viaje",
+          "puntos": [
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -43.2,
+              -22.9
+            ],
+            [
+              -25,
+              8
+            ],
+            [
+              -9.14,
+              38.72
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": 0.2,
+          "etiqueta": "A LISBOA"
+        }
+      ]
+    }
+  }
+}

@@ -52,30 +52,27 @@ pausa.** Reservas ya elegidas: (1) caso con sospechosos, (2) la historia complet
 - [ ] **Sáb 02-01-2027, antes del estreno:** ¿falló la Corte Suprema de India sobre el pisco (SLP(C) 26484/2026; audiencia del 12-10-2026)? Si falló, corregir la
       descripción del duelo `oNNvFGigAmE` y del round 6; si el fallo contradice la voz, desprogramar, corregir el guion y volver a producir.
 
-## 🔒 Semana 28-12 → 03-01 · ritual en la nube jue 24-12 · 0 guiones aprobados, 13 vacías
-El entorno de la rutina sigue sin acceso a la web (solo GitHub; WebFetch y curl a Memoria Chilena, BCN y Wikipedia rechazados por el
-proxy, igual que el 17-12). Sin fuentes primarias no hay verificación ni revisor, así que no se escribió ni aprobó nada: ranura vacía antes
-que guion sin verificar. **Plan B:** una sesión local con web escribe los 13 Shorts antes del lun 28-12 12:00 (candidatos de reserva con
-3,86 y verificación previa: `tren-arica-la-paz`, `tren-trasandino`, `sag-manzana`, `guerra-por-10-centavos`). El largo y el tráiler del dom
-03-01 ya estaban programados.
+## 🔒 Semana 28-12 → 03-01 · escrita el dom 27-12 por la sesión local (con web) · revisor independiente ≥ 4,0
+El ritual en la nube del jue 24-12 no tenía web y la dejó vacía. Todo en directa, con protagonista conocido (patrón Neruda / Gracias a la vida).
+Lo aprobado está en `contenido/semana/`. Regenerar esta tabla: `python3 salida/tmp/plan-2812.py`.
 
 | Día | Hora | Formato | Pieza | Revisor | Estado |
 |---|---|---|---|---|---|
-| lun 28 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| lun 28 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| mar 29 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| mar 29 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| mié 30 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| mié 30 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| jue 31 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| jue 31 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| vie 01 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| vie 01 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| sáb 02 | 12:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| sáb 02 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| dom 03 | 12:00 | tráiler | ¿La papa es peruana o chilena? La pista la recogió Darwin | 4,0 (r2) | `rPwOMcWDbSI` programado (sesión local 23-12) |
-| dom 03 | 18:00 | D | (vacía) | — | sin web en la rutina: nada verificado; la llena una sesión con web |
-| dom 03 | 19:00 | largo (duelo) | Perú vs Chile: 6 rounds con documentos | 4,0 | `oNNvFGigAmE` programado (sesión local 22-12) |
+| lun 28 | 12:00 | D | Creían estar a un paso de los valles de Chile: Andes, 1972 🇺🇾🇨🇱 | 4.14 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
+| lun 28 | 18:00 | D | Disney dibujó a Chile como un avioncito. Pepo creó a Condorito 🇨🇱 | 4.0 (r1) | `rTW8L86v490` programado (publishAt y procesado verificados) |
+| mar 29 | 12:00 | D | El arquero que Colo-Colo le prestó a Alianza Lima en 1987 🇨🇱🇵🇪 | 4.0 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
+| mar 29 | 18:00 | D | Butch Cassidy fue estanciero en Argentina y huyó por Chile 🇦🇷🇨🇱 | 4.14 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
+| mié 30 | 12:00 | D | (vacía) | — | sin guion aprobado |
+| mié 30 | 18:00 | D | El autor de El Principito no lo vio en los Andes. Un niño sí 🇨🇱🇦🇷 | 4.14 (r1) | aprobado; en contenido/semana, lo produce y sube la nube |
+| jue 31 | 12:00 | D | El himno de Valparaíso que llevó lejos un peruano del Callao 🇨🇱🇵🇪 | 4.14 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
+| jue 31 | 18:00 | D | A los hombres de Shackleton los salvó un chileno: Luis Pardo 🇨🇱🇦🇶 | 4.14 (r1) | `B7Bk5n5uzHk` programado (publishAt y procesado verificados) |
+| vie 01 | 12:00 | D | El Dakar corrió 11 años en Sudamérica, lejos de Dakar 🇦🇷🇨🇱🇵🇪🇧🇴 | 4.0 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
+| vie 01 | 18:00 | D | (vacía) | — | sin guion aprobado |
+| sáb 02 | 12:00 | D | El Che entró a Chile en moto y siguió escondido en un baño 🇦🇷🇨🇱 | 4.14 (r1) | aprobado; en contenido/semana, lo produce y sube la nube |
+| sáb 02 | 18:00 | D | Los Jaivas subieron un piano a Machu Picchu en helicóptero 🇨🇱🇵🇪 | 4.14 (r1) | aprobado; en contenido/semana, lo produce y sube la nube |
+| dom 03 | 12:00 | D | ¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱 | 4.0 (r2) | `rPwOMcWDbSI` programado (publishAt y procesado verificados) |
+| dom 03 | 18:00 | D | (vacía) | — | sin guion aprobado |
+| dom 03 | 19:00 | duelo | Perú vs Chile: 6 rounds con documentos (y el último lo decides tú) | 4 (r2) | `oNNvFGigAmE` programado (publishAt y procesado verificados) |
 
 ## 🔒 Semana 21 → 27-12 · guiones escritos el jue 18-12 por la sesión local (con web) · revisor independiente ≥ 4,0
 El ritual en la nube del jue 17-12 no tenía web; la sesión local escribió y verificó los guiones. Todo en **directa**
@@ -337,17 +334,22 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
  "version": 1,
  "canal": "linea-punteada",
  "zona": "America/Santiago",
- "actualizado": "2026-12-24T20:45:00.000Z",
+ "actualizado": "2026-12-28T02:31:23.000Z",
  "semanas": [
   {
    "inicio": "2026-12-21",
    "fin": "2026-12-27",
-   "rol": "en-curso"
+   "rol": "cerrada"
   },
   {
    "inicio": "2026-12-28",
    "fin": "2027-01-03",
-   "rol": "siguiente"
+   "rol": "en-curso"
+  },
+  {
+   "inicio": "2027-01-04",
+   "fin": "2027-01-10",
+   "rol": "en-curso"
   }
  ],
  "ranuras": [
@@ -2240,64 +2242,64 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "12:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "Creían estar a un paso de los valles de Chile: Andes, 1972 🇺🇾🇨🇱",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
+   "estado": "aprobado",
+   "guion": "contenido/semana/2026-12-28-1200-frontera-andes-1972-arriero.json",
    "videoId": null,
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2026-12-28",
    "hora": "18:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "Disney dibujó a Chile como un avioncito. Pepo creó a Condorito 🇨🇱",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
-   "videoId": null,
+   "estado": "programado",
+   "guion": "contenido/semana/2026-12-28-1800-frontera-condorito-disney.json",
+   "videoId": "rTW8L86v490",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2026-12-29",
    "hora": "12:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "El arquero que Colo-Colo le prestó a Alianza Lima en 1987 🇨🇱🇵🇪",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
+   "estado": "aprobado",
+   "guion": "contenido/semana/2026-12-29-1200-frontera-alianza-colo-colo-1987.json",
    "videoId": null,
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2026-12-29",
    "hora": "18:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "Butch Cassidy fue estanciero en Argentina y huyó por Chile 🇦🇷🇨🇱",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
+   "estado": "aprobado",
+   "guion": "contenido/semana/2026-12-29-1800-frontera-butch-cassidy-cholila.json",
    "videoId": null,
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2026-12-30",
@@ -2320,64 +2322,64 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "18:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "El autor de El Principito no lo vio en los Andes. Un niño sí 🇨🇱🇦🇷",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
+   "estado": "aprobado",
+   "guion": "contenido/semana/2026-12-30-1800-frontera-guillaumet-andes.json",
    "videoId": null,
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2026-12-31",
    "hora": "12:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "El himno de Valparaíso que llevó lejos un peruano del Callao 🇨🇱🇵🇪",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
+   "estado": "aprobado",
+   "guion": "contenido/semana/2026-12-31-1200-frontera-joya-del-pacifico-lucho-barrios.json",
    "videoId": null,
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2026-12-31",
    "hora": "18:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "A los hombres de Shackleton los salvó un chileno: Luis Pardo 🇨🇱🇦🇶",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
-   "videoId": null,
+   "estado": "programado",
+   "guion": "contenido/semana/2026-12-31-1800-frontera-piloto-pardo-shackleton.json",
+   "videoId": "B7Bk5n5uzHk",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2027-01-01",
    "hora": "12:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "El Dakar corrió 11 años en Sudamérica, lejos de Dakar 🇦🇷🇨🇱🇵🇪🇧🇴",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
+   "estado": "aprobado",
+   "guion": "contenido/semana/2027-01-01-1200-frontera-dakar-sin-africa.json",
    "videoId": null,
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2027-01-01",
@@ -2400,39 +2402,39 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "12:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "El Che entró a Chile en moto y siguió escondido en un baño 🇦🇷🇨🇱",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
+   "estado": "aprobado",
+   "guion": "contenido/semana/2027-01-02-1200-frontera-che-guevara-moto-chile.json",
    "videoId": null,
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2027-01-02",
    "hora": "18:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "Los Jaivas subieron un piano a Machu Picchu en helicóptero 🇨🇱🇵🇪",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
+   "estado": "aprobado",
+   "guion": "contenido/semana/2027-01-02-1800-frontera-jaivas-machu-picchu.json",
    "videoId": null,
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2027-01-03",
    "hora": "12:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "¿La papa es peruana o chilena? La pista la recogió Darwin",
+   "tema": "¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱",
    "tipo": "evergreen",
    "serie": "Duelo por rounds",
    "contingencia": null,

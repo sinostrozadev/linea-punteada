@@ -246,3 +246,12 @@ Duelo Perú vs Chile `oNNvFGigAmE`: programado dom 03-01 19:00.
   03-01 quedan en estado "vacía" en el plan (la vigía los reporta). El tráiler y el duelo del dom 03-01 siguen programados.
 - Arreglo de fondo: Santiago debe dar acceso web al entorno de la rutina "LP · ritual del jueves" (o mover el ritual a la sesión local).
   Mientras no cambie, el jueves en la nube solo deja el diagnóstico.
+
+### 2026-12-27 · Semana 28-12 → 03-01 escrita en local en una noche; temas con protagonista conocido
+- El ritual en la nube la dejó vacía (sin web). Todos los Shorts siguen el patrón que rompió (Neruda 25,8 K, Gracias a la vida 12,5 K, Huáscar 11,2 K): una persona,
+  objeto o canción que un país tiene y el otro siente suya. Se mide el jue 07-01 a ≥ 72 h: mediana de estos contra 1.489 (la de los 14 del 21 al 27-12, leída el 27-12 con los últimos aún frescos). Si no la supera, el patrón
+  no basta y pesa el azar del reparto.
+- `mundial-1962`: dos rechazos con bloqueante (el segundo por un cambio a medias de la sesión: la frase célebre salió de la escena 3 y no entró al gancho). Sin ronda 3: va a
+  `contenido/reserva/` con el arreglo escrito en su veredicto. Lo reemplaza `llorando-se-fue-kjarkas`.
+- **Error en un largo público:** Lima 1881 (`JKpJDX1lN6Q`) usa `File:Callao-2020 01 08-02.webm` con el pie «EL CALLAO · HOY» y ese clip es la plaza del Callao de Madrid
+  (descripción y categoría en Commons). No reutilizar el clip; decidir si se recorta en el editor de Studio o se aclara en un comentario.

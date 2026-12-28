@@ -1,0 +1,39 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-mundial-1962",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 3,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 3.85,
+  "bloqueantes": [
+    "Título «Chile le ganó el Mundial de 1962» y cabecera fija «EL MUNDIAL GANADO»: leídos solos dicen que Chile ganó el torneo, y lo ganó Brasil (Chile fue tercero). Lo que ganó fue la sede."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "Los hechos de la voz están respaldados por el Museo de la FIFA, Memoria Chilena, La Tercera y AlAireLibre: 32-10, 15 minutos, Venezuela, la entrevista, la plata devuelta, Arica.",
+    "La hora y diez de Argentina y la anécdota de Venezuela vienen solo del relato de Dittborn; se sostienen como anécdota.",
+    "Gancho 3: anuncia «la frase que todos recuerdan» sin decirla; quien no es chileno no sabe cuál es, y la segunda oración solo agrega un nombre desconocido. La frase aparece recién en la escena 3.",
+    "Ritmo 4: las tres escenas de Lisboa (unos 35 s) no llevan ninguna foto.",
+    "Las tres imágenes existen con la licencia declarada y muestran lo que dice el pie. La del estadio figura en Commons como dominio público, pero su origen es una página de Facebook: es la licencia más débil del lote."
+  ],
+  "cambios": [
+    "Título: 'Argentina lo tenía todo y Chile le ganó el Mundial de 1962 🇨🇱🇦🇷' → 'Argentina lo tenía todo y Chile le quitó el Mundial de 1962 🇨🇱🇦🇷' (así lo titula La Tercera).",
+    "Cabecera: 'CHILE 1962 — EL MUNDIAL GANADO' → 'CHILE 1962 — LA SEDE GANADA'.",
+    "Gancho: texto completo → 'Chile le ganó a Argentina la sede del Mundial de 1962, y quedó una frase: «Porque no tenemos nada, queremos hacerlo todo». Quizás ese día nadie la dijo.' (clave: '1962', 'no tenemos nada', 'nadie la dijo').",
+    "Escena 3: '¿Y la frase? «Porque no tenemos nada, queremos hacerlo todo». El hijo de Dittborn contó…' → '¿Y la frase? El hijo de Dittborn contó…' (la foto pasa de aparecerEn 'Porque' a 'frase'; quitar 'no tenemos nada' de clave).",
+    "Los cambios juntos probados en una copia: 208 palabras, esquema y cámara OK."
+  ],
+  "maquina": {
+    "validar_guion": "216 palabras · ~95,1 s estimados (sin contar vozRitmo +18%) · título 63 · OK",
+    "camara": "19 planos · 1 corte · 0 errores · 0 avisos"
+  }
+}
