@@ -238,7 +238,8 @@
           {
             "texto": "SEGÚN BOLIVIA",
             "tipo": "contexto",
-            "aparecerEn": "suyo"
+            "aparecerEn": 0,
+            "desaparecerEn": "era"
           }
         ],
         "iconos": [
@@ -256,7 +257,7 @@
         "texto": "Perú contestó que también era suyo. En Puno la bailan para la Virgen de la Candelaria, y su Instituto Nacional de Cultura citó una comparsa de 1892, más vieja que la primera fundada en Oruro.",
         "rotulo": {
           "texto": "TAMBIÉN MÍO",
-          "dice": "también"
+          "dice": "suyo"
         },
         "planos": [
           {
@@ -324,7 +325,7 @@
             "texto": "SEGÚN PERÚ",
             "tipo": "contexto",
             "aparecerEn": 0,
-            "desaparecerEn": "Puno"
+            "desaparecerEn": "era"
           }
         ],
         "tarjetas": [
