@@ -252,6 +252,8 @@ Duelo Perú vs Chile `oNNvFGigAmE`: programado dom 03-01 19:00.
   objeto o canción que un país tiene y el otro siente suya. Se mide el jue 07-01 a ≥ 72 h: mediana de estos contra 1.489 (la de los 14 del 21 al 27-12, leída el 27-12 con los últimos aún frescos). Si no la supera, el patrón
   no basta y pesa el azar del reparto.
 - `mundial-1962`: dos rechazos con bloqueante (el segundo por un cambio a medias de la sesión: la frase célebre salió de la escena 3 y no entró al gancho). Sin ronda 3: va a
-  `contenido/reserva/` con el arreglo escrito en su veredicto. Lo reemplaza `llorando-se-fue-kjarkas`.
+  `contenido/reserva/` con el arreglo escrito en su veredicto. Su reemplazo, `llorando-se-fue-kjarkas`,
+  también tuvo dos rechazos (4,28 y 4,14; el segundo solo por una frase de la descripción, ya corregida) y quedó en reserva. **La ranura dom 03-01 18:00 sigue vacía:**
+  la llena una ronda 3 autorizada por la sesión principal (cualquiera de los dos) o un guion nuevo en el hito del jue 31-12. Fecha alternativa de ambos: semana 04 → 10-01.
 - **Error en un largo público:** Lima 1881 (`JKpJDX1lN6Q`) usa `File:Callao-2020 01 08-02.webm` con el pie «EL CALLAO · HOY» y ese clip es la plaza del Callao de Madrid
   (descripción y categoría en Commons). No reutilizar el clip; decidir si se recorta en el editor de Studio o se aclara en un comentario.

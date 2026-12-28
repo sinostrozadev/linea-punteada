@@ -1,0 +1,29 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-llorando-se-fue-kjarkas",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {"gancho": 5, "claridad": 4, "ritmo_camara": 5, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4},
+  "promedio": 4.28,
+  "bloqueantes": [
+    "Escena giro: «nunca se supo cuánto les pagaron» es la frase de Página Siete (2011), pero dicha como hecho absoluto la contradicen dos fuentes que el propio guion cita en su descripción: RTBF dice que Kaoma y sus productores pagaron «quelques 6 millions de francs» a Los Kjarkas, y El País (3-10-1989) recoge de Gonzalo Hermosa un acuerdo firmado por 140.000 dólares más un millón por derechos de autor. El informe del autor conoce ambas cifras y la voz las calla."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "Resto de los hechos sostenido en las fuentes abiertas por el revisor: melodía para afinar zampoñas y letra de Gonzalo (Página Siete), más de cuatro millones de discos, Kaoma inventado en París, Chico de Oliveira con las dos versiones atribuidas, «como perder un hijo» (El País 1989), sentencia, «sin recibir una peseta», «hartos» y «se han abierto caminos» (El País 1990), Porto Seguro (La Nación).",
+    "El acordeón de la cumbia peruana consta en Wikipedia (Cuarteto Continental, 1984); suficiente y no contradicho en lo esencial.",
+    "Las tres fotos existen en Commons, con licencia y autor correctos, y muestran lo que dice el pie.",
+    "Gancho muy fuerte y remate que divide opiniones. Solo lo detiene la frase del pago; es un arreglo de una línea."
+  ],
+  "cambios": [
+    "giro.texto: «Ganaron el juicio, y nunca se supo cuánto les pagaron.» → «Ganaron el juicio, pero cuánto cobraron se cuenta distinto según la fuente.» Ajustar clave («nunca se supo» → «cuánto cobraron»); el icono 💰 en «cuánto» sigue sirviendo. Alternativa con cifra: «Ganaron el juicio. Gonzalo habló de un acuerdo de más de un millón de dólares, pero no está claro cuánto cobraron.»",
+    "Recomendado, no bloquea: la voz nunca dice que el ritmo sí es brasileño y la cabecera «LA LAMBADA QUE NO ERA» invita a la corrección en comentarios. Gancho, segunda frase: «Se llamaba Llorando se fue.» → «El ritmo sí era de Brasil; la canción se llamaba Llorando se fue.»",
+    "Recomendado, no bloquea: la línea «viaje» pasa por [-60, -3.1] (Manaos), que la historia no nombra; quitar ese punto.",
+    "Cuidar el tope de 230 palabras y de 95 s (hoy 219 y ~92,7 s estimados)."
+  ],
+  "maquina": {
+    "validar_guion": "OK: 219 palabras, ~92,7 s estimados, título 66 caracteres",
+    "camara": "16 planos, 5,82 s/plano, 1 corte, 0 errores, 0 avisos"
+  }
+}

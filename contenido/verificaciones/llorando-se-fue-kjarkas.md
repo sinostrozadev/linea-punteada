@@ -1,0 +1,23 @@
+# Verificación — 2026-12-27-frontera-llorando-se-fue-kjarkas (dom 03-01-2027 18:00, directa)
+Verificado el 27-12-2026 abriendo las páginas. Tema no publicado (sin «lambada» ni «kjarkas» en contenido/, salida/subidas ni docs/).
+
+| # | Afirmación (voz) | Fuente abierta | Qué dice | Confianza |
+|---|---|---|---|---|
+| 1 | 1989: la lambada como brasileña; la canción era de Bolivia y sus autores no figuraban | [El País 3-10-1989](https://elpais.com/diario/1989/10/03/cultura/623372405_850215.html); [La Nación 2019](https://www.lanacion.com.ar/espectaculos/musica/lambada-hit-del-verano-termino-escandalo-nid2212302/) | «es una copia de la canción boliviana Llorando se fue… según aseguran éstos»; se comprometen «a cambiar la autoría en las próximas ediciones» | Alta. El RITMO de lambada sí es brasileño: la voz habla de la canción y la descripción lo aclara |
+| 2 | Melodía para afinar zampoñas; faltaba un tema; Gonzalo puso la letra | [Página Siete en Cancioneros, 2011](https://www.cancioneros.com/co/2516/2/el-exito-detras-de-la-cancion-mas-famosa-de-bolivia-llorando-se-fue) | Gonzalo Hermosa: «pequeña melodía que mi hermano… usaba para afinar zampoñas»; «nos faltaba una para completar el disco»; «Yo soy autor de la letra» | Alta (relato del autor). Grupo de Cochabamba: El País 1990 |
+| 3 | Perú, cumbia con acordeón | [RTBF 2018](https://www.rtbf.be/article/vous-connaissez-la-veritable-et-tragique-histoire-de-la-lambada-9961869); Página Siete; [Wikipedia](https://en.wikipedia.org/wiki/Llorando_se_fue) | Cuarteto Continental, 1984; Gonzalo Hermosa también lo nombra; el acordeón, Wikipedia (RTBF se lo atribuye a Kaoma) | Alta la versión; media el acordeón |
+| 4 | Brasil, Márcia Ferreira en portugués | La Nación; RTBF | «grabada originalmente por la brasileña»; 1986 o 1987 según la fuente: la voz no dice año | Alta |
+| 5 | Dos productores franceses la oyeron de viaje en Porto Seguro | La Nación; El País 1989 | «escucharon esa pegadiza melodía durante un viaje a Porto Seguro (Brasil)»: Karakos y Lorsac | Alta |
+| 6 | Grupo armado en París, Kaoma; vendió millones | El País 1989 | «inventado en París por el dúo Karakos-Lorsac»; «más de cuatro millones de discos vendidos en todo el mundo» | Alta |
+| 7 | Autor: Chico de Oliveira; según Le Monde, seudónimo de un productor; el otro habló de un convenio | El País 1989 | Le Monde, citando a la SACEM, 30-08-1989: sería Lamotte d'Incamps, apellido real de Lorsac; Karakos a Folha: «una especie de convenio que hicieron sus autores entre ellos» | Alta y atribuida. Le Monde no se pudo leer (muro de pago): se cita a través de El País |
+| 8 | «Como perder un hijo» | El País 1989 | Gonzalo: «escuchar un plagio como este era como perder un hijo» | Alta |
+| 9 | 1990: los jueces la declararon copia; no habían recibido dinero | [El País 29-05-1990](https://elpais.com/diario/1990/05/29/cultura/643932017_850215.html) | «Los jueces han dictado sentencia: la célebre canción… es una copia»; «sin recibir una peseta por su canción» | Alta |
+| 10 | Ganaron el juicio y nunca se supo cuánto les pagaron | Página Siete 2011 | «Los Kjarkas ganaron el juicio, aunque nunca se supo cuánto se pagó en derechos e indemnizaciones» | Media-alta. RTBF habla de «unos 6 millones de francos», sin fuente. En 1989 Gonzalo habló de un acuerdo de 140.000 dólares más un millón por derechos: consta como firmado, no como pagado |
+| 11 | Ulises, harto; abrió caminos a la música boliviana | El País 1990 | «Estamos hartos de la lambada»; «a costa de la lambada se han abierto caminos para la música boliviana» | Alta |
+
+**Dejado fuera de la voz:** el fallo de París del 7-03-1991 (solo Wikipedia en portugués y un blog; lo atribuyen a la causa de Márcia Ferreira y EMI); los créditos actuales compartidos (Wikipedia); la muerte de Loalwa Braz; Jennifer López. Año de grabación: 1981 en El País 1990, 1983 en El País 1989; la descripción usa 1981.
+**Personas vivas:** los productores no se nombran en la voz ni en la descripción; las dos versiones sobre el seudónimo van atribuidas. No se cita la letra ni hay fotos de músicos.
+
+**Imágenes (Commons por API, vistas):** `Antara sikus.jpg` (2592×1944, CC BY-SA 4.0); `Vista de Cochabamba - panoramio.jpg` (3192×1995, CC BY-SA 3.0); `MARCIO FILHO PRAIA MUNDAI PORTO SEGURO BAHIA (40084162605).jpg` (3992×2242, dominio público, revisada).
+
+**Ronda 2 (27-12):** «nunca se supo cuánto les pagaron» se cambió por «cuánto cobraron se cuenta distinto según la fuente»: El País (1989) habla de un acuerdo firmado por 140.000 dólares más un millón por derechos; RTBF (2018), de unos 6 millones de francos; Página Siete dice que nunca se supo. El gancho aclara que el ritmo sí es de Brasil.

@@ -62,12 +62,12 @@ Lo aprobado está en `contenido/semana/`. Regenerar esta tabla: `python3 salida/
 | lun 28 | 18:00 | D | Disney dibujó a Chile como un avioncito. Pepo creó a Condorito 🇨🇱 | 4.0 (r1) | `rTW8L86v490` programado (publishAt y procesado verificados) |
 | mar 29 | 12:00 | D | El arquero que Colo-Colo le prestó a Alianza Lima en 1987 🇨🇱🇵🇪 | 4.0 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
 | mar 29 | 18:00 | D | Butch Cassidy fue estanciero en Argentina y huyó por Chile 🇦🇷🇨🇱 | 4.14 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
-| mié 30 | 12:00 | D | (vacía) | — | sin guion aprobado |
+| mié 30 | 12:00 | D | Violeta Parra contestaba el teléfono con «Mar para Bolivia» 🇨🇱🇧🇴 | 4.28 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
 | mié 30 | 18:00 | D | El autor de El Principito no lo vio en los Andes. Un niño sí 🇨🇱🇦🇷 | 4.14 (r1) | aprobado; en contenido/semana, lo produce y sube la nube |
 | jue 31 | 12:00 | D | El himno de Valparaíso que llevó lejos un peruano del Callao 🇨🇱🇵🇪 | 4.14 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
 | jue 31 | 18:00 | D | A los hombres de Shackleton los salvó un chileno: Luis Pardo 🇨🇱🇦🇶 | 4.14 (r1) | `B7Bk5n5uzHk` programado (publishAt y procesado verificados) |
 | vie 01 | 12:00 | D | El Dakar corrió 11 años en Sudamérica, lejos de Dakar 🇦🇷🇨🇱🇵🇪🇧🇴 | 4.0 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
-| vie 01 | 18:00 | D | (vacía) | — | sin guion aprobado |
+| vie 01 | 18:00 | D | Bolivia y Perú pelearon por un traje que Miss Chile usó antes 🇧🇴🇵🇪 | 4.14 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
 | sáb 02 | 12:00 | D | El Che entró a Chile en moto y siguió escondido en un baño 🇦🇷🇨🇱 | 4.14 (r1) | aprobado; en contenido/semana, lo produce y sube la nube |
 | sáb 02 | 18:00 | D | Los Jaivas subieron un piano a Machu Picchu en helicóptero 🇨🇱🇵🇪 | 4.14 (r1) | aprobado; en contenido/semana, lo produce y sube la nube |
 | dom 03 | 12:00 | D | ¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱 | 4.0 (r2) | `rPwOMcWDbSI` programado (publishAt y procesado verificados) |
@@ -334,7 +334,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
  "version": 1,
  "canal": "linea-punteada",
  "zona": "America/Santiago",
- "actualizado": "2026-12-28T02:31:23.000Z",
+ "actualizado": "2026-12-28T02:38:28.000Z",
  "semanas": [
   {
    "inicio": "2026-12-21",
@@ -2306,16 +2306,16 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "12:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "Violeta Parra contestaba el teléfono con «Mar para Bolivia» 🇨🇱🇧🇴",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
+   "estado": "aprobado",
+   "guion": "contenido/semana/2026-12-30-1200-frontera-violeta-parra-run-run-bolivia.json",
    "videoId": null,
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2026-12-30",
@@ -2386,16 +2386,16 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "18:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "Bolivia y Perú pelearon por un traje que Miss Chile usó antes 🇧🇴🇵🇪",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
+   "estado": "aprobado",
+   "guion": "contenido/semana/2027-01-01-1800-frontera-diablada-bolivia-peru-chile.json",
    "videoId": null,
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2027-01-02",
