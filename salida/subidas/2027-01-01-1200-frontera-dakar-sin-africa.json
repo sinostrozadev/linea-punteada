@@ -1,0 +1,24 @@
+{
+  "clave": "2027-01-01-1200-frontera-dakar-sin-africa",
+  "videoId": "q3MiTj7OwaI",
+  "titulo": "El Dakar corrió 11 años en Sudamérica, lejos de Dakar 🇦🇷🇨🇱🇵🇪🇧🇴",
+  "publishAt": "2027-01-01T15:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-28T02:43:45.635Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/52209525957",
+  "subidoAqui": true,
+  "comentario": "¿Te tocó ver pasar el Dakar? ¿En qué ciudad o en qué camino estabas?",
+  "hoja": "salida/revisiones/hojas/2026-12-27-frontera-dakar-sin-africa.jpg",
+  "verificado": {
+    "videoId": "q3MiTj7OwaI",
+    "titulo": "El Dakar corrió 11 años en Sudamérica, lejos de Dakar 🇦🇷🇨🇱🇵🇪🇧🇴",
+    "privacyStatus": "private",
+    "publishAt": "2027-01-01T15:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M17S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-28T02:43:45.634Z"
+  }
+}
