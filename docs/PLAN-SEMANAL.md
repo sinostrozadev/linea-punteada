@@ -67,7 +67,7 @@ Lo aprobado está en `contenido/semana/`. Regenerar esta tabla: `python3 salida/
 | jue 31 | 12:00 | D | El himno de Valparaíso que llevó lejos un peruano del Callao 🇨🇱🇵🇪 | 4.14 (r2) | `qTdxLO-aYrg` programado (publishAt y procesado verificados) |
 | jue 31 | 18:00 | D | A los hombres de Shackleton los salvó un chileno: Luis Pardo 🇨🇱🇦🇶 | 4.14 (r1) | `B7Bk5n5uzHk` programado (publishAt y procesado verificados) |
 | vie 01 | 12:00 | D | El Dakar corrió 11 años en Sudamérica, lejos de Dakar 🇦🇷🇨🇱🇵🇪🇧🇴 | 4.0 (r2) | `q3MiTj7OwaI` programado (publishAt y procesado verificados) |
-| vie 01 | 18:00 | D | Bolivia y Perú pelearon por un traje que Miss Chile usó antes 🇧🇴🇵🇪 | 4.14 (r2) | `-TZ-2jsboyg` programado (publishAt y procesado verificados) |
+| vie 01 | 18:00 | D | Bolivia y Perú pelearon por un traje que Miss Chile usó antes 🇧🇴🇵🇪 | — (r?) | `VSGxUArouNI` programado (publishAt y procesado verificados) |
 | sáb 02 | 12:00 | D | El Che entró a Chile en moto y siguió escondido en un baño 🇦🇷🇨🇱 | 4.14 (r1) | `g-_2TVYw4XQ` programado (publishAt y procesado verificados) |
 | sáb 02 | 18:00 | D | Los Jaivas subieron un piano a Machu Picchu en helicóptero 🇨🇱🇵🇪 | 4.14 (r1) | `m08u6m5Ou9I` programado (publishAt y procesado verificados) |
 | dom 03 | 12:00 | D | ¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱 | 4.0 (r2) | `rPwOMcWDbSI` programado (publishAt y procesado verificados) |
@@ -334,7 +334,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
  "version": 1,
  "canal": "linea-punteada",
  "zona": "America/Santiago",
- "actualizado": "2026-12-28T02:59:05.000Z",
+ "actualizado": "2026-12-28T03:10:48.000Z",
  "semanas": [
   {
    "inicio": "2026-12-21",
@@ -2391,8 +2391,8 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "serie": null,
    "contingencia": null,
    "estado": "programado",
-   "guion": "contenido/semana/2027-01-01-1800-frontera-diablada-bolivia-peru-chile.json",
-   "videoId": "-TZ-2jsboyg",
+   "guion": "contenido/semana/2027-01-01-1800-frontera-diablada-bolivia-peru-chile-v2.json",
+   "videoId": "VSGxUArouNI",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
