@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-30-1800-frontera-guillaumet-andes",
+  "videoId": "cY42R6GsSQ4",
+  "titulo": "El autor de El Principito no lo vio en los Andes. Un niño sí 🇨🇱🇦🇷",
+  "publishAt": "2026-12-30T21:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-28T02:44:56.511Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/52209394006",
+  "subidoAqui": true,
+  "comentario": "¿Por quién seguirías caminando tú cuando ya no das más?",
+  "hoja": "salida/revisiones/hojas/2026-12-27-frontera-guillaumet-andes.jpg",
+  "verificado": {
+    "videoId": "cY42R6GsSQ4",
+    "titulo": "El autor de El Principito no lo vio en los Andes. Un niño sí 🇨🇱🇦🇷",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-30T21:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M20S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-28T02:44:56.511Z"
+  }
+}
