@@ -1,4 +1,4 @@
-# Revisión 2026-12-27 · semana 28-12 → 03-01 llenada en una noche (12 Shorts nuevos, 1 ranura vacía)
+# Revisión 2026-12-27 · semana 28-12 → 03-01 llenada en una noche (13 Shorts nuevos, ninguna ranura vacía)
 
 ## Detectado
 - El ritual del jue 24 corrió en la nube sin acceso web y dejó 13 ranuras vacías (segunda vez).
@@ -8,7 +8,7 @@
 - Largo Lima 1881 (`JKpJDX1lN6Q`, ya público): el clip «EL CALLAO · HOY» es `File:Callao-2020 01 08-02.webm`, que en Commons es Callao, Madrid.
 
 ## Mejorado
-- 14 guiones escritos y verificados en la web, con revisor independiente: 12 aprobados, 2 rechazados dos veces (a `contenido/reserva/`).
+- 14 guiones escritos y verificados en la web, con revisor independiente: 12 aprobados en 2 rondas y 1 en una 3.ª autorizada (`llorando-se-fue-kjarkas`, `EfW8rIzKKFw`); `mundial-1962` en `contenido/reserva/`.
 - Diablada v2: los rótulos salen uno después del otro; la v1 (`-TZ-2jsboyg`) quedó privada y sin fecha.
 - Beagle `RrEzIyM2fiE`: comentario fijado, pantalla final y «Related video» desde su tráiler `G7v5MmT0DSk`.
 
@@ -19,7 +19,6 @@
 - `docs/PLAN-SEMANAL.md` (semana 28-12 → 03-01 con ids) y `docs/DECISIONES.md` (entrada 2026-12-27).
 
 ## Pendiente
-- Dom 03-01 18:00 vacía: guion nuevo el jue 31, o ronda 3 de `llorando-se-fue-kjarkas`.
 - Validador: avisar cuando una etiqueta `contexto` y el `rotulo` de la misma escena coinciden en el tiempo.
 - Jue 31: re-revisar `OudepOxiBoE` y escribir Bolivia vs Chile (17-01).
 - Dom 03-01: «Related video» `rPwOMcWDbSI` → `oNNvFGigAmE`.

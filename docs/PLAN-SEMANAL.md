@@ -71,7 +71,7 @@ Lo aprobado está en `contenido/semana/`. Regenerar esta tabla: `python3 salida/
 | sáb 02 | 12:00 | D | El Che entró a Chile en moto y siguió escondido en un baño 🇦🇷🇨🇱 | 4.14 (r1) | `g-_2TVYw4XQ` programado (publishAt y procesado verificados) |
 | sáb 02 | 18:00 | D | Los Jaivas subieron un piano a Machu Picchu en helicóptero 🇨🇱🇵🇪 | 4.14 (r1) | `m08u6m5Ou9I` programado (publishAt y procesado verificados) |
 | dom 03 | 12:00 | D | ¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱 | 4.0 (r2) | `rPwOMcWDbSI` programado (publishAt y procesado verificados) |
-| dom 03 | 18:00 | D | (vacía) | — | sin guion aprobado |
+| dom 03 | 18:00 | D | La lambada fue furor como brasileña. La canción era boliviana 🇧🇴🇧🇷 | 4.14 (r3) | `EfW8rIzKKFw` programado (publishAt y procesado verificados) |
 | dom 03 | 19:00 | duelo | Perú vs Chile: 6 rounds con documentos (y el último lo decides tú) | 4 (r2) | `oNNvFGigAmE` programado (publishAt y procesado verificados) |
 
 ## 🔒 Semana 21 → 27-12 · guiones escritos el jue 18-12 por la sesión local (con web) · revisor independiente ≥ 4,0
@@ -334,7 +334,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
  "version": 1,
  "canal": "linea-punteada",
  "zona": "America/Santiago",
- "actualizado": "2026-12-28T03:10:48.000Z",
+ "actualizado": "2026-12-28T03:30:07.000Z",
  "semanas": [
   {
    "inicio": "2026-12-21",
@@ -2450,16 +2450,16 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "hora": "18:00",
    "formato": "short",
    "plantilla": "frontera",
-   "tema": "(vacía: ritual en la nube sin acceso web el 24-12)",
+   "tema": "La lambada fue furor como brasileña. La canción era boliviana 🇧🇴🇧🇷",
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "vacía",
-   "guion": null,
-   "videoId": null,
+   "estado": "programado",
+   "guion": "contenido/semana/2027-01-03-1800-frontera-llorando-se-fue-kjarkas.json",
+   "videoId": "EfW8rIzKKFw",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
-   "bloqueo": "sin acceso web en el entorno de la rutina: falta verificación con fuente primaria y revisor"
+   "bloqueo": null
   },
   {
    "fecha": "2027-01-03",
