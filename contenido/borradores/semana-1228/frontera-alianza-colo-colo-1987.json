@@ -1,0 +1,610 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-alianza-colo-colo-1987",
+  "titulo": "El arquero que Colo-Colo le prestó a Alianza Lima en 1987 🇨🇱🇵🇪",
+  "descripcion": "El 8 de diciembre de 1987, el avión en que volvía Alianza Lima cayó al mar de Ventanilla y murieron 43 personas, entre ellas 16 futbolistas. Colo-Colo le cedió gratis a cuatro jugadores: José Letelier, Parcko Quiroz, Francisco Huerta y René Pinto. El 3 de enero de 1988 Alianza volvió a su estadio, con Teófilo Cubillas de regreso a los 38 años, y perdió la final contra Universitario.\nLetelier, el arquero, volvió al club en 2024 como entrenador del equipo femenino: fue campeón ese año, ante Universitario, y otra vez en 2025. Dejó el cargo en noviembre de 2026. ¿De qué club eres tú?\n\nFuentes:\n- Club Alianza Lima (2026): https://clubalianzalima.com.pe/noticias/8-de-diciembre-39-anos-de-memoria-y-corazon/\n- Diario El Día (La Serena, 2016), entrevista a José Letelier: https://web.archive.org/web/20190417232321/http://www.diarioeldia.cl/deportes/jose-letelier-arquero-que-defendio-alianza-lima-tras-tragedia-equipo-limeno-en-1987\n- Infobae Perú (8-12-2026): https://www.infobae.com/peru/deportes/2026/12/08/colo-colo-envio-un-emotivo-saludo-a-alianza-lima-por-los-39-anos-de-la-tragedia-del-fokker-y-recordo-su-historico-gesto-de-solidaridad/\n- ESPN: https://espndeportes.espn.com/futbol/peru/nota/_/id/12789661/universitario-alianza-lima-antecedentes-definiciones-campeonatos\n- Depor (Perú, 2024): https://depor.com/futbol-peruano/futbol-femenino/alianza-lima-campeon-las-declaraciones-de-jose-letelier-tras-titulo-ante-universitario-liga-femenina-noticia/\n- Infobae Perú (27-11-2026): https://www.infobae.com/peru/deportes/2026/11/27/alianza-lima-anuncio-la-salida-de-su-tecnico-jose-letelier-luego-de-perder-la-final-ante-universitario-de-liga-femenina-2026/\n- La Tercera (Chile): https://www.latercera.com/el-deportivo/noticia/la-historia-de-como-se-formo-la-hermandad-entre-colo-colo-y-alianza-lima/VZ4N34LIBRC4RMLWTX2KQRS5LE/\n\nImágenes: Wikimedia Commons. Plantel de Alianza Lima (1977) y Alianza Lima con Colo-Colo (1947), dominio público; estadio Alejandro Villanueva, Fvmeteo (CC BY-SA 3.0); Estadio Nacional de Lima, Diego Delso (CC BY-SA 4.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#futbol",
+    "#historia",
+    "#alianzalima",
+    "#colocolo",
+    "#peru",
+    "#chile"
+  ],
+  "comentario": "¿De qué club eres, y qué equipo de otro país sientes como hermano?",
+  "props": {
+    "id": "2026-12-27-frontera-alianza-colo-colo-1987",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "LIMA — EL ARQUERO PRESTADO",
+    "acento": "cian",
+    "gancho": {
+      "texto": "En 1987, Alianza Lima perdió a casi todo su equipo en un avión, y Colo-Colo, desde Chile, le prestó jugadores gratis. Uno era un arquero de 21 años: José Letelier.",
+      "rotulo": "PRESTADOS",
+      "planos": [
+        {
+          "centro": [
+            -73.6,
+            -19.5
+          ],
+          "zoom": 4.5,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -77.03,
+            -12.06
+          ],
+          "zoom": 6.6,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "prestó"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -77.03,
+          "lat": -12.06,
+          "texto": "LIMA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.61,
+          "lat": -33.5,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "clave": [
+        "Alianza Lima",
+        "Colo-Colo",
+        "gratis",
+        "José Letelier"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Le tocaba el arco de José Gonzales Ganoza, leyenda del club, que iba en ese avión. Letelier llegó de madrugada y al día siguiente ya tenía que entrenar.",
+        "rotulo": {
+          "texto": "EL ARCO",
+          "dice": "arco"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.12,
+              -11.95
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.06
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Letelier"
+          }
+        ],
+        "clave": [
+          "Gonzales Ganoza",
+          "madrugada",
+          "entrenar"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Alianza Lima Plantel 1977.jpg",
+            "buscar": "Alianza Lima Plantel 1977",
+            "pie": "ALIANZA LIMA EN 1977 · CON GONZALES GANOZA",
+            "aparecerEn": "leyenda",
+            "duracionSeg": 3.4,
+            "ajuste": "contenido"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "8 DIC. 1987",
+            "sub": "EL AVIÓN CAYÓ AL MAR DE VENTANILLA",
+            "tipo": "cifra",
+            "icono": "🕯️",
+            "aparecerEn": "avión",
+            "duracionSeg": 3.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.19,
+            "lat": -11.87,
+            "texto": "VENTANILLA",
+            "tipo": "pin",
+            "aparecerEn": "Letelier"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Entró al camarín y nadie hablaba. «Un equipo dolido», contaría años después. Ese primer día quiso devolverse a Chile. Pero se quedó.",
+        "rotulo": {
+          "texto": "SILENCIO",
+          "dice": "nadie"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.0228,
+              -12.0685
+            ],
+            "zoom": 11.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.6,
+              -22.0
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Ese"
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.06
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Pero"
+          }
+        ],
+        "clave": [
+          "nadie hablaba",
+          "equipo dolido",
+          "se quedó"
+        ],
+        "iconos": [
+          {
+            "lon": -77.0228,
+            "lat": -12.0685,
+            "icono": "🧤",
+            "escala": 1.2,
+            "aparecerEn": "camarín"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.61,
+            "lat": -33.5,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Chile"
+          },
+          {
+            "lon": -77.03,
+            "lat": -12.06,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Ese"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El 3 de enero, menos de un mes después, Alianza volvió a jugar en su cancha. A los chilenos se sumó Teófilo Cubillas, el ídolo del club: dejó el retiro a los 38 años y tampoco cobró.",
+        "rotulo": {
+          "texto": "3 DE ENERO",
+          "dice": "enero"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.0228,
+              -12.0685
+            ],
+            "zoom": 10.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.0228,
+              -12.0685
+            ],
+            "zoom": 10.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "chilenos"
+          },
+          {
+            "centro": [
+              -77.0228,
+              -12.0685
+            ],
+            "zoom": 11.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "dejó"
+          }
+        ],
+        "clave": [
+          "3 de enero",
+          "su cancha",
+          "Teófilo Cubillas",
+          "tampoco cobró"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:2011 AL USMP OCC.jpg",
+            "buscar": "Estadio Alejandro Villanueva Matute",
+            "pie": "LA CANCHA DE ALIANZA LIMA · FOTO DE 2011",
+            "aparecerEn": "jugar",
+            "duracionSeg": 3.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.0228,
+            "lat": -12.0685,
+            "texto": "MATUTE",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4 CHILENOS",
+            "sub": "LETELIER · QUIROZ · HUERTA · PINTO",
+            "tipo": "cifra",
+            "icono": "🇨🇱",
+            "aparecerEn": "chilenos",
+            "duracionSeg": 3.2
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -77.03,
+            "lat": -12.09,
+            "icono": "⚽",
+            "escala": 1,
+            "aparecerEn": "retiro"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Ese equipo armado de apuro llegó hasta la final. La perdió por un gol contra Universitario, el rival de toda la vida. Letelier se fue de Lima sin ningún título.",
+        "rotulo": {
+          "texto": "LA FINAL",
+          "dice": "final"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.0339,
+              -12.0672
+            ],
+            "zoom": 11.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.03,
+              -12.06
+            ],
+            "zoom": 11.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "rival"
+          },
+          {
+            "centro": [
+              -74.0,
+              -21.0
+            ],
+            "zoom": 4.7,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "fue"
+          }
+        ],
+        "clave": [
+          "la final",
+          "Universitario",
+          "sin ningún título"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Estadio Nacional, Lima, Perú, 2015-07-28, DD 127.JPG",
+            "buscar": "Estadio Nacional Lima Peru",
+            "pie": "ESTADIO NACIONAL DE LIMA · FOTO DE 2015",
+            "aparecerEn": "perdió",
+            "duracionSeg": 3
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1-0",
+            "sub": "FINAL DE 1987 · JUGADA EN MARZO DE 1988",
+            "tipo": "cifra",
+            "icono": "🏆",
+            "aparecerEn": "rival",
+            "duracionSeg": 3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.06,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "fue"
+          },
+          {
+            "lon": -70.61,
+            "lat": -33.5,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "fue"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Décadas más tarde, Alianza lo llamó de vuelta, ahora para dirigir a su equipo femenino. Y en la final de 2024, otra vez contra Universitario, le tocó ganar. Al año siguiente repitió.",
+        "rotulo": {
+          "texto": "CAMPEÓN",
+          "dice": "ganar"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.03,
+              -12.06
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.0228,
+              -12.0685
+            ],
+            "zoom": 10.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "final"
+          }
+        ],
+        "clave": [
+          "de vuelta",
+          "equipo femenino",
+          "2024",
+          "ganar"
+        ],
+        "fuenteEnVoz": false,
+        "tarjetas": [
+          {
+            "texto": "2024 Y 2025",
+            "sub": "BICAMPEÓN COMO ENTRENADOR",
+            "tipo": "cifra",
+            "icono": "🏆",
+            "aparecerEn": "ganar",
+            "duracionSeg": 3.2
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -77.2,
+            "lat": -11.6,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "final"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.0228,
+            "lat": -12.0685,
+            "texto": "ALIANZA LIMA",
+            "tipo": "pin",
+            "aparecerEn": "llamó"
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Este noviembre dejó el cargo y el club lo despidió: «Gracias por ser parte de nuestra historia». Un mes después del accidente, cuando Colo-Colo jugó en Lima, la hinchada le había dedicado un mural con los dos escudos: «Un solo corazón».",
+        "rotulo": {
+          "texto": "UN CORAZÓN",
+          "dice": "corazón"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.03,
+              -12.06
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -73.6,
+              -20.5
+            ],
+            "zoom": 4.5,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "escudos"
+          }
+        ],
+        "clave": [
+          "Gracias",
+          "nuestra historia",
+          "Un solo corazón"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Alianza y Colo-Colo, Estadio, 1947-03-01 (198).jpg",
+            "buscar": "Alianza Lima Colo-Colo 1947",
+            "pie": "ALIANZA LIMA Y COLO-COLO JUNTOS · 1947",
+            "aparecerEn": "mural",
+            "duracionSeg": 3.4,
+            "ajuste": "contenido"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.06,
+            "texto": "ALIANZA LIMA",
+            "tipo": "pin",
+            "aparecerEn": 0
+          },
+          {
+            "lon": -70.61,
+            "lat": -33.5,
+            "texto": "COLO-COLO",
+            "tipo": "pin",
+            "aparecerEn": "escudos"
+          }
+        ]
+      }
+    ],
+    "remate": "¿Un club de hoy haría lo mismo sin cobrar?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -73.6,
+          -20.5
+        ],
+        "zoom": 4.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -77.03,
+        "lat": -12.06,
+        "texto": "ALIANZA LIMA"
+      },
+      {
+        "lon": -70.61,
+        "lat": -33.5,
+        "texto": "COLO-COLO"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Club Alianza Lima (2026): 8 de diciembre, 39 años de memoria; Colo-Colo cedió sin costo a cuatro futbolistas; vuelta a la cancha el 3-01-1988; Cubillas regresó a los 38 años sin cobrar",
+        "url": "https://clubalianzalima.com.pe/noticias/8-de-diciembre-39-anos-de-memoria-y-corazon/"
+      },
+      {
+        "texto": "Diario El Día (La Serena, 2016), entrevista a José Letelier: tenía 21 años, el camarín en silencio, quiso devolverse el primer día",
+        "url": "https://web.archive.org/web/20190417232321/http://www.diarioeldia.cl/deportes/jose-letelier-arquero-que-defendio-alianza-lima-tras-tragedia-equipo-limeno-en-1987"
+      },
+      {
+        "texto": "Infobae Perú (8-12-2026): saludo de Colo-Colo y préstamo gratuito de Letelier, Quiroz, Huerta y Pinto",
+        "url": "https://www.infobae.com/peru/deportes/2026/12/08/colo-colo-envio-un-emotivo-saludo-a-alianza-lima-por-los-39-anos-de-la-tragedia-del-fokker-y-recordo-su-historico-gesto-de-solidaridad/"
+      },
+      {
+        "texto": "ESPN: final del Descentralizado 1987, Universitario 1-0 Alianza Lima, 26-03-1988",
+        "url": "https://espndeportes.espn.com/futbol/peru/nota/_/id/12789661/universitario-alianza-lima-antecedentes-definiciones-campeonatos"
+      },
+      {
+        "texto": "Depor (Perú, 2024): Alianza Lima campeón femenino ante Universitario con Letelier; no ganó títulos como arquero en 1988-1989",
+        "url": "https://depor.com/futbol-peruano/futbol-femenino/alianza-lima-campeon-las-declaraciones-de-jose-letelier-tras-titulo-ante-universitario-liga-femenina-noticia/"
+      },
+      {
+        "texto": "Infobae Perú (27-11-2026): salida de Letelier, títulos de 2024 y 2025 y mensaje del club",
+        "url": "https://www.infobae.com/peru/deportes/2026/11/27/alianza-lima-anuncio-la-salida-de-su-tecnico-jose-letelier-luego-de-perder-la-final-ante-universitario-de-liga-femenina-2026/"
+      },
+      {
+        "texto": "La Tercera (Chile): el préstamo, el amistoso en Lima y el mural «Un solo corazón»",
+        "url": "https://www.latercera.com/el-deportivo/noticia/la-historia-de-como-se-formo-la-hermandad-entre-colo-colo-y-alianza-lima/VZ4N34LIBRC4RMLWTX2KQRS5LE/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -73.6,
+        -19.5
+      ],
+      "zoomInicial": 4.5,
+      "zoomFinal": 7,
+      "paises": [
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "prestamo",
+          "puntos": [
+            [
+              -70.61,
+              -33.5
+            ],
+            [
+              -72.6,
+              -27
+            ],
+            [
+              -75.2,
+              -19.5
+            ],
+            [
+              -77.03,
+              -12.06
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": -1,
+          "dice": "prestó",
+          "etiqueta": "EL PRÉSTAMO"
+        }
+      ]
+    }
+  }
+}

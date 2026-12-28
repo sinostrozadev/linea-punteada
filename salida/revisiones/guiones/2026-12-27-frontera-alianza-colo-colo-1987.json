@@ -1,0 +1,42 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-alianza-colo-colo-1987",
+  "ronda": 2,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Resuelto el bloqueante de ronda 1: el mural queda fechado «un mes después del accidente, cuando Colo-Colo jugó en Lima», como dicen La Tercera y Goal; ya no parece una despedida de 2026.",
+    "Contrastado: cesión sin costo de cuatro jugadores, 3-01-1988 y Cubillas a los 38 sin cobrar (Club Alianza Lima); 21 años, madrugada, camarín donde nadie hablaba y ganas de devolverse el primer día (El Día, página archivada leída completa); 1-0 del 26-03-1988 (ESPN); sin títulos en 1988-1989 y 5-1 global en 2024 (Depor); títulos 2024 y 2025 y «Gracias por ser parte de nuestra historia» (Infobae, RPP).",
+    "No consta que Letelier jugara la final de 1988; la voz dice «ese equipo», correcto.",
+    "Las cuatro fotos existen, con licencia y autor correctos, y corresponden a sus pies. La fecha del accidente ya aparece con «avión» y el estadio lleva «FOTO DE 2015».",
+    "Cierre 3: la última escena salta de noviembre de 2026 a enero de 1988 y termina lejos de Letelier; se entiende, pero pierde fuerza."
+  ],
+  "cambios": [],
+  "maquina": {
+    "validar_guion": "229 palabras, ~94,7 s estimados sin contar vozRitmo, título 62, OK",
+    "camara": "18 planos, 1 corte, 0 errores, 0 avisos"
+  },
+  "fuentes_revisor": [
+    "Club Alianza Lima 2026",
+    "Diario El Día 2016 (archivo)",
+    "La Tercera",
+    "Goal",
+    "ESPN",
+    "Depor 2024",
+    "Infobae 27-11-2026",
+    "RPP",
+    "En Cancha 2025"
+  ]
+}

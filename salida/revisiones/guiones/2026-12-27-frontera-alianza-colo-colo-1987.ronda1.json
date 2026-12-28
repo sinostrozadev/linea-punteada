@@ -1,0 +1,35 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-alianza-colo-colo-1987",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "bloqueantes": [
+    "Escena hoy: «Este noviembre dejó el cargo… En Lima, la hinchada pintó un mural con los escudos…» hace entender que el mural se pintó ahora, como despedida de Letelier. La Tercera lo sitúa un mes después del accidente, cuando Colo-Colo fue a Lima a jugar un amistoso (principios de 1988); Goal cuenta el mismo mural como respuesta al préstamo. Cronología falsa para quien escucha."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "El resto de los hechos se sostiene en fuentes abiertas por el revisor: préstamo gratuito de cuatro jugadores, Cubillas a los 38 sin cobrar y 3-01-1988 (Club Alianza Lima); 21 años, madrugada, camarín en silencio y ganas de devolverse (El Día, entrevista); final 1-0 del 26-03-1988 (ESPN); sin títulos en 1988-1989 y 5-1 global en 2024 (Depor); bicampeonato y cita literal de despedida (Infobae).",
+    "Las cuatro fotos existen en Commons, con la licencia y autor citados, y muestran lo que dice el pie (la de 1977 nombra a González Ganoza en la descripción del archivo).",
+    "Un solo protagonista de principio a fin y un giro real (perdió la final como arquero y ganó la revancha como entrenador). Cierre flojo: la pregunta casi solo admite «no» y el mural desordena la escena."
+  ],
+  "cambios": [
+    "hoy.texto: «Este noviembre dejó el cargo y el club lo despidió así: «Gracias por ser parte de nuestra historia». En Lima, la hinchada pintó un mural con los escudos de ambos clubes: «Un solo corazón».» → «Este noviembre dejó el cargo y el club lo despidió así: «Gracias por ser parte de nuestra historia». Un mes después del accidente, cuando Colo-Colo fue a jugar a Lima, la hinchada le había dedicado un mural con los dos escudos: «Un solo corazón».» (conserva las palabras «mural», «escudos» y «corazón» que usan los planos y el rótulo)",
+    "Recomendado, no bloquea: tarjeta «8 DIC. 1987» aparecerEn «Letelier» → «avión»: hoy la fecha del accidente sale mientras la voz dice que Letelier llegó.",
+    "Recomendado, no bloquea: pie «ESTADIO NACIONAL DE LIMA · HOY» → «ESTADIO NACIONAL DE LIMA · FOTO DE 2015»."
+  ],
+  "maquina": {
+    "validar-guion": "OK: 222 palabras, ~91,5 s estimados, título 62 caracteres",
+    "camara": "18 planos, 5,11 s/plano, 1 corte, 0 errores, 0 avisos"
+  }
+}

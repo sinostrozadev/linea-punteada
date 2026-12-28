@@ -1,0 +1,43 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-andes-1972-arriero",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "bloqueantes": [
+    "Escena 2, voz y rótulo «BUSCABAN AQUÍ» sobre Chile: dan a entender que no los hallaron porque se buscaba en el país equivocado. Es media verdad. La cita del general Ávila es literal (Emol 2022), pero la misma nota habla de búsqueda «de parte de Argentina, Uruguay y Chile», y Wikipedia (es y en) dice que once aviones de los tres países buscaron el segundo día, que el área incluía el lugar del accidente y que varios lo sobrevolaron sin ver el fuselaje blanco; El Debate (2024) cuenta que el 15-10-1972 un avión pasó sobre el Valle de las Lágrimas y los sobrevivientes lo vieron. El informe de verificación conocía el dato (fila 6) y el guion lo omite; el rótulo, además, va sin atribución."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "Resto de hechos contrastado y fiel: Curicó y el error de posición (Irish Examiner, Wikipedia), «cinco km / ochenta» (cita de Parrado), salida 12-12 y encuentro 20-12, «¡Mañana!», lápiz atado a una piedra (Río Negro; otras fuentes dicen botella), texto de la nota, carabineros que lo creyeron borracho (La Voz de San Justo, El Heraldo, A24), 14 rescatados el 22 y 23-12, muerte de Catalán en 2020 y cita de Zerbino (24 Horas).",
+    "Imágenes: las 3 existen en Commons con la licencia y el autor declarados y muestran lo que dice el pie (memorial de 2015 sin restos; maqueta; fachada en Montevideo). Trato sobrio, sin personas vivas en imagen.",
+    "La historia funciona: el malentendido geográfico abre, los 80 km lo desmienten y «¿Dónde estamos?» lo remata. El arriero, protagonista anunciado, solo aparece en el gancho y desde la escena 4 (GUION §3b.2): resta, no bloquea.",
+    "Los 80 km son la estimación de Parrado (Wikipedia: 89 km al campo chileno; 60-70 km a Curicó): aceptable como cifra redonda."
+  ],
+  "cambios": [
+    "Escena 2, voz: «Nadie los vio desde el aire. El avión era blanco sobre la nieve y además, contó un general chileno, «estaba en Argentina y nosotros buscábamos en Chile».» → «Los buscaron aviones de tres países. Algunos pasaron por encima y no los vieron: «nunca dimos con el avión, primero porque era blanco», contó un general chileno.» (mismas 27 palabras)",
+    "Escena 2, etiqueta «BUSCABAN AQUÍ» → quitarla; el helicóptero 🚁 → ✈️ con ruta que pase sobre el avión; reanclar planos, etiquetas, iconos, clave y rotulo.dice a palabras del texto nuevo («vieron», «encima», «blanco», «contó»).",
+    "Descripción, Fuentes: poner las URL (GUION §5) y quitar «y T13 (2020)», que no figura en props.fuentes ni en el informe; agregar Wikipedia, que sí se usó (opcional, no bloquea)."
+  ],
+  "maquina": {
+    "validar_guion": "228 palabras, ~97,5 s estimados sin contar vozRitmo, título 62 chars, schema+fórmula+cámara OK",
+    "camara": "21 planos en 97,9 s, 4,66 s/plano, 2 cortes, 0 errores, 0 avisos"
+  },
+  "fuentes_revisor": [
+    "https://www.emol.com/noticias/Nacional/2022/02/11/1046449/conmemoran-50-anos--tragedia.html",
+    "https://es.wikipedia.org/wiki/Vuelo_571_de_la_Fuerza_A%C3%A9rea_Uruguaya",
+    "https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571",
+    "https://www.eldebate.com/cine-tv-series/20240122/no-localizo-avion-sociedad-nieve_167953.html",
+    "https://www.irishexaminer.com/sport/othersport/arid-41307166.html"
+  ]
+}

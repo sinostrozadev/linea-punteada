@@ -1,0 +1,41 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-andes-1972-arriero",
+  "ronda": 2,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Resuelto el bloqueante de ronda 1: la voz dice que buscaron aviones de tres países y que algunos pasaron por encima sin verlos (Wikipedia es/en: once aviones de Argentina, Chile y Uruguay, sobrevuelos sin divisar el fuselaje blanco; Emol: general Ávila, «primero porque era blanco»). Ya no está el rótulo «BUSCABAN AQUÍ».",
+    "Contrastado: Curicó y «cinco / ochenta» (Irish Examiner), encuentro 20-12 y regreso el 21-12 con lápiz atado a una piedra (Río Negro), «¡Mañana!» y texto de la nota (Wikipedia), carabineros que lo creyeron borracho (La Voz de San Justo), 6 + 8 = 14 rescatados el 22 y 23-12 (Wikipedia), Zerbino (24 Horas).",
+    "Matiz no bloqueante: el sobrevuelo sale de Wikipedia y no de Ávila, a quien se atribuye en pantalla; su frase solo respalda lo del avión blanco.",
+    "Matiz no bloqueante: el avión estaba a cerca de 1 km del límite, así que Chile sí estaba a un paso; lo lejano eran los valles. La voz lo dice bien; el título lo abrevia.",
+    "Las tres fotos existen, con licencia y autor correctos, y muestran lo que dice el pie; sin restos ni personas."
+  ],
+  "cambios": [
+    "Recomendado, no bloquea. Título: «Creían tener Chile a un paso: el avión de los Andes, 1972 🇺🇾🇨🇱» → «Creían estar a un paso de los valles de Chile: Andes, 1972 🇺🇾🇨🇱» (63 caracteres, validado en una copia)."
+  ],
+  "maquina": {
+    "validar_guion": "227 palabras, ~97,4 s estimados sin contar vozRitmo, título 62, OK",
+    "camara": "21 planos, 2 cortes, 0 errores, 0 avisos"
+  },
+  "fuentes_revisor": [
+    "Wikipedia es y en (vuelo 571; primeros 100.000 caracteres)",
+    "Emol 2022",
+    "Irish Examiner",
+    "La Voz de San Justo",
+    "Río Negro 2020",
+    "24 Horas 2020"
+  ]
+}

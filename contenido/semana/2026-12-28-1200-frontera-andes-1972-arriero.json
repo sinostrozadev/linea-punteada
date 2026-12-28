@@ -1,0 +1,770 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-andes-1972-arriero",
+  "titulo": "Creían estar a un paso de los valles de Chile: Andes, 1972 🇺🇾🇨🇱",
+  "descripcion": "El 13 de octubre de 1972, un avión de la Fuerza Aérea Uruguaya cayó en el Valle de las Lágrimas, en Mendoza, Argentina, cerca del límite con Chile. Los pilotos creyeron haber pasado Curicó y los sobrevivientes pensaron que los valles chilenos estaban ahí mismo, al oeste. Fernando Parrado y Roberto Canessa cruzaron la cordillera a pie hasta encontrar a Sergio Catalán, arriero de la zona de San Fernando, que cabalgó a dar aviso. Aviones de Argentina, Chile y Uruguay los habían buscado, y varios sobrevolaron el lugar sin ver el fuselaje blanco. Los 16 sobrevivientes fueron rescatados en diciembre. Catalán murió en 2020, a los 91 años.\n\nFuentes:\n- Emol (2022), general (r) Mario Ávila: https://www.emol.com/noticias/Nacional/2022/02/11/1046449/conmemoran-50-anos--tragedia.html\n- Irish Examiner, Fernando Parrado: https://www.irishexaminer.com/sport/othersport/arid-41307166.html\n- La Voz de San Justo (2022), el arriero y la nota: https://www.lavozdesanjusto.com.ar/a-50-anos-de-la-tragedia-de-los-andes---el-arriero-que-habia-encontrado-a-sobrevivientes-de-la-trage-127579\n- Diario Río Negro (2020), Sergio Catalán: https://www.rionegro.com.ar/tras-las-huellas-del-arriero-que-salvo-a-los-rugbiers-de-la-tragedia-de-los-andes-1258709/\n- 24 Horas, TVN (2020), Gustavo Zerbino: https://www.24horas.cl/regiones/ohiggins/vengo-al-entierro-de-mi-padre-sobreviviente-a-tragedia-en-cordillera-de-los-andes-viaja-a-chile-tras-muerte-de-arriero-3933543\n- Wikipedia, vuelo 571: https://es.wikipedia.org/wiki/Vuelo_571_de_la_Fuerza_A%C3%A9rea_Uruguaya\n\nImágenes de Wikimedia Commons: «Lugar del homenaje», Adrito com (CC BY-SA 4.0); «Museo Andes 1972 11» y «Museo Andes 1972 00», Mevrob (CC BY-SA 3.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#chile",
+    "#uruguay",
+    "#argentina",
+    "#andes1972"
+  ],
+  "comentario": "¿Alguna vez te ayudó un desconocido y nunca lo olvidaste? Cuéntalo.",
+  "props": {
+    "id": "2026-12-27-frontera-andes-1972-arriero",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/cDGv9O4T6XM",
+    "cabecera": "LOS ANDES — EL ARRIERO CHILENO",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "En 1972, un avión uruguayo cayó en la cordillera argentina, pero los sobrevivientes creían estar a un paso de los valles de Chile. Los salvó un arriero chileno.",
+      "rotulo": "ANDES 1972",
+      "planos": [
+        {
+          "centro": [
+            -69.9,
+            -34.4
+          ],
+          "zoom": 6.4,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.285,
+            -34.765
+          ],
+          "zoom": 8.6,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "creían"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -67.2,
+          "lat": -34.0,
+          "texto": "ARGENTINA",
+          "tipo": "pais",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -71.6,
+          "lat": -35.9,
+          "texto": "CHILE",
+          "tipo": "pais",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -70.285,
+          "lat": -34.765,
+          "texto": "EL AVIÓN",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "iconos": [
+        {
+          "lon": -70.75,
+          "lat": -34.55,
+          "icono": "🐴",
+          "escala": 1,
+          "aparecerEn": "arriero"
+        }
+      ],
+      "clave": [
+        "1972",
+        "argentina",
+        "Chile",
+        "arriero chileno"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Un piloto malherido repetía que ya habían pasado Curicó, una ciudad chilena. No era cierto, pero le creyeron. Entonces bastaba con subir el cerro del oeste y bajar.",
+        "rotulo": {
+          "texto": "CURICÓ",
+          "dice": "Curicó"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.8,
+              -34.88
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.24,
+              -34.98
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Curicó"
+          },
+          {
+            "centro": [
+              -70.33,
+              -34.76
+            ],
+            "zoom": 10.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "creyeron"
+          }
+        ],
+        "clave": [
+          "Curicó",
+          "No era cierto",
+          "oeste"
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.24,
+            "lat": -34.98,
+            "texto": "CURICÓ",
+            "tipo": "pin",
+            "aparecerEn": "Curicó"
+          },
+          {
+            "lon": -70.285,
+            "lat": -34.765,
+            "texto": "EL AVIÓN",
+            "tipo": "pin",
+            "aparecerEn": "creyeron"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Museo Andes 1972 11.jpg",
+            "buscar": "Museo Andes 1972 replica Fairchild",
+            "pie": "MAQUETA DEL AVIÓN · MUSEO ANDES 1972",
+            "aparecerEn": 0.3,
+            "duracionSeg": 3
+          }
+        ],
+        "cotas": [
+          {
+            "desde": [
+              -71.24,
+              -34.98
+            ],
+            "hasta": [
+              -70.285,
+              -34.765
+            ],
+            "texto": "LA CORDILLERA",
+            "aparecerEn": "cierto"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Los buscaron aviones de tres países. Algunos pasaron por encima y no los vieron: el avión era blanco sobre la nieve, contó después un general chileno.",
+        "rotulo": {
+          "texto": "NO LOS VIERON",
+          "dice": "vieron"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -34.76
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.285,
+              -34.765
+            ],
+            "zoom": 11.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "encima"
+          }
+        ],
+        "clave": [
+          "tres países",
+          "por encima",
+          "blanco"
+        ],
+        "fuenteEnVoz": true,
+        "fuente": {
+          "texto": "General (r) Mario Ávila, FACh · Emol, 2022",
+          "dice": "general"
+        },
+        "iconos": [
+          {
+            "lon": -70.55,
+            "lat": -34.6,
+            "icono": "✈️",
+            "escala": 1.2,
+            "aparecerEn": "aviones",
+            "ruta": [
+              [
+                -70.55,
+                -34.6
+              ],
+              [
+                -70.285,
+                -34.765
+              ],
+              [
+                -70.1,
+                -34.88
+              ]
+            ],
+            "duracionSeg": 3,
+            "desaparecerEn": "vieron"
+          },
+          {
+            "lon": -70.285,
+            "lat": -34.79,
+            "icono": "❄️",
+            "escala": 1.3,
+            "aparecerEn": "nieve"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.285,
+            "lat": -34.765,
+            "texto": "EL AVIÓN",
+            "tipo": "pin",
+            "aparecerEn": "encima"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "3 PAÍSES",
+            "sub": "ARGENTINA, CHILE Y URUGUAY",
+            "tipo": "cifra",
+            "icono": "✈️",
+            "aparecerEn": "tres",
+            "duracionSeg": 2.6
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Fernando Parrado y Roberto Canessa salieron a pie. Arriba esperaban ver campos verdes, y vieron más cordillera. Creían tener los valles a cinco kilómetros. Eran ochenta. Siguieron igual.",
+        "rotulo": {
+          "texto": "A PIE",
+          "dice": "pie"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.31,
+              -34.762
+            ],
+            "zoom": 11.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.314,
+              -34.759
+            ],
+            "zoom": 12.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "arriba"
+          },
+          {
+            "centro": [
+              -70.7,
+              -34.85
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "valles"
+          }
+        ],
+        "clave": [
+          "a pie",
+          "más cordillera",
+          "ochenta"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:LUGAR DEL HOMENAJE.JPG",
+            "buscar": "Vuelo 571 lugar del homenaje",
+            "pie": "VALLE DE LAS LÁGRIMAS · EL MEMORIAL, 2015",
+            "aparecerEn": "salieron",
+            "duracionSeg": 3.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.314,
+            "lat": -34.759,
+            "texto": "LA CUMBRE",
+            "tipo": "pin",
+            "aparecerEn": "arriba"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "80 KM",
+            "sub": "NO 5, COMO CREÍAN",
+            "tipo": "cifra",
+            "icono": "⛰️",
+            "aparecerEn": "ochenta",
+            "duracionSeg": 2.5
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Más de una semana después vieron a un jinete al otro lado de un río. El ruido del agua no dejaba hablar. El arriero, Sergio Catalán, les gritó: «¡Mañana!».",
+        "rotulo": {
+          "texto": "¡MAÑANA!",
+          "dice": "Mañana"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.37,
+              -34.765
+            ],
+            "zoom": 10.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.44,
+              -34.785
+            ],
+            "zoom": 12.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "río"
+          },
+          {
+            "centro": [
+              -70.44,
+              -34.785
+            ],
+            "zoom": 13.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Sergio"
+          }
+        ],
+        "clave": [
+          "un jinete",
+          "Sergio Catalán",
+          "Mañana"
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.448,
+            "lat": -34.79,
+            "texto": "RÍO AZUFRE",
+            "tipo": "pin",
+            "aparecerEn": "río"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.4415,
+            "lat": -34.7885,
+            "icono": "🐴",
+            "escala": 1.2,
+            "aparecerEn": "jinete"
+          },
+          {
+            "lon": -70.4365,
+            "lat": -34.783,
+            "icono": "🙋",
+            "escala": 1,
+            "aparecerEn": "hablar"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Volvió al otro día y les lanzó un lápiz amarrado a una piedra. Parrado escribió: «Vengo de un avión que cayó en las montañas». Terminaba preguntando: «¿Dónde estamos?».",
+        "rotulo": {
+          "texto": "¿DÓNDE ESTAMOS?",
+          "dice": "estamos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.44,
+              -34.785
+            ],
+            "zoom": 13.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.44,
+              -34.785
+            ],
+            "zoom": 14.2,
+            "entrada": "corte",
+            "deriva": 0.2,
+            "en": "Parrado"
+          }
+        ],
+        "clave": [
+          "un lápiz",
+          "un avión",
+          "Dónde estamos"
+        ],
+        "iconos": [
+          {
+            "lon": -70.4415,
+            "lat": -34.7885,
+            "icono": "✏️",
+            "escala": 1.2,
+            "aparecerEn": "lápiz",
+            "ruta": [
+              [
+                -70.4415,
+                -34.7885
+              ],
+              [
+                -70.4385,
+                -34.783
+              ]
+            ],
+            "duracionSeg": 1.5,
+            "desaparecerEn": "escribió"
+          },
+          {
+            "lon": -70.4385,
+            "lat": -34.783,
+            "icono": "📄",
+            "escala": 1.3,
+            "aparecerEn": "escribió",
+            "ruta": [
+              [
+                -70.4385,
+                -34.783
+              ],
+              [
+                -70.441,
+                -34.787
+              ]
+            ],
+            "duracionSeg": 1.5
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "«SOY URUGUAYO»",
+            "sub": "«HACE 10 DÍAS QUE ESTAMOS CAMINANDO»",
+            "tipo": "cifra",
+            "icono": "📄",
+            "aparecerEn": "montañas",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Catalán partió a caballo a avisar. Los carabineros lo creyeron borracho, hasta que mostró el papel. Los helicópteros sacaron a los catorce que seguían arriba.",
+        "rotulo": {
+          "texto": "EL PAPEL",
+          "dice": "papel"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.66,
+              -34.74
+            ],
+            "zoom": 10.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.87,
+              -34.686
+            ],
+            "zoom": 11.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "carabineros"
+          },
+          {
+            "centro": [
+              -70.4,
+              -34.76
+            ],
+            "zoom": 9.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "helicópteros"
+          }
+        ],
+        "clave": [
+          "a caballo",
+          "carabineros",
+          "catorce"
+        ],
+        "iconos": [
+          {
+            "lon": -70.46,
+            "lat": -34.8,
+            "icono": "🐴",
+            "escala": 1.2,
+            "aparecerEn": "caballo",
+            "ruta": [
+              [
+                -70.46,
+                -34.8
+              ],
+              [
+                -70.6,
+                -34.78
+              ],
+              [
+                -70.72,
+                -34.73
+              ],
+              [
+                -70.86,
+                -34.69
+              ]
+            ],
+            "duracionSeg": 3
+          },
+          {
+            "lon": -70.7,
+            "lat": -34.7,
+            "icono": "🚁",
+            "escala": 1.2,
+            "aparecerEn": "helicópteros",
+            "ruta": [
+              [
+                -70.7,
+                -34.7
+              ],
+              [
+                -70.29,
+                -34.765
+              ]
+            ],
+            "duracionSeg": 2.5
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.8724,
+            "lat": -34.686,
+            "texto": "PUENTE NEGRO",
+            "tipo": "pin",
+            "aparecerEn": "carabineros"
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Catalán murió en 2020. Un rescatado, Gustavo Zerbino, tomó un vuelo a Chile y explicó que iba al entierro «de un padre para mí».",
+        "rotulo": {
+          "texto": "UN PADRE",
+          "dice": "padre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -63.5,
+              -34.9
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.87,
+              -34.686
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Chile"
+          }
+        ],
+        "clave": [
+          "2020",
+          "Zerbino",
+          "un padre para mí"
+        ],
+        "areas": [
+          {
+            "pais": "Uruguay",
+            "color": "amarillo",
+            "trama": "plena",
+            "aparecerEn": 0
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -56.17,
+            "lat": -34.9,
+            "texto": "MONTEVIDEO",
+            "tipo": "pin",
+            "aparecerEn": "rescatado"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Museo Andes 1972 00.jpg",
+            "buscar": "Museo Andes 1972 fachada",
+            "pie": "MUSEO ANDES 1972 · MONTEVIDEO",
+            "aparecerEn": "explicó",
+            "duracionSeg": 3
+          }
+        ]
+      }
+    ],
+    "remate": "¿Tú habrías salido a caminar o te quedabas en el avión?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70.37,
+          -34.77
+        ],
+        "zoom": 10.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.46,
+        "lat": -34.8,
+        "texto": "¿CAMINAR?"
+      },
+      {
+        "lon": -70.285,
+        "lat": -34.765,
+        "texto": "¿ESPERAR?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Emol (2022): general (r) Mario Ávila, piloto de la FACh en 1972: buscaron Argentina, Uruguay y Chile; «nunca dimos con el avión, primero porque era blanco»",
+        "url": "https://www.emol.com/noticias/Nacional/2022/02/11/1046449/conmemoran-50-anos--tragedia.html"
+      },
+      {
+        "texto": "Irish Examiner: Fernando Parrado; el piloto les dijo que habían pasado Curicó; «creíamos que estábamos a cinco kilómetros; estábamos a ochenta»",
+        "url": "https://www.irishexaminer.com/sport/othersport/arid-41307166.html"
+      },
+      {
+        "texto": "La Voz de San Justo (2022): el arriero Sergio Catalán, los panes, el retén de Puente Negro y la nota",
+        "url": "https://www.lavozdesanjusto.com.ar/a-50-anos-de-la-tragedia-de-los-andes---el-arriero-que-habia-encontrado-a-sobrevivientes-de-la-trage-127579"
+      },
+      {
+        "texto": "Diario Río Negro (2020): Catalán volvió al día siguiente y lanzó un lápiz atado a una piedra; texto de la nota",
+        "url": "https://www.rionegro.com.ar/tras-las-huellas-del-arriero-que-salvo-a-los-rugbiers-de-la-tragedia-de-los-andes-1258709/"
+      },
+      {
+        "texto": "24 Horas, TVN (2020): Gustavo Zerbino, «voy al velorio y entierro de un padre para mí»",
+        "url": "https://www.24horas.cl/regiones/ohiggins/vengo-al-entierro-de-mi-padre-sobreviviente-a-tragedia-en-cordillera-de-los-andes-viaja-a-chile-tras-muerte-de-arriero-3933543"
+      },
+      {
+        "texto": "Wikipedia: vuelo 571 de la Fuerza Aérea Uruguaya (búsqueda aérea y sobrevuelos, cronología, coordenadas)",
+        "url": "https://es.wikipedia.org/wiki/Vuelo_571_de_la_Fuerza_A%C3%A9rea_Uruguaya"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 11,
+      "centro": [
+        -69.9,
+        -34.4
+      ],
+      "zoomInicial": 6.4,
+      "zoomFinal": 8.6,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "caminata",
+          "puntos": [
+            [
+              -70.285,
+              -34.765
+            ],
+            [
+              -70.314,
+              -34.759
+            ],
+            [
+              -70.347,
+              -34.751
+            ],
+            [
+              -70.368,
+              -34.733
+            ],
+            [
+              -70.416,
+              -34.751
+            ],
+            [
+              -70.425,
+              -34.77
+            ],
+            [
+              -70.454,
+              -34.798
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "Siguieron",
+          "etiqueta": "LA CAMINATA"
+        }
+      ]
+    }
+  }
+}
