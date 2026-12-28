@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-31-1800-frontera-piloto-pardo-shackleton",
+  "videoId": "B7Bk5n5uzHk",
+  "titulo": "A los hombres de Shackleton los salvó un chileno: Luis Pardo 🇨🇱🇦🇶",
+  "publishAt": "2026-12-31T21:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-28T02:26:50.884Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/52208210833",
+  "subidoAqui": true,
+  "comentario": "¿En tu colegio te hablaron del piloto Pardo, o lo estás conociendo ahora? Cuenta de qué ciudad eres.",
+  "hoja": "salida/revisiones/hojas/2026-12-27-frontera-piloto-pardo-shackleton.jpg",
+  "verificado": {
+    "videoId": "B7Bk5n5uzHk",
+    "titulo": "A los hombres de Shackleton los salvó un chileno: Luis Pardo 🇨🇱🇦🇶",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-31T21:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M18S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-28T02:26:50.883Z"
+  }
+}
