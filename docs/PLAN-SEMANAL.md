@@ -58,18 +58,18 @@ Lo aprobado está en `contenido/semana/`. Regenerar esta tabla: `python3 salida/
 
 | Día | Hora | Formato | Pieza | Revisor | Estado |
 |---|---|---|---|---|---|
-| lun 28 | 12:00 | D | Creían estar a un paso de los valles de Chile: Andes, 1972 🇺🇾🇨🇱 | 4.14 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
+| lun 28 | 12:00 | D | Creían estar a un paso de los valles de Chile: Andes, 1972 🇺🇾🇨🇱 | 4.14 (r2) | `tZrXpSBYH_c` programado (publishAt y procesado verificados) |
 | lun 28 | 18:00 | D | Disney dibujó a Chile como un avioncito. Pepo creó a Condorito 🇨🇱 | 4.0 (r1) | `rTW8L86v490` programado (publishAt y procesado verificados) |
-| mar 29 | 12:00 | D | El arquero que Colo-Colo le prestó a Alianza Lima en 1987 🇨🇱🇵🇪 | 4.0 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
-| mar 29 | 18:00 | D | Butch Cassidy fue estanciero en Argentina y huyó por Chile 🇦🇷🇨🇱 | 4.14 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
-| mié 30 | 12:00 | D | Violeta Parra contestaba el teléfono con «Mar para Bolivia» 🇨🇱🇧🇴 | 4.28 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
-| mié 30 | 18:00 | D | El autor de El Principito no lo vio en los Andes. Un niño sí 🇨🇱🇦🇷 | 4.14 (r1) | aprobado; en contenido/semana, lo produce y sube la nube |
-| jue 31 | 12:00 | D | El himno de Valparaíso que llevó lejos un peruano del Callao 🇨🇱🇵🇪 | 4.14 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
+| mar 29 | 12:00 | D | El arquero que Colo-Colo le prestó a Alianza Lima en 1987 🇨🇱🇵🇪 | 4.0 (r2) | `rb_3lqxzQ3U` programado (publishAt y procesado verificados) |
+| mar 29 | 18:00 | D | Butch Cassidy fue estanciero en Argentina y huyó por Chile 🇦🇷🇨🇱 | 4.14 (r2) | `eR3_3ZM0_TA` programado (publishAt y procesado verificados) |
+| mié 30 | 12:00 | D | Violeta Parra contestaba el teléfono con «Mar para Bolivia» 🇨🇱🇧🇴 | 4.28 (r2) | `Z1AobVB8Asc` programado (publishAt y procesado verificados) |
+| mié 30 | 18:00 | D | El autor de El Principito no lo vio en los Andes. Un niño sí 🇨🇱🇦🇷 | 4.14 (r1) | `cY42R6GsSQ4` programado (publishAt y procesado verificados) |
+| jue 31 | 12:00 | D | El himno de Valparaíso que llevó lejos un peruano del Callao 🇨🇱🇵🇪 | 4.14 (r2) | `qTdxLO-aYrg` programado (publishAt y procesado verificados) |
 | jue 31 | 18:00 | D | A los hombres de Shackleton los salvó un chileno: Luis Pardo 🇨🇱🇦🇶 | 4.14 (r1) | `B7Bk5n5uzHk` programado (publishAt y procesado verificados) |
-| vie 01 | 12:00 | D | El Dakar corrió 11 años en Sudamérica, lejos de Dakar 🇦🇷🇨🇱🇵🇪🇧🇴 | 4.0 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
-| vie 01 | 18:00 | D | Bolivia y Perú pelearon por un traje que Miss Chile usó antes 🇧🇴🇵🇪 | 4.14 (r2) | aprobado; en contenido/semana, lo produce y sube la nube |
-| sáb 02 | 12:00 | D | El Che entró a Chile en moto y siguió escondido en un baño 🇦🇷🇨🇱 | 4.14 (r1) | aprobado; en contenido/semana, lo produce y sube la nube |
-| sáb 02 | 18:00 | D | Los Jaivas subieron un piano a Machu Picchu en helicóptero 🇨🇱🇵🇪 | 4.14 (r1) | aprobado; en contenido/semana, lo produce y sube la nube |
+| vie 01 | 12:00 | D | El Dakar corrió 11 años en Sudamérica, lejos de Dakar 🇦🇷🇨🇱🇵🇪🇧🇴 | 4.0 (r2) | `q3MiTj7OwaI` programado (publishAt y procesado verificados) |
+| vie 01 | 18:00 | D | Bolivia y Perú pelearon por un traje que Miss Chile usó antes 🇧🇴🇵🇪 | 4.14 (r2) | `-TZ-2jsboyg` programado (publishAt y procesado verificados) |
+| sáb 02 | 12:00 | D | El Che entró a Chile en moto y siguió escondido en un baño 🇦🇷🇨🇱 | 4.14 (r1) | `g-_2TVYw4XQ` programado (publishAt y procesado verificados) |
+| sáb 02 | 18:00 | D | Los Jaivas subieron un piano a Machu Picchu en helicóptero 🇨🇱🇵🇪 | 4.14 (r1) | `m08u6m5Ou9I` programado (publishAt y procesado verificados) |
 | dom 03 | 12:00 | D | ¿La papa es peruana o chilena? La pista la recogió Darwin 🇵🇪🇨🇱 | 4.0 (r2) | `rPwOMcWDbSI` programado (publishAt y procesado verificados) |
 | dom 03 | 18:00 | D | (vacía) | — | sin guion aprobado |
 | dom 03 | 19:00 | duelo | Perú vs Chile: 6 rounds con documentos (y el último lo decides tú) | 4 (r2) | `oNNvFGigAmE` programado (publishAt y procesado verificados) |
@@ -334,7 +334,7 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
  "version": 1,
  "canal": "linea-punteada",
  "zona": "America/Santiago",
- "actualizado": "2026-12-28T02:38:28.000Z",
+ "actualizado": "2026-12-28T02:59:05.000Z",
  "semanas": [
   {
    "inicio": "2026-12-21",
@@ -2246,9 +2246,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "aprobado",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-28-1200-frontera-andes-1972-arriero.json",
-   "videoId": null,
+   "videoId": "tZrXpSBYH_c",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
@@ -2278,9 +2278,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "aprobado",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-29-1200-frontera-alianza-colo-colo-1987.json",
-   "videoId": null,
+   "videoId": "rb_3lqxzQ3U",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
@@ -2294,9 +2294,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "aprobado",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-29-1800-frontera-butch-cassidy-cholila.json",
-   "videoId": null,
+   "videoId": "eR3_3ZM0_TA",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
@@ -2310,9 +2310,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "aprobado",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-30-1200-frontera-violeta-parra-run-run-bolivia.json",
-   "videoId": null,
+   "videoId": "Z1AobVB8Asc",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
@@ -2326,9 +2326,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "aprobado",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-30-1800-frontera-guillaumet-andes.json",
-   "videoId": null,
+   "videoId": "cY42R6GsSQ4",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
@@ -2342,9 +2342,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "aprobado",
+   "estado": "programado",
    "guion": "contenido/semana/2026-12-31-1200-frontera-joya-del-pacifico-lucho-barrios.json",
-   "videoId": null,
+   "videoId": "qTdxLO-aYrg",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
@@ -2374,9 +2374,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "aprobado",
+   "estado": "programado",
    "guion": "contenido/semana/2027-01-01-1200-frontera-dakar-sin-africa.json",
-   "videoId": null,
+   "videoId": "q3MiTj7OwaI",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
@@ -2390,9 +2390,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "aprobado",
+   "estado": "programado",
    "guion": "contenido/semana/2027-01-01-1800-frontera-diablada-bolivia-peru-chile.json",
-   "videoId": null,
+   "videoId": "-TZ-2jsboyg",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
@@ -2406,9 +2406,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "aprobado",
+   "estado": "programado",
    "guion": "contenido/semana/2027-01-02-1200-frontera-che-guevara-moto-chile.json",
-   "videoId": null,
+   "videoId": "g-_2TVYw4XQ",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
@@ -2422,9 +2422,9 @@ Shorts: 13 guiones `frontera` en `contenido/backlog/` con hechos verificados (in
    "tipo": "evergreen",
    "serie": null,
    "contingencia": null,
-   "estado": "aprobado",
+   "estado": "programado",
    "guion": "contenido/semana/2027-01-02-1800-frontera-jaivas-machu-picchu.json",
-   "videoId": null,
+   "videoId": "m08u6m5Ou9I",
    "referente": null,
    "porQue": "semana 28-12→03-01; ritual del 24-12 sin web, nada verificado",
    "bloqueo": null
