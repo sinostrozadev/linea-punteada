@@ -1,0 +1,767 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-butch-cassidy-cholila",
+  "titulo": "Butch Cassidy fue estanciero en Argentina y huyó por Chile 🇦🇷🇨🇱",
+  "descripcion": "Butch Cassidy, el asaltante de bancos y trenes que perseguía la agencia Pinkerton, vivió entre 1901 y 1905 en Cholila, Chubut, con el nombre de Santiago Ryan. El gobernador Julio Lezana llegó a dormir en su cabaña. En 1905 escapó por Bariloche hacia Chile; volvió para un último asalto en Villa Mercedes y siguió a Bolivia. Lo más aceptado es que murió en San Vicente en noviembre de 1908, pero nadie ha identificado sus restos.\n\nFuentes:\n- HistoryNet: «The Last Days of Butch Cassidy and the Sundance Kid», de Anne Meadows y Daniel Buck\n- Cholila Online (2018): Cassidy y Sundance Kid en Sudamérica\n- The Daily Beast: los años en Cholila\n- PBS, American Experience: cronología\n- Skeptoid n.º 394: San Vicente y el ADN de 1991\n\nImágenes de Wikimedia Commons: «Ranchobutchcassidycholila», Rowanda (CC BY-SA 3.0); «Butch Cassidy mugshot» (1894, dominio público); «Wildbunchlarge» (1900, dominio público); «Cholila 01», Beatriz Nuñez (CC BY-SA 4.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#argentina",
+    "#chile",
+    "#bolivia",
+    "#butchcassidy"
+  ],
+  "comentario": "¿Alguna vez descubriste que un vecino no era quien decía ser?",
+  "props": {
+    "id": "2026-12-27-frontera-butch-cassidy-cholila",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/cDGv9O4T6XM",
+    "cabecera": "CHOLILA — EL VECINO BANDIDO",
+    "acento": "coral",
+    "gancho": {
+      "texto": "En 1904, el gobernador de Chubut, en la Patagonia argentina, durmió en la cabaña de un vecino muy querido: Butch Cassidy, asaltante de bancos. Estados Unidos lo buscaba.",
+      "rotulo": "BUTCH CASSIDY",
+      "planos": [
+        {
+          "centro": [
+            -69.9,
+            -42.6
+          ],
+          "zoom": 5.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -71.43,
+            -42.51
+          ],
+          "zoom": 8.4,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "cabaña"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -66.6,
+          "lat": -41.2,
+          "mirar": [
+            -71.43,
+            -42.51
+          ],
+          "expresion": "normal",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -72.7,
+          "lat": -45.4,
+          "mirar": [
+            -71.43,
+            -42.51
+          ],
+          "expresion": "normal",
+          "escala": 0.9,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -71.43,
+          "lat": -42.51,
+          "texto": "CHOLILA",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Ranchobutchcassidycholila.JPG",
+          "buscar": "Rancho Butch Cassidy Cholila",
+          "pie": "LA CABAÑA DE CASSIDY · CHOLILA, 2011",
+          "aparecerEn": "cabaña",
+          "duracionSeg": 3.2
+        }
+      ],
+      "clave": [
+        "1904",
+        "gobernador",
+        "Butch Cassidy"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "En Cholila se hacía llamar Santiago Ryan. Criaba ovejas y vacas con su socio, Sundance Kid.",
+        "rotulo": {
+          "texto": "SANTIAGO RYAN",
+          "dice": "Ryan"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.43,
+              -42.51
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.43,
+              -42.51
+            ],
+            "zoom": 10.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Criaba"
+          }
+        ],
+        "clave": [
+          "Santiago Ryan",
+          "Sundance Kid"
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.43,
+            "lat": -42.51,
+            "texto": "CHOLILA",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -71.55,
+            "lat": -42.62,
+            "icono": "🐑",
+            "escala": 1,
+            "aparecerEn": "ovejas"
+          },
+          {
+            "lon": -71.32,
+            "lat": -42.63,
+            "icono": "🐄",
+            "escala": 1,
+            "aparecerEn": "vacas"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Wildbunchlarge.jpg",
+            "buscar": "Wild Bunch Fort Worth 1900",
+            "pie": "TEXAS, 1900 · CASSIDY, SENTADO A LA DERECHA",
+            "aparecerEn": "Criaba",
+            "duracionSeg": 3.2,
+            "ajuste": "contenido"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La policía de Buenos Aires ya tenía su foto: se la dejó un detective que venía siguiéndolo. Pero el detective no llegó hasta Cholila: culpó a la temporada de lluvias.",
+        "rotulo": {
+          "texto": "SU FOTO",
+          "dice": "foto"
+        },
+        "planos": [
+          {
+            "centro": [
+              -58.38,
+              -34.6
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -64.5,
+              -38.8
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Pero"
+          },
+          {
+            "centro": [
+              -71.43,
+              -42.51
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Cholila"
+          }
+        ],
+        "clave": [
+          "su foto",
+          "detective",
+          "lluvias"
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "policía"
+          },
+          {
+            "lon": -71.43,
+            "lat": -42.51,
+            "texto": "CHOLILA",
+            "tipo": "pin",
+            "aparecerEn": "Cholila"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Butch Cassidy mugshot.jpg",
+            "buscar": "Butch Cassidy mugshot 1894",
+            "pie": "BUTCH CASSIDY · CÁRCEL DE WYOMING, 1894",
+            "aparecerEn": "foto",
+            "duracionSeg": 3.4,
+            "ajuste": "contenido"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.6,
+            "lat": -42.2,
+            "icono": "🌧️",
+            "escala": 1,
+            "aparecerEn": "lluvias"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1905, unos gringos asaltaron un banco en Río Gallegos. Nunca se probó que Cassidy estuviera ahí. Aun así, ordenaron detenerlo, y el encargado era el comisario Humphreys, amigo suyo. Le avisó.",
+        "rotulo": {
+          "texto": "LE AVISÓ",
+          "dice": "avisó"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.22,
+              -51.62
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.22,
+              -51.62
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "probó"
+          },
+          {
+            "centro": [
+              -71.43,
+              -42.51
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "encargado"
+          }
+        ],
+        "clave": [
+          "1905",
+          "Río Gallegos",
+          "amigo suyo"
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.22,
+            "lat": -51.62,
+            "texto": "RÍO GALLEGOS",
+            "tipo": "pin",
+            "aparecerEn": "banco"
+          },
+          {
+            "lon": -71.43,
+            "lat": -42.51,
+            "texto": "CHOLILA",
+            "tipo": "pin",
+            "aparecerEn": "encargado"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.6,
+            "lat": -51.35,
+            "icono": "💰",
+            "escala": 1,
+            "aparecerEn": "asaltaron"
+          },
+          {
+            "lon": -71.2,
+            "lat": -42.65,
+            "icono": "🤫",
+            "escala": 1.2,
+            "aparecerEn": "avisó"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Cassidy subió hasta Bariloche, cruzó el lago en vapor y pasó a Chile. Volvió a fin de año a asaltar un banco en San Luis, y escapó de nuevo hacia Chile.",
+        "rotulo": {
+          "texto": "A CHILE",
+          "dice": "Chile"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.5,
+              -41.5
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.0,
+              -41.05
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "lago"
+          },
+          {
+            "centro": [
+              -67.6,
+              -34.4
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Volvió"
+          }
+        ],
+        "clave": [
+          "Bariloche",
+          "en vapor",
+          "Chile"
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.3,
+            "lat": -41.13,
+            "texto": "BARILOCHE",
+            "tipo": "pin",
+            "aparecerEn": "Bariloche"
+          },
+          {
+            "lon": -65.46,
+            "lat": -33.68,
+            "texto": "VILLA MERCEDES",
+            "tipo": "pin",
+            "aparecerEn": "banco"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -71.4,
+            "lat": -41.05,
+            "icono": "🚢",
+            "escala": 1,
+            "aparecerEn": "lago",
+            "ruta": [
+              [
+                -71.35,
+                -41.1
+              ],
+              [
+                -71.6,
+                -40.97
+              ],
+              [
+                -71.8,
+                -41.02
+              ]
+            ],
+            "duracionSeg": 2,
+            "desaparecerEn": "Volvió"
+          },
+          {
+            "lon": -65.46,
+            "lat": -33.2,
+            "icono": "💰",
+            "escala": 1,
+            "aparecerEn": "asaltar"
+          },
+          {
+            "lon": -66,
+            "lat": -33.5,
+            "icono": "🐎",
+            "escala": 1.1,
+            "aparecerEn": "escapó",
+            "ruta": [
+              [
+                -66,
+                -33.6
+              ],
+              [
+                -68,
+                -33.3
+              ],
+              [
+                -70.4,
+                -33.3
+              ]
+            ],
+            "duracionSeg": 2
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "DIC. 1905",
+            "sub": "BANCO DE VILLA MERCEDES, SAN LUIS",
+            "tipo": "cifra",
+            "icono": "💰",
+            "aparecerEn": "banco",
+            "duracionSeg": 2.8
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Siguió a Bolivia y consiguió trabajo en una mina. Le encargaron cuidar la plata de los sueldos. Esa, que se sepa, nunca la robó.",
+        "rotulo": {
+          "texto": "EL GUARDIA",
+          "dice": "cuidar"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.5,
+              -19.5
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.1,
+              -17.1
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "cuidar"
+          }
+        ],
+        "clave": [
+          "Bolivia",
+          "cuidar la plata",
+          "nunca la robó"
+        ],
+        "areas": [
+          {
+            "pais": "Bolivia",
+            "color": "amarillo",
+            "trama": "plena",
+            "aparecerEn": 0,
+            "quedarse": 1
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -65.6,
+            "lat": -18.2,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.9,
+            "aparecerEn": "cuidar"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -67.1,
+            "lat": -17.1,
+            "icono": "⛏️",
+            "escala": 1,
+            "aparecerEn": "mina"
+          },
+          {
+            "lon": -66.7,
+            "lat": -17.0,
+            "icono": "💵",
+            "escala": 1,
+            "aparecerEn": "plata"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Pero en 1908 asaltaron al pagador de otra minera. Días después, en San Vicente, soldados rodearon a los sospechosos. Amanecieron muertos y los enterraron sin nombre. Lo más aceptado es que uno era él.",
+        "rotulo": {
+          "texto": "SIN NOMBRE",
+          "dice": "nombre"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.0,
+              -21.0
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.315,
+              -21.267
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "soldados"
+          },
+          {
+            "centro": [
+              -66.315,
+              -21.267
+            ],
+            "zoom": 11.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "enterraron"
+          }
+        ],
+        "clave": [
+          "1908",
+          "San Vicente",
+          "sin nombre"
+        ],
+        "etiquetas": [
+          {
+            "lon": -66.315,
+            "lat": -21.267,
+            "texto": "SAN VICENTE",
+            "tipo": "pin",
+            "aparecerEn": "Vicente"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "NOV. 1908",
+            "sub": "SAN VICENTE, BOLIVIA",
+            "tipo": "cifra",
+            "icono": "📅",
+            "aparecerEn": "Días",
+            "duracionSeg": 2.8
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En 1991 abrieron una tumba en San Vicente, y el ADN no calzó: parece que era de un minero alemán. Su cabaña sigue en pie en Cholila.",
+        "rotulo": {
+          "texto": "NO CALZÓ",
+          "dice": "calzó"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.315,
+              -21.267
+            ],
+            "zoom": 12.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.43,
+              -42.51
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "cabaña"
+          }
+        ],
+        "clave": [
+          "1991",
+          "ADN",
+          "sigue en pie"
+        ],
+        "areas": [
+          {
+            "pais": "Bolivia",
+            "color": "amarillo",
+            "trama": "plena",
+            "aparecerEn": 0
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -66.31,
+            "lat": -21.264,
+            "icono": "🧬",
+            "escala": 1,
+            "aparecerEn": "ADN"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Cholila 01.jpg",
+            "buscar": "Cabaña Butch Cassidy Cholila",
+            "pie": "LA CABAÑA EN CHOLILA · 2017",
+            "aparecerEn": "cabaña",
+            "duracionSeg": 3.2
+          }
+        ]
+      }
+    ],
+    "remate": "¿Tú crees que Butch Cassidy murió en Bolivia?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -68.5,
+          -31.5
+        ],
+        "zoom": 4.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -66.315,
+        "lat": -21.267,
+        "texto": "¿MURIÓ AQUÍ?"
+      },
+      {
+        "lon": -71.43,
+        "lat": -42.51,
+        "texto": "SU CABAÑA"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "HistoryNet, Anne Meadows y Daniel Buck: el gobernador Lezana durmió en su casa; Humphreys les avisó; cruce del Nahuel Huapi a Chile; Villa Mercedes; mina Concordia; San Vicente",
+        "url": "https://www.historynet.com/butch-cassidy/"
+      },
+      {
+        "texto": "Cholila Online (2018): Cassidy y Sundance Kid en Cholila, Río Gallegos, Villa Mercedes y Bolivia",
+        "url": "https://cholilaonline.ar/2018/11/butch-cassidy-y-sundance-kid-la-verdadera-historia-de-los-celebres-asaltantes-en-sudamerica.html"
+      },
+      {
+        "texto": "The Daily Beast: la vida en Cholila como Santiago Ryan",
+        "url": "https://www.thedailybeast.com/butch-cassidy-and-the-sundance-kids-last-tango"
+      },
+      {
+        "texto": "PBS American Experience: cronología de Butch Cassidy y Sundance Kid",
+        "url": "https://www.pbs.org/wgbh/americanexperience/features/butch-cassidy-and-sundance-kid-timeline"
+      },
+      {
+        "texto": "Skeptoid 394: el tiroteo de San Vicente y la exhumación de 1991",
+        "url": "https://skeptoid.com/episodes/394"
+      },
+      {
+        "texto": "Time: la exhumación de 1991 en San Vicente y los restos de Gustav Zimmer",
+        "url": "https://content.time.com/time/world/article/0,8599,1951085,00.html"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -69.9,
+        -42.6
+      ],
+      "zoomInicial": 5.6,
+      "zoomFinal": 8.4,
+      "paises": [
+        "Argentina",
+        "Chile",
+        "Bolivia"
+      ],
+      "lineas": [
+        {
+          "id": "lago",
+          "puntos": [
+            [
+              -71.43,
+              -42.51
+            ],
+            [
+              -71.5,
+              -41.9
+            ],
+            [
+              -71.3,
+              -41.13
+            ],
+            [
+              -71.6,
+              -40.97
+            ],
+            [
+              -71.85,
+              -41.03
+            ],
+            [
+              -72.4,
+              -41.15
+            ],
+            [
+              -72.95,
+              -41.47
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 3,
+          "dice": "subió",
+          "etiqueta": "LA FUGA"
+        }
+      ]
+    }
+  }
+}

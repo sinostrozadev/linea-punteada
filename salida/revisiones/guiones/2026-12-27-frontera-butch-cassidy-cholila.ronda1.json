@@ -1,0 +1,39 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-butch-cassidy-cholila",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 5,
+    "claridad": 3,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 3,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "bloqueantes": [
+    "Escena 1: «no llegó hasta Cholila, porque era temporada de lluvias» da por cierta la excusa del detective. HistoryNet solo dice que telegrafió que las lluvias se lo impedían, y The Daily Beast (fuente del propio guion) cuenta que Newbery lo disuadió exagerando y que la ruta es un paisaje árido. Más afirmado que su fuente.",
+    "Escena 6: «abrieron una tumba en San Vicente, y el ADN no calzó» omite que los restos eran probablemente de un minero alemán, Gustav Zimmer (The Appendix, Time, History.com; el informe del autor lo sabe). Contado así, y seguido de «¿murió en Bolivia?», se entiende como prueba de que no murió ahí. Solo prueba que abrieron la tumba equivocada."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "Lo demás está respaldado: Lezana 1904, Santiago Ryan, Río Gallegos sin probar, Humphreys, vapor Cóndor, Villa Mercedes, mina Concordia, San Vicente.",
+    "El gancho es el mejor de los cuatro: paradoja completa, cargo, lugar y nombre en 24 palabras.",
+    "Claridad 3: pasa por ocho lugares en unos 80 s y cruza a Chile dos veces.",
+    "Las cuatro imágenes existen, con la licencia declarada, y muestran lo que dice el pie (Cassidy es el sentado a la derecha).",
+    "Cierre 3: la pregunta se apoya hoy en el dato incompleto del ADN; con el cambio sube."
+  ],
+  "cambios": [
+    "Escena 1: 'Pero el detective no llegó hasta Cholila, porque era temporada de lluvias.' → 'Pero el detective no llegó hasta Cholila: culpó a la temporada de lluvias.'",
+    "Escena 6: 'y el ADN no calzó. Su cabaña, la misma donde durmió el gobernador, sigue en pie en Cholila.' → 'y el ADN no calzó: parece que era de un minero alemán. Su cabaña sigue en pie en Cholila.'",
+    "Escena 5 (para no pasar de 230 palabras): 'en San Vicente, unos soldados rodearon' → 'en San Vicente, soldados rodearon'.",
+    "Los tres cambios juntos probados en una copia: 230 palabras, esquema y cámara OK."
+  ],
+  "maquina": {
+    "validar_guion": "229 palabras · ~98,4 s estimados (sin contar vozRitmo +18%) · título 63 · OK",
+    "camara": "21 planos · 1 corte · 0 errores · 0 avisos"
+  }
+}

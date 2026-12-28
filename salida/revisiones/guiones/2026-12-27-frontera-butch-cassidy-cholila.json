@@ -1,0 +1,41 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-butch-cassidy-cholila",
+  "ronda": 2,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 5,
+    "claridad": 3,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Resueltos los dos bloqueantes de ronda 1: «culpó a la temporada de lluvias» presenta la excusa como excusa (HistoryNet; The Daily Beast: Newbery lo disuadió), y el ADN va con «parece que era de un minero alemán» (History.com, Time y otros, según resultados de búsqueda: Gustav Zimmer).",
+    "Contrastado: Lezana 1904, vapor Cóndor, Villa Mercedes y fuga a Chile, guardia de sueldos en Concordia (HistoryNet); fotografías entregadas por Dimaio y orden a Humphreys (Cholila Online); enterrados como «Unknown» y ADN sin parentesco (Skeptoid). La voz aclara que Río Gallegos nunca se probó.",
+    "Claridad 3: siguen siendo unos ocho lugares y dos pasos a Chile en unos 80 s.",
+    "Las cuatro fotos existen, con licencia y autor correctos; Cassidy es el sentado a la derecha.",
+    "El minero alemán no figura en ninguna de las fuentes listadas (Skeptoid no lo menciona). The Appendix, que cita el informe, no respondió al abrirlo."
+  ],
+  "cambios": [
+    "Recomendado, no bloquea. Agregar a fuentes y descripción: «History.com: las misteriosas muertes de Butch Cassidy y Sundance Kid (el minero Gustav Zimmer)», https://www.history.com/articles/the-mysterious-deaths-of-butch-cassidy-and-the-sundance-kid",
+    "Recomendado, no bloquea. Descripción: poner las URL de las fuentes (GUION §5)."
+  ],
+  "maquina": {
+    "validar_guion": "230 palabras (tope), ~98,0 s estimados sin contar vozRitmo, título 63, OK",
+    "camara": "21 planos, 1 corte, 0 errores, 0 avisos"
+  },
+  "fuentes_revisor": [
+    "HistoryNet",
+    "Cholila Online",
+    "The Daily Beast",
+    "Skeptoid 394",
+    "Búsqueda web sobre la exhumación de 1991 (extractos, no páginas completas)"
+  ]
+}
