@@ -1,0 +1,24 @@
+{
+  "clave": "2026-12-28-1800-frontera-condorito-disney",
+  "videoId": "rTW8L86v490",
+  "titulo": "Disney dibujó a Chile como un avioncito. Pepo creó a Condorito 🇨🇱",
+  "publishAt": "2026-12-28T21:00:00.000Z",
+  "canal": "UCp05AZK18-TL8pp74ntbdUw",
+  "subidoEn": "2026-12-28T02:24:51.642Z",
+  "run": "https://github.com/sinostrozadev/linea-punteada/actions/runs/52207931902",
+  "subidoAqui": true,
+  "comentario": "¿Qué chiste de Condorito se repetía en tu casa?",
+  "hoja": "salida/revisiones/hojas/2026-12-27-frontera-condorito-disney.jpg",
+  "verificado": {
+    "videoId": "rTW8L86v490",
+    "titulo": "Disney dibujó a Chile como un avioncito. Pepo creó a Condorito 🇨🇱",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-28T21:00:00Z",
+    "uploadStatus": "processed",
+    "madeForKids": false,
+    "processingStatus": "succeeded",
+    "duracion": "PT1M19S",
+    "regionRestriction": null,
+    "verificadoEn": "2026-12-28T02:24:51.642Z"
+  }
+}
