@@ -1,0 +1,549 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-llorando-se-fue-kjarkas",
+  "titulo": "La lambada fue furor como brasileña. La canción era boliviana 🇧🇴🇧🇷",
+  "descripcion": "Llorando se fue, de los hermanos Ulises y Gonzalo Hermosa, la grabaron Los Kjarkas, de Cochabamba, en 1981. En Perú el Cuarteto Continental la hizo cumbia, en Brasil Márcia Ferreira la cantó en portugués y en 1989 el grupo Kaoma la lanzó en Francia como Lambada, sin nombrar a los autores bolivianos. Los Hermosa reclamaron y la justicia les dio la razón. El ritmo de lambada sí es del norte de Brasil. Las acusaciones se citan de la prensa.\n\nFuentes:\n- El País (Madrid, 3-10-1989), El plagio de la lambada: https://elpais.com/diario/1989/10/03/cultura/623372405_850215.html\n- El País (29-05-1990), entrevista a Ulises Hermosa: https://elpais.com/diario/1990/05/29/cultura/643932017_850215.html\n- Página Siete (Bolivia, 2011) en Cancioneros: https://www.cancioneros.com/co/2516/2/el-exito-detras-de-la-cancion-mas-famosa-de-bolivia-llorando-se-fue\n- La Nación (Buenos Aires, 2019): https://www.lanacion.com.ar/espectaculos/musica/lambada-hit-del-verano-termino-escandalo-nid2212302/\n- RTBF (Bélgica, 2018): https://www.rtbf.be/article/vous-connaissez-la-veritable-et-tragique-histoire-de-la-lambada-9961869\n\nImágenes de Wikimedia Commons: zampoñas, Ana Orero (CC BY-SA 4.0); Cochabamba, Ricardo Astrauskas (CC BY-SA 3.0); Porto Seguro, Marcio Filho/MTur (dominio público).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#lambada",
+    "#bolivia",
+    "#brasil",
+    "#loskjarkas",
+    "#musica"
+  ],
+  "comentario": "¿Con qué canción bailaban en las fiestas de tu familia?",
+  "props": {
+    "id": "2026-12-27-frontera-llorando-se-fue-kjarkas",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/i5XhbhB_nCY",
+    "cabecera": "BOLIVIA — LA LAMBADA QUE NO ERA",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "En 1989, medio mundo bailó la lambada como si fuera brasileña, pero la canción era de Bolivia y sus autores no figuraban. El ritmo sí era de Brasil; la canción se llamaba Llorando se fue.",
+      "rotulo": "LA LAMBADA",
+      "planos": [
+        {
+          "centro": [
+            -57,
+            -15.5
+          ],
+          "zoom": 3.7,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -64.8,
+            -16.8
+          ],
+          "zoom": 5.6,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "Bolivia"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Bolivia",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Brazil",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -64.6,
+          "lat": -15.4,
+          "mirar": [
+            -52,
+            -12
+          ],
+          "expresion": "sorpresa",
+          "escala": 0.95,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "BR",
+          "lon": -51,
+          "lat": -11,
+          "mirar": [
+            -64.6,
+            -15.4
+          ],
+          "expresion": "normal",
+          "escala": 0.95,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -66.16,
+          "lat": -17.39,
+          "texto": "COCHABAMBA",
+          "tipo": "pin",
+          "aparecerEn": "Bolivia",
+          "quedarse": 0
+        }
+      ],
+      "iconos": [
+        {
+          "lon": -55.5,
+          "lat": -19.5,
+          "icono": "💃",
+          "escala": 1,
+          "aparecerEn": "bailó"
+        }
+      ],
+      "clave": [
+        "1989",
+        "la lambada",
+        "Bolivia",
+        "Llorando se fue"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Empezó como una melodía para afinar zampoñas. La usaba Ulises Hermosa, de Los Kjarkas, un grupo de Cochabamba. Les faltaba un tema para completar un disco, así que su hermano Gonzalo le puso letra.",
+        "rotulo": {
+          "texto": "ZAMPOÑAS",
+          "dice": "zampoñas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.16,
+              -17.39
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.16,
+              -17.39
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Cochabamba"
+          }
+        ],
+        "clave": [
+          "afinar zampoñas",
+          "Los Kjarkas",
+          "Cochabamba"
+        ],
+        "etiquetas": [
+          {
+            "lon": -66.16,
+            "lat": -17.39,
+            "texto": "COCHABAMBA",
+            "tipo": "pin",
+            "aparecerEn": "Cochabamba"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Antara sikus.jpg",
+            "buscar": "Antara sikus flauta andina",
+            "pie": "ZAMPOÑA ANDINA",
+            "aparecerEn": "melodía",
+            "duracionSeg": 3.2
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Vista de Cochabamba - panoramio.jpg",
+            "buscar": "Vista de Cochabamba",
+            "pie": "COCHABAMBA, BOLIVIA",
+            "aparecerEn": "Cochabamba",
+            "duracionSeg": 3.2
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Entonces la canción empezó a viajar. En Perú la hicieron cumbia, con acordeón. En Brasil la cantó en portugués Márcia Ferreira. Y dos productores franceses la escucharon de viaje en Porto Seguro, en la costa de Bahía.",
+        "rotulo": {
+          "texto": "CUMBIA",
+          "dice": "cumbia"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68,
+              -14.5
+            ],
+            "zoom": 4.9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -56,
+              -15.5
+            ],
+            "zoom": 4.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Brasil"
+          },
+          {
+            "centro": [
+              -39.06,
+              -16.45
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Porto"
+          }
+        ],
+        "clave": [
+          "cumbia",
+          "en portugués",
+          "Porto Seguro"
+        ],
+        "areas": [
+          {
+            "pais": "Peru",
+            "color": "amarillo",
+            "trama": "plena",
+            "aparecerEn": "Perú",
+            "quedarse": 0
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Perú"
+          },
+          {
+            "lon": -39.06,
+            "lat": -16.45,
+            "texto": "PORTO SEGURO",
+            "tipo": "pin",
+            "aparecerEn": "Porto"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -75.2,
+            "lat": -9.8,
+            "icono": "🪗",
+            "escala": 1,
+            "aparecerEn": "acordeón"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:MARCIO FILHO PRAIA MUNDAI PORTO SEGURO BAHIA (40084162605).jpg",
+            "buscar": "Praia Mundaí Porto Seguro",
+            "pie": "PORTO SEGURO, BAHÍA · 2018",
+            "aparecerEn": "costa",
+            "duracionSeg": 3.2
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En París armaron un grupo, Kaoma, y la lanzaron con otro título: Lambada. Vendió millones. Como autor figuraba un tal Chico de Oliveira. Le Monde contó que era el seudónimo de uno de los productores. El otro dijo que era un convenio entre los autores.",
+        "rotulo": {
+          "texto": "¿CHICO?",
+          "dice": "Chico"
+        },
+        "planos": [
+          {
+            "centro": [
+              2.35,
+              48.86
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              2.35,
+              48.86
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "autor"
+          },
+          {
+            "centro": [
+              2.0,
+              48.6
+            ],
+            "zoom": 7.5,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "seudónimo"
+          }
+        ],
+        "clave": [
+          "Kaoma",
+          "Lambada",
+          "Chico de Oliveira",
+          "Le Monde"
+        ],
+        "areas": [
+          {
+            "pais": "France",
+            "color": "azul",
+            "trama": "plena",
+            "aparecerEn": "París",
+            "quedarse": 0
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": 2.35,
+            "lat": 48.86,
+            "texto": "PARÍS",
+            "tipo": "pin",
+            "aparecerEn": "París"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "+4 MILLONES",
+            "sub": "DE DISCOS · OCTUBRE DE 1989",
+            "tipo": "cifra",
+            "icono": "💿",
+            "aparecerEn": "millones",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En Bolivia, Gonzalo Hermosa reclamó: escuchar eso, dijo, era «como perder un hijo». En 1990, el diario El País informó que los jueces la habían declarado una copia. Pero los hermanos todavía no recibían ni una peseta.",
+        "rotulo": {
+          "texto": "COPIA",
+          "dice": "copia"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.16,
+              -17.39
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.16,
+              -17.39
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "jueces"
+          }
+        ],
+        "clave": [
+          "perder un hijo",
+          "una copia",
+          "ni una peseta"
+        ],
+        "etiquetas": [
+          {
+            "lon": -66.16,
+            "lat": -17.39,
+            "texto": "COCHABAMBA",
+            "tipo": "pin",
+            "aparecerEn": "Bolivia"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -66.16,
+            "lat": -16.75,
+            "icono": "⚖️",
+            "escala": 1,
+            "aparecerEn": "jueces"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Ganaron el juicio, pero cuánto cobraron se cuenta distinto según la fuente. Ulises decía estar harto de la lambada. Aun así, reconocía que ese escándalo le había abierto caminos a la música boliviana.",
+        "rotulo": {
+          "texto": "HARTO",
+          "dice": "harto"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66.16,
+              -17.39
+            ],
+            "zoom": 9.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.05,
+              -17.5
+            ],
+            "zoom": 9.1,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "Ulises"
+          },
+          {
+            "centro": [
+              -60,
+              -15
+            ],
+            "zoom": 3.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "caminos"
+          }
+        ],
+        "clave": [
+          "cuánto cobraron",
+          "harto",
+          "abierto caminos"
+        ],
+        "iconos": [
+          {
+            "lon": -66.16,
+            "lat": -17.3,
+            "icono": "💰",
+            "escala": 1,
+            "aparecerEn": "cuánto"
+          },
+          {
+            "lon": -66.1,
+            "lat": -17.45,
+            "icono": "🎶",
+            "escala": 1,
+            "aparecerEn": "harto"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "BO",
+            "lon": -64.6,
+            "lat": -15.4,
+            "mirar": "camara",
+            "expresion": "normal",
+            "escala": 0.95,
+            "aparecerEn": "caminos"
+          }
+        ]
+      }
+    ],
+    "remate": "¿La lambada le hizo un favor a Bolivia?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -57,
+          -15.5
+        ],
+        "zoom": 3.7,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -64.8,
+        "lat": -17,
+        "texto": "¿SÍ?"
+      },
+      {
+        "lon": -51,
+        "lat": -11,
+        "texto": "¿NO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "El País (Madrid, 3-10-1989), El plagio de la lambada: los hermanos Hermosa, Karakos y Lorsac, Chico de Oliveira y Le Monde",
+        "url": "https://elpais.com/diario/1989/10/03/cultura/623372405_850215.html"
+      },
+      {
+        "texto": "El País (29-05-1990), entrevista a Ulises Hermosa: «Los jueces han dictado sentencia»; «todavía no hemos recibido nada de dinero»",
+        "url": "https://elpais.com/diario/1990/05/29/cultura/643932017_850215.html"
+      },
+      {
+        "texto": "Página Siete (Bolivia, 2011) en Cancioneros: Gonzalo Hermosa cuenta el origen; ganaron el juicio y nunca se supo cuánto se pagó",
+        "url": "https://www.cancioneros.com/co/2516/2/el-exito-detras-de-la-cancion-mas-famosa-de-bolivia-llorando-se-fue"
+      },
+      {
+        "texto": "La Nación (Buenos Aires, 2019): Márcia Ferreira, Porto Seguro, Kaoma y el reconocimiento de la justicia",
+        "url": "https://www.lanacion.com.ar/espectaculos/musica/lambada-hit-del-verano-termino-escandalo-nid2212302/"
+      },
+      {
+        "texto": "RTBF (Bélgica, 2018): versión peruana del Cuarteto Continental, 1984, y juicio ganado por los bolivianos",
+        "url": "https://www.rtbf.be/article/vous-connaissez-la-veritable-et-tragique-histoire-de-la-lambada-9961869"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -57,
+        -15.5
+      ],
+      "zoomInicial": 3.7,
+      "zoomFinal": 5.6,
+      "paises": [
+        "Bolivia",
+        "Brazil",
+        "Peru",
+        "France"
+      ],
+      "lineas": [
+        {
+          "id": "viaje",
+          "puntos": [
+            [
+              -66.16,
+              -17.39
+            ],
+            [
+              -77.03,
+              -12.05
+            ],
+            [
+              -39.06,
+              -16.45
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "viajar"
+        }
+      ]
+    }
+  }
+}

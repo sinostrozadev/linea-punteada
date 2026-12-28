@@ -257,3 +257,7 @@ Duelo Perú vs Chile `oNNvFGigAmE`: programado dom 03-01 19:00.
   la llena una ronda 3 autorizada por la sesión principal (cualquiera de los dos) o un guion nuevo en el hito del jue 31-12. Fecha alternativa de ambos: semana 04 → 10-01.
 - **Error en un largo público:** Lima 1881 (`JKpJDX1lN6Q`) usa `File:Callao-2020 01 08-02.webm` con el pie «EL CALLAO · HOY» y ese clip es la plaza del Callao de Madrid
   (descripción y categoría en Commons). No reutilizar el clip; decidir si se recorta en el editor de Studio o se aclara en un comentario.
+
+### 2026-12-28 · Excepción puntual: 3.ª ronda de `llorando-se-fue-kjarkas` (dom 03-01 18:00)
+- La autorizó la sesión principal solo para esta pieza; `CRITERIOS-GUION` no cambia (siguen siendo 2 rondas). Revisor nuevo, sin saber de puntajes ni rondas previas:
+  4,14, 0 bloqueantes, aprobado. Tras aprobar solo se cambió un pie de foto que él recomendó («ZAMPOÑA O SIKU» → «ZAMPOÑA ANDINA»). La ranura deja de estar vacía.

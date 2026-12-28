@@ -1,0 +1,36 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-llorando-se-fue-kjarkas",
+  "ronda": 2,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "bloqueantes": [
+    "Descripción: «el reclamo fue contra los productores, no contra los músicos del grupo» va como hecho y ninguna de las cinco fuentes citadas lo respalda. La RTBF, citada ahí mismo, dice lo contrario («Kaoma et sa chanteuse Loalwa Braz sont immédiatement attaqués en justice par les boliviens») y La Nación dice que los Hermosa «acusaron de plagio al conjunto francés Kaoma». Solo Wikipedia en inglés, no citada, habla de una demanda contra un productor (Bonaventure). Es una afirmación sobre quién fue demandado en un pleito con personas vivas."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "El bloqueante de la ronda 1 quedó resuelto: «cuánto cobraron se cuenta distinto según la fuente» concuerda con El País 1989 (acuerdo de 140.000 dólares más un millón), RTBF (unos 6 millones de francos) y Página Siete (nunca se supo).",
+    "El bloqueante nuevo está solo en la descripción; la ronda 1 no lo señaló. En la voz, rótulos, tarjeta y título no hay bloqueantes.",
+    "Voz contrastada con las cinco fuentes abiertas: zampoñas y letra de Gonzalo (Página Siete); más de cuatro millones, Kaoma inventado en París, Chico de Oliveira y «como perder un hijo» (El País 1989); sentencia, «sin recibir una peseta», hartazgo y caminos abiertos (El País 1990); Porto Seguro y Márcia Ferreira (La Nación).",
+    "La acusación del seudónimo va atribuida a Le Monde y seguida por la versión del otro productor; no se nombra a los productores. Le Monde solo se comprobó a través de El País.",
+    "El acordeón de la cumbia peruana lo sostiene Wikipedia, no una fuente citada; ninguna fuente abierta lo niega.",
+    "Las tres fotos existen en Commons, con la licencia y el autor declarados, y muestran lo que dice el pie (vistas)."
+  ],
+  "cambios": [
+    "descripcion: «Las acusaciones se citan de la prensa de la época; el reclamo fue contra los productores, no contra los músicos del grupo.» → «Las acusaciones se citan de la prensa.»"
+  ],
+  "maquina": {
+    "validar_guion": "OK: 229 palabras, ~96,7 s estimados, título 66 caracteres. El tope de 95 s se mide con la voz real; un guion de 228 palabras y ~95,3 s estimados (piloto-pardo-shackleton) ya se produjo y subió",
+    "camara": "16 planos, 6,07 s/plano, 1 corte, 0 errores, 0 avisos"
+  }
+}
