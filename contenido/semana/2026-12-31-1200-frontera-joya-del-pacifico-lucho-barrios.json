@@ -1,0 +1,564 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-joya-del-pacifico-lucho-barrios",
+  "titulo": "El himno de Valparaíso que llevó lejos un peruano del Callao 🇨🇱🇵🇪",
+  "descripcion": "La joya del Pacífico es el himno no oficial de Valparaíso. La escribió el chileno Víctor Acosta a comienzos de los años 40 (hay quien suma como coautor a Lázaro Salgado), la popularizó primero el porteño Jorge Farías y la llevó más lejos el peruano Lucho Barrios, nacido en el Callao. Cuando Barrios murió, en mayo de 2010, el alcalde de Valparaíso viajó a Lima y lo nombró embajador póstumo de la ciudad.\n\nFuentes:\n- Agencia Andina (7-05-2010): https://andina.pe/agencia/noticia-declaran-a-lucho-barrios-como-primer-embajador-postumo-valparaiso-anuncia-su-alcalde-294446.aspx\n- MusicaPopular.cl, Lucho Barrios: https://www.musicapopular.cl/artista/lucho-barrios/\n- MusicaPopular.cl, Víctor Acosta: https://www.musicapopular.cl/artista/victor-acosta/\n- MusicaPopular.cl, Jorge Farías: https://www.musicapopular.cl/artista/jorge-farias/\n- El Mostrador/EFE (2010): https://www.elmostrador.cl/cultura/2010/05/05/en-chile-lloran-la-muerte-del-cantante-peruano-lucho-barrios/\n- La República (Lima, 2010): https://larepublica.pe/mundo/america/462580-lucho-barrios-tendria-su-calle-en-chile\n- Cooperativa (6-08-2002): https://www.cooperativa.cl/noticias/cultura/lucho-barrios-no-descarto-actuar-en-el-festival-de-vina-del-mar/2002-08-06/165800.html\n\nImágenes de Wikimedia Commons: puerto del Callao, Wasiwatana (CC BY-SA 4.0); video del puerto de Valparaíso, Medulla Oblongata (CC BY 3.0); monumento a Jorge Farías, Carlos Figueroa Rojas (CC BY-SA 4.0); Año Nuevo en Valparaíso, Diego Barra (CC BY-SA 2.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#valparaiso",
+    "#luchobarrios",
+    "#peru",
+    "#chile",
+    "#musica"
+  ],
+  "comentario": "¿Qué canción no puede faltar en tu casa la noche de Año Nuevo?",
+  "props": {
+    "id": "2026-12-27-frontera-joya-del-pacifico-lucho-barrios",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/i5XhbhB_nCY",
+    "cabecera": "VALPARAÍSO — LA JOYA DEL PACÍFICO",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Cuando murió Lucho Barrios, en 2010, el alcalde de Valparaíso viajó a Lima a despedir al peruano que cantaba su himno. Era La joya del Pacífico.",
+      "rotulo": "VALPARAÍSO",
+      "planos": [
+        {
+          "centro": [
+            -73.2,
+            -23.5
+          ],
+          "zoom": 3.9,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -77.13,
+            -12.05
+          ],
+          "zoom": 7.6,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "Lima"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Peru",
+          "color": "amarillo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -70.6,
+          "lat": -28.5,
+          "mirar": [
+            -75,
+            -10
+          ],
+          "expresion": "sorpresa",
+          "escala": 0.95,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "PE",
+          "lon": -75,
+          "lat": -9.8,
+          "mirar": [
+            -70.6,
+            -28.5
+          ],
+          "expresion": "normal",
+          "escala": 0.95,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -71.62,
+          "lat": -33.04,
+          "texto": "VALPARAÍSO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -77.03,
+          "lat": -12.05,
+          "texto": "LIMA",
+          "tipo": "pin",
+          "aparecerEn": "Lima",
+          "quedarse": 0
+        }
+      ],
+      "iconos": [
+        {
+          "lon": -76.6,
+          "lat": -12.5,
+          "icono": "🎤",
+          "escala": 1,
+          "aparecerEn": "himno"
+        }
+      ],
+      "clave": [
+        "Lucho Barrios",
+        "2010",
+        "Lima",
+        "himno"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Lucho Barrios nació en el Callao, el puerto de Lima. De joven repartía telegramas y estudiaba ópera, pero no le alcanzó la plata para seguir. Entonces se pasó al vals y al bolero.",
+        "rotulo": {
+          "texto": "EL CALLAO",
+          "dice": "Callao"
+        },
+        "planos": [
+          {
+            "centro": [
+              -77.13,
+              -12.05
+            ],
+            "zoom": 9.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.13,
+              -12.05
+            ],
+            "zoom": 10.9,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "ópera"
+          }
+        ],
+        "clave": [
+          "el Callao",
+          "telegramas",
+          "ópera",
+          "vals"
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.13,
+            "lat": -12.05,
+            "texto": "CALLAO",
+            "tipo": "pin",
+            "aparecerEn": "Callao"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Barcos llegando al puerto del Callao.jpg",
+            "buscar": "Barcos puerto del Callao",
+            "pie": "PUERTO DEL CALLAO · 2016",
+            "aparecerEn": "puerto",
+            "duracionSeg": 3.4
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -77.1,
+            "lat": -12.02,
+            "icono": "✉️",
+            "escala": 1,
+            "aparecerEn": "telegramas"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En 1960 cantó en Arica para las Fiestas Patrias chilenas. Al año siguiente viajó más al sur y se llevó una sorpresa: ya conocían su voz. Sus discos entraban a Chile de contrabando.",
+        "rotulo": {
+          "texto": "CONTRABANDO",
+          "dice": "contrabando"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.31,
+              -18.48
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.3,
+              -30.5
+            ],
+            "zoom": 4.9,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "sur"
+          }
+        ],
+        "clave": [
+          "1960",
+          "Arica",
+          "contrabando"
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.31,
+            "lat": -18.48,
+            "texto": "ARICA",
+            "tipo": "pin",
+            "aparecerEn": "Arica"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "18 SEPT. 1960",
+            "sub": "PRIMERA VEZ EN CHILE",
+            "tipo": "cifra",
+            "icono": "🎤",
+            "aparecerEn": "1960",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.4,
+            "lat": -24.5,
+            "icono": "💿",
+            "escala": 1,
+            "aparecerEn": "discos"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La joya del Pacífico ya existía. La escribió un chileno, Víctor Acosta, pero sonaba poco. El primero en hacerla famosa fue Jorge Farías, un cantante de los cerros de Valparaíso. Se la había oído a un peruano en un restaurante.",
+        "rotulo": {
+          "texto": "FARÍAS",
+          "dice": "Farías"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 9.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 11.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Farías"
+          }
+        ],
+        "clave": [
+          "ya existía",
+          "un chileno",
+          "Jorge Farías",
+          "un peruano"
+        ],
+        "tarjetas": [
+          {
+            "texto": "1966–67",
+            "sub": "LA GRABA JORGE FARÍAS",
+            "tipo": "cifra",
+            "icono": "💿",
+            "aparecerEn": "primero",
+            "duracionSeg": 3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.62,
+            "lat": -33.04,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Pacífico"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Monumento a Jorge Farías, Valparaíso 20240218.jpg",
+            "buscar": "Monumento a Jorge Farías Valparaíso",
+            "pie": "ESTATUA DE JORGE FARÍAS · VALPARAÍSO",
+            "aparecerEn": "cantante",
+            "duracionSeg": 3.4
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Después la grabó Lucho Barrios, y esa versión fue la que más lejos llegó. Lo hizo por agradecimiento a los porteños de Valparaíso: «Soy también porteño, pero del Callao».",
+        "rotulo": {
+          "texto": "PORTEÑO",
+          "dice": "porteño"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.2,
+              -23.5
+            ],
+            "zoom": 4.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "agradecimiento"
+          }
+        ],
+        "clave": [
+          "más lejos",
+          "porteño",
+          "del Callao"
+        ],
+        "medios": [
+          {
+            "tipo": "video",
+            "archivo": "File:Valparaiso Port Dusk Time Lapse (CC).webm",
+            "buscar": "Valparaiso port dusk",
+            "pie": "PUERTO DE VALPARAÍSO · TIME LAPSE",
+            "aparecerEn": "agradecimiento",
+            "duracionSeg": 3.4,
+            "desdeSeg": 6
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Farías tiene estatua en una plaza de Valparaíso. A Barrios la ciudad lo nombró embajador póstumo. Pero murió sin que lo invitaran nunca al Festival de Viña, la ciudad de al lado.",
+        "rotulo": {
+          "texto": "VIÑA",
+          "dice": "Viña"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.6,
+              -33.05
+            ],
+            "zoom": 9.9,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "embajador"
+          },
+          {
+            "centro": [
+              -71.55,
+              -33.02
+            ],
+            "zoom": 11.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Viña"
+          }
+        ],
+        "clave": [
+          "estatua",
+          "embajador póstumo",
+          "Viña"
+        ],
+        "etiquetas": [
+          {
+            "lon": -71.55,
+            "lat": -33.02,
+            "texto": "VIÑA DEL MAR",
+            "tipo": "pin",
+            "aparecerEn": "Viña"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "PE",
+            "lon": -71.66,
+            "lat": -33.1,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 0.95,
+            "aparecerEn": "Barrios"
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "En Lima, el alcalde dijo que donde haya un chileno, en cualquier lugar del planeta, se canta La joya del Pacífico.",
+        "rotulo": {
+          "texto": "EL HIMNO",
+          "dice": "canta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72,
+              -24
+            ],
+            "zoom": 3.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "planeta"
+          }
+        ],
+        "clave": [
+          "un chileno",
+          "La joya del Pacífico"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Año Nuevo 2010 - Flickr - oeᴈib.jpg",
+            "buscar": "Año Nuevo Valparaíso 2010",
+            "pie": "AÑO NUEVO EN VALPARAÍSO · 2010",
+            "aparecerEn": "chileno",
+            "duracionSeg": 3.4
+          }
+        ]
+      }
+    ],
+    "remate": "¿Valparaíso le debe una estatua a Lucho Barrios?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -73.2,
+          -23.5
+        ],
+        "zoom": 3.9,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -71.5,
+        "lat": -30,
+        "texto": "¿SÍ?"
+      },
+      {
+        "lon": -75.5,
+        "lat": -11,
+        "texto": "¿NO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Agencia Andina (7-05-2010): el alcalde Jorge Castro, en Lima para el último adiós, anuncia a Barrios como primer embajador póstumo; el vals «constituye un himno a Valparaíso»",
+        "url": "https://andina.pe/agencia/noticia-declaran-a-lucho-barrios-como-primer-embajador-postumo-valparaiso-anuncia-su-alcalde-294446.aspx"
+      },
+      {
+        "texto": "MusicaPopular.cl, Lucho Barrios: Callao, telegramas, ópera, Arica 1960, contrabando de discos, «soy también porteño pero del Callao», Festival de Viña",
+        "url": "https://www.musicapopular.cl/artista/lucho-barrios/"
+      },
+      {
+        "texto": "MusicaPopular.cl, Víctor Acosta: autor del vals, nacido en Vallenar",
+        "url": "https://www.musicapopular.cl/artista/victor-acosta/"
+      },
+      {
+        "texto": "MusicaPopular.cl, Jorge Farías: primero en popularizarla; la oyó a un cantor peruano de restaurantes; estatua en Valparaíso",
+        "url": "https://www.musicapopular.cl/artista/jorge-farias/"
+      },
+      {
+        "texto": "El Mostrador/EFE (2010): «un himno a Valparaíso en son de vals peruano»; más de 40 visitas a Chile",
+        "url": "https://www.elmostrador.cl/cultura/2010/05/05/en-chile-lloran-la-muerte-del-cantante-peruano-lucho-barrios/"
+      },
+      {
+        "texto": "La República (Lima, 2010): homenaje de los vecinos en el Mercado Cardonal",
+        "url": "https://larepublica.pe/mundo/america/462580-lucho-barrios-tendria-su-calle-en-chile"
+      },
+      {
+        "texto": "Cooperativa (6-08-2002): Lucho Barrios y el Festival de Viña del Mar",
+        "url": "https://www.cooperativa.cl/noticias/cultura/lucho-barrios-no-descarto-actuar-en-el-festival-de-vina-del-mar/2002-08-06/165800.html"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -73.2,
+        -23.5
+      ],
+      "zoomInicial": 3.9,
+      "zoomFinal": 7.6,
+      "paises": [
+        "Chile",
+        "Peru"
+      ],
+      "lineas": [
+        {
+          "id": "viaje",
+          "puntos": [
+            [
+              -70.31,
+              -18.48
+            ],
+            [
+              -71.5,
+              -24
+            ],
+            [
+              -72,
+              -29
+            ],
+            [
+              -71.62,
+              -33.04
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "viajó",
+          "etiqueta": "1961"
+        }
+      ]
+    }
+  }
+}

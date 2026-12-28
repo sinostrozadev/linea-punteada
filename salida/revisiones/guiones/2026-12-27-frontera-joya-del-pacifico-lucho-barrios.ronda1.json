@@ -1,0 +1,39 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-joya-del-pacifico-lucho-barrios",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "bloqueantes": [
+    "Cabecera «VALPARAÍSO — EL HIMNO PERUANO»: falso y contradice la voz. El vals lo escribió el chileno Víctor Acosta (La República, Wikipedia).",
+    "Título «lo hizo famoso un peruano»: la propia voz dice que el primero en hacerla famosa fue Farías, y la fuente dice que la de Barrios fue «la más difundida», no la que la hizo famosa. Más afirmado que la fuente.",
+    "«Murió esperando una invitación al Festival de Viña»: solo lo dice MusicaPopular, y Cooperativa (6-08-2002) matiza en contra: nunca lo habían invitado, pero él mismo dijo que si lo llamaban «tendría que pensarlo». Lo respaldado por las dos fuentes es que nunca lo invitaron."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "Comprobado en la web por el revisor: alcalde Castro en Lima, embajador póstumo y cita «en todos los lugares del planeta donde hay un chileno» (Andina); Acosta autor y grabación de Barrios en 1969 (La República); Callao, ópera, 18-09-1960 en Arica, discos de contrabando y grabación en 1961 (Wikipedia, Cooperativa); Farías registró antes que Barrios (Ministerio de las Culturas).",
+    "MusicaPopular.cl respondió 403 al revisor: telegramas, el cantor peruano del restaurante y «porteño, pero del Callao» quedan apoyados solo en la transcripción del autor en su informe; no se encontró nada que los contradiga.",
+    "No se halló ninguna estatua de Barrios en Valparaíso: el remate se sostiene.",
+    "Imágenes miradas: Callao 2016, estatua de Farías (placa legible), puerto y Año Nuevo muestran lo que dice el pie; licencias CC BY/BY-SA correctas. El video de la plaza del Callao de Madrid ya no está en la versión final."
+  ],
+  "cambios": [
+    "cabecera: «VALPARAÍSO — EL HIMNO PERUANO» → «VALPARAÍSO — LA JOYA DEL PACÍFICO»",
+    "titulo: «El himno de Valparaíso lo hizo famoso un peruano del Callao 🇨🇱🇵🇪» → «El himno de Valparaíso que llevó lejos un peruano del Callao 🇨🇱🇵🇪»",
+    "giro: «Y él murió esperando una invitación al Festival de Viña, la ciudad de al lado.» → «Pero murió sin que lo invitaran nunca al Festival de Viña, la ciudad de al lado.»",
+    "fuentes y descripción: agregar Cooperativa 6-08-2002, https://www.cooperativa.cl/noticias/cultura/lucho-barrios-no-descarto-actuar-en-el-festival-de-vina-del-mar/2002-08-06/165800.html"
+  ],
+  "maquina": {
+    "validar_guion": "221 palabras, ~91,3 s, título 64, schema+fórmula+cámara OK",
+    "camara": "16 planos, 5,73 s/plano, 0 errores, 0 avisos"
+  }
+}

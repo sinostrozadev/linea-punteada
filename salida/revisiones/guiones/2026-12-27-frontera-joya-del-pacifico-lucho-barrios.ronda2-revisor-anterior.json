@@ -1,0 +1,30 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-joya-del-pacifico-lucho-barrios",
+  "ronda": 2,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Los tres bloqueantes de la ronda 1 están resueltos: cabecera «LA JOYA DEL PACÍFICO», título «que llevó lejos un peruano del Callao» y «murió sin que lo invitaran nunca al Festival de Viña».",
+    "La frase de Viña se apoya en Cooperativa (agosto de 2002: nunca invitado) y en MusicaPopular («nunca le llegó», citado en el informe del autor).",
+    "Límite de la revisión: MusicaPopular.cl respondió 403 al revisor. Telegramas, el cantor peruano del restaurante y «porteño, pero del Callao» se apoyan en esa única fuente, según la transcripción del autor; no se halló nada que los contradiga.",
+    "El resto de los hechos y las imágenes se comprobaron en la ronda 1 y no cambiaron. Aprueba justo en el umbral (4,0)."
+  ],
+  "cambios": [],
+  "maquina": {
+    "validar_guion": "222 palabras, ~91,4 s, título 65, schema+fórmula+cámara OK",
+    "camara": "16 planos, 5,74 s/plano, 0 errores, 0 avisos"
+  }
+}

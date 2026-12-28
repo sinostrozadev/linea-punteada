@@ -1,0 +1,24 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-joya-del-pacifico-lucho-barrios",
+  "ronda": 2,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 5, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4},
+  "promedio": 4.14,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Lo que bloqueaba en la ronda 1 está resuelto (cabecera, título y la frase del Festival de Viña).",
+    "Hechos contrastados en el texto completo de MusicaPopular.cl (Barrios, Farías y Acosta; esta vez abrió): Callao, telegramas, ópera interrumpida por falta de dinero, Arica 18-09-1960, regreso en 1961, contrabando de discos, difusión limitada antes de Farías, cantor peruano de restaurantes, «soy también porteño pero del Callao» y la invitación a Viña que nunca llegó. Cooperativa (2002) confirma que jamás lo habían invitado.",
+    "Andina confirma al alcalde Jorge Castro en Lima, el título de primer embajador póstumo y la frase sobre los chilenos en todo el planeta.",
+    "Estatua: MusicaPopular dice que Farías es el único músico con estatua en Valparaíso; dos búsquedas no hallaron ninguna de Barrios. El remate se sostiene.",
+    "Las cuatro imágenes existen en Commons con la licencia y el autor declarados y muestran lo que dice el pie. El time lapse del puerto es muy oscuro y la foto del Callao, gris: es lo más débil de la imagen.",
+    "Giro honesto pero moderado: contraste estatua / embajador / Viña, sin cifra."
+  ],
+  "cambios": [],
+  "maquina": {
+    "validar_guion": "OK: 222 palabras, ~91,4 s estimados, título 65 caracteres",
+    "camara": "16 planos, 5,74 s/plano, 1 corte, 0 errores, 0 avisos"
+  }
+}
