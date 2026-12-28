@@ -1,0 +1,643 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-piloto-pardo-shackleton",
+  "titulo": "A los hombres de Shackleton los salvó un chileno: Luis Pardo 🇨🇱🇦🇶",
+  "descripcion": "En 1916, tres barcos fracasaron antes de llegar a los veintidós hombres que Ernest Shackleton había dejado en la isla Elefante, en la Antártica: un ballenero, un pesquero prestado por Uruguay y una goleta arrendada en Punta Arenas. El 30 de agosto los sacó el Yelcho, un remolcador de la Armada de Chile sin radio ni calefacción, al mando del piloto Luis Pardo.\nPardo había recibido el buque pocas semanas antes, cuando su comandante se declaró enfermo y el médico naval no le encontró nada. En la carta a su padre dejó encargada a su familia por si no volvía. La recompensa inglesa de 25.000 libras que habría rechazado se repite en muchos textos, pero la Revista de Marina la atribuye solo a dos autores; lo que sí quedó impreso en 1916 es que el rescate fue para él «la más hermosa recompensa».\n\nFuentes:\n- Revista de Marina 4/2016, C. Tromben: https://revistamarina.cl/revistas/2016/4/ctrombenc.pdf\n- Revista de Marina, J. Cepeda (cambio de comandante): https://revistamarina.cl/revistas/2004/4/cepeda.pdf\n- Revista de Marina 6/1998 (parte oficial de Pardo): https://revistamarina.cl/revistas/1998/6/gbarrosg.pdf\n- UK Antarctic Heritage Trust, por la embajadora británica en Chile (gov.uk)\n- T13/Ex-Ante, 10-09-2025\n\nImágenes: Wikimedia Commons (dominio público): Frank Hurley, 1916, y autores desconocidos.\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "comentario": "¿En tu colegio te hablaron del piloto Pardo, o lo estás conociendo ahora? Cuenta de qué ciudad eres.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#chile",
+    "#antartica",
+    "#shackleton",
+    "#pilotopardo"
+  ],
+  "props": {
+    "id": "2026-12-27-frontera-piloto-pardo-shackleton",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "ISLA ELEFANTE — EL CUARTO BARCO",
+    "acento": "cian",
+    "gancho": {
+      "texto": "Tres barcos no lograron rescatar a los hombres de Shackleton en la Antártica, y los sacó un remolcador chileno sin calefacción. Lo mandaba Luis Pardo, porque otro se declaró enfermo.",
+      "rotulo": "ANTÁRTICA",
+      "planos": [
+        {
+          "centro": [
+            -63,
+            -60.5
+          ],
+          "zoom": 4.3,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -55.0,
+            -61.1
+          ],
+          "zoom": 6.4,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "remolcador"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Antarctica",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.5,
+          "lat": -50.5,
+          "mirar": [
+            -55,
+            -61.1
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -55.0,
+          "lat": -61.1,
+          "texto": "ISLA ELEFANTE",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 1
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Elephant island party.jpg",
+          "buscar": "Elephant island party",
+          "pie": "LOS NÁUFRAGOS · ISLA ELEFANTE, MAYO DE 1916",
+          "aparecerEn": "hombres",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "Tres barcos",
+        "Shackleton",
+        "remolcador chileno",
+        "Luis Pardo"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Era el invierno de 1916. En la isla Elefante esperaban veintidós náufragos. Shackleton salió en un bote a buscar ayuda, y el hielo no lo dejaba volver.",
+        "rotulo": {
+          "texto": "22 HOMBRES",
+          "dice": "veintidós"
+        },
+        "planos": [
+          {
+            "centro": [
+              -55.0,
+              -61.1
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -46,
+              -57.8
+            ],
+            "zoom": 4.9,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "salió"
+          },
+          {
+            "centro": [
+              -50,
+              -58.5
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "hielo"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -36.6,
+            "lat": -54.25,
+            "texto": "GEORGIA DEL SUR",
+            "tipo": "pin",
+            "aparecerEn": "bote"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -55.0,
+            "lat": -60.4,
+            "icono": "❄️",
+            "escala": 1,
+            "aparecerEn": "hielo"
+          }
+        ],
+        "clave": [
+          "1916",
+          "veintidós náufragos",
+          "en un bote"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Probó con un ballenero, con un pesquero que le prestó Uruguay y con una goleta de Punta Arenas, que terminó refugiada en Puerto Stanley.",
+        "rotulo": {
+          "texto": "LA GOLETA",
+          "dice": "goleta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -46,
+              -57
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -61,
+              -57.5
+            ],
+            "zoom": 5.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Uruguay"
+          },
+          {
+            "centro": [
+              -62,
+              -54.5
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Punta"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.9,
+            "lat": -53.16,
+            "texto": "PUNTA ARENAS",
+            "tipo": "pin",
+            "aparecerEn": "Punta"
+          },
+          {
+            "lon": -57.85,
+            "lat": -51.69,
+            "texto": "PUERTO STANLEY",
+            "tipo": "pin",
+            "aparecerEn": "Stanley"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -46,
+            "lat": -57.8,
+            "icono": "🚢",
+            "escala": 1,
+            "aparecerEn": "ballenero",
+            "tachado": true
+          },
+          {
+            "lon": -56.5,
+            "lat": -57.2,
+            "icono": "🚢",
+            "escala": 1,
+            "aparecerEn": "pesquero",
+            "tachado": true
+          },
+          {
+            "lon": -60.5,
+            "lat": -57.8,
+            "icono": "⛵",
+            "escala": 1,
+            "aparecerEn": "goleta",
+            "tachado": true
+          }
+        ],
+        "clave": [
+          "ballenero",
+          "Uruguay",
+          "goleta",
+          "Puerto Stanley"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Chile mandó al remolcador Yelcho a buscarla. Su comandante dijo estar enfermo, pero el médico no le encontró nada. Le dieron el buque a Pardo.",
+        "rotulo": {
+          "texto": "¿ENFERMO?",
+          "dice": "enfermo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.9,
+              -53.16
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.9,
+              -53.16
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "médico"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "AGOSTO 1916",
+            "sub": "CAMBIO DE COMANDANTE",
+            "tipo": "cifra",
+            "icono": "⚓",
+            "aparecerEn": "Yelcho",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.6,
+            "lat": -53.35,
+            "icono": "🩺",
+            "escala": 1,
+            "aparecerEn": "médico"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Piloto Pardo bandera de Chile.jpg",
+            "buscar": "Piloto Pardo bandera de Chile",
+            "pie": "LUIS PARDO, PILOTO DE LA ARMADA DE CHILE",
+            "aparecerEn": "dieron",
+            "duracionSeg": 3.2,
+            "ajuste": "contenido"
+          }
+        ],
+        "clave": [
+          "Yelcho",
+          "enfermo",
+          "no le encontró nada",
+          "Pardo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Trajo la goleta, y entonces le tocó la isla. Antes de zarpar le escribió a su padre: «Si fracaso y muero, usted cuidará de mi Laura y de mis hijos».",
+        "rotulo": {
+          "texto": "LA CARTA",
+          "dice": "escribió"
+        },
+        "planos": [
+          {
+            "centro": [
+              -64.5,
+              -52.8
+            ],
+            "zoom": 6.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.9,
+              -53.16
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "zarpar"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.5,
+            "lat": -53.4,
+            "icono": "✉️",
+            "escala": 1.1,
+            "aparecerEn": "escribió"
+          }
+        ],
+        "clave": [
+          "le escribió a su padre",
+          "Laura",
+          "mis hijos"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Navegó entre niebla y témpanos para no llegar de noche. Desde la isla vieron un barquito con bandera chilena. Una hora después estaban todos a bordo, vivos.",
+        "rotulo": {
+          "texto": "TODOS VIVOS",
+          "dice": "vivos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -61.5,
+              -58
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -55.0,
+              -61.1
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "isla"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -59,
+            "lat": -59.3,
+            "icono": "🧊",
+            "escala": 1,
+            "aparecerEn": "témpanos"
+          }
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -54.6,
+            "lat": -60.75,
+            "mirar": [
+              -55,
+              -61.1
+            ],
+            "expresion": "normal",
+            "escala": 0.8,
+            "aparecerEn": "bandera"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Piloto Pardo y tripulacion de la Yelcho.jpg",
+            "buscar": "Piloto Pardo y tripulacion de la Yelcho",
+            "pie": "PARDO Y PARTE DE LA TRIPULACIÓN DEL YELCHO",
+            "aparecerEn": "hora",
+            "duracionSeg": 3,
+            "ajuste": "contenido"
+          }
+        ],
+        "clave": [
+          "niebla y témpanos",
+          "bandera chilena",
+          "todos a bordo",
+          "vivos"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Se cuenta que Londres le ofreció veinticinco mil libras y no las quiso. No encontramos el documento. Sí quedó impreso lo que dijo: verlos a bordo fue «la más hermosa recompensa».",
+        "rotulo": {
+          "texto": "RECOMPENSA",
+          "dice": "recompensa"
+        },
+        "planos": [
+          {
+            "centro": [
+              -64,
+              -56
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68,
+              -54
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "impreso"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "£ 25.000",
+            "sub": "LA OFERTA QUE SE CUENTA",
+            "tipo": "cifra",
+            "icono": "💷",
+            "aparecerEn": "veinticinco",
+            "duracionSeg": 3.4
+          }
+        ],
+        "clave": [
+          "veinticinco mil libras",
+          "la más hermosa recompensa"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Shackleton quedó como leyenda. En 2025, el nieto de Pardo reclamó: un libro de National Geographic sobre la expedición no nombra a su abuelo.",
+        "rotulo": {
+          "texto": "SIN NOMBRE",
+          "dice": "nombra"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.9,
+              -53.16
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66,
+              -56
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "expedición"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Shackleton-Pardo-Yelcho.JPG",
+            "buscar": "Shackleton-Pardo-Yelcho",
+            "pie": "SHACKLETON, PARDO Y EL YELCHO · LÁMINA",
+            "aparecerEn": "leyenda",
+            "duracionSeg": 3.4,
+            "ajuste": "contenido"
+          }
+        ],
+        "clave": [
+          "leyenda",
+          "nieto de Pardo",
+          "no nombra"
+        ]
+      }
+    ],
+    "remate": "¿El héroe de la isla Elefante es Shackleton o Pardo?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -62,
+          -58
+        ],
+        "zoom": 4.9,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -49,
+        "lat": -56.5,
+        "texto": "¿SHACKLETON?"
+      },
+      {
+        "lon": -68,
+        "lat": -57,
+        "texto": "¿PARDO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Revista de Marina 4/2016, C. Tromben: los intentos, el relevo del comandante, la carta (El Mercurio de Antofagasta, 27-09-1916), «la más hermosa recompensa» (El Diario Ilustrado, 6-09-1916) y las 25 mil libras según dos autores",
+        "url": "https://revistamarina.cl/revistas/2016/4/ctrombenc.pdf"
+      },
+      {
+        "texto": "Revista de Marina, J. Cepeda: oficio del contraalmirante López e informe médico del 14-08-1916 sobre el relevo del comandante del Yelcho",
+        "url": "https://revistamarina.cl/revistas/2004/4/cepeda.pdf"
+      },
+      {
+        "texto": "Revista de Marina 6/1998, G. Barros: parte oficial de Pardo del 5-09-1916",
+        "url": "https://revistamarina.cl/revistas/1998/6/gbarrosg.pdf"
+      },
+      {
+        "texto": "UK Antarctic Heritage Trust / Embajada británica: Pardo and Shackleton",
+        "url": "https://assets.publishing.service.gov.uk/media/5a7f5c46e5274a2e87db562c/Pardo_and_Shackleton_Article__UKAHT__Antarctic_Times.pdf"
+      },
+      {
+        "texto": "T13/Ex-Ante, 10-09-2025: la omisión de Pardo en el libro de National Geographic",
+        "url": "https://www.t13.cl/noticia/ex-ante/nacional/la-polemica-omision-national-geographic-hazana-del-piloto-pardo-antartica-10-9-2025"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 9,
+      "centro": [
+        -63,
+        -60.5
+      ],
+      "zoomInicial": 4.3,
+      "zoomFinal": 6.4,
+      "paises": [
+        "Chile",
+        "Antarctica"
+      ],
+      "lineas": [
+        {
+          "id": "bote",
+          "puntos": [
+            [
+              -54.87,
+              -61.1
+            ],
+            [
+              -50,
+              -59.5
+            ],
+            [
+              -44,
+              -57
+            ],
+            [
+              -37.2,
+              -54.2
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 0,
+          "dice": "salió",
+          "etiqueta": "EN BOTE"
+        },
+        {
+          "id": "yelcho",
+          "puntos": [
+            [
+              -70.9,
+              -53.16
+            ],
+            [
+              -71,
+              -54.1
+            ],
+            [
+              -69.5,
+              -54.9
+            ],
+            [
+              -66.8,
+              -55.1
+            ],
+            [
+              -62,
+              -58
+            ],
+            [
+              -55,
+              -61.05
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 4,
+          "dice": "Navegó",
+          "etiqueta": "EL YELCHO"
+        }
+      ]
+    }
+  }
+}

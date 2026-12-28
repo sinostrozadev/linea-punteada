@@ -1,0 +1,34 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-piloto-pardo-shackleton",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Hechos contrastados con los PDF de la Revista de Marina (Tromben 2016, Cepeda 2004, Barros 1998, con el parte de Pardo), UKAHT, Emol y T13: todos tienen respaldo. No encontré un hecho falso.",
+    "El relevo está contado en su orden real: el comandante se declara enfermo ante el viaje a buscar la goleta (7-08-1916), no ante el rescate.",
+    "Las 25.000 libras van como relato y con la duda dicha en voz; la embajadora británica las afirma, Tromben las atribuye a dos autores.",
+    "«Una hora después»: el parte de Pardo da 13:30 a 14:25. La bitácora que transcribe Cepeda da otras horas; «una hora» es lo que sostienen el parte, Wordie y Emol.",
+    "Las cuatro fotos existen en Commons, son de dominio público y muestran lo que dice el pie.",
+    "Ritmo: 19 planos, 4 fotos y 2 tarjetas, 0 errores y 0 avisos."
+  ],
+  "cambios": [
+    "OPCIONAL gancho: 'Tres barcos fracasaron rescatando a los hombres de Shackleton' → 'Tres barcos no lograron rescatar a los hombres de Shackleton' (fracasar rescatando suena torcido)."
+  ],
+  "maquina": {
+    "validar_guion": "227 palabras · ~95,3 s estimados (sin contar vozRitmo +18%) · título 65 · OK",
+    "camara": "19 planos · 1 corte · 0 errores · 0 avisos"
+  }
+}

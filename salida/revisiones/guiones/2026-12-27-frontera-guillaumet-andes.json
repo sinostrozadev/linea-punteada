@@ -1,0 +1,36 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-guillaumet-andes",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 5,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Hechos contrastados con Gobierno de Mendoza, Los Andes (2016 y 2024), Diario UNO, Diario de Cuyo, Wikipedia fr y el texto de Terre des hommes: todos tienen respaldo.",
+    "Las citas de los contrabandistas y de «ningún animal», el cortaplumas, el seguro y los cuatro años están literalmente en Terre des hommes; las traducciones son fieles.",
+    "Las fuentes difieren en la edad (14 o 15), en si la madre estaba en el hallazgo y en dónde escribió el mensaje (ala o fuselaje). La voz evita la edad y nada de eso cambia la historia.",
+    "El giro es el más fuerte de los cuatro: se levanta para morir donde lo encuentren y sigue caminando.",
+    "Las tres imágenes existen, con la licencia declarada, y el pie es exacto; la del avión volcado es del accidente real.",
+    "Ritmo 4: las escenas 2 a 6 (unos 40 s) van sin foto, solo mapa, iconos y tarjetas."
+  ],
+  "cambios": [
+    "OPCIONAL título: 'El autor de El Principito no lo vio en los Andes. Un niño sí' → 'El autor de El Principito lo buscó en los Andes. Lo halló un niño' (el «lo» sin sujeto confunde).",
+    "OPCIONAL gancho: 'No lo vio nunca.' → 'No lo encontró.' (se reencontraron después; pero luego sigue 'Lo encontró un muchacho', así que revisar la repetición).",
+    "OPCIONAL escena 2: 'Su amigo Saint-Exupéry pidió ayuda' → 'Saint-Exupéry, el escritor, pidió ayuda' (el nombre no se había dicho antes)."
+  ],
+  "maquina": {
+    "validar_guion": "229 palabras · ~94,2 s estimados (sin contar vozRitmo +18%) · título 65 · OK",
+    "camara": "18 planos · 1 corte · 0 errores · 0 avisos"
+  }
+}

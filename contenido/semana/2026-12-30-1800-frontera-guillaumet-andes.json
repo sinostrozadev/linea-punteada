@@ -1,0 +1,736 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-guillaumet-andes",
+  "titulo": "El autor de El Principito no lo halló en los Andes. Un niño sí 🇨🇱🇦🇷",
+  "descripcion": "El 13 de junio de 1930, Henri Guillaumet, piloto francés de la Aeropostal, salió de Santiago de Chile hacia Mendoza con el correo y quedó atrapado por un temporal en la Laguna del Diamante. Su amigo Antoine de Saint-Exupéry, que en 1943 publicaría El Principito, lo buscó cinco días en avión. Lo encontró el 19 de junio Juan Gualberto García, hijo de puesteros de San Carlos, de 14 o 15 años según la fuente. Saint-Exupéry contó la caminata en Tierra de hombres (1939).\n\nFuentes:\n- Gobierno de Mendoza (2021): 91° aniversario del accidente en Laguna del Diamante\n- Diario Los Andes (2016 y 2024): la caminata y el hallazgo\n- Diario UNO (2020): Juan García\n- Diario de Cuyo (2011): la Legión de Honor\n- Antoine de Saint-Exupéry, Terre des hommes: relato de Guillaumet\n\nImágenes de Wikimedia Commons: «Laguna del Diamante desde el aire», Diode (CC BY-SA 3.0); «Guillaumet, L'Aéronautique, Janv 1931» (CC BY-SA 4.0); «Licence 108 Guillaumet», G. Garitan (CC BY-SA 3.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#chile",
+    "#argentina",
+    "#mendoza",
+    "#elprincipito"
+  ],
+  "comentario": "¿Por quién seguirías caminando tú cuando ya no das más?",
+  "props": {
+    "id": "2026-12-27-frontera-guillaumet-andes",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/cDGv9O4T6XM",
+    "cabecera": "LAGUNA DEL DIAMANTE — EL PILOTO",
+    "acento": "cian",
+    "gancho": {
+      "texto": "En 1930, el futuro autor de El Principito buscó por los Andes, en avión, a un amigo perdido en la nieve. No lo encontró. Lo halló un muchacho argentino.",
+      "rotulo": "LOS ANDES 1930",
+      "planos": [
+        {
+          "centro": [
+            -69.7,
+            -33.6
+          ],
+          "zoom": 6.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.697,
+            -34.166
+          ],
+          "zoom": 8.8,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "perdido"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -67.0,
+          "lat": -34.6,
+          "texto": "ARGENTINA",
+          "tipo": "pais",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -71.3,
+          "lat": -34.9,
+          "texto": "CHILE",
+          "tipo": "pais",
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "lon": -69.697,
+          "lat": -34.166,
+          "texto": "PERDIDO AQUÍ",
+          "tipo": "pin",
+          "aparecerEn": "perdido",
+          "quedarse": 0
+        }
+      ],
+      "iconos": [
+        {
+          "lon": -68.84,
+          "lat": -32.89,
+          "icono": "✈️",
+          "escala": 1.4,
+          "aparecerEn": 0.3,
+          "ruta": [
+            [
+              -68.84,
+              -32.89
+            ],
+            [
+              -69.4,
+              -33.5
+            ],
+            [
+              -69.2,
+              -34.3
+            ],
+            [
+              -69.9,
+              -34.4
+            ]
+          ],
+          "duracionSeg": 5
+        }
+      ],
+      "clave": [
+        "1930",
+        "El Principito",
+        "un muchacho"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "El amigo era Henri Guillaumet, piloto del correo. Salió de Santiago hacia Mendoza con tormenta. Sin combustible, bajó en la nieve junto a la Laguna del Diamante, y el avión volcó.",
+        "rotulo": {
+          "texto": "GUILLAUMET",
+          "dice": "Guillaumet"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.0,
+              -33.3
+            ],
+            "zoom": 8.9,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.697,
+              -34.166
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Sin"
+          }
+        ],
+        "clave": [
+          "Henri Guillaumet",
+          "Santiago",
+          "Laguna del Diamante"
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          },
+          {
+            "lon": -68.84,
+            "lat": -32.89,
+            "texto": "MENDOZA",
+            "tipo": "pin",
+            "aparecerEn": "Mendoza"
+          },
+          {
+            "lon": -69.697,
+            "lat": -34.166,
+            "texto": "LAGUNA DEL DIAMANTE",
+            "tipo": "pin",
+            "aparecerEn": "Laguna"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.0,
+            "lat": -33.35,
+            "icono": "🌨️",
+            "escala": 1.3,
+            "aparecerEn": "tormenta"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Licence 108 Guillaumet.jpg",
+            "buscar": "Licence Guillaumet",
+            "pie": "LICENCIA DE PILOTO DE GUILLAUMET · 1925",
+            "aparecerEn": 0.5,
+            "duracionSeg": 3,
+            "ajuste": "contenido"
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Guillaumet, L'Aéronautique, Janv 1931 - Copie.jpg",
+            "buscar": "Guillaumet Potez 25 Aéronautique 1931",
+            "pie": "SU AVIÓN EN LA NIEVE · REVISTA DE 1931",
+            "aparecerEn": "bajó",
+            "duracionSeg": 3.8,
+            "ajuste": "contenido"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Oyó los motores de los que lo buscaban y lanzó bengalas. Nadie las vio. Escribió en el ala que iba hacia el este, y partió a pie.",
+        "rotulo": {
+          "texto": "HACIA EL ESTE",
+          "dice": "este"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.697,
+              -34.166
+            ],
+            "zoom": 11.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.6,
+              -34.13
+            ],
+            "zoom": 10.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Escribió"
+          }
+        ],
+        "clave": [
+          "bengalas",
+          "Nadie las vio",
+          "hacia el este"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Laguna del Diamante desde el aire.jpg",
+            "buscar": "Laguna del Diamante desde el aire",
+            "pie": "LA LAGUNA DESDE UN AVIÓN, EN VERANO · 2012",
+            "aparecerEn": 0.4,
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.75,
+            "lat": -34.1,
+            "icono": "✈️",
+            "escala": 1.2,
+            "aparecerEn": "motores",
+            "ruta": [
+              [
+                -69.82,
+                -34.22
+              ],
+              [
+                -69.62,
+                -34.08
+              ]
+            ],
+            "duracionSeg": 2.5
+          },
+          {
+            "lon": -69.697,
+            "lat": -34.15,
+            "icono": "🎆",
+            "escala": 1.2,
+            "aparecerEn": "bengalas"
+          },
+          {
+            "lon": -69.66,
+            "lat": -34.16,
+            "icono": "🚶",
+            "escala": 1.2,
+            "aparecerEn": "partió",
+            "ruta": [
+              [
+                -69.66,
+                -34.16
+              ],
+              [
+                -69.58,
+                -34.13
+              ]
+            ],
+            "duracionSeg": 2
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Saint-Exupéry, el escritor, pidió ayuda hasta a los contrabandistas. Se negaron: «Los Andes, en invierno, no devuelven a los hombres».",
+        "rotulo": {
+          "texto": "SE NEGARON",
+          "dice": "negaron"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.4,
+              -33.6
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "negaron"
+          }
+        ],
+        "clave": [
+          "Saint-Exupéry",
+          "contrabandistas",
+          "no devuelven"
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.84,
+            "lat": -32.89,
+            "texto": "MENDOZA",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "5 DÍAS",
+            "sub": "BUSCÁNDOLO CON DOS AVIONES",
+            "tipo": "cifra",
+            "icono": "✈️",
+            "aparecerEn": "ayuda",
+            "duracionSeg": 2.8
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.75,
+            "lat": -33.75,
+            "icono": "❄️",
+            "escala": 1.4,
+            "aparecerEn": "invierno"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "A Guillaumet se le hincharon los pies, y abría los zapatos con un cortaplumas para seguir. Hasta que cayó en la nieve y decidió no levantarse.",
+        "rotulo": {
+          "texto": "NO LEVANTARSE",
+          "dice": "levantarse"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.55,
+              -34.1
+            ],
+            "zoom": 10.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.52,
+              -34.08
+            ],
+            "zoom": 12.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "cayó"
+          }
+        ],
+        "clave": [
+          "los pies",
+          "cortaplumas",
+          "no levantarse"
+        ],
+        "iconos": [
+          {
+            "lon": -69.55,
+            "lat": -34.13,
+            "icono": "🥾",
+            "escala": 1.4,
+            "aparecerEn": "zapatos",
+            "desaparecerEn": "cayó"
+          },
+          {
+            "lon": -69.52,
+            "lat": -34.095,
+            "icono": "❄️",
+            "escala": 1.4,
+            "aparecerEn": "nieve"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Ahí pensó en su esposa y en el seguro de vida. Sin cuerpo, ella tendría que esperar cuatro años. Se paró para ir a morir junto a una roca, donde lo encontraran. Ya de pie, siguió caminando.",
+        "rotulo": {
+          "texto": "DE PIE",
+          "dice": "pie"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.52,
+              -34.08
+            ],
+            "zoom": 12.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.515,
+              -34.075
+            ],
+            "zoom": 13.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "paró"
+          },
+          {
+            "centro": [
+              -69.45,
+              -34.02
+            ],
+            "zoom": 10.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "siguió"
+          }
+        ],
+        "clave": [
+          "seguro de vida",
+          "cuatro años",
+          "siguió caminando"
+        ],
+        "tarjetas": [
+          {
+            "texto": "4 AÑOS",
+            "sub": "PARA DECLARAR MUERTO A UN DESAPARECIDO",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "cuerpo",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.513,
+            "lat": -34.078,
+            "icono": "🪨",
+            "escala": 1.4,
+            "aparecerEn": "roca"
+          },
+          {
+            "lon": -69.5,
+            "lat": -34.05,
+            "icono": "🚶",
+            "escala": 1.3,
+            "aparecerEn": "siguió",
+            "ruta": [
+              [
+                -69.5,
+                -34.05
+              ],
+              [
+                -69.42,
+                -34.0
+              ]
+            ],
+            "duracionSeg": 2
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El muchacho, Juan García, lo encontró cerca de su casa, en San Carlos. Cuando llegó Saint-Exupéry, Guillaumet le dijo: «Lo que hice, te lo juro, no lo habría hecho ningún animal».",
+        "rotulo": {
+          "texto": "LO ENCONTRÓ",
+          "dice": "encontró"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.35,
+              -33.95
+            ],
+            "zoom": 10.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.35,
+              -33.95
+            ],
+            "zoom": 11.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Guillaumet"
+          }
+        ],
+        "clave": [
+          "Juan García",
+          "San Carlos",
+          "ningún animal"
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.35,
+            "lat": -33.95,
+            "texto": "PUESTO DE LOS GARCÍA",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "19 JUNIO",
+            "sub": "DE 1930",
+            "tipo": "cifra",
+            "icono": "📅",
+            "aparecerEn": "casa",
+            "duracionSeg": 2.6
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.33,
+            "lat": -33.97,
+            "icono": "🤝",
+            "escala": 1.3,
+            "aparecerEn": "dijo"
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Francia condecoró a Juan García en 2001. Tenía 85 años y vendía cuchillos en una plaza de Mendoza.",
+        "rotulo": {
+          "texto": "2001",
+          "dice": "2001"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 9.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.84,
+              -32.89
+            ],
+            "zoom": 11.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Tenía"
+          }
+        ],
+        "clave": [
+          "Juan García",
+          "2001",
+          "una plaza de Mendoza"
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.84,
+            "lat": -32.89,
+            "texto": "MENDOZA",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.8,
+            "lat": -32.92,
+            "icono": "🎖️",
+            "escala": 1.4,
+            "aparecerEn": "condecoró"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "71 AÑOS",
+            "sub": "DESPUÉS DEL RESCATE",
+            "tipo": "cifra",
+            "icono": "🎖️",
+            "aparecerEn": "Tenía",
+            "duracionSeg": 3
+          }
+        ]
+      }
+    ],
+    "remate": "¿Quién es el héroe: el piloto o el muchacho?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.5,
+          -34.05
+        ],
+        "zoom": 9.4,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -69.697,
+        "lat": -34.166,
+        "texto": "¿EL PILOTO?"
+      },
+      {
+        "lon": -69.35,
+        "lat": -33.95,
+        "texto": "¿EL MUCHACHO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Gobierno de Mendoza (2021): 91° aniversario del accidente de Henri Guillaumet en Laguna del Diamante",
+        "url": "https://www.mendoza.gov.ar/prensa/91-aniversario-del-accidente-aereo-de-henri-guillaumet-en-laguna-del-diamante/"
+      },
+      {
+        "texto": "Diario Los Andes (2016): El francés que venció los Andes",
+        "url": "https://www.losandes.com.ar/el-frances-que-vencio-los-andes/"
+      },
+      {
+        "texto": "Diario UNO (2020): el chico de 14 años y el aviador moribundo",
+        "url": "https://www.diariouno.com.ar/sociedad/chico-14-anos-aviador-moribundo-milagro-laguna-diamante-08162020_48z3DIQS6"
+      },
+      {
+        "texto": "Diario de Cuyo (2011): murió Juan Gualberto García, condecorado por Francia",
+        "url": "https://www.diariodecuyo.com.ar/noticias/murio-un-heroe-del-principito-879116.html"
+      },
+      {
+        "texto": "Saint-Exupéry, Terre des hommes, capítulo sobre Guillaumet (extractos)",
+        "url": "https://slidetodoc.com/guillaumet-je-dirai-quelques-mots-sur-to-henri/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -69.7,
+        -33.6
+      ],
+      "zoomInicial": 6.6,
+      "zoomFinal": 8.8,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "vuelo",
+          "puntos": [
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -70.2,
+              -33.7
+            ],
+            [
+              -69.95,
+              -34.05
+            ],
+            [
+              -69.697,
+              -34.166
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "Salió",
+          "etiqueta": "EL VUELO"
+        },
+        {
+          "id": "caminata",
+          "puntos": [
+            [
+              -69.697,
+              -34.166
+            ],
+            [
+              -69.58,
+              -34.13
+            ],
+            [
+              -69.52,
+              -34.08
+            ],
+            [
+              -69.44,
+              -34.02
+            ],
+            [
+              -69.35,
+              -33.95
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 4,
+          "dice": "siguió",
+          "etiqueta": "LA CAMINATA"
+        }
+      ]
+    }
+  }
+}
