@@ -1,0 +1,610 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-violeta-parra-run-run-bolivia",
+  "titulo": "Violeta Parra contestaba el teléfono con «Mar para Bolivia» 🇨🇱🇧🇴",
+  "descripcion": "Gilbert Favre, músico suizo y pareja de Violeta Parra, se fue a Bolivia a comienzos de 1966. Él es el Run Run de «Run Run se fue pa'l norte». En La Paz fue uno de los fundadores de la Peña Naira y de Los Jairas. Violeta viajó a buscarlo en mayo de ese año. Según los músicos de la peña, allí escribió la letra de «Gracias a la vida», y volvió con un charango de quirquincho que usó en su último disco. Favre viajó después a Chile por unas semanas, con músicos de La Paz, pero no se quedó. Un músico boliviano y una biografía chilena cuentan que por esos días ella contestaba el teléfono con la frase «Mar para Bolivia». El video recoge ese testimonio, sin tomar partido sobre el reclamo marítimo. ¿Qué canción de Violeta te sabes entera?\n\nFuentes:\n- Interferencia (Chile), capítulo de la biografía de Violeta Parra: https://interferencia.cl/articulos/escenas-de-la-vida-de-violeta-parra-mar-para-bolivia-habla-violeta-parra\n- Sol de Pando (Bolivia): https://www.soldepando.com/gracias-a-la-vida/\n- La Tercera (2023), entrevista a la musicóloga Patricia Díaz: https://www.latercera.com/culto/2023/10/17/la-tormentosa-historia-de-amor-de-violeta-parra-y-gilbert-favre-flechazo-discusiones-y-desamor/\n- Juan Pablo González (Ensayos, Universidad Nacional de Colombia, 2006): https://dialnet.unirioja.es/descarga/articulo/3130656.pdf\n- La Época (Bolivia, 2021): https://www.la-epoca.com.bo/2021/10/16/la-pena-naira/\n- Museo Violeta Parra: https://www.museovioletaparra.cl/cedoc/violeta-parra-con-gilbert-favre/\n\nImágenes: Wikimedia Commons. Violeta Parra en Helsinki (1962), Yrjö Lintunen, dominio público; calle Sagárnaga, EEJCC (CC0); quena, Museu de la Música de Barcelona (CC BY-SA 4.0); charango, Lardyfatboy (CC BY-SA 4.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#violetaparra",
+    "#historia",
+    "#musica",
+    "#chile",
+    "#bolivia"
+  ],
+  "comentario": "¿Qué canción de Violeta Parra se cantaba en tu casa?",
+  "props": {
+    "id": "2026-12-27-frontera-violeta-parra-run-run-bolivia",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "LA PAZ — TRAS LOS PASOS DE RUN RUN",
+    "acento": "coral",
+    "gancho": {
+      "texto": "En 1966, Violeta Parra contestaba el teléfono en Santiago de Chile con esta frase: «Mar para Bolivia». Y todo empezó porque un suizo la dejó.",
+      "rotulo": "MAR PARA BOLIVIA",
+      "planos": [
+        {
+          "centro": [
+            -69.0,
+            -23.5
+          ],
+          "zoom": 4.5,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -70.0,
+            -31.0
+          ],
+          "zoom": 5.8,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "Santiago"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -64.8,
+          "lat": -17.0,
+          "mirar": [
+            -70.55,
+            -33.44
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "iconos": [
+        {
+          "lon": -70.55,
+          "lat": -32.7,
+          "icono": "☎️",
+          "escala": 1.4,
+          "aparecerEn": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -70.55,
+          "lat": -33.44,
+          "texto": "SANTIAGO",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Violeta Parra en el Conservatorio de Helsinki (1962).jpg",
+          "buscar": "Violeta Parra Helsinki 1962",
+          "pie": "VIOLETA PARRA · HELSINKI, 1962",
+          "aparecerEn": "frase",
+          "duracionSeg": 3.2,
+          "ajuste": "contenido"
+        }
+      ],
+      "clave": [
+        "Violeta Parra",
+        "Mar para Bolivia",
+        "un suizo"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "El suizo era Gilbert Favre, su pareja. Después de una pelea vendió el clarinete, pagó el pasaje y se fue a Bolivia con su quena. De esa pena salió una canción: «Run Run se fue pa'l norte».",
+        "rotulo": {
+          "texto": "RUN RUN",
+          "dice": "Run"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.55,
+              -33.44
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.2,
+              -24.5
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "fue"
+          }
+        ],
+        "clave": [
+          "Gilbert Favre",
+          "clarinete",
+          "Run Run"
+        ],
+        "iconos": [
+          {
+            "lon": -70.55,
+            "lat": -33.2,
+            "icono": "💔",
+            "escala": 1.2,
+            "aparecerEn": "pelea"
+          },
+          {
+            "lon": -69.6,
+            "lat": -27.0,
+            "icono": "🎒",
+            "escala": 1.3,
+            "aparecerEn": "fue"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Quena, Museu de la Música de Barcelona.jpg",
+            "buscar": "Quena Museu de la Música Barcelona",
+            "pie": "UNA QUENA · MUSEO DE LA MÚSICA, BARCELONA",
+            "aparecerEn": "quena",
+            "duracionSeg": 3,
+            "ajuste": "contenido"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.55,
+            "lat": -33.44,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": 0
+          },
+          {
+            "lon": -68.137,
+            "lat": -16.497,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": "Bolivia"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En La Paz, Favre se presentaba como el esposo de Violeta Parra. Nunca se habían casado, pero le abrió puertas: con músicos bolivianos levantó la Peña Naira, y ahí nacieron Los Jairas.",
+        "rotulo": {
+          "texto": "PEÑA NAIRA",
+          "dice": "Naira"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.137,
+              -16.497
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.137,
+              -16.497
+            ],
+            "zoom": 10.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "puertas"
+          }
+        ],
+        "clave": [
+          "el esposo",
+          "Peña Naira",
+          "Los Jairas"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Calle Sagárnaga, La Paz.jpg",
+            "buscar": "Calle Sagárnaga La Paz",
+            "pie": "CALLE SAGÁRNAGA, SEDE DE LA PEÑA · FOTO 2022",
+            "aparecerEn": "músicos",
+            "duracionSeg": 3.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.137,
+            "lat": -16.497,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Entonces la invitó. Violeta llegó en mayo, por una semana, y cantó casi todos los días. Pero ella quería llevarse a Favre de vuelta.",
+        "rotulo": {
+          "texto": "EN MAYO",
+          "dice": "mayo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.2,
+              -24.5
+            ],
+            "zoom": 4.7,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.137,
+              -16.497
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "cantó"
+          }
+        ],
+        "clave": [
+          "la invitó",
+          "una semana",
+          "llevarse a Favre"
+        ],
+        "iconos": [
+          {
+            "lon": -68.137,
+            "lat": -16.75,
+            "icono": "🎶",
+            "escala": 1.3,
+            "aparecerEn": "cantó"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "MAYO DE 1966",
+            "sub": "PRIMER VIAJE DE VIOLETA A LA PAZ",
+            "tipo": "cifra",
+            "icono": "✈️",
+            "aparecerEn": "mayo",
+            "duracionSeg": 3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.55,
+            "lat": -33.44,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": 0
+          },
+          {
+            "lon": -68.137,
+            "lat": -16.497,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "En la peña cuentan que Violeta salió del cuarto con un cartón de caja de zapatos. Ahí estaba escrita «Gracias a la vida».",
+        "rotulo": {
+          "texto": "CAJA DE ZAPATOS",
+          "dice": "zapatos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.137,
+              -16.497
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.137,
+              -16.497
+            ],
+            "zoom": 11.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Ahí"
+          }
+        ],
+        "clave": [
+          "caja de zapatos",
+          "Gracias a la vida"
+        ],
+        "iconos": [
+          {
+            "lon": -68.137,
+            "lat": -16.51,
+            "icono": "📦",
+            "escala": 1.4,
+            "aparecerEn": "caja"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.1385,
+            "lat": -16.4965,
+            "texto": "PEÑA NAIRA",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Favre le dijo que no podía abandonar la peña: fue a Chile unas semanas y regresó a La Paz. A ella los músicos le habían regalado un charango boliviano, de quirquincho, y con él grabó las dos: la canción del que se fue y la que da las gracias.",
+        "rotulo": {
+          "texto": "CHARANGO",
+          "dice": "charango"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68.137,
+              -16.497
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.2,
+              -24.5
+            ],
+            "zoom": 4.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "grabó"
+          }
+        ],
+        "clave": [
+          "abandonar la peña",
+          "charango boliviano",
+          "da las gracias"
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.137,
+            "lat": -16.497,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": 0
+          },
+          {
+            "lon": -70.55,
+            "lat": -33.44,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Chile"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Armadillo backed Bolivian Charango 10.jpg",
+            "buscar": "Armadillo backed Bolivian Charango",
+            "pie": "CHARANGO BOLIVIANO DE QUIRQUINCHO",
+            "aparecerEn": "quirquincho",
+            "duracionSeg": 3.2,
+            "ajuste": "contenido"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "UN CHARANGO",
+            "sub": "RUN RUN Y GRACIAS A LA VIDA",
+            "tipo": "cifra",
+            "icono": "🎵",
+            "aparecerEn": "grabó",
+            "duracionSeg": 3.4
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Por esos días cambió el «aló» por ese saludo; lo contó un músico boliviano que tocó con ella. Bolivia había perdido su mar en una guerra con Chile, y ella lo decía en Santiago.",
+        "rotulo": {
+          "texto": "SU SALUDO",
+          "dice": "saludo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.55,
+              -33.44
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.4,
+              -22.3
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "mar"
+          },
+          {
+            "centro": [
+              -70.55,
+              -33.44
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Santiago"
+          }
+        ],
+        "clave": [
+          "ese saludo",
+          "músico boliviano",
+          "su mar",
+          "Santiago"
+        ],
+        "iconos": [
+          {
+            "lon": -70.55,
+            "lat": -33.15,
+            "icono": "☎️",
+            "escala": 1.4,
+            "aparecerEn": 0
+          },
+          {
+            "lon": -71.6,
+            "lat": -22.6,
+            "icono": "🌊",
+            "escala": 1.4,
+            "aparecerEn": "mar"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.55,
+            "lat": -33.44,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": 0
+          },
+          {
+            "lon": -70.4,
+            "lat": -22.6,
+            "texto": "LA COSTA QUE FUE BOLIVIANA",
+            "tipo": "region",
+            "aparecerEn": "mar"
+          }
+        ]
+      }
+    ],
+    "remate": "¿Tú habrías contestado el teléfono así?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.0,
+          -24.5
+        ],
+        "zoom": 4.6,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -68.137,
+        "lat": -16.497,
+        "texto": "RUN RUN"
+      },
+      {
+        "lon": -70.55,
+        "lat": -33.44,
+        "texto": "VIOLETA"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Interferencia (Chile), capítulo de la biografía de Violeta Parra: partida de Favre en enero de 1966, Peña Naira, viaje de mayo, charango de quirquincho y saludo telefónico",
+        "url": "https://interferencia.cl/articulos/escenas-de-la-vida-de-violeta-parra-mar-para-bolivia-habla-violeta-parra"
+      },
+      {
+        "texto": "Sol de Pando (Bolivia): testimonios de Jorge Miranda (Los Choclos) y Ernesto Cavour (Los Jairas)",
+        "url": "https://www.soldepando.com/gracias-a-la-vida/"
+      },
+      {
+        "texto": "La Tercera (2023), entrevista a la musicóloga Patricia Díaz: Favre vendió su clarinete para el pasaje; origen de Run Run",
+        "url": "https://www.latercera.com/culto/2023/10/17/la-tormentosa-historia-de-amor-de-violeta-parra-y-gilbert-favre-flechazo-discusiones-y-desamor/"
+      },
+      {
+        "texto": "Juan Pablo González (Ensayos, Universidad Nacional de Colombia, 2006): Run Run, Favre y el charango",
+        "url": "https://dialnet.unirioja.es/descarga/articulo/3130656.pdf"
+      },
+      {
+        "texto": "La Época (Bolivia, 2021): la Peña Naira y el cartón de caja de zapatos",
+        "url": "https://www.la-epoca.com.bo/2021/10/16/la-pena-naira/"
+      },
+      {
+        "texto": "Museo Violeta Parra: foto de Violeta y Favre en la Peña Naira, La Paz, 1966",
+        "url": "https://www.museovioletaparra.cl/cedoc/violeta-parra-con-gilbert-favre/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 5,
+      "centro": [
+        -69,
+        -23.5
+      ],
+      "zoomInicial": 4.5,
+      "zoomFinal": 7,
+      "paises": [
+        "Bolivia",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "run-run",
+          "puntos": [
+            [
+              -70.55,
+              -33.44
+            ],
+            [
+              -70.7,
+              -28.6
+            ],
+            [
+              -70.3,
+              -23.6
+            ],
+            [
+              -69.2,
+              -20.3
+            ],
+            [
+              -68.137,
+              -16.497
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "fue",
+          "etiqueta": "AL NORTE"
+        }
+      ]
+    }
+  }
+}

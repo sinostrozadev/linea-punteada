@@ -1,0 +1,25 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-violeta-parra-run-run-bolivia",
+  "ronda": 2,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {"gancho": 5, "claridad": 4, "ritmo_camara": 5, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4},
+  "promedio": 4.28,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "El bloqueante de la ronda 1 está resuelto: ahora Favre va a Chile unas semanas y regresa a La Paz, como cuentan Interferencia y Jorge Miranda; «por esos días» corresponde al momento en que ambos sitúan el saludo telefónico.",
+    "Releídas las fuentes: «imposible abandonar la peña» (memorias de Favre), charango de quirquincho usado en las dos canciones (Interferencia), clarinete vendido y Run Run nacida de la soledad (La Tercera), invitación, 18 de mayo y una semana (Interferencia), cartón de caja de zapatos (La Época y Leni Ballón en Sol de Pando).",
+    "La frase del teléfono depende en el fondo de un testigo (Miranda), y la voz lo dice: «lo contó un músico boliviano que tocó con ella».",
+    "Las cuatro fotos existen, con licencia y autor correctos, y muestran lo que dice el pie.",
+    "Gancho muy fuerte. No toca la muerte de Violeta ni opina sobre el reclamo marítimo."
+  ],
+  "cambios": [
+    "Recomendado, no bloquea: en la escena hoy «ese saludo» remite a una frase dicha más de un minuto antes. «Por esos días cambió el «aló» por ese saludo; lo contó un músico boliviano que tocó con ella.» → «Por esos días cambió el «aló» por «Mar para Bolivia»; lo contó un músico boliviano que tocó con ella.» Obliga a ajustar rotulo.dice y clave («ese saludo») y a quitar una palabra en otra parte (está en el tope de 230)."
+  ],
+  "maquina": {
+    "validar_guion": "OK: 230 palabras (tope), ~90,7 s estimados, título 64 caracteres",
+    "camara": "16 planos, 5,69 s/plano, 1 corte, 0 errores, 0 avisos"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-diablada-bolivia-peru-chile",
+  "ronda": 2,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {"gancho": 4, "claridad": 4, "ritmo_camara": 5, "giro": 4, "variedad": 4, "cierre": 4, "parecido_viral": 4},
+  "promedio": 4.14,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Los dos bloqueantes de la ronda 1 están resueltos: la voz da las dos mitades del punto 4 de la decisión 9.COM 10.34 (danzas no son el tema principal / expresiones compartidas) y la descripción agrega que la inscripción no implica exclusividad; «se puso a investigar» corresponde a «una investigación del periódico peruano» (Emol).",
+    "Releídas todas las fuentes: impugnación (Cooperativa, eju.tv), amenaza de La Haya, chilenas de 1983 y 1989 antes que la boliviana de 1990 (Emol), 1892 y 1904 según el INC (Emol), desfile pese a la misiva, cerca de un millar en la plaza Murillo (La Razón) y La Tirana desde Oruro en 1952 (Memoria Chilena).",
+    "«Esa vez, según la prensa, Bolivia no protestó» queda atribuido, como lo cuentan RPP y eju.tv.",
+    "Las cuatro fotos existen, con licencia y autor correctos, y muestran lo que dice el pie; son las más vistosas del lote.",
+    "Bolivia primero y Perú después, con espacio parecido y sin opinión."
+  ],
+  "cambios": [
+    "Recomendado, no bloquea: la frase de la Unesco tiene más de 30 palabras; partirla: «Años después, la Unesco reconoció también la fiesta de Puno. Pero aclaró que las danzas no eran el tema principal, y que esas expresiones las comparten los pueblos andinos.»"
+  ],
+  "maquina": {
+    "validar_guion": "OK: 226 palabras, ~92,6 s estimados (tope 95), título 66 caracteres",
+    "camara": "17 planos, 5,47 s/plano, 1 corte, 0 errores, 0 avisos"
+  }
+}

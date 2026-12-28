@@ -1,0 +1,37 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-violeta-parra-run-run-bolivia",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 5,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.29,
+  "bloqueantes": [
+    "Escenas giro y hoy: «A Favre no se lo pudo llevar… Volvió tan contenta que cambió el «aló»» cuenta un regreso sin Favre. Las dos fuentes de la frase dicen lo contrario: Interferencia, «Para alegría de su pareja, Favre decidió acompañar a los bolivianos. Durante las siguientes semanas, Los Choclos, Gilbert y Violeta actuaron en la Peña de los Parra, en la Carpa de La Reina»; Jorge Miranda (Sol de Pando), «Violeta Parra, Gilbert Favre y nosotros», casi un mes y medio en Santiago. Es justo en esas semanas cuando Miranda la oyó contestar así. Lo cierto es que Favre fue y no se quedó."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "Hechos sostenidos en las fuentes abiertas por el revisor: la frase del teléfono (biografía de Víctor Herrero y testimonio de Miranda, atribuida en la voz), clarinete vendido (La Tercera), «esposo» sin casarse, Peña Naira, viaje del 18 de mayo por una semana, cartón de caja de zapatos (La Época) y charango de quirquincho en las dos grabaciones (Interferencia).",
+    "Cavour recuerda que Run Run se empezó a componer en La Paz; la voz sigue la versión de La Tercera, válida pero no única.",
+    "Las cuatro fotos existen en Commons, con licencia y autor correctos, y muestran lo que dice el pie.",
+    "Gancho muy fuerte y pagado al final; promedio suficiente. Solo lo detiene el regreso mal contado."
+  ],
+  "cambios": [
+    "giro.texto: «A Favre no se lo pudo llevar: él ya tenía su lugar allá. Pero los músicos le regalaron un charango de quirquincho, y con ese charango boliviano grabó las dos: la canción del que se fue y la que da las gracias.» → «Favre la acompañó a Chile unas semanas, pero no se quedó: ya tenía su lugar en La Paz. A ella los músicos le habían regalado un charango de quirquincho, y con ese charango boliviano grabó las dos: la canción del que se fue y la que da las gracias.»",
+    "hoy.texto: «Volvió tan contenta que cambió el «aló» por ese saludo; lo contó un músico boliviano que tocó con ella.» → «Por esos días cambió el «aló» por ese saludo; lo contó un músico boliviano que tocó con ella.» y quitar «tan contenta» de clave.",
+    "Recomendado, no bloquea: icono 🚂 en la partida de Favre → 🎒 (ninguna fuente abierta dice que viajara en tren).",
+    "Revisar el tope de 230 palabras tras el cambio (hoy 224)."
+  ],
+  "maquina": {
+    "validar-guion": "OK: 224 palabras, ~88,9 s estimados, título 64 caracteres",
+    "camara": "16 planos, 5,58 s/plano, 1 corte, 0 errores, 0 avisos"
+  }
+}

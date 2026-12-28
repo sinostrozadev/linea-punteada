@@ -1,0 +1,666 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-diablada-bolivia-peru-chile",
+  "titulo": "Bolivia y Perú pelearon por un traje que Miss Chile usó antes 🇧🇴🇵🇪",
+  "descripcion": "En agosto de 2009, Bolivia impugnó ante Miss Universo a la candidata del Perú por desfilar con un traje de diablada. Para Bolivia, el traje es del Carnaval de Oruro, reconocido por la Unesco en 2001. Para Perú, la danza también es suya: se baila en la Candelaria de Puno, y su Instituto Nacional de Cultura citó una comparsa de 1892, anterior a la diablada fundada en Oruro en 1904. El diario El Comercio de Lima halló que las primeras en llevar el traje al certamen fueron dos chilenas, en 1983 y 1989. En 2014 la Unesco inscribió la fiesta de Puno: aclaró que la música y las danzas no eran el tema principal, que esas expresiones las comparten las comunidades andinas y que la inscripción no implica exclusividad. ¿Dónde viste bailar la diablada?\n\nFuentes:\n- Emol (2009): https://www.emol.com/noticias/internacional/detalle/detallenoticias.asp?idnoticia=371622\n- RPP (Perú, 2009): https://rpp.pe/lima/actualidad/traje-de-la-diablada-tambien-fue-usado-por-chilenas-en-miss-universo-noticia-201443\n- Cooperativa (2009): https://www.cooperativa.cl/noticias/magazine/tendencias/concursos-de-belleza/bolivia-impugno-participacion-de-la-representante-peruana-en-miss/2009-08-14/122447.html\n- La Razón, vía eju.tv (Bolivia, 2009): https://eju.tv/?p=39781\n- Unesco: https://ich.unesco.org/es/RL/el-carnaval-de-oruro-00003\n- Unesco, decisión 9.COM 10.34 (2014): https://ich.unesco.org/en/decisions/9.COM/10.34\n- Memoria Chilena: https://www.memoriachilena.gob.cl/602/w3-article-92445.html\n\nImágenes: Wikimedia Commons. Oruro 2009, bjaglin (CC BY 2.0); Oruro 1970, OEA (CC0); Puno 2013, Ciudades (CC BY 3.0); La Tirana 2013, Santiago Times (CC BY 2.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#diablada",
+    "#historia",
+    "#bolivia",
+    "#peru",
+    "#chile",
+    "#missuniverso"
+  ],
+  "comentario": "¿Qué baile no puede faltar en la fiesta de tu pueblo?",
+  "props": {
+    "id": "2026-12-27-frontera-diablada-bolivia-peru-chile",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "ORURO, PUNO, LA TIRANA — EL TRAJE",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "En 2009, Bolivia impugnó a Miss Perú en Miss Universo por un traje de diabla que unas chilenas ya habían usado antes.",
+      "rotulo": "¿DE QUIÉN ES?",
+      "planos": [
+        {
+          "centro": [
+            -69.5,
+            -17.2
+          ],
+          "zoom": 5.0,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -68.9,
+            -17.0
+          ],
+          "zoom": 6.2,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "traje"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "BO",
+          "lon": -65.2,
+          "lat": -17.2,
+          "mirar": [
+            -70.02,
+            -15.84
+          ],
+          "expresion": "enojo",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "PE",
+          "lon": -72.6,
+          "lat": -13.6,
+          "mirar": [
+            -67.115,
+            -17.967
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Diablada - Carnaval 2009 at Oruro.jpg",
+          "buscar": "Diablada Carnaval Oruro 2009",
+          "pie": "MÁSCARA DE DIABLADA · ORURO, 2009",
+          "aparecerEn": "traje",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "Miss Perú",
+        "Miss Universo",
+        "traje de diabla",
+        "chilenas"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "El traje viene de la diablada: gente con máscara de cuernos que baila la pelea de los diablos contra el arcángel Miguel. En Oruro, Bolivia, es el baile principal del Carnaval.",
+        "rotulo": {
+          "texto": "DIABLADA",
+          "dice": "diablada"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.115,
+              -17.967
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -67.115,
+              -17.967
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Oruro"
+          }
+        ],
+        "clave": [
+          "diablada",
+          "arcángel Miguel",
+          "Oruro",
+          "Carnaval"
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Diablada in the Carnival of Oruro - Bolivia (1970).jpg",
+            "buscar": "Diablada Carnival of Oruro 1970",
+            "pie": "DIABLADA EN EL CARNAVAL DE ORURO · 1970",
+            "aparecerEn": "baila",
+            "duracionSeg": 3.2,
+            "ajuste": "contenido"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -67.115,
+            "lat": -17.967,
+            "texto": "ORURO",
+            "tipo": "pin",
+            "aparecerEn": 0
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -67.4,
+            "lat": -18.25,
+            "icono": "🎭",
+            "escala": 1.2,
+            "aparecerEn": "Carnaval"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Por eso Bolivia dijo que ese traje era suyo. La Unesco ya había reconocido su Carnaval, con la diablada adentro, y el ministro de Culturas amenazó con llevar a Perú a La Haya.",
+        "rotulo": {
+          "texto": "ES NUESTRO",
+          "dice": "suyo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -67.6,
+              -17.3
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.13,
+              -16.5
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "ministro"
+          }
+        ],
+        "clave": [
+          "era suyo",
+          "Unesco",
+          "La Haya"
+        ],
+        "tarjetas": [
+          {
+            "texto": "2001",
+            "sub": "UNESCO: CARNAVAL DE ORURO",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "Unesco",
+            "duracionSeg": 3.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -67.115,
+            "lat": -17.967,
+            "texto": "ORURO",
+            "tipo": "pin",
+            "aparecerEn": 0
+          },
+          {
+            "lon": -68.13,
+            "lat": -16.5,
+            "texto": "LA PAZ",
+            "tipo": "pin",
+            "aparecerEn": "ministro"
+          },
+          {
+            "texto": "SEGÚN BOLIVIA",
+            "tipo": "contexto",
+            "aparecerEn": "suyo"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -68.13,
+            "lat": -16.72,
+            "icono": "⚖️",
+            "escala": 1.2,
+            "aparecerEn": "Haya"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Perú contestó que también era suyo. En Puno la bailan para la Virgen de la Candelaria, y su Instituto Nacional de Cultura citó una comparsa de 1892, más vieja que la primera fundada en Oruro.",
+        "rotulo": {
+          "texto": "TAMBIÉN MÍO",
+          "dice": "también"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.02,
+              -15.84
+            ],
+            "zoom": 7.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.02,
+              -15.84
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Candelaria"
+          },
+          {
+            "centro": [
+              -68.7,
+              -16.9
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "vieja"
+          }
+        ],
+        "clave": [
+          "Puno",
+          "Candelaria",
+          "1892"
+        ],
+        "fuenteEnVoz": true,
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Diablada peruana.JPG",
+            "buscar": "Diablada Candelaria Puno 2013",
+            "pie": "FIESTA DE LA CANDELARIA · PUNO, 2013",
+            "aparecerEn": "bailan",
+            "duracionSeg": 3.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.02,
+            "lat": -15.84,
+            "texto": "PUNO",
+            "tipo": "pin",
+            "aparecerEn": 0
+          },
+          {
+            "lon": -67.115,
+            "lat": -17.967,
+            "texto": "ORURO",
+            "tipo": "pin",
+            "aparecerEn": "vieja"
+          },
+          {
+            "texto": "SEGÚN PERÚ",
+            "tipo": "contexto",
+            "aparecerEn": 0,
+            "desaparecerEn": "Puno"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1892 Y 1904",
+            "sub": "PUNO Y ORURO, SEGÚN PERÚ",
+            "tipo": "cifra",
+            "icono": "🎭",
+            "aparecerEn": "1892",
+            "duracionSeg": 3
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Miss Perú desfiló igual, con cuernos y capa. La Paz le respondió bailando: casi mil bailarines y músicos llenaron la plaza Murillo.",
+        "rotulo": {
+          "texto": "CASI MIL",
+          "dice": "mil"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.6,
+              -14.2
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -68.13,
+              -16.5
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Paz"
+          }
+        ],
+        "clave": [
+          "desfiló igual",
+          "bailando",
+          "plaza Murillo"
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.13,
+            "lat": -16.5,
+            "texto": "PLAZA MURILLO",
+            "tipo": "pin",
+            "aparecerEn": "Paz"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -72.6,
+            "lat": -14.2,
+            "icono": "👑",
+            "escala": 1.4,
+            "aparecerEn": "Miss"
+          },
+          {
+            "lon": -68.32,
+            "lat": -16.62,
+            "icono": "🎺",
+            "escala": 1.1,
+            "aparecerEn": "músicos"
+          },
+          {
+            "lon": -67.95,
+            "lat": -16.62,
+            "icono": "🎭",
+            "escala": 1.1,
+            "aparecerEn": "bailarines"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Y un diario de Lima se puso a investigar. Las primeras en llevar ese traje a Miss Universo fueron chilenas, en los ochenta. Esa vez, según la prensa, Bolivia no protestó. En Chile también se baila: a La Tirana llegó desde Oruro.",
+        "rotulo": {
+          "texto": "CHILENAS",
+          "dice": "chilenas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -71.6,
+              -17.6
+            ],
+            "zoom": 5.3,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.657,
+              -20.337
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "baila"
+          },
+          {
+            "centro": [
+              -68.4,
+              -19.2
+            ],
+            "zoom": 6.9,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "llegó"
+          }
+        ],
+        "clave": [
+          "chilenas",
+          "no protestó",
+          "La Tirana",
+          "Oruro"
+        ],
+        "banderas": [
+          {
+            "pais": "CL",
+            "lon": -69.4,
+            "lat": -22.6,
+            "mirar": "camara",
+            "expresion": "sorpresa",
+            "escala": 1,
+            "aparecerEn": "chilenas"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "1983 Y 1989",
+            "sub": "MISS CHILE, CON TRAJE DE DIABLADA",
+            "tipo": "cifra",
+            "icono": "👑",
+            "aparecerEn": "Universo",
+            "duracionSeg": 3.4
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Diablos Suertos (9321042397).jpg",
+            "buscar": "La Tirana diablos sueltos 2013",
+            "pie": "DIABLOS SUELTOS · LA TIRANA, CHILE, 2013",
+            "aparecerEn": "baila",
+            "duracionSeg": 3.2,
+            "ajuste": "contenido"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -69.657,
+            "lat": -20.337,
+            "texto": "LA TIRANA",
+            "tipo": "pin",
+            "aparecerEn": "Tirana"
+          },
+          {
+            "lon": -67.115,
+            "lat": -17.967,
+            "texto": "ORURO",
+            "tipo": "pin",
+            "aparecerEn": "Oruro"
+          }
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Años después, la Unesco reconoció también la fiesta de Puno, pero aclaró que las danzas no eran el tema principal, y que esas expresiones las comparten los pueblos andinos de la región.",
+        "rotulo": {
+          "texto": "COMPARTIDO",
+          "dice": "comparten"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.02,
+              -15.84
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.3,
+              -17.6
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "comparten"
+          }
+        ],
+        "clave": [
+          "fiesta de Puno",
+          "no eran el tema principal",
+          "comparten"
+        ],
+        "tarjetas": [
+          {
+            "texto": "2014",
+            "sub": "UNESCO: CANDELARIA DE PUNO",
+            "tipo": "cifra",
+            "icono": "📜",
+            "aparecerEn": "Unesco",
+            "duracionSeg": 3.2
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.02,
+            "lat": -15.84,
+            "texto": "PUNO",
+            "tipo": "pin",
+            "aparecerEn": 0
+          },
+          {
+            "lon": -67.115,
+            "lat": -17.967,
+            "texto": "ORURO",
+            "tipo": "pin",
+            "aparecerEn": "comparten"
+          },
+          {
+            "lon": -69.657,
+            "lat": -20.337,
+            "texto": "LA TIRANA",
+            "tipo": "pin",
+            "aparecerEn": "comparten"
+          }
+        ]
+      }
+    ],
+    "remate": "Entonces, ¿un traje puede ser de un solo país?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.3,
+          -17.6
+        ],
+        "zoom": 5.5,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -67.115,
+        "lat": -17.967,
+        "texto": "ORURO"
+      },
+      {
+        "lon": -70.02,
+        "lat": -15.84,
+        "texto": "PUNO"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Emol (2009): El Comercio de Lima comprobó que las primeras en llevar el traje de diablada a Miss Universo fueron chilenas (1983 y 1989); versiones de Groux y Bákula",
+        "url": "https://www.emol.com/noticias/internacional/detalle/detallenoticias.asp?idnoticia=371622"
+      },
+      {
+        "texto": "RPP (Perú, 2009): las dos Miss Chile y la falta de demanda en esos años",
+        "url": "https://rpp.pe/lima/actualidad/traje-de-la-diablada-tambien-fue-usado-por-chilenas-en-miss-universo-noticia-201443"
+      },
+      {
+        "texto": "Cooperativa (2009): Bolivia impugna a Miss Perú ante Miss Universo",
+        "url": "https://www.cooperativa.cl/noticias/magazine/tendencias/concursos-de-belleza/bolivia-impugno-participacion-de-la-representante-peruana-en-miss/2009-08-14/122447.html"
+      },
+      {
+        "texto": "La Razón, vía eju.tv (Bolivia, 2009): cerca de un millar de bailarines y músicos en la plaza Murillo",
+        "url": "https://eju.tv/?p=39781"
+      },
+      {
+        "texto": "Unesco: Carnaval de Oruro, 2001 y 2008",
+        "url": "https://ich.unesco.org/es/RL/el-carnaval-de-oruro-00003"
+      },
+      {
+        "texto": "Unesco, decisión 9.COM 10.34 (2014): Candelaria de Puno",
+        "url": "https://ich.unesco.org/en/decisions/9.COM/10.34"
+      },
+      {
+        "texto": "Memoria Chilena: la diablada llegó a La Tirana en 1952 desde Oruro",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-92445.html"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 2,
+      "centro": [
+        -69.5,
+        -17.2
+      ],
+      "zoomInicial": 5,
+      "zoomFinal": 7,
+      "paises": [
+        "Bolivia",
+        "Peru",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "oruro-tirana",
+          "puntos": [
+            [
+              -67.115,
+              -17.967
+            ],
+            [
+              -68.3,
+              -18.9
+            ],
+            [
+              -69.2,
+              -19.8
+            ],
+            [
+              -69.657,
+              -20.337
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 5,
+          "dice": "llegó",
+          "etiqueta": "1952"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-diablada-bolivia-peru-chile",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 5,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "bloqueantes": [
+    "Escena hoy: «con una nota al margen: esas expresiones las comparten los pueblos andinos» cita la mitad de una frase. El mismo punto de la decisión 9.COM 10.34 empieza diciendo que la música, las danzas y las artesanías no son el tema principal de la inscripción. Es el argumento de Bolivia (Correo del Sur, 2025) y callarlo hace creer que la Unesco reconoció la diablada de Puno. Tampoco es una nota al margen: es un punto de la decisión. En una disputa van las dos versiones.",
+    "Escena giro: «un diario de Lima revisó las fotos viejas» no tiene respaldo. Emol dice que El Comercio lo «comprobó» en «una investigación»; las fotos que cita RPP son capturas de la página de Miss Chile."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "Hechos sostenidos en las fuentes abiertas por el revisor: impugnación (Cooperativa), amenaza de La Haya, chilenas de 1983 y 1989, 1892 y 1904 según Bákula (Emol), desfile del 11-08-2009 (eju.tv), cerca de un millar en la plaza Murillo (La Razón) y llegada a La Tirana desde Oruro en 1952 (Memoria Chilena).",
+    "Las cuatro fotos existen en Commons, con licencia y autor correctos. La de La Tirana muestra «diablos sueltos», que bailan solos y no en una diablada: el pie lo dice, pero la voz habla de la diablada.",
+    "Buen equilibrio entre Bolivia y Perú, giro con hecho comprobado y remate que divide opiniones."
+  ],
+  "cambios": [
+    "hoy.texto: «Años después, la Unesco reconoció también la fiesta de Puno, con una nota al margen: esas expresiones las comparten los pueblos andinos de la región.» → «Años después, la Unesco reconoció también la fiesta de Puno, pero aclaró que las danzas no eran el tema principal, y que esas expresiones las comparten los pueblos andinos de la región.» (y la misma aclaración en la descripción)",
+    "giro.texto: «Y un diario de Lima revisó las fotos viejas.» → «Y un diario de Lima se puso a investigar.»",
+    "Recomendado, no bloquea: «Esa vez no hubo demanda.» → «Esa vez Bolivia no protestó.» (tampoco consta que en 2009 llegara a demandar: hubo impugnación y amenaza; eju.tv dice «no entablaran demanda o no protestaran al menos»).",
+    "Recomendado, no bloquea: «mostró una comparsa de 1892» → «citó una comparsa de 1892» (es la versión peruana, no un hecho probado).",
+    "Recomendado, no bloquea: «casi mil diablos y músicos» → «casi mil bailarines y músicos» (es lo que dice La Razón)."
+  ],
+  "maquina": {
+    "validar-guion": "OK: 216 palabras, ~88,6 s estimados, título 66 caracteres",
+    "camara": "17 planos, 5,24 s/plano, 1 corte, 0 errores, 0 avisos"
+  }
+}
