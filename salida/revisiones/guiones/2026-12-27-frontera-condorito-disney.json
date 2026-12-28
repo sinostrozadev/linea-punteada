@@ -1,0 +1,41 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-condorito-disney",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 5,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 3,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Hechos contrastados y fieles: origen como «desagravio», huemul y cóndor, ojotas y Okey 6-08-1949 (Memoria Chilena); gaucho Goofy y estreno en 1942 (D23); una semana en Chile, cuento previo del avión correo, Aconcagua, Mendoza y una sola postal (Korkis, MousePlanet); chicha, caballo y «perfecto huaso» (BioBioChile); la gallina y la cárcel (La Gaceta, Wikipedia); primer monumento fuera de Chile (DIRAC); reclamo de Lima Gris.",
+    "No hallé una estatua anterior fuera de Chile ni noticia de que la de Barranco se haya retirado; tampoco una confirmación de 2026 de que siga ahí.",
+    "La salida del cine es testimonio único de Miguel Ortiz, dibujante de Condorito, con fechas confusas: habla de la première de Los tres caballeros. La voz lo atribuye y no nombra la película: aceptable, no endurecer.",
+    "Imágenes: las 4 existen con la licencia y el autor declarados y muestran lo que dice el pie; no se usa la figura de Condorito ni material de Disney.",
+    "Gancho muy fuerte (dos marcas conocidas, paradoja completa en 23 palabras). Lo más flojo es el giro: Lima es una coda, no una inversión. Promedio justo en el umbral (28/7 = 4,0)."
+  ],
+  "cambios": [
+    "Opcional. Gancho: «Y eso que Disney había bailado cueca aquí.» → «Y eso que Disney había bailado cueca en Chile.» (el narrador no se sitúa en un país)",
+    "Opcional. Giro: «Su primera estatua fuera de Chile está en Lima, frente al mar.» → «Su primera estatua fuera de Chile se inauguró en Lima, frente al mar.» (no depende de que siga instalada)"
+  ],
+  "maquina": {
+    "validar_guion": "213 palabras, ~91,2 s estimados sin contar vozRitmo, título 65 chars, schema+fórmula+cámara OK",
+    "camara": "15 planos en 91,6 s, 6,11 s/plano, 1 corte, 0 errores, 0 avisos"
+  },
+  "fuentes_revisor": [
+    "https://www.memoriachilena.gob.cl/602/w3-article-3343.html",
+    "https://www.latercera.com/que-pasa/noticia/mis-conversaciones-con-pepo-y-la-historia-de-como-se-hizo-dibujante/770750/",
+    "https://mouseplanet.com/pedro-and-planes/4112/",
+    "https://www.dirac.gob.cl/condorito-celebra-sus-75-anos-con-inauguracion-de-escultura-en-peru",
+    "https://limagris.com/alcaldesa-de-barranco-jessica-vargas-impone-escultura-de-condorito/"
+  ]
+}

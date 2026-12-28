@@ -1,0 +1,586 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-condorito-disney",
+  "titulo": "Disney dibujó a Chile como un avioncito. Pepo creó a Condorito 🇨🇱",
+  "descripcion": "En Saludos Amigos (1942), la película que Disney hizo tras su gira por Sudamérica, Goofy es gaucho en la pampa y Donald pasea por el Titicaca. A Chile le tocó Pedro, un avioncito que cruza los Andes a buscar el correo a Mendoza. El dibujante René Ríos, Pepo, sintió que eso no representaba al país y creó a Condorito, publicado el 6 de agosto de 1949. Hoy tiene estatua en Lima, no sin reclamos.\n\nFuentes:\n- Memoria Chilena (Biblioteca Nacional), Condorito: https://www.memoriachilena.gob.cl/602/w3-article-3343.html\n- La Tercera (2019), Miguel Ortiz: https://www.latercera.com/que-pasa/noticia/mis-conversaciones-con-pepo-y-la-historia-de-como-se-hizo-dibujante/770750/\n- BioBioChile (2019), visita de Disney: https://www.biobiochile.cl/noticias/espectaculos-y-tv/cine-y-series/2019/07/21/un-perfect-chilean-huaso-la-desconocida-visita-que-walt-disney-realizo-a-chile-en-1941.shtml\n- MousePlanet, Jim Korkis: https://mouseplanet.com/pedro-and-planes/4112/\n- The Walt Disney Family Museum: https://www.waltdisney.org/blog/walt-and-goodwill-tour\n- D23, Saludos Amigos: https://d23.com/a-to-z/saludos-amigos-film/\n- La Gaceta (Tucumán): https://www.lagaceta.com.ar/nota/1165820/sociedad/exijo-explicacion.html\n- DIRAC, Cancillería de Chile (2024): https://www.dirac.gob.cl/condorito-celebra-sus-75-anos-con-inauguracion-de-escultura-en-peru\n- Lima Gris (2024): https://limagris.com/alcaldesa-de-barranco-jessica-vargas-impone-escultura-de-condorito/\n\nImágenes de Wikimedia Commons: «Disney en casa Molina Campos» (1941, dominio público, copia retocada); Aconcagua desde un avión, Carlos Teixidor Cadenas (CC BY 4.0); cóndor en Farellones, Charles J. Sharp (CC BY-SA 4.0); «Playas de Barranco», Wasiwatana (CC BY-SA 4.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#condorito",
+    "#disney",
+    "#chile",
+    "#argentina",
+    "#historia"
+  ],
+  "comentario": "¿Qué chiste de Condorito se repetía en tu casa?",
+  "props": {
+    "id": "2026-12-27-frontera-condorito-disney",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/i5XhbhB_nCY",
+    "cabecera": "CHILE — EL AVIONCITO DE DISNEY",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "Condorito nació de un enojo con Disney: en su película de 1942, Argentina fue un gaucho y Chile, un avioncito rumbo a Mendoza. Y eso que Disney había bailado cueca en Chile.",
+      "rotulo": "CONDORITO",
+      "planos": [
+        {
+          "centro": [
+            -69.3,
+            -34.2
+          ],
+          "zoom": 5.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -69.7,
+            -33.1
+          ],
+          "zoom": 7.6,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "avioncito"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "CL",
+          "lon": -71.6,
+          "lat": -35.6,
+          "mirar": [
+            -66,
+            -34.2
+          ],
+          "expresion": "sorpresa",
+          "escala": 0.95,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "AR",
+          "lon": -66.6,
+          "lat": -34.6,
+          "mirar": [
+            -71,
+            -35
+          ],
+          "expresion": "normal",
+          "escala": 0.95,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -68.84,
+          "lat": -32.89,
+          "texto": "MENDOZA",
+          "tipo": "pin",
+          "aparecerEn": "Mendoza",
+          "quedarse": 0
+        }
+      ],
+      "iconos": [
+        {
+          "lon": -69.9,
+          "lat": -33.2,
+          "icono": "✈️",
+          "escala": 1,
+          "aparecerEn": "avioncito"
+        }
+      ],
+      "clave": [
+        "Disney",
+        "1942",
+        "gaucho",
+        "avioncito",
+        "cueca"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "El año anterior, Walt Disney recorrió Sudamérica buscando ideas. En Argentina bailó folclore. En un campo cerca de Santiago montó a caballo, tomó chicha y se declaró un perfecto huaso.",
+        "rotulo": {
+          "texto": "EL HUASO",
+          "dice": "huaso"
+        },
+        "planos": [
+          {
+            "centro": [
+              -66,
+              -34.6
+            ],
+            "zoom": 5.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.73,
+              -33.36
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "campo"
+          }
+        ],
+        "clave": [
+          "folclore",
+          "chicha",
+          "perfecto huaso"
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.73,
+            "lat": -33.36,
+            "texto": "QUILICURA",
+            "tipo": "pin",
+            "aparecerEn": "campo"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Disney en casa molina campos 1941.jpg",
+            "buscar": "Walt Disney Molina Campos 1941",
+            "pie": "DISNEY EN ARGENTINA · 1941 (FOTO RETOCADA)",
+            "aparecerEn": "folclore",
+            "duracionSeg": 3,
+            "ajuste": "contenido"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.73,
+            "lat": -33.3,
+            "icono": "🐎",
+            "escala": 1,
+            "aparecerEn": "montó"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Pero en una semana su equipo no encontró historia para Chile. Entonces desempolvaron un cuento que ya tenían, el de un avión de correo. Y le pusieron de montaña el Aconcagua, que está en Argentina.",
+        "rotulo": {
+          "texto": "ACONCAGUA",
+          "dice": "Aconcagua"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.01,
+              -32.65
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "montaña"
+          }
+        ],
+        "clave": [
+          "una semana",
+          "avión de correo",
+          "Aconcagua"
+        ],
+        "tarjetas": [
+          {
+            "texto": "1 SEMANA",
+            "sub": "EN CHILE · 1941",
+            "tipo": "cifra",
+            "icono": "🗓️",
+            "aparecerEn": "semana",
+            "duracionSeg": 3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.01,
+            "lat": -32.65,
+            "texto": "ACONCAGUA",
+            "tipo": "pin",
+            "aparecerEn": "Aconcagua"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:2. El Aconcagua nevado desde un avión. Cordillera de los Andes. Argentina.jpg",
+            "buscar": "Aconcagua desde un avión",
+            "pie": "EL ACONCAGUA DESDE UN AVIÓN · 2026",
+            "aparecerEn": "Aconcagua",
+            "duracionSeg": 3.4
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Pedro, el avioncito, cruza los Andes, recoge el correo en Mendoza y casi no vuelve. ¿Qué traía? Una postal.",
+        "rotulo": {
+          "texto": "UNA POSTAL",
+          "dice": "postal"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.8,
+              -33.1
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "vuelve"
+          }
+        ],
+        "clave": [
+          "los Andes",
+          "Mendoza",
+          "Una postal"
+        ],
+        "etiquetas": [
+          {
+            "lon": -68.84,
+            "lat": -32.89,
+            "texto": "MENDOZA",
+            "tipo": "pin",
+            "aparecerEn": "Mendoza"
+          },
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "vuelve"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.62,
+            "icono": "✉️",
+            "escala": 1,
+            "aparecerEn": "postal"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Al dibujante René Ríos, Pepo, no le hizo ninguna gracia. Un colega contó que salió del cine antes del final. Después pensó en el escudo chileno: un huemul y un cóndor.",
+        "rotulo": {
+          "texto": "PEPO",
+          "dice": "Pepo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 9.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 10.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "escudo"
+          }
+        ],
+        "clave": [
+          "Pepo",
+          "antes del final",
+          "un cóndor"
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -33.42,
+            "icono": "🎬",
+            "escala": 1,
+            "aparecerEn": "cine"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Andean condor (Vultur gryphus) male in flight Farellones.jpg",
+            "buscar": "Andean condor in flight Farellones",
+            "pie": "CÓNDOR EN FARELLONES, CHILE",
+            "aparecerEn": "cóndor",
+            "duracionSeg": 3.2
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Eligió el cóndor, lo bajó de la cordillera y le puso ojotas. Condorito apareció en agosto de 1949. En su primera historieta roba una gallina, se arrepiente y termina preso.",
+        "rotulo": {
+          "texto": "1949",
+          "dice": "1949"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.3,
+              -33.45
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 8.9,
+            "entrada": "paneo",
+            "deriva": 0.4,
+            "en": "apareció"
+          }
+        ],
+        "clave": [
+          "ojotas",
+          "agosto de 1949",
+          "una gallina",
+          "preso"
+        ],
+        "tarjetas": [
+          {
+            "texto": "AGOSTO 1949",
+            "sub": "REVISTA OKEY N.º 1",
+            "tipo": "cifra",
+            "icono": "📰",
+            "aparecerEn": "agosto",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.72,
+            "lat": -33.42,
+            "icono": "🐔",
+            "escala": 1,
+            "aparecerEn": "gallina"
+          },
+          {
+            "lon": -70.58,
+            "lat": -33.42,
+            "icono": "⛓️",
+            "escala": 1,
+            "aparecerEn": "preso"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Ese cóndor llegó más lejos que el avioncito. Su primera estatua fuera de Chile se inauguró en Lima, frente al mar. Pero una revista limeña reclamó: el personaje no representa al barrio.",
+        "rotulo": {
+          "texto": "LIMA",
+          "dice": "Lima"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.5,
+              -23
+            ],
+            "zoom": 4.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -77.02,
+              -12.15
+            ],
+            "zoom": 9.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Lima"
+          }
+        ],
+        "clave": [
+          "fuera de Chile",
+          "Lima",
+          "no representa"
+        ],
+        "areas": [
+          {
+            "pais": "Peru",
+            "color": "amarillo",
+            "trama": "plena",
+            "aparecerEn": "avioncito",
+            "quedarse": "siempre"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.02,
+            "lat": -12.15,
+            "texto": "BARRANCO · LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Lima"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Playas de Barranco.jpg",
+            "buscar": "Playas de Barranco Lima",
+            "pie": "VISTA DESDE EL MALECÓN SOUZA · BARRANCO",
+            "aparecerEn": "mar",
+            "duracionSeg": 3.2
+          }
+        ]
+      }
+    ],
+    "remate": "¿Condorito retrata bien a los chilenos?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -69.5,
+          -29
+        ],
+        "zoom": 4.2,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72.5,
+        "lat": -37,
+        "texto": "¿SÍ?"
+      },
+      {
+        "lon": -66,
+        "lat": -27,
+        "texto": "¿NO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena (Biblioteca Nacional), Condorito: Pepo lo concibió tras ver las películas de Disney; Pedrito «no encarnaba el alma nacional»; huemul y cóndor del escudo; Okey n.º 1, 6-08-1949",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-3343.html"
+      },
+      {
+        "texto": "La Tercera (2019), Miguel Ortiz: Pepo salió «muy molesto» de la sala antes de que terminara la película",
+        "url": "https://www.latercera.com/que-pasa/noticia/mis-conversaciones-con-pepo-y-la-historia-de-como-se-hizo-dibujante/770750/"
+      },
+      {
+        "texto": "BioBioChile (2019), visita de Disney: 1941, fundo de Quilicura, chicha, cueca y «perfecto chilean huaso», citando a F. Purcell y el Diario Ilustrado",
+        "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/cine-y-series/2019/07/21/un-perfect-chilean-huaso-la-desconocida-visita-que-walt-disney-realizo-a-chile-en-1941.shtml"
+      },
+      {
+        "texto": "MousePlanet, Jim Korkis: el equipo no halló material suficiente en Chile y adaptó un cuento ya escrito; Aconcagua, Mendoza y la postal",
+        "url": "https://mouseplanet.com/pedro-and-planes/4112/"
+      },
+      {
+        "texto": "The Walt Disney Family Museum: el grupo en Santiago del 29 de septiembre al 4 de octubre de 1941",
+        "url": "https://www.waltdisney.org/blog/walt-and-goodwill-tour"
+      },
+      {
+        "texto": "D23, Saludos Amigos: estreno en Río el 24-08-1942; Goofy gaucho y el avión Pedro",
+        "url": "https://d23.com/a-to-z/saludos-amigos-film/"
+      },
+      {
+        "texto": "La Gaceta (Tucumán): la primera andanza, la gallina y la cárcel",
+        "url": "https://www.lagaceta.com.ar/nota/1165820/sociedad/exijo-explicacion.html"
+      },
+      {
+        "texto": "DIRAC, Cancillería de Chile (2024): primer monumento de Condorito fuera de Chile, malecón Souza, Barranco",
+        "url": "https://www.dirac.gob.cl/condorito-celebra-sus-75-anos-con-inauguracion-de-escultura-en-peru"
+      },
+      {
+        "texto": "Lima Gris (2024): crítica a la escultura, «no representa la identidad cultural de la comarca»",
+        "url": "https://limagris.com/alcaldesa-de-barranco-jessica-vargas-impone-escultura-de-condorito/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 9,
+      "centro": [
+        -69.3,
+        -34.2
+      ],
+      "zoomInicial": 5.2,
+      "zoomFinal": 7.6,
+      "paises": [
+        "Chile",
+        "Argentina",
+        "Peru"
+      ],
+      "lineas": [
+        {
+          "id": "correo",
+          "puntos": [
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -70.3,
+              -33.0
+            ],
+            [
+              -69.6,
+              -32.75
+            ],
+            [
+              -68.84,
+              -32.89
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "cruza",
+          "etiqueta": "EL CORREO"
+        }
+      ]
+    }
+  }
+}
