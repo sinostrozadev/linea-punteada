@@ -1,0 +1,34 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-che-guevara-moto-chile",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 5,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Todo el relato chileno contrastado con el texto completo del diario (traducción inglesa, Ocean Press): mecánico y baile en Lautaro, incendio y gato, «Little Che and Big Che (Alberto and I)», seis meses sin barco a Isla de Pascua, «it's occupied», olor insoportable, «clean the famous toilet», una manta de las suyas y «one of the coldest times in my life». Además La Tercera 2002 y 2024 (expertos en El Austral de Temuco, San Antonio, Arica).",
+    "Discrepancias menores: La Tercera 2002 habla de la esposa de un parroquiano y de 12 horas encerrados; el diario, que es la fuente primaria, dice mecánico y de mediodía a las 5. La voz sigue al diario y no da la duración.",
+    "El matrimonio del desierto era comunista y el hombre venía de tres meses preso; la voz dice «obreros sin trabajo», que es cierto pero incompleto. No bloquea; no tapar el dato si preguntan en comentarios.",
+    "Gancho con persona conocidísima, lugar y paradoja física en la primera frase; el remate del baño es un giro con humor y sin opinión política.",
+    "Imágenes miradas: la Norton del museo (el pie no la presenta como la original), cuartel de Los Ángeles, bahía de Valparaíso y mina muestran lo que dice el pie; licencias PD, CC BY y CC BY-SA correctas."
+  ],
+  "cambios": [
+    "Opcional, hoy: «Salió por Arica sin moto, pero con apodo: en Los Ángeles, Granado era el Che Chico y él, el Che Grande.» → «Salió por Arica sin moto, pero con apodo: en Los Ángeles los llamaban el Che Chico, a Granado, y el Che Grande, a él.»",
+    "Está en el tope de 230 palabras: si se cambia algo, no sumar."
+  ],
+  "maquina": {
+    "validar_guion": "230 palabras, ~92,8 s, título 63, schema+fórmula+cámara OK",
+    "camara": "17 planos, 5,48 s/plano, 0 errores, 0 avisos"
+  }
+}

@@ -1,0 +1,552 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-jaivas-machu-picchu",
+  "titulo": "Los Jaivas subieron un piano a Machu Picchu en helicóptero 🇨🇱🇵🇪",
+  "descripcion": "En septiembre de 1981, Los Jaivas, de Viña del Mar, filmaron en Machu Picchu el programa de televisión de su disco Alturas de Macchu Picchu, con versos de Pablo Neruda. La idea fue del productor peruano Daniel Camino, lo hicieron un canal de Chile y uno del Perú, y lo presentó Mario Vargas Llosa. En 1981 la música iba grabada; en vivo la tocaron ahí en julio de 2011, para el centenario de la expedición de Hiram Bingham.\n\nFuentes:\n- Memoria Chilena (Biblioteca Nacional), Alturas de Macchu Picchu: https://www.memoriachilena.gob.cl/602/w3-article-94818.html\n- Marca Chile (Fundación Imagen de Chile), Los Jaivas: https://www.marcachile.cl/somos-chile/los-jaivas/\n- La Tercera (2021): https://www.latercera.com/culto/2021/10/11/como-era-machu-picchu-cuando-los-jaivas-tocaron-su-mitico-disco-en-1981/\n- 13Rec, Canal 13 (2026), 45 años del documental: https://www.13.cl/rec/articulos/a-45-anos-de-su-estreno-13rec-volvera-a-emitir-el-historico-documental-de-los-jaivas\n- Canal 13, Only Comparini: https://www.13.cl/c/programas/only-comparini/capitulos/alturas-de-macchu-picchu-el-dia-en-que-los-jaivas-contaron-en\n- Ministerio de las Culturas de Chile (7-07-2011): https://www.cultura.gob.cl/ministra/ministro-de-cultura-en-peru-el-centenario-del-descubrimiento-de-machu-picchu-no-hubiera-sido-lo-mismo-sin-los-jaivas/\n- La República (Lima, 2011): https://larepublica.pe/cultural/551166-los-jaivas-le-rendiran-tributo-a-machu-picchu\n\nImágenes de Wikimedia Commons: Pablo Neruda, 1956, Biblioteca del Congreso Nacional de Chile (CC BY 3.0 CL); «Machu Picchu (1981) 08» y «25», LBM1948 (CC BY-SA 4.0); «Machu Picchu August 2025», Kline (CC BY-SA 4.0).\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "hashtags": [
+    "#shorts",
+    "#machupicchu",
+    "#losjaivas",
+    "#neruda",
+    "#peru",
+    "#chile"
+  ],
+  "comentario": "Si pudieras poner una sola canción al llegar a Machu Picchu, ¿cuál sería?",
+  "props": {
+    "id": "2026-12-27-frontera-jaivas-machu-picchu",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/i5XhbhB_nCY",
+    "cabecera": "MACHU PICCHU — EL PIANO CHILENO",
+    "acento": "coral",
+    "gancho": {
+      "texto": "En 1981, un piano llegó a Machu Picchu en helicóptero: una banda chilena iba a tocar ahí versos de un chileno. Eran Los Jaivas, y el poeta, Neruda.",
+      "rotulo": "MACHU PICCHU",
+      "planos": [
+        {
+          "centro": [
+            -72.6,
+            -23.5
+          ],
+          "zoom": 3.9,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -72.545,
+            -13.163
+          ],
+          "zoom": 8.0,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "helicóptero"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Peru",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "PE",
+          "lon": -75.3,
+          "lat": -9.6,
+          "mirar": [
+            -70.6,
+            -28.5
+          ],
+          "expresion": "sorpresa",
+          "escala": 0.95,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -70.6,
+          "lat": -28.5,
+          "mirar": [
+            -75.3,
+            -9.6
+          ],
+          "expresion": "normal",
+          "escala": 0.95,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -72.545,
+          "lat": -13.163,
+          "texto": "MACHU PICCHU",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "iconos": [
+        {
+          "lon": -72.3,
+          "lat": -12.9,
+          "icono": "🚁",
+          "escala": 1,
+          "aparecerEn": "helicóptero"
+        },
+        {
+          "lon": -72.8,
+          "lat": -13.5,
+          "icono": "🎹",
+          "escala": 1,
+          "aparecerEn": "banda"
+        }
+      ],
+      "clave": [
+        "1981",
+        "helicóptero",
+        "banda chilena",
+        "Los Jaivas",
+        "Neruda"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "La idea fue de un peruano. El productor Daniel Camino fue a verlos cerca de París, donde vivían, y les pidió ponerle música al poema de Neruda sobre Machu Picchu. Tuvo que insistirles varios meses.",
+        "rotulo": {
+          "texto": "PARÍS",
+          "dice": "París"
+        },
+        "planos": [
+          {
+            "centro": [
+              -35,
+              15
+            ],
+            "zoom": 2.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              2.2,
+              48.85
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "París"
+          }
+        ],
+        "clave": [
+          "un peruano",
+          "París",
+          "Neruda",
+          "varios meses"
+        ],
+        "areas": [
+          {
+            "pais": "France",
+            "color": "amarillo",
+            "trama": "plena",
+            "aparecerEn": "París",
+            "quedarse": 0
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": 2.2,
+            "lat": 48.85,
+            "texto": "PARÍS",
+            "tipo": "pin",
+            "aparecerEn": "París"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Pablo Neruda - BCN.jpg",
+            "buscar": "Pablo Neruda 1956",
+            "pie": "PABLO NERUDA · 1956",
+            "aparecerEn": "poema",
+            "duracionSeg": 3.2
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Ninguno de ellos conocía Machu Picchu. Aun así, grabaron casi todo el disco en Francia. Recién en septiembre subieron a las ruinas, a filmar un programa de televisión con la música ya grabada.",
+        "rotulo": {
+          "texto": "SIN CONOCERLO",
+          "dice": "conocía"
+        },
+        "planos": [
+          {
+            "centro": [
+              2.2,
+              48.85
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.545,
+              -13.163
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "septiembre"
+          }
+        ],
+        "clave": [
+          "Ninguno",
+          "en Francia",
+          "televisión"
+        ],
+        "tarjetas": [
+          {
+            "texto": "SEPT. 1981",
+            "sub": "EL RODAJE EN PERÚ",
+            "tipo": "cifra",
+            "icono": "🎬",
+            "aparecerEn": "septiembre",
+            "duracionSeg": 3
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.545,
+            "lat": -13.163,
+            "texto": "MACHU PICCHU",
+            "tipo": "pin",
+            "aparecerEn": "subieron"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": 2.35,
+            "lat": 48.72,
+            "icono": "💿",
+            "escala": 1,
+            "aparecerEn": "disco"
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Cuando quisieron pasar el piano por una puerta de piedra, un arqueólogo los frenó: «¡Me van a arruinar las ruinas!». Por eso terminó en un helicóptero de la Fuerza Aérea peruana. Y tenían que filmar muy temprano, antes de que llegaran los turistas.",
+        "rotulo": {
+          "texto": "LAS RUINAS",
+          "dice": "ruinas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.545,
+              -13.163
+            ],
+            "zoom": 11.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.547,
+              -13.16
+            ],
+            "zoom": 11.5,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "arruinar"
+          },
+          {
+            "centro": [
+              -72.545,
+              -13.163
+            ],
+            "zoom": 12.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "helicóptero"
+          }
+        ],
+        "clave": [
+          "puerta de piedra",
+          "arruinar las ruinas",
+          "helicóptero"
+        ],
+        "iconos": [
+          {
+            "lon": -72.545,
+            "lat": -13.155,
+            "icono": "🎹",
+            "escala": 1,
+            "aparecerEn": "piano"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Machu Picchu (1981) 25.jpg",
+            "buscar": "Machu Picchu 1981 callejón",
+            "pie": "MACHU PICCHU · ENERO DE 1981",
+            "aparecerEn": "puerta",
+            "duracionSeg": 3.2,
+            "ajuste": "contenido"
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Machu Picchu August 2025.jpg",
+            "buscar": "Machu Picchu August 2025",
+            "pie": "MACHU PICCHU · 2025",
+            "aparecerEn": "temprano",
+            "duracionSeg": 3.2
+          }
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "El programa lo hicieron un canal chileno y uno peruano, y lo presentó Mario Vargas Llosa. El director bromeaba: un Nobel hizo el guion, otro la presentación, y la escenografía, los incas.",
+        "rotulo": {
+          "texto": "LOS INCAS",
+          "dice": "incas"
+        },
+        "planos": [
+          {
+            "centro": [
+              -73.5,
+              -23
+            ],
+            "zoom": 4.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.545,
+              -13.163
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "director"
+          }
+        ],
+        "clave": [
+          "un canal chileno",
+          "uno peruano",
+          "Vargas Llosa",
+          "los incas"
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "chileno"
+          },
+          {
+            "lon": -77.03,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "peruano"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.65,
+            "lat": -31.5,
+            "icono": "📺",
+            "escala": 1,
+            "aparecerEn": "canal"
+          },
+          {
+            "lon": -76.2,
+            "lat": -10.6,
+            "icono": "📺",
+            "escala": 1,
+            "aparecerEn": "peruano"
+          }
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "En 2011, Perú celebró el centenario de la expedición que hizo famosa a Machu Picchu. Y llamó otra vez a los chilenos, ahora a tocar en vivo frente al presidente. Según la baterista, hubo músicos peruanos indignados.",
+        "rotulo": {
+          "texto": "INDIGNADOS",
+          "dice": "indignados"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.545,
+              -13.163
+            ],
+            "zoom": 10.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.535,
+              -13.17
+            ],
+            "zoom": 10.7,
+            "entrada": "paneo",
+            "deriva": 0.2,
+            "en": "llamó"
+          },
+          {
+            "centro": [
+              -72.545,
+              -13.163
+            ],
+            "zoom": 11.7,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "baterista"
+          }
+        ],
+        "clave": [
+          "centenario",
+          "en vivo",
+          "indignados"
+        ],
+        "tarjetas": [
+          {
+            "texto": "JULIO 2011",
+            "sub": "100 AÑOS DE LA EXPEDICIÓN",
+            "tipo": "cifra",
+            "icono": "📅",
+            "aparecerEn": "centenario",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Machu Picchu (1981) 08.jpg",
+            "buscar": "Machu Picchu 1981 Huayna Picchu",
+            "pie": "MACHU PICCHU · ENERO DE 1981",
+            "aparecerEn": "famosa",
+            "duracionSeg": 3.2,
+            "ajuste": "contenido"
+          }
+        ]
+      }
+    ],
+    "remate": "En esa fiesta, ¿tenía que tocar una banda peruana?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -72.6,
+          -23.5
+        ],
+        "zoom": 3.9,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -75.3,
+        "lat": -10,
+        "texto": "¿SÍ?"
+      },
+      {
+        "lon": -70.8,
+        "lat": -29,
+        "texto": "¿NO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Memoria Chilena (Biblioteca Nacional), Alturas de Macchu Picchu: Camino, París, disco en Francia, rodaje de septiembre de 1981, Vargas Llosa",
+        "url": "https://www.memoriachilena.gob.cl/602/w3-article-94818.html"
+      },
+      {
+        "texto": "Marca Chile (Fundación Imagen de Chile), Los Jaivas: «¡Me van a arruinar las ruinas!» y el piano en helicóptero de la Fuerza Aérea Peruana",
+        "url": "https://www.marcachile.cl/somos-chile/los-jaivas/"
+      },
+      {
+        "texto": "La Tercera (2021): permisos, horarios sin turistas, autos y helicópteros, emisión del 8-10-1981",
+        "url": "https://www.latercera.com/culto/2021/10/11/como-era-machu-picchu-cuando-los-jaivas-tocaron-su-mitico-disco-en-1981/"
+      },
+      {
+        "texto": "13Rec, Canal 13 (2026), 45 años del documental: frase del director Reynaldo Sepúlveda y rodaje desde las cinco de la mañana",
+        "url": "https://www.13.cl/rec/articulos/a-45-anos-de-su-estreno-13rec-volvera-a-emitir-el-historico-documental-de-los-jaivas"
+      },
+      {
+        "texto": "Canal 13, Only Comparini: coproducción con Radio y Televisión Peruana; Juanita Parra sobre 2011",
+        "url": "https://www.13.cl/c/programas/only-comparini/capitulos/alturas-de-macchu-picchu-el-dia-en-que-los-jaivas-contaron-en"
+      },
+      {
+        "texto": "Ministerio de las Culturas de Chile (7-07-2011): actuación ante Alan García; en 1981 fue «un programa de TV con música grabada»",
+        "url": "https://www.cultura.gob.cl/ministra/ministro-de-cultura-en-peru-el-centenario-del-descubrimiento-de-machu-picchu-no-hubiera-sido-lo-mismo-sin-los-jaivas/"
+      },
+      {
+        "texto": "La República (Lima, 2011): Los Jaivas en el Cusco y en Lima junto a Susana Baca",
+        "url": "https://larepublica.pe/cultural/551166-los-jaivas-le-rendiran-tributo-a-machu-picchu"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 7,
+      "centro": [
+        -72.6,
+        -23.5
+      ],
+      "zoomInicial": 3.9,
+      "zoomFinal": 8,
+      "paises": [
+        "Peru",
+        "Chile",
+        "France"
+      ],
+      "lineas": [
+        {
+          "id": "vuelta",
+          "puntos": [
+            [
+              2.2,
+              48.85
+            ],
+            [
+              -30,
+              20
+            ],
+            [
+              -58.4,
+              -34.6
+            ],
+            [
+              -72.545,
+              -13.163
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "subieron"
+        }
+      ]
+    }
+  }
+}

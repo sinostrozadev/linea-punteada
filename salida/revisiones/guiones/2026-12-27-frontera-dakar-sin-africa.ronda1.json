@@ -1,0 +1,36 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-dakar-sin-africa",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 3
+  },
+  "promedio": 3.85,
+  "bloqueantes": [
+    "Título «El Dakar es africano»: falso como está dicho. Africano es el nombre; la carrera es francesa (la organiza ASO y nació como París-Dakar). La voz lo dice bien («lleva el nombre de una ciudad de África»); el título no."
+  ],
+  "aprobado": false,
+  "motivos": [
+    "Hechos contrastados y correctos: 2009–2019 y regreso a África del 9 al 23 de enero, Portugal → Marrakech, fuera de Arabia por seguridad (Al Jazeera/Reuters y varios medios); cancelación el 4-01-2008, un día antes, con turistas franceses asesinados y amenazas (Wikipedia); 9-01-2009 Mendoza–Valparaíso; US$ 40–50 y 7 millones (Emol); 318 sitios según informes del CMN (Radio U. de Chile, Colegio de Arqueólogos); Argentina no quiso pagar (La Capital).",
+    "Parecido viral 3: no hay ninguna persona en todo el relato. La segunda mitad encadena decisiones administrativas (Chile se baja, Argentina no paga, se muda, lo sacan), justo lo que el canal midió que no funciona.",
+    "Imágenes miradas: las cinco existen y muestran lo que dice el pie. La del Cristo Redentor viene del sitio oficial del Dakar como «free from rights», con uso comercial autorizado: aceptable."
+  ],
+  "cambios": [
+    "titulo: «El Dakar es africano y corrió 11 años en Sudamérica 🇦🇷🇨🇱🇵🇪🇧🇴» → «El Dakar corrió 11 años en Sudamérica, lejos de Dakar 🇦🇷🇨🇱🇵🇪🇧🇴» (70)",
+    "Meter una escena con persona y nombre, por ejemplo en lugar de parte de la escena de Perú y Bolivia: en 2014 la meta fue Valparaíso y Ignacio Casale fue el primer chileno en ganar un Dakar, en quads (https://www.emol.com/noticias/deportes/2014/01/18/640360/ignacio-casale-obtiene-historico-titulo-en-la-categoria-de-cuadriciclos-del-rally-dakar.html). Así duele más que Chile se baje al año siguiente. Sin foto suya.",
+    "Comprimir: «Más tarde, Argentina no quiso pagar lo que pedían, y el último Dakar sudamericano lo corrió Perú solo. Después se mudó a Arabia Saudita.» → «Argentina tampoco quiso pagar. El último lo corrió Perú solo, y el rally se fue a Arabia Saudita.»",
+    "mapa.lineas r2027: la línea sólida termina el recorrido sur cerca de los 29,6° N, pero la ruta real baja hasta Smara (26,7° N, 11,7° O) y vuelve a Marrakech. Agregar ese punto o dibujar solo Algarve–Nador–Marrakech en punteada."
+  ],
+  "maquina": {
+    "validar_guion": "220 palabras, ~93,3 s, título 60, schema+fórmula+cámara OK",
+    "camara": "19 planos, 4,93 s/plano, 0 errores, 0 avisos"
+  }
+}

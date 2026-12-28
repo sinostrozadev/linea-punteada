@@ -1,0 +1,32 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-jaivas-machu-picchu",
+  "ronda": 1,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 5,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.14,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "Contrastado por el revisor: idea de Daniel Camino en París, meses de insistencia, ninguno conocía Machu Picchu, mayoría del disco en Pathé Marconi, rodaje en septiembre de 1981 y horario de madrugada (Memoria Chilena); «¡Me van a arruinar las ruinas!», portal de piedra y helicóptero de la Fuerza Aérea Peruana (Marca Chile); helicópteros también en La Tercera; broma del director (13Rec); música grabada en 1981 y 35 minutos en vivo ante Alan García en 2011 (Ministerio de las Culturas); «los músicos peruanos estaban indignados» (Juanita Parra, Canal 13), atribuido en la voz.",
+    "13Rec dice que los pianos viajaron en tren de carga: es compatible con el tramo final en helicóptero, y la voz no afirma que todo el viaje fuera por aire.",
+    "Gancho con imagen absurda, lugar y paradoja en la primera frase; el giro de 2011 abre un dilema real entre dos países, sin tomar partido.",
+    "Imágenes miradas: Neruda 1956 (CC BY 3.0 CL) y tres de Machu Picchu (CC BY-SA 4.0) muestran lo que dice el pie. Las dos de 1981 miden 1.049 y 1.002 px, bajo la guía de 1.200; se aceptan por ser del mismo año y llevar ajuste «contenido»."
+  ],
+  "cambios": [
+    "Opcional, giro: «Y llamó otra vez a los chilenos, ahora a tocar en vivo frente al presidente.» → «Y llamaron otra vez a los chilenos, ahora a tocar en vivo frente al presidente.» (según Parra, invitó el alcalde del Cusco)"
+  ],
+  "maquina": {
+    "validar_guion": "217 palabras, ~90,9 s, título 63, schema+fórmula+cámara OK",
+    "camara": "15 planos, 6,09 s/plano, 0 errores, 0 avisos"
+  }
+}

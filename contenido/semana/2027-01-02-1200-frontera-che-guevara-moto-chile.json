@@ -1,0 +1,697 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-che-guevara-moto-chile",
+  "titulo": "El Che entró a Chile en moto y siguió escondido en un baño 🇦🇷🇨🇱",
+  "descripcion": "En febrero de 1952, Ernesto Guevara, estudiante argentino de medicina, cruzó a Chile por el lago Todos los Santos con su amigo Alberto Granado y una Norton a la que llamaban La Poderosa. En Temuco, El Diario Austral los presentó como expertos en lepra. La moto se rindió cerca de Collipulli; en Los Ángeles durmieron en el cuartel de bomberos y salieron con ellos a un incendio, donde Granado sacó a un gato.\nDesde Valparaíso querían ir a Isla de Pascua, pero no había barco en meses: se colaron en el San Antonio y se encerraron en un baño hasta entregarse al capitán, que los llevó a Antofagasta. De ahí a Chuquicamata, Iquique y Arica. Este video cuenta solo el viaje, según su diario y la prensa chilena.\n\nFuentes:\n- Ernesto Guevara, «Notas de viaje» (Marxists Internet Archive): https://www.marxists.org/espanol/guevara/escritos/op/libros/notasdeviaje/p52.htm\n- La Tercera, 14-10-2024 (el viaje en moto del Che por Chile)\n- La Tercera, 17-11-2002, con entrevista a Alberto Granado (Archivo Chile): https://www.archivochile.com/America_latina/Doc_paises_al/Cuba/Escritos_sobre_che/escritossobreche0038.pdf\n\nImágenes: Wikimedia Commons, con sus autores en los créditos.\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "comentario": "¿Cuál es el viaje más loco que has hecho con un amigo y casi sin plata?",
+  "hashtags": [
+    "#shorts",
+    "#historia",
+    "#cheguevara",
+    "#chile",
+    "#argentina",
+    "#viajes"
+  ],
+  "props": {
+    "id": "2026-12-27-frontera-che-guevara-moto-chile",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "CHILE 1952 — EL CHE, DE POLIZÓN",
+    "acento": "coral",
+    "gancho": {
+      "texto": "En 1952, el Che Guevara entró a Chile en moto y terminó escondido en el baño de un barco. Todavía era Ernesto, un argentino que estudiaba medicina.",
+      "rotulo": "EL CHE",
+      "planos": [
+        {
+          "centro": [
+            -69.5,
+            -36
+          ],
+          "zoom": 4.6,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -72.02,
+            -41.09
+          ],
+          "zoom": 6.6,
+          "entrada": "zoom",
+          "deriva": 0.3,
+          "en": "Todavía"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        }
+      ],
+      "banderas": [
+        {
+          "pais": "AR",
+          "lon": -66.5,
+          "lat": -37.5,
+          "mirar": [
+            -72.02,
+            -41.09
+          ],
+          "expresion": "sorpresa",
+          "escala": 1,
+          "aparecerEn": 0,
+          "quedarse": 0
+        },
+        {
+          "pais": "CL",
+          "lon": -71.6,
+          "lat": -33.8,
+          "mirar": [
+            -72.02,
+            -41.09
+          ],
+          "expresion": "normal",
+          "escala": 0.9,
+          "aparecerEn": 0,
+          "quedarse": 0
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -72.02,
+          "lat": -41.09,
+          "texto": "PEULLA",
+          "tipo": "pin",
+          "aparecerEn": "Todavía",
+          "quedarse": 0
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Lapoderosa2.jpg",
+          "buscar": "Lapoderosa2",
+          "pie": "UNA NORTON EN EL MUSEO DEL CHE · ALTA GRACIA",
+          "aparecerEn": "moto",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "1952",
+        "Che Guevara",
+        "en moto",
+        "el baño de un barco"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "Viajaba con Alberto Granado en La Poderosa, una Norton que se rompía a cada rato. En Temuco dijeron ser expertos en lepra, y un diario lo publicó.",
+        "rotulo": {
+          "texto": "EXPERTOS",
+          "dice": "expertos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.3,
+              -40.2
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.6,
+              -38.74
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Temuco"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.6,
+            "lat": -38.74,
+            "texto": "TEMUCO",
+            "tipo": "pin",
+            "aparecerEn": "Temuco"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -72.2,
+            "lat": -38.95,
+            "icono": "📰",
+            "escala": 1.1,
+            "aparecerEn": "diario"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "«DOS EXPERTOS»",
+            "sub": "EL DIARIO AUSTRAL · TEMUCO",
+            "tipo": "cifra",
+            "icono": "📰",
+            "aparecerEn": "lepra",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Alberto Granado",
+          "La Poderosa",
+          "expertos en lepra"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La fama duró poco. En un baile en Lautaro, Ernesto, borracho, forcejeó con la esposa de un mecánico, y los dos amigos huyeron corriendo.",
+        "rotulo": {
+          "texto": "LAUTARO",
+          "dice": "Lautaro"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.43,
+              -38.53
+            ],
+            "zoom": 8.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.43,
+              -38.53
+            ],
+            "zoom": 8.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "corriendo"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.43,
+            "lat": -38.53,
+            "texto": "LAUTARO",
+            "tipo": "pin",
+            "aparecerEn": "Lautaro"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -72.25,
+            "lat": -38.62,
+            "icono": "🍷",
+            "escala": 1,
+            "aparecerEn": "borracho"
+          }
+        ],
+        "clave": [
+          "Lautaro",
+          "borracho",
+          "huyeron corriendo"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Más al norte, la moto se rindió. Un camión los dejó en Los Ángeles y durmieron en el cuartel de bomberos. Una noche los acompañaron a un incendio, y Granado rescató a un gato.",
+        "rotulo": {
+          "texto": "BOMBEROS",
+          "dice": "bomberos"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.43,
+              -37.95
+            ],
+            "zoom": 8.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -72.35,
+              -37.47
+            ],
+            "zoom": 8.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "camión"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -72.35,
+            "lat": -37.47,
+            "texto": "LOS ÁNGELES",
+            "tipo": "pin",
+            "aparecerEn": "Ángeles"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -72.3,
+            "lat": -37.95,
+            "icono": "🏍️",
+            "escala": 1.1,
+            "aparecerEn": "moto",
+            "tachado": true
+          },
+          {
+            "lon": -72.2,
+            "lat": -37.6,
+            "icono": "🔥",
+            "escala": 1,
+            "aparecerEn": "incendio"
+          },
+          {
+            "lon": -72.5,
+            "lat": -37.62,
+            "icono": "🐈",
+            "escala": 1.2,
+            "aparecerEn": "gato"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Primera Compañía del Cuerpo de Bomberos, Los Ángeles.jpg",
+            "buscar": "Primera Compañía del Cuerpo de Bomberos, Los Ángeles",
+            "pie": "CUARTEL DE BOMBEROS · LOS ÁNGELES HOY",
+            "aparecerEn": "cuartel",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Los Ángeles",
+          "cuartel de bomberos",
+          "un gato"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "La moto quedó en Santiago y siguieron a dedo a Valparaíso. Querían ir a Isla de Pascua, pero no salía barco en seis meses.",
+        "rotulo": {
+          "texto": "SIN BARCO",
+          "dice": "barco"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.65,
+              -33.45
+            ],
+            "zoom": 7.4,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.62,
+              -33.04
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Valparaíso"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.65,
+            "lat": -33.45,
+            "texto": "SANTIAGO",
+            "tipo": "pin",
+            "aparecerEn": "Santiago"
+          },
+          {
+            "lon": -71.62,
+            "lat": -33.04,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Valparaíso"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -72.6,
+            "lat": -33.2,
+            "icono": "🗿",
+            "escala": 1.1,
+            "aparecerEn": "Pascua"
+          }
+        ],
+        "clave": [
+          "Santiago",
+          "Isla de Pascua",
+          "seis meses"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "Entonces se colaron en otro y se encerraron en el baño. Si alguien golpeaba, decían «ocupado». El olor los venció y se entregaron. El capitán mandó a Ernesto a limpiar ese mismo baño.",
+        "rotulo": {
+          "texto": "OCUPADO",
+          "dice": "ocupado"
+        },
+        "planos": [
+          {
+            "centro": [
+              -72.1,
+              -32.4
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -71.8,
+              -29.5
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "capitán"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -72.4,
+            "lat": -31.3,
+            "icono": "🚽",
+            "escala": 1.2,
+            "aparecerEn": "baño"
+          },
+          {
+            "lon": -72.3,
+            "lat": -29.6,
+            "icono": "🧽",
+            "escala": 1.2,
+            "aparecerEn": "limpiar"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Chile - 34667 - Valparaiso harbor.jpg",
+            "buscar": "Chile - 34667 - Valparaiso harbor",
+            "pie": "BAHÍA DE VALPARAÍSO · FOTO ANTIGUA",
+            "aparecerEn": "colaron",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "«ocupado»",
+          "el capitán",
+          "limpiar ese mismo baño"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Bajaron en Antofagasta y subieron hacia la mina Chuquicamata. En el desierto le dieron una manta a un matrimonio de obreros sin trabajo. Escribió que pocas veces pasó tanto frío.",
+        "rotulo": {
+          "texto": "LA MANTA",
+          "dice": "manta"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.4,
+              -23.65
+            ],
+            "zoom": 7.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.6,
+              -23.1
+            ],
+            "zoom": 7.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "desierto"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.4,
+            "lat": -23.65,
+            "texto": "ANTOFAGASTA",
+            "tipo": "pin",
+            "aparecerEn": "Antofagasta"
+          },
+          {
+            "lon": -68.9,
+            "lat": -22.29,
+            "texto": "CHUQUICAMATA",
+            "tipo": "pin",
+            "aparecerEn": "Chuquicamata"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -69.6,
+            "lat": -23.5,
+            "icono": "🌙",
+            "escala": 1.1,
+            "aparecerEn": "desierto"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 121.JPG",
+            "buscar": "Mina de Chuquicamata, Calama, Chile, 2016-02-01, DD 121",
+            "pie": "MINA DE CHUQUICAMATA · 2016",
+            "aparecerEn": "Chuquicamata",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Antofagasta",
+          "Chuquicamata",
+          "una manta"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Salió por Arica sin moto, pero con apodo: en Los Ángeles, Granado era el Che Chico y él, el Che Grande.",
+        "rotulo": {
+          "texto": "CHE GRANDE",
+          "dice": "Grande"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70.0,
+              -19.6
+            ],
+            "zoom": 7.0,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.8,
+              -26
+            ],
+            "zoom": 5.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "apodo"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.31,
+            "lat": -18.48,
+            "texto": "ARICA",
+            "tipo": "pin",
+            "aparecerEn": "Arica"
+          }
+        ],
+        "clave": [
+          "Arica",
+          "Che Chico",
+          "Che Grande"
+        ]
+      }
+    ],
+    "remate": "Sin moto y sin plata, ¿tú seguías o te volvías?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -70.5,
+          -31
+        ],
+        "zoom": 4.8,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -70.5,
+        "lat": -24,
+        "texto": "¿SEGUÍAS?"
+      },
+      {
+        "lon": -67,
+        "lat": -38,
+        "texto": "¿TE VOLVÍAS?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Ernesto Guevara, «Notas de viaje» (capítulos «Objetos curiosos» y «Los expertos», Marxists Internet Archive, con permiso de Ocean Press)",
+        "url": "https://www.marxists.org/espanol/guevara/escritos/op/libros/notasdeviaje/p52.htm"
+      },
+      {
+        "texto": "La Tercera/Culto, 14-10-2024: el viaje en moto del Che Guevara por Chile",
+        "url": "https://www.latercera.com/culto/2024/10/14/tomo-once-bebio-vino-riquisimo-y-casi-visita-el-leprosario-de-rapa-nui-el-viaje-en-moto-del-che-guevara-por-chile/"
+      },
+      {
+        "texto": "La Tercera, 17-11-2002, P. Schwarze: el accidentado paso del Che por Chile, con entrevista a Alberto Granado (Archivo Chile)",
+        "url": "https://www.archivochile.com/America_latina/Doc_paises_al/Cuba/Escritos_sobre_che/escritossobreche0038.pdf"
+      },
+      {
+        "texto": "GradeSaver: resumen capítulo a capítulo (bomberos de Los Ángeles, el gato, el San Antonio)",
+        "url": "https://www.gradesaver.com/diarios-de-motocicleta/guia-de-estudio/summary-y-ya-siento-flotar-mi-ra%C3%ADz-libre-y-desnuda-y-esta-vez-fracaso"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 2,
+      "centro": [
+        -69.5,
+        -36
+      ],
+      "zoomInicial": 4.6,
+      "zoomFinal": 6.6,
+      "paises": [
+        "Argentina",
+        "Chile"
+      ],
+      "lineas": [
+        {
+          "id": "moto",
+          "puntos": [
+            [
+              -71.3,
+              -41.13
+            ],
+            [
+              -72.02,
+              -41.09
+            ],
+            [
+              -73.13,
+              -40.57
+            ],
+            [
+              -73.24,
+              -39.81
+            ],
+            [
+              -72.6,
+              -38.74
+            ],
+            [
+              -72.43,
+              -38.53
+            ],
+            [
+              -72.43,
+              -37.95
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "solida",
+          "dibujarEn": 0,
+          "dice": "Viajaba",
+          "etiqueta": "EN MOTO"
+        },
+        {
+          "id": "dedo",
+          "puntos": [
+            [
+              -72.43,
+              -37.95
+            ],
+            [
+              -72.35,
+              -37.47
+            ],
+            [
+              -71.67,
+              -35.43
+            ],
+            [
+              -70.65,
+              -33.45
+            ],
+            [
+              -71.62,
+              -33.04
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 2,
+          "dice": "camión"
+        },
+        {
+          "id": "barco",
+          "puntos": [
+            [
+              -71.62,
+              -33.0
+            ],
+            [
+              -72.1,
+              -31.8
+            ],
+            [
+              -71.9,
+              -29
+            ],
+            [
+              -71.3,
+              -26
+            ],
+            [
+              -70.45,
+              -23.65
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 4,
+          "dice": "colaron",
+          "etiqueta": "DE POLIZÓN"
+        }
+      ]
+    }
+  }
+}

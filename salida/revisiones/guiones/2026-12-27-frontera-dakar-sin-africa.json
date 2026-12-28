@@ -1,0 +1,32 @@
+{
+  "canal": "linea-punteada",
+  "id": "2026-12-27-frontera-dakar-sin-africa",
+  "ronda": 2,
+  "fecha": "2026-12-27",
+  "revisor": "agente Opus independiente",
+  "puntajes": {
+    "gancho": 4,
+    "claridad": 4,
+    "ritmo_camara": 4,
+    "giro": 4,
+    "variedad": 4,
+    "cierre": 4,
+    "parecido_viral": 4
+  },
+  "promedio": 4.0,
+  "bloqueantes": [],
+  "aprobado": true,
+  "motivos": [
+    "El autor aplicó los cambios de la ronda 1: título sin «es africano», escena de Casale, línea de 2027 en punteada y sin trazar un sur inexacto, y escena de Argentina comprimida. El parecido viral sube de 3 a 4 porque ya hay una persona, y su victoria da peso a que Chile se baje al año siguiente.",
+    "Hecho nuevo comprobado: Casale, «el primer nacional en quedarse con una edición del Rally Dakar», en cuadriciclos, 2014 (Emol); última etapa La Serena–Valparaíso (T13).",
+    "El resto de los hechos y las cinco imágenes se comprobaron en la ronda 1 y no cambiaron.",
+    "Aprueba justo en el umbral (4,0): sigue siendo una crónica de cuatro países con seis cifras, sin margen para sumar más."
+  ],
+  "cambios": [
+    "No bloquea: ~94,8 s estimados contra un tope duro de 95 s en preparar-frontera.mts. Si el render lo rechaza, quitar «y la organización había recibido amenazas»: «Habían asesinado a turistas franceses en Mauritania, y la ruta pasaba justo por ahí.»"
+  ],
+  "maquina": {
+    "validar_guion": "223 palabras, ~94,4 s, título 62, schema+fórmula+cámara OK",
+    "camara": "20 planos, 4,74 s/plano, 0 errores, 0 avisos"
+  }
+}

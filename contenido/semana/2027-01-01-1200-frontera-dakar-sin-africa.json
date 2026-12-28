@@ -1,0 +1,809 @@
+{
+  "plantilla": "frontera",
+  "id": "2026-12-27-frontera-dakar-sin-africa",
+  "titulo": "El Dakar corrió 11 años en Sudamérica, lejos de Dakar 🇦🇷🇨🇱🇵🇪🇧🇴",
+  "descripcion": "El rally Dakar se llama así por la capital de Senegal, pero entre 2009 y 2019 se corrió en Sudamérica. La edición de 2008 se canceló un día antes de partir, tras el asesinato de turistas franceses en Mauritania y amenazas contra la carrera. Argentina lo recibió de 2009 a 2018; Chile, de 2009 a 2015; Perú, en 2012, 2013, 2018 y 2019; Bolivia, de 2014 a 2018; Paraguay, en 2017.\nChile se bajó tras los aluviones de 2015. El gremio del turismo estimaba entre 40 y 50 millones de dólares por edición; el Consejo de Monumentos Nacionales registró 318 sitios arqueológicos dañados. En 2027 el rally sale de Arabia Saudita por seguridad: va del 9 al 23 de enero, de Portugal a Marrakech, en Marruecos.\n\nFuentes:\n- Al Jazeera/Reuters, 30-10-2026: https://www.aljazeera.com/amp/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked\n- Cooperativa, 4-01-2008 (cancelación)\n- Página/12, 3-01-2009, y AP (partida en Buenos Aires)\n- Emol, 18-01-2014 (Casale gana en Valparaíso)\n- Meganoticias y Emol, abril de 2015 (Chile se baja; Fedetur)\n- Colegio de Arqueólogos de Chile y Radio Universidad de Chile (sitios dañados)\n- La Capital de Mar del Plata y Motorsport, mayo de 2018 (Argentina, Chile y Bolivia se bajan)\n\nImágenes: Wikimedia Commons, con sus autores en los créditos.\n\nVoz sintetizada (contenido sintético). Mapas propios con datos de Natural Earth (dominio público) y NASA.",
+  "comentario": "¿Te tocó ver pasar el Dakar? ¿En qué ciudad o en qué camino estabas?",
+  "hashtags": [
+    "#shorts",
+    "#dakar",
+    "#rally",
+    "#argentina",
+    "#chile",
+    "#peru",
+    "#bolivia"
+  ],
+  "props": {
+    "id": "2026-12-27-frontera-dakar-sin-africa",
+    "formula": "directa",
+    "vozRitmo": "+18%",
+    "referente": "https://www.youtube.com/shorts/SWR-tOLjGls",
+    "cabecera": "DAKAR — LA CARRERA SIN SU CIUDAD",
+    "acento": "amarillo",
+    "gancho": {
+      "texto": "El Dakar lleva el nombre de una ciudad de África, pero once años seguidos se corrió en Sudamérica. Este enero vuelve a África, y tampoco va a llegar a Dakar.",
+      "rotulo": "DAKAR",
+      "planos": [
+        {
+          "centro": [
+            -42,
+            -8
+          ],
+          "zoom": 4.2,
+          "entrada": "corte",
+          "deriva": 0.2
+        },
+        {
+          "centro": [
+            -62,
+            -24
+          ],
+          "zoom": 4.7,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "once"
+        },
+        {
+          "centro": [
+            -14,
+            20
+          ],
+          "zoom": 5.0,
+          "entrada": "zoom",
+          "deriva": 0.2,
+          "en": "vuelve"
+        }
+      ],
+      "areas": [
+        {
+          "pais": "Argentina",
+          "color": "azul",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Chile",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Peru",
+          "color": "violeta",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Bolivia",
+          "color": "verde",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Senegal",
+          "color": "amarillo",
+          "trama": "plena",
+          "aparecerEn": 0,
+          "quedarse": "siempre"
+        },
+        {
+          "pais": "Morocco",
+          "color": "rojo",
+          "trama": "plena",
+          "aparecerEn": "vuelve",
+          "quedarse": "siempre"
+        }
+      ],
+      "etiquetas": [
+        {
+          "lon": -17.45,
+          "lat": 14.72,
+          "texto": "DAKAR",
+          "tipo": "pin",
+          "aparecerEn": 0,
+          "quedarse": 1
+        },
+        {
+          "lon": -63,
+          "lat": -33,
+          "texto": "ARGENTINA",
+          "tipo": "pais",
+          "aparecerEn": "Sudamérica"
+        },
+        {
+          "lon": -75,
+          "lat": -9.5,
+          "texto": "PERÚ",
+          "tipo": "pais",
+          "aparecerEn": "Sudamérica"
+        },
+        {
+          "lon": -64.5,
+          "lat": -17,
+          "texto": "BOLIVIA",
+          "tipo": "pais",
+          "aparecerEn": "Sudamérica"
+        }
+      ],
+      "medios": [
+        {
+          "tipo": "foto",
+          "archivo": "File:Dakar 2014 - Rene Kuipers (Netherlands).jpg",
+          "buscar": "Dakar 2014 - Rene Kuipers (Netherlands)",
+          "pie": "DAKAR 2014 · DUNAS DE ATACAMA, CHILE",
+          "aparecerEn": "corrió",
+          "duracionSeg": 3
+        }
+      ],
+      "clave": [
+        "ciudad de África",
+        "once años",
+        "Sudamérica",
+        "tampoco"
+      ]
+    },
+    "escenas": [
+      {
+        "tipo": "acto",
+        "texto": "En 2008 lo cancelaron un día antes de partir. Habían asesinado a turistas franceses en Mauritania, la ruta pasaba justo por ahí y la organización había recibido amenazas.",
+        "rotulo": {
+          "texto": "CANCELADO",
+          "dice": "cancelaron"
+        },
+        "planos": [
+          {
+            "centro": [
+              -12,
+              25
+            ],
+            "zoom": 4.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -11,
+              19.5
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Mauritania"
+          }
+        ],
+        "areas": [
+          {
+            "pais": "Mauritania",
+            "color": "violeta",
+            "trama": "plena",
+            "aparecerEn": "Mauritania",
+            "quedarse": "siempre"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -10.5,
+            "lat": 20.5,
+            "texto": "MAURITANIA",
+            "tipo": "pais",
+            "aparecerEn": "Mauritania"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "4 ENERO 2008",
+            "sub": "LA PARTIDA ERA EL 5",
+            "tipo": "cifra",
+            "icono": "📅",
+            "aparecerEn": "2008",
+            "duracionSeg": 3
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Car Lac Rosé 2004.jpg",
+            "buscar": "Car Lac Rosé 2004",
+            "pie": "ÚLTIMA ETAPA · LAGO ROSA, SENEGAL, 2004",
+            "aparecerEn": "partir",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "2008",
+          "un día antes",
+          "Mauritania",
+          "amenazas"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Entonces cruzó el océano. Una multitud llenó el centro de Buenos Aires para verlo partir, y una semana después los autos y las motos cruzaban los Andes rumbo a Valparaíso.",
+        "rotulo": {
+          "texto": "LOS ANDES",
+          "dice": "Andes"
+        },
+        "planos": [
+          {
+            "centro": [
+              -40,
+              -15
+            ],
+            "zoom": 4.3,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -58.38,
+              -34.6
+            ],
+            "zoom": 6.4,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Buenos"
+          },
+          {
+            "centro": [
+              -69.9,
+              -32.95
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "semana"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -58.38,
+            "lat": -34.6,
+            "texto": "BUENOS AIRES",
+            "tipo": "pin",
+            "aparecerEn": "Buenos"
+          },
+          {
+            "lon": -71.6,
+            "lat": -33.05,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Valparaíso"
+          },
+          {
+            "lon": -68.84,
+            "lat": -32.89,
+            "texto": "MENDOZA",
+            "tipo": "pin",
+            "aparecerEn": "semana"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Rally Dakar 2009 Av. Sarmiento (2).jpg",
+            "buscar": "Rally Dakar 2009 Av. Sarmiento (2)",
+            "pie": "AUTOS EN ESPERA · BUENOS AIRES, 2-1-2009",
+            "aparecerEn": "multitud",
+            "duracionSeg": 3
+          },
+          {
+            "tipo": "foto",
+            "archivo": "File:Rally Dakar 2009 Cristo Redentor cordillera de los Andes.jpg",
+            "buscar": "Rally Dakar 2009 Cristo Redentor cordillera de los Andes",
+            "pie": "DAKAR 2009 · CRISTO REDENTOR, EN LOS ANDES",
+            "aparecerEn": "Andes",
+            "duracionSeg": 3
+          }
+        ],
+        "clave": [
+          "Buenos Aires",
+          "una semana después",
+          "los Andes",
+          "Valparaíso"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Se sumaron Perú y después Bolivia. En 2014 la meta estuvo en Valparaíso, e Ignacio Casale cruzó en su cuadriciclo como el primer chileno en ganar un Dakar.",
+        "rotulo": {
+          "texto": "CASALE",
+          "dice": "Casale"
+        },
+        "planos": [
+          {
+            "centro": [
+              -75.5,
+              -13
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -66.83,
+              -20.46
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Bolivia"
+          },
+          {
+            "centro": [
+              -71.0,
+              -32.6
+            ],
+            "zoom": 6.6,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "meta"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -77.03,
+            "lat": -12.05,
+            "texto": "LIMA",
+            "tipo": "pin",
+            "aparecerEn": "Perú"
+          },
+          {
+            "lon": -66.83,
+            "lat": -20.46,
+            "texto": "UYUNI",
+            "tipo": "pin",
+            "aparecerEn": "Bolivia"
+          },
+          {
+            "lon": -71.6,
+            "lat": -33.05,
+            "texto": "VALPARAÍSO",
+            "tipo": "pin",
+            "aparecerEn": "Valparaíso"
+          }
+        ],
+        "medios": [
+          {
+            "tipo": "foto",
+            "archivo": "File:Monumento al Dakar, Salar de Uyuni, Bolivia, 2016-02-04, DD 46.JPG",
+            "buscar": "Monumento al Dakar, Salar de Uyuni, Bolivia, 2016-02-04, DD 46",
+            "pie": "MONUMENTO AL DAKAR · SALAR DE UYUNI",
+            "aparecerEn": "Bolivia",
+            "duracionSeg": 3
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -71.0,
+            "lat": -32.3,
+            "icono": "🏆",
+            "escala": 1.2,
+            "aparecerEn": "ganar"
+          }
+        ],
+        "clave": [
+          "la meta",
+          "Valparaíso",
+          "Ignacio Casale",
+          "primer chileno"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Al año siguiente, los aluviones golpearon el norte de Chile. El gobierno dejó la plata del Dakar para reconstruir, y el país de Casale se bajó.",
+        "rotulo": {
+          "texto": "CHILE SE BAJA",
+          "dice": "bajó"
+        },
+        "planos": [
+          {
+            "centro": [
+              -70,
+              -24.5
+            ],
+            "zoom": 6.2,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -70.2,
+              -26.6
+            ],
+            "zoom": 6.5,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "gobierno"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -70.33,
+            "lat": -27.37,
+            "texto": "COPIAPÓ",
+            "tipo": "pin",
+            "aparecerEn": "norte"
+          },
+          {
+            "lon": -69.3,
+            "lat": -24.3,
+            "texto": "DESIERTO DE ATACAMA",
+            "tipo": "region",
+            "aparecerEn": "norte"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -70.0,
+            "lat": -27.0,
+            "icono": "🏗️",
+            "escala": 1,
+            "aparecerEn": "reconstruir"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "US$ 7 MILLONES",
+            "sub": "PUSO CHILE EN LA EDICIÓN 2015",
+            "tipo": "cifra",
+            "icono": "💵",
+            "aparecerEn": "plata",
+            "duracionSeg": 2.8
+          }
+        ],
+        "clave": [
+          "aluviones",
+          "reconstruir",
+          "se bajó"
+        ]
+      },
+      {
+        "tipo": "giro",
+        "texto": "El turismo reclamó: calculaba que cada Dakar dejaba al menos cuarenta millones de dólares. El Consejo de Monumentos llevaba otra cuenta: trescientos dieciocho sitios arqueológicos dañados en el desierto.",
+        "rotulo": {
+          "texto": "318 SITIOS",
+          "dice": "dieciocho"
+        },
+        "planos": [
+          {
+            "centro": [
+              -69.8,
+              -25.2
+            ],
+            "zoom": 6.8,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -69.6,
+              -23.2
+            ],
+            "zoom": 7.1,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Consejo"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "US$ 40 MILLONES",
+            "sub": "POR EDICIÓN, SEGÚN EL TURISMO",
+            "tipo": "cifra",
+            "icono": "🏨",
+            "aparecerEn": "cuarenta",
+            "duracionSeg": 3
+          },
+          {
+            "texto": "318 SITIOS",
+            "sub": "DAÑADOS ENTRE 2009 Y 2015",
+            "tipo": "cifra",
+            "icono": "🏺",
+            "aparecerEn": "trescientos",
+            "duracionSeg": 3.4
+          }
+        ],
+        "clave": [
+          "cuarenta millones",
+          "Consejo de Monumentos",
+          "trescientos dieciocho"
+        ]
+      },
+      {
+        "tipo": "acto",
+        "texto": "Argentina tampoco quiso pagar. El último lo corrió Perú solo, y el rally se fue a Arabia Saudita.",
+        "rotulo": {
+          "texto": "PERÚ SOLO",
+          "dice": "solo"
+        },
+        "planos": [
+          {
+            "centro": [
+              -68,
+              -25
+            ],
+            "zoom": 4.7,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -75.5,
+              -12.5
+            ],
+            "zoom": 5.8,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "último"
+          }
+        ],
+        "iconos": [
+          {
+            "lon": -64,
+            "lat": -34,
+            "icono": "❌",
+            "escala": 1.1,
+            "aparecerEn": "pagar"
+          }
+        ],
+        "tarjetas": [
+          {
+            "texto": "ENERO 2019",
+            "sub": "EL ÚLTIMO EN SUDAMÉRICA",
+            "tipo": "cifra",
+            "icono": "🏁",
+            "aparecerEn": "último",
+            "duracionSeg": 2.8
+          }
+        ],
+        "clave": [
+          "Argentina",
+          "Perú solo",
+          "Arabia Saudita"
+        ]
+      },
+      {
+        "tipo": "hoy",
+        "texto": "Ahora lo sacaron de Arabia por seguridad. El 9 de enero parte en Portugal y termina en Marrakech, Marruecos. Dakar queda mucho más al sur.",
+        "rotulo": {
+          "texto": "MARRAKECH",
+          "dice": "Marrakech"
+        },
+        "planos": [
+          {
+            "centro": [
+              -9,
+              33.5
+            ],
+            "zoom": 5.6,
+            "entrada": "zoom",
+            "deriva": 0.2
+          },
+          {
+            "centro": [
+              -12,
+              24
+            ],
+            "zoom": 4.9,
+            "entrada": "zoom",
+            "deriva": 0.2,
+            "en": "Dakar"
+          }
+        ],
+        "etiquetas": [
+          {
+            "lon": -7.93,
+            "lat": 37.02,
+            "texto": "ALGARVE",
+            "tipo": "pin",
+            "aparecerEn": "Portugal"
+          },
+          {
+            "lon": -7.99,
+            "lat": 31.63,
+            "texto": "MARRAKECH",
+            "tipo": "pin",
+            "aparecerEn": "Marrakech"
+          },
+          {
+            "lon": -17.45,
+            "lat": 14.72,
+            "texto": "DAKAR",
+            "tipo": "pin",
+            "aparecerEn": "Dakar"
+          }
+        ],
+        "cotas": [
+          {
+            "desde": [
+              -7.99,
+              31.63
+            ],
+            "hasta": [
+              -17.45,
+              14.72
+            ],
+            "texto": "2.100 KM",
+            "aparecerEn": "Dakar"
+          }
+        ],
+        "clave": [
+          "9 de enero",
+          "Portugal",
+          "Marrakech",
+          "más al sur"
+        ]
+      }
+    ],
+    "remate": "Si el Dakar quisiera volver a Sudamérica, ¿lo recibirías?",
+    "rematePlanos": [
+      {
+        "centro": [
+          -66,
+          -22
+        ],
+        "zoom": 4.7,
+        "entrada": "zoom",
+        "deriva": 0.2
+      }
+    ],
+    "remateEtiquetas": [
+      {
+        "lon": -72,
+        "lat": -14,
+        "texto": "¿QUE VUELVA?"
+      },
+      {
+        "lon": -65,
+        "lat": -31,
+        "texto": "¿O QUE NO?"
+      }
+    ],
+    "fuentes": [
+      {
+        "texto": "Al Jazeera/Reuters, 30-10-2026: Dakar 2027 en Portugal y Marruecos, 9 al 23 de enero, de Loulé-Faro a Marrakech; en Sudamérica entre 2009 y 2019",
+        "url": "https://www.aljazeera.com/amp/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked"
+      },
+      {
+        "texto": "Cooperativa, 4-01-2008: suspendido por amenazas terroristas y falta de seguridad en Mauritania",
+        "url": "https://cooperativa.cl/noticias/deportes/rally/dakar/el-dakar-2008-fue-suspendido-por-amenazas-terroris/2008-01-04/082355.html"
+      },
+      {
+        "texto": "AP/Deseret News, 3-01-2009: cientos de miles de personas en Buenos Aires",
+        "url": "https://www.deseret.com/2009/1/3/20294380/thousands-show-up-for-dakar-rally/"
+      },
+      {
+        "texto": "Emol, 18-01-2014: Ignacio Casale, título en cuadriciclos del Dakar",
+        "url": "https://www.emol.com/noticias/deportes/2014/01/18/640360/ignacio-casale-obtiene-historico-titulo-en-la-categoria-de-cuadriciclos-del-rally-dakar.html"
+      },
+      {
+        "texto": "Meganoticias, abril de 2015: la ministra del Deporte, los recursos «hoy están focalizados en la reconstrucción»",
+        "url": "https://www.meganoticias.cl/deportes/ministra-del-deporte-y-la-baja-de-dakar-2016-no-estn-las-condiciones.html"
+      },
+      {
+        "texto": "Emol, 9-04-2015: Fedetur y Corproa estiman ingresos de US$ 40 a 50 millones por versión; US$ 7 millones de aporte estatal",
+        "url": "https://www.emol.com/noticias/deportes/2015/04/09/711861/turismo-y-pilotos-por-marginacion-de-chile-del-dakar-tragedia-es-una-excusa-ya-estaba-decidido.html"
+      },
+      {
+        "texto": "Radio Universidad de Chile, 15-05-2018: 318 sitios arqueológicos, según informes del Consejo de Monumentos Nacionales (2009-2015)",
+        "url": "https://radio.uchile.cl/2018/05/15/por-que-es-una-buena-noticia-que-el-dakar-no-pase-por-chile/"
+      },
+      {
+        "texto": "La Capital de Mar del Plata, 18-05-2018: Argentina no estaba dispuesta a desembolsar la cifra que exigían los organizadores",
+        "url": "https://www.lacapitalmdp.com/argentina-no-tendra-dakar-en-2019/"
+      },
+      {
+        "texto": "Motorsport.com, mayo de 2018: Perú, solo en el recorrido del Dakar 2019",
+        "url": "https://es.motorsport.com/dakar/news/peru-protagonista-edicion-2019-dakar-recorrido-1038735/"
+      }
+    ],
+    "mapa": {
+      "fondo": "satelite",
+      "mes": 1,
+      "centro": [
+        -42,
+        -8
+      ],
+      "zoomInicial": 4.2,
+      "zoomFinal": 5,
+      "paises": [
+        "Argentina",
+        "Chile",
+        "Peru",
+        "Bolivia",
+        "Senegal"
+      ],
+      "lineas": [
+        {
+          "id": "mudanza",
+          "puntos": [
+            [
+              -17.45,
+              14.72
+            ],
+            [
+              -28,
+              2
+            ],
+            [
+              -42,
+              -16
+            ],
+            [
+              -52,
+              -28
+            ],
+            [
+              -58.38,
+              -34.6
+            ]
+          ],
+          "color": "amarillo",
+          "estilo": "punteada",
+          "dibujarEn": 1,
+          "dice": "cruzó",
+          "etiqueta": "2009"
+        },
+        {
+          "id": "andes",
+          "puntos": [
+            [
+              -68.84,
+              -32.89
+            ],
+            [
+              -69.6,
+              -32.65
+            ],
+            [
+              -70.1,
+              -32.82
+            ],
+            [
+              -70.6,
+              -32.85
+            ],
+            [
+              -71.6,
+              -33.05
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "solida",
+          "dibujarEn": 1,
+          "dice": "cruzaban"
+        },
+        {
+          "id": "r2027",
+          "puntos": [
+            [
+              -7.93,
+              37.02
+            ],
+            [
+              -5.4,
+              36.1
+            ],
+            [
+              -2.9,
+              35.2
+            ],
+            [
+              -7.99,
+              31.63
+            ]
+          ],
+          "color": "celeste",
+          "estilo": "punteada",
+          "dibujarEn": 6,
+          "dice": "Portugal"
+        }
+      ]
+    }
+  }
+}
