@@ -261,3 +261,13 @@ Duelo Perú vs Chile `oNNvFGigAmE`: programado dom 03-01 19:00.
 ### 2026-12-28 · Excepción puntual: 3.ª ronda de `llorando-se-fue-kjarkas` (dom 03-01 18:00)
 - La autorizó la sesión principal solo para esta pieza; `CRITERIOS-GUION` no cambia (siguen siendo 2 rondas). Revisor nuevo, sin saber de puntajes ni rondas previas:
   4,14, 0 bloqueantes, aprobado. Tras aprobar solo se cambió un pie de foto que él recomendó («ZAMPOÑA O SIKU» → «ZAMPOÑA ANDINA»). La ranura deja de estar vacía.
+
+### 2026-12-31 · Tercer ritual en la nube sin web: semana 04-01 → 10-01 vacía de Shorts
+- Igual que el 17-12 y el 24-12: el proxy rechaza Memoria Chilena, BCN y Wikipedia (curl 403; WebFetch "ENOTFOUND"). WebSearch responde,
+  pero solo con resúmenes, que no son fuente primaria abierta. No se escribió ni aprobó ningún guion: 13 Shorts y el tráiler del dom 10-01
+  quedan vacíos. El duelo Chile vs Argentina (`OudepOxiBoE`, dom 10-01 19:00) sigue programado.
+- Patrón sin cambio (no hay evidencia de ≥ 2 piezas en contra): directa con protagonista conocido, Chile + vecino. Butch Cassidy (4.186 vistas)
+  y Mercedes Sosa (3.011) lo confirman; las de tema institucional rinden menos (embajadores 1.183, con 47 % visto).
+- Decisión: el arreglo de fondo sigue pendiente de Santiago (abrir la red del entorno de la rutina a esos dominios, o pasar el ritual a la
+  sesión local del jueves). Tres semanas seguidas dependiendo de una noche de rescate local no es sostenible.
+

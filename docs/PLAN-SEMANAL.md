@@ -52,6 +52,34 @@ pausa.** Reservas ya elegidas: (1) caso con sospechosos, (2) la historia complet
 - [ ] **Sáb 02-01-2027, antes del estreno:** ¿falló la Corte Suprema de India sobre el pisco (SLP(C) 26484/2026; audiencia del 12-10-2026)? Si falló, corregir la
       descripción del duelo `oNNvFGigAmE` y del round 6; si el fallo contradice la voz, desprogramar, corregir el guion y volver a producir.
 
+## 🔒 Semana 04-01 → 10-01 · ritual en la nube jue 31-12 · SIN WEB: 14 ranuras vacías
+Tercera vez (17-12, 24-12, 31-12): el entorno de la rutina no abre fuentes primarias (Memoria Chilena, BCN, Wikipedia: proxy 403 y
+WebFetch sin resolver); solo hay resúmenes de búsqueda. Sin verificación no se aprueba nada (ranura vacía antes que guion malo).
+**La sesión local debe escribir la semana antes del lun 04-01 12:00** (y el tráiler del dom 10 a las 18:00). El duelo del dom 10 sigue programado.
+
+| Día | Hora | Formato | Pieza | Revisor | Estado |
+|---|---|---|---|---|---|
+| lun 04 | 12:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| lun 04 | 18:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| mar 05 | 12:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| mar 05 | 18:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| mié 06 | 12:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| mié 06 | 18:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| jue 07 | 12:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| jue 07 | 18:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| vie 08 | 12:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| vie 08 | 18:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| sáb 09 | 12:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| sáb 09 | 18:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| dom 10 | 12:00 | D | — | — | **vacía**: sin web para verificar (ver DECISIONES 2026-12-31) |
+| dom 10 | 18:00 | Short tráiler | (tráiler del duelo Chile vs Argentina) | — | **vacía**: no existe guion del tráiler; lo escribe la sesión local |
+| dom 10 | 19:00 | duelo | Chile vs Argentina: 8 rounds con documentos (el último lo decides tú) | ya aprobado | `OudepOxiBoE` programado (sin cambios) |
+
+```json
+{"semana": "2027-01-04/2027-01-10", "escritoPor": "ritual nube jue 2026-12-31", "aprobados": 0, "vacias": 14,
+ "motivo": "sin acceso web a fuentes primarias", "programado": [{"fecha": "2027-01-10", "hora": "19:00", "formato": "largo", "id": "OudepOxiBoE"}]}
+```
+
 ## 🔒 Semana 28-12 → 03-01 · escrita el dom 27-12 por la sesión local (con web) · revisor independiente ≥ 4,0
 El ritual en la nube del jue 24-12 no tenía web y la dejó vacía. Todo en directa, con protagonista conocido (patrón Neruda / Gracias a la vida).
 Lo aprobado está en `contenido/semana/`. Regenerar esta tabla: `python3 salida/tmp/plan-2812.py`.

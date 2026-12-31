@@ -1,26 +1,28 @@
-# Revisión 2026-12-27 · semana 28-12 → 03-01 llenada en una noche (13 Shorts nuevos, ninguna ranura vacía)
+# Revisión 2026-12-31 · ritual del jueves en la nube sin web: semana 04-01 → 10-01 vacía
 
 ## Detectado
-- El ritual del jue 24 corrió en la nube sin acceso web y dejó 13 ranuras vacías (segunda vez).
-- Subs 273; 225.581 vistas totales. Shorts del 21 al 27-12: mediana ≈ 1.489; mejores «Todo cambia» 2.965, La Haya 2.641 y hospital de Tacna 2.493.
-- Los largos siguen sin impresiones: Huáscar 26 vistas, Tacna 9, Lima 9, Beagle 1 (a ~5 h de salir).
-- Diablada: los rótulos `contexto` y `rotulo` se dibujan en el mismo lugar de la pantalla; si coinciden en el tiempo quedan ilegibles y ningún validador lo avisa.
-- Largo Lima 1881 (`JKpJDX1lN6Q`, ya público): el clip «EL CALLAO · HOY» es `File:Callao-2020 01 08-02.webm`, que en Commons es Callao, Madrid.
+- Por tercera vez (17-12, 24-12, 31-12) el entorno de la rutina no abre fuentes primarias: Memoria Chilena, BCN y Wikipedia dan 403 en el proxy y WebFetch no resuelve. WebSearch solo entrega resúmenes. npm sí responde.
+- Métricas API 31-12: 291 subs (meta 1.000), 233.384 vistas de Shorts en 90 días (meta 10 M), ~5 h de largos públicos (meta 4.000). Tráfico 28 días: Shorts 146.576 vistas; búsqueda 4.797; relacionados 32.
+- Shorts públicos del 24 al 31-12 (vistas · % visto · subs): Mercedes Sosa 3.011 · 83 % · 5; independencia del Perú 1.720 · 89 % · 0; coro del himno 1.532 · 72 % · 0; hospital de Tacna 2.544 · 68 % · 3; Carrera 1.089 · 77 % · 2; embajadores 1.183 · 47 % · 0; Antofagasta 1.824 · 98 % · 2; tráiler Beagle 1.081 · 68 % · 1; Andes 1972 2.341 · 77 % · 2; Condorito 1.611 · 81 % · 4; Alianza 1987 1.976; Butch Cassidy 4.186; Violeta Parra 1.560; Principito 331 (menos de 24 h); himno de Valparaíso 799 (horas).
+- Mejor: Butch Cassidy (4.186): personaje famoso mundialmente con giro en la frontera Chile-Argentina. Peor con ≥ 48 h: embajadores (1.183, 47 % visto): tema institucional, sin protagonista.
+- Largo Beagle 1978: 13 vistas a 4 días. Los largos siguen sin impresiones.
+- No existe guion del tráiler del duelo Chile vs Argentina (dom 10-01 18:00).
 
 ## Mejorado
-- 14 guiones escritos y verificados en la web, con revisor independiente: 12 aprobados en 2 rondas y 1 en una 3.ª autorizada (`llorando-se-fue-kjarkas`, `EfW8rIzKKFw`); `mundial-1962` en `contenido/reserva/`.
-- Diablada v2: los rótulos salen uno después del otro; la v1 (`-TZ-2jsboyg`) quedó privada y sin fecha.
-- Beagle `RrEzIyM2fiE`: comentario fijado, pantalla final y «Related video» desde su tráiler `G7v5MmT0DSk`.
+- Nada producido: sin verificación no se aprueba (ranura vacía antes que guion malo).
 
 ## Herramientas exploradas
-- Ninguna nueva. Commons responde 429 cuando varios agentes consultan a la vez: conviene escalonarlos.
+- WebSearch (resúmenes): útil para ubicar temas, no para verificar. Confirmó que lo del pisco en India fue la Alta Corte de Delhi (julio de 2025); no aparece fallo de la Corte Suprema de India: revisarlo igual el sáb 02-01 con fuente abierta.
 
 ## Agregado
-- `docs/PLAN-SEMANAL.md` (semana 28-12 → 03-01 con ids) y `docs/DECISIONES.md` (entrada 2026-12-27).
+- `docs/PLAN-SEMANAL.md`: sección 🔒 de la semana 04-01 → 10-01 con las 14 ranuras vacías.
+- `docs/DECISIONES.md`: entrada 2026-12-31.
 
 ## Pendiente
-- Validador: avisar cuando una etiqueta `contexto` y el `rotulo` de la misma escena coinciden en el tiempo.
-- Jue 31: re-revisar `OudepOxiBoE` y escribir Bolivia vs Chile (17-01).
-- Dom 03-01: «Related video» `rPwOMcWDbSI` → `oNNvFGigAmE`.
-- Decidir qué hacer con el clip de Madrid en Lima 1881.
-- Fijar los comentarios de los estrenos nuevos y moderar los retenidos (piloto).
+- **Sesión local, antes del lun 04-01 12:00:** escribir, verificar y revisar los 13 Shorts del 04 al 10-01 y el tráiler del dom 10-01 18:00, y moverlos a `contenido/semana/`.
+- **Santiago:** dar acceso web al entorno de la rutina "LP · ritual del jueves" (memoriachilena.gob.cl, bcn.cl, wikipedia.org, commons) o pasar el ritual a la sesión local.
+- Guion del duelo Bolivia vs Chile (dom 17-01), previsto para este hito: queda para la sesión local.
+- Sáb 02-01: revisar el pisco en India antes del estreno de `oNNvFGigAmE`.
+
+## Cumplimiento
+- No hay piezas nuevas que revisar. Las programadas (duelo del 10-01) ya pasaron su revisión.
